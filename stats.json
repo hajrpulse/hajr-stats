@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T21:27:13+03:00",
+ "generated_at": "2026-11-28T22:27:10+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -19,7 +19,7 @@
       "followers": 8,
       "views": null,
       "posts_count": null,
-      "views_recent": 11742
+      "views_recent": 11751
      },
      "posts": [
       {
@@ -27,8 +27,8 @@
        "title": "موهاكس ١٥٢٦: معركة أشعلت صراعًا على العرش #Shorts",
        "url": "https://youtube.com/shorts/LJrpN97Z360",
        "published": "2026-11-28T16:00:35+00:00",
-       "views": 307,
-       "likes": 3,
+       "views": 316,
+       "likes": 2,
        "comments": null
       },
       {
@@ -347,7 +347,7 @@
       "followers": 60,
       "following": 0,
       "posts_count": 36,
-      "likes_recent": 3069,
+      "likes_recent": 3070,
       "comments_recent": 14,
       "views_recent": null
      },
@@ -358,7 +358,7 @@
        "url": "https://www.instagram.com/reel/DgQmK4FRw6C/",
        "published": "2026-11-27T21:01:36+0000",
        "type": "VIDEO",
-       "likes": 187,
+       "likes": 188,
        "comments": 2,
        "views": null
       },
@@ -793,7 +793,7 @@
       "followers": 9,
       "views": 1160,
       "posts_count": 14,
-      "views_recent": 1160,
+      "views_recent": 1161,
       "likes_recent": 116,
       "comments_recent": 0
      },
@@ -848,7 +848,7 @@
        "title": "True Strength is Controlling Anger | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/ISceyd0j0gU",
        "published": "2026-11-23T02:32:10Z",
-       "views": 44,
+       "views": 45,
        "likes": 6,
        "comments": 0
       },
@@ -1039,7 +1039,7 @@
       "followers": 6,
       "views": 565,
       "posts_count": 19,
-      "views_recent": 1499,
+      "views_recent": 1688,
       "likes_recent": 18,
       "comments_recent": 0
      },
@@ -1049,7 +1049,7 @@
        "title": "ثانية من كاميرا روبوت: كيف يتخيّل الذكاء الاصطناعي الحركة التالية؟",
        "url": "https://youtube.com/shorts/vjI3s3BI57Y",
        "published": "2026-11-28T10:30:40Z",
-       "views": 906,
+       "views": 1095,
        "likes": 6,
        "comments": 0
       },
@@ -1234,7 +1234,7 @@
       "followers": 18,
       "views": 4291,
       "posts_count": 9,
-      "views_recent": 4527,
+      "views_recent": 4528,
       "likes_recent": 144,
       "comments_recent": 0
      },
@@ -1271,7 +1271,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 561,
+       "views": 562,
        "likes": 6,
        "comments": 0
       },
@@ -3378,7 +3378,7 @@
     "followers": 8,
     "views": null,
     "posts_count": null,
-    "views_recent": 11742
+    "views_recent": 11751
    },
    "Quran/youtube": {
     "followers": 1,
@@ -3392,7 +3392,7 @@
     "followers": 60,
     "following": 0,
     "posts_count": 36,
-    "likes_recent": 3069,
+    "likes_recent": 3070,
     "comments_recent": 14,
     "views_recent": null
    },
@@ -3406,7 +3406,7 @@
     "followers": 9,
     "views": 1160,
     "posts_count": 14,
-    "views_recent": 1160,
+    "views_recent": 1161,
     "likes_recent": 116,
     "comments_recent": 0
    },
@@ -3420,7 +3420,7 @@
     "followers": 6,
     "views": 565,
     "posts_count": 19,
-    "views_recent": 1499,
+    "views_recent": 1688,
     "likes_recent": 18,
     "comments_recent": 0
    },
@@ -3428,7 +3428,7 @@
     "followers": 18,
     "views": 4291,
     "posts_count": 9,
-    "views_recent": 4527,
+    "views_recent": 4528,
     "likes_recent": 144,
     "comments_recent": 0
    }
