@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T21:27:16+03:00",
+ "generated_at": "2026-11-29T22:27:12+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -19,7 +19,7 @@
       "followers": 8,
       "views": null,
       "posts_count": null,
-      "views_recent": 12534
+      "views_recent": 12694
      },
      "posts": [
       {
@@ -27,8 +27,8 @@
        "title": "رودس ١٥٢٢: جزيرة سلّمت مفاتيحها #Shorts",
        "url": "https://youtube.com/shorts/IsrgyLMWL4w",
        "published": "2026-11-29T16:00:29+00:00",
-       "views": 663,
-       "likes": 3,
+       "views": 826,
+       "likes": 6,
        "comments": null
       },
       {
@@ -36,7 +36,7 @@
        "title": "موهاكس ١٥٢٦: معركة أشعلت صراعًا على العرش #Shorts",
        "url": "https://youtube.com/shorts/LJrpN97Z360",
        "published": "2026-11-28T16:00:35+00:00",
-       "views": 445,
+       "views": 442,
        "likes": 2,
        "comments": null
       },
@@ -174,7 +174,7 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 558,
+      "views": 561,
       "posts_count": 17,
       "views_recent": 561,
       "likes_recent": 10,
@@ -791,7 +791,7 @@
       "followers": 9,
       "views": 1164,
       "posts_count": 15,
-      "views_recent": 1214,
+      "views_recent": 1215,
       "likes_recent": 125,
       "comments_recent": 0
      },
@@ -801,7 +801,7 @@
        "title": "Every Act of Kindness is Charity | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/mkCMG66DOYk",
        "published": "2026-11-29T02:30:33Z",
-       "views": 44,
+       "views": 45,
        "likes": 7,
        "comments": 0
       },
@@ -1241,7 +1241,7 @@
       "followers": 21,
       "views": 4309,
       "posts_count": 10,
-      "views_recent": 6210,
+      "views_recent": 6212,
       "likes_recent": 172,
       "comments_recent": 0
      },
@@ -1269,7 +1269,7 @@
        "title": "فضل ماء زمزم: ماذا يعني طعام طُعم؟",
        "url": "https://youtube.com/shorts/NJZ0wAKbX4s",
        "published": "2026-11-27T04:29:06Z",
-       "views": 1289,
+       "views": 1290,
        "likes": 78,
        "comments": 0
       },
@@ -1287,7 +1287,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 593,
+       "views": 594,
        "likes": 6,
        "comments": 0
       },
@@ -3454,11 +3454,11 @@
     "followers": 8,
     "views": null,
     "posts_count": null,
-    "views_recent": 12534
+    "views_recent": 12694
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 558,
+    "views": 561,
     "posts_count": 17,
     "views_recent": 561,
     "likes_recent": 10,
@@ -3482,7 +3482,7 @@
     "followers": 9,
     "views": 1164,
     "posts_count": 15,
-    "views_recent": 1214,
+    "views_recent": 1215,
     "likes_recent": 125,
     "comments_recent": 0
    },
@@ -3504,7 +3504,7 @@
     "followers": 21,
     "views": 4309,
     "posts_count": 10,
-    "views_recent": 6210,
+    "views_recent": 6212,
     "likes_recent": 172,
     "comments_recent": 0
    }
