@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T06:27:10+03:00",
+ "generated_at": "2026-11-29T07:27:10+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -174,9 +174,9 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 532,
+      "views": 558,
       "posts_count": 17,
-      "views_recent": 558,
+      "views_recent": 559,
       "likes_recent": 10,
       "comments_recent": 0
      },
@@ -186,7 +186,7 @@
        "title": "سورة البقرة (62-65) بصوت سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/6k_YMY1c1lE",
        "published": "2026-11-27T21:00:52Z",
-       "views": 16,
+       "views": 17,
        "likes": 0,
        "comments": 0
       },
@@ -791,8 +791,8 @@
       "followers": 9,
       "views": 1164,
       "posts_count": 15,
-      "views_recent": 1165,
-      "likes_recent": 116,
+      "views_recent": 1177,
+      "likes_recent": 118,
       "comments_recent": 0
      },
      "posts": [
@@ -801,8 +801,8 @@
        "title": "Every Act of Kindness is Charity | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/mkCMG66DOYk",
        "published": "2026-11-29T02:30:33Z",
-       "views": 0,
-       "likes": 0,
+       "views": 12,
+       "likes": 2,
        "comments": 0
       },
       {
@@ -3449,9 +3449,9 @@
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 532,
+    "views": 558,
     "posts_count": 17,
-    "views_recent": 558,
+    "views_recent": 559,
     "likes_recent": 10,
     "comments_recent": 0
    },
@@ -3473,8 +3473,8 @@
     "followers": 9,
     "views": 1164,
     "posts_count": 15,
-    "views_recent": 1165,
-    "likes_recent": 116,
+    "views_recent": 1177,
+    "likes_recent": 118,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
