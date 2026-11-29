@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T12:27:09+03:00",
+ "generated_at": "2026-11-29T13:27:10+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -176,7 +176,7 @@
       "followers": 1,
       "views": 558,
       "posts_count": 17,
-      "views_recent": 560,
+      "views_recent": 561,
       "likes_recent": 10,
       "comments_recent": 0
      },
@@ -186,7 +186,7 @@
        "title": "سورة البقرة (62-65) بصوت سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/6k_YMY1c1lE",
        "published": "2026-11-27T21:00:52Z",
-       "views": 17,
+       "views": 18,
        "likes": 0,
        "comments": 0
       },
@@ -1241,8 +1241,8 @@
       "followers": 21,
       "views": 4309,
       "posts_count": 10,
-      "views_recent": 5467,
-      "likes_recent": 170,
+      "views_recent": 5803,
+      "likes_recent": 169,
       "comments_recent": 0
      },
      "posts": [
@@ -1251,8 +1251,8 @@
        "title": "ثلاثة آداب قبل أول لقمة | صحيح البخاري",
        "url": "https://youtube.com/shorts/9hTFrtya_iU",
        "published": "2026-11-29T04:30:40Z",
-       "views": 905,
-       "likes": 24,
+       "views": 1235,
+       "likes": 23,
        "comments": 0
       },
       {
@@ -1260,7 +1260,7 @@
        "title": "ماذا تقول بعد آخر رشفة؟ | صحيح مسلم",
        "url": "https://youtube.com/shorts/S98HP7SHcGw",
        "published": "2026-11-28T04:30:36Z",
-       "views": 1185,
+       "views": 1191,
        "likes": 19,
        "comments": 0
       },
@@ -3460,7 +3460,7 @@
     "followers": 1,
     "views": 558,
     "posts_count": 17,
-    "views_recent": 560,
+    "views_recent": 561,
     "likes_recent": 10,
     "comments_recent": 0
    },
@@ -3504,8 +3504,8 @@
     "followers": 21,
     "views": 4309,
     "posts_count": 10,
-    "views_recent": 5467,
-    "likes_recent": 170,
+    "views_recent": 5803,
+    "likes_recent": 169,
     "comments_recent": 0
    }
   }
