@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T11:27:10+03:00",
+ "generated_at": "2026-11-29T12:27:09+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -19,7 +19,7 @@
       "followers": 8,
       "views": null,
       "posts_count": null,
-      "views_recent": 11880
+      "views_recent": 11882
      },
      "posts": [
       {
@@ -54,7 +54,7 @@
        "title": "فتح مصر العثماني ١٥١٧ #Shorts",
        "url": "https://youtube.com/shorts/0ToFh7hlVHE",
        "published": "2026-11-26T16:00:43+00:00",
-       "views": 656,
+       "views": 657,
        "likes": 4,
        "comments": null
       },
@@ -63,7 +63,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33+00:00",
-       "views": 1260,
+       "views": 1261,
        "likes": 10,
        "comments": null
       },
@@ -176,7 +176,7 @@
       "followers": 1,
       "views": 558,
       "posts_count": 17,
-      "views_recent": 559,
+      "views_recent": 560,
       "likes_recent": 10,
       "comments_recent": 0
      },
@@ -240,7 +240,7 @@
        "title": "سورة البقرة (51-53) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/WtdPog17jNQ",
        "published": "2026-11-24T21:02:21Z",
-       "views": 52,
+       "views": 53,
        "likes": 2,
        "comments": 0
       },
@@ -347,7 +347,7 @@
       "followers": 60,
       "following": 0,
       "posts_count": 36,
-      "likes_recent": 3074,
+      "likes_recent": 3075,
       "comments_recent": 14,
       "views_recent": null
      },
@@ -538,7 +538,7 @@
        "url": "https://www.instagram.com/reel/Df5bLhEvCEx/",
        "published": "2026-11-18T21:02:31+0000",
        "type": "VIDEO",
-       "likes": 226,
+       "likes": 227,
        "comments": 3,
        "views": null
       },
@@ -952,7 +952,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9918
+      "views_recent": 9919
      },
      "posts": [
       {
@@ -996,7 +996,7 @@
        "title": "سيدي وستي جايين! | بيت أبو حمزة — الحلقة 3",
        "url": "https://youtube.com/shorts/WVQYQ2I0Xv4",
        "published": "2026-11-01T04:22:24+00:00",
-       "views": 95,
+       "views": 96,
        "likes": 11,
        "comments": null
       },
@@ -1238,11 +1238,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 20,
+      "followers": 21,
       "views": 4309,
       "posts_count": 10,
-      "views_recent": 5297,
-      "likes_recent": 168,
+      "views_recent": 5467,
+      "likes_recent": 170,
       "comments_recent": 0
      },
      "posts": [
@@ -1251,8 +1251,8 @@
        "title": "ثلاثة آداب قبل أول لقمة | صحيح البخاري",
        "url": "https://youtube.com/shorts/9hTFrtya_iU",
        "published": "2026-11-29T04:30:40Z",
-       "views": 735,
-       "likes": 22,
+       "views": 905,
+       "likes": 24,
        "comments": 0
       },
       {
@@ -3454,13 +3454,13 @@
     "followers": 8,
     "views": null,
     "posts_count": null,
-    "views_recent": 11880
+    "views_recent": 11882
    },
    "Quran/youtube": {
     "followers": 1,
     "views": 558,
     "posts_count": 17,
-    "views_recent": 559,
+    "views_recent": 560,
     "likes_recent": 10,
     "comments_recent": 0
    },
@@ -3468,7 +3468,7 @@
     "followers": 60,
     "following": 0,
     "posts_count": 36,
-    "likes_recent": 3074,
+    "likes_recent": 3075,
     "comments_recent": 14,
     "views_recent": null
    },
@@ -3490,7 +3490,7 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9918
+    "views_recent": 9919
    },
    "AI/youtube": {
     "followers": 6,
@@ -3501,11 +3501,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 20,
+    "followers": 21,
     "views": 4309,
     "posts_count": 10,
-    "views_recent": 5297,
-    "likes_recent": 168,
+    "views_recent": 5467,
+    "likes_recent": 170,
     "comments_recent": 0
    }
   }
