@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T15:27:09+03:00",
+ "generated_at": "2026-11-29T16:27:11+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -19,7 +19,7 @@
       "followers": 8,
       "views": null,
       "posts_count": null,
-      "views_recent": 11885
+      "views_recent": 11887
      },
      "posts": [
       {
@@ -36,7 +36,7 @@
        "title": "المنصورة ١٢٥٠: من معركة المنصورة إلى أسر لويس التاسع #Shorts",
        "url": "https://youtube.com/shorts/1vxaeD5fIJk",
        "published": "2026-11-27T16:00:33+00:00",
-       "views": 141,
+       "views": 142,
        "likes": 3,
        "comments": null
       },
@@ -63,7 +63,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33+00:00",
-       "views": 1261,
+       "views": 1262,
        "likes": 10,
        "comments": null
       },
@@ -791,7 +791,7 @@
       "followers": 9,
       "views": 1164,
       "posts_count": 15,
-      "views_recent": 1210,
+      "views_recent": 1211,
       "likes_recent": 124,
       "comments_recent": 0
      },
@@ -810,7 +810,7 @@
        "title": "Brotherhood & Purifying the Heart | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/WXxXY3kv3mQ",
        "published": "2026-11-28T02:30:32Z",
-       "views": 53,
+       "views": 54,
        "likes": 16,
        "comments": 0
       },
@@ -1241,8 +1241,8 @@
       "followers": 21,
       "views": 4309,
       "posts_count": 10,
-      "views_recent": 6060,
-      "likes_recent": 169,
+      "views_recent": 6063,
+      "likes_recent": 170,
       "comments_recent": 0
      },
      "posts": [
@@ -1269,8 +1269,8 @@
        "title": "فضل ماء زمزم: ماذا يعني طعام طُعم؟",
        "url": "https://youtube.com/shorts/NJZ0wAKbX4s",
        "published": "2026-11-27T04:29:06Z",
-       "views": 1280,
-       "likes": 75,
+       "views": 1283,
+       "likes": 76,
        "comments": 0
       },
       {
@@ -3454,7 +3454,7 @@
     "followers": 8,
     "views": null,
     "posts_count": null,
-    "views_recent": 11885
+    "views_recent": 11887
    },
    "Quran/youtube": {
     "followers": 1,
@@ -3482,7 +3482,7 @@
     "followers": 9,
     "views": 1164,
     "posts_count": 15,
-    "views_recent": 1210,
+    "views_recent": 1211,
     "likes_recent": 124,
     "comments_recent": 0
    },
@@ -3504,8 +3504,8 @@
     "followers": 21,
     "views": 4309,
     "posts_count": 10,
-    "views_recent": 6060,
-    "likes_recent": 169,
+    "views_recent": 6063,
+    "likes_recent": 170,
     "comments_recent": 0
    }
   }
