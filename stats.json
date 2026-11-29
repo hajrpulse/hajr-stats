@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T07:27:10+03:00",
+ "generated_at": "2026-11-29T08:27:18+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -792,7 +792,7 @@
       "views": 1164,
       "posts_count": 15,
       "views_recent": 1177,
-      "likes_recent": 118,
+      "likes_recent": 119,
       "comments_recent": 0
      },
      "posts": [
@@ -802,7 +802,7 @@
        "url": "https://youtube.com/shorts/mkCMG66DOYk",
        "published": "2026-11-29T02:30:33Z",
        "views": 12,
-       "likes": 2,
+       "likes": 3,
        "comments": 0
       },
       {
@@ -1044,7 +1044,7 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 6,
-      "views": 565,
+      "views": 1704,
       "posts_count": 19,
       "views_recent": 1705,
       "likes_recent": 18,
@@ -1239,13 +1239,22 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 18,
-      "views": 4291,
-      "posts_count": 9,
-      "views_recent": 4546,
-      "likes_recent": 144,
+      "views": 4309,
+      "posts_count": 10,
+      "views_recent": 4549,
+      "likes_recent": 145,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "9hTFrtya_iU",
+       "title": "ثلاثة آداب قبل أول لقمة | صحيح البخاري",
+       "url": "https://youtube.com/shorts/9hTFrtya_iU",
+       "published": "2026-11-29T04:30:40Z",
+       "views": 1,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "S98HP7SHcGw",
        "title": "ماذا تقول بعد آخر رشفة؟ | صحيح مسلم",
@@ -1260,8 +1269,8 @@
        "title": "فضل ماء زمزم: ماذا يعني طعام طُعم؟",
        "url": "https://youtube.com/shorts/NJZ0wAKbX4s",
        "published": "2026-11-27T04:29:06Z",
-       "views": 1277,
-       "likes": 74,
+       "views": 1279,
+       "likes": 75,
        "comments": 0
       },
       {
@@ -3474,7 +3483,7 @@
     "views": 1164,
     "posts_count": 15,
     "views_recent": 1177,
-    "likes_recent": 118,
+    "likes_recent": 119,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3485,7 +3494,7 @@
    },
    "AI/youtube": {
     "followers": 6,
-    "views": 565,
+    "views": 1704,
     "posts_count": 19,
     "views_recent": 1705,
     "likes_recent": 18,
@@ -3493,10 +3502,10 @@
    },
    "Shifa/youtube": {
     "followers": 18,
-    "views": 4291,
-    "posts_count": 9,
-    "views_recent": 4546,
-    "likes_recent": 144,
+    "views": 4309,
+    "posts_count": 10,
+    "views_recent": 4549,
+    "likes_recent": 145,
     "comments_recent": 0
    }
   }
