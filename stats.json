@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T08:27:18+03:00",
+ "generated_at": "2026-11-29T09:27:12+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -791,8 +791,8 @@
       "followers": 9,
       "views": 1164,
       "posts_count": 15,
-      "views_recent": 1177,
-      "likes_recent": 119,
+      "views_recent": 1183,
+      "likes_recent": 120,
       "comments_recent": 0
      },
      "posts": [
@@ -801,8 +801,8 @@
        "title": "Every Act of Kindness is Charity | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/mkCMG66DOYk",
        "published": "2026-11-29T02:30:33Z",
-       "views": 12,
-       "likes": 3,
+       "views": 18,
+       "likes": 4,
        "comments": 0
       },
       {
@@ -1238,11 +1238,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 18,
+      "followers": 20,
       "views": 4309,
       "posts_count": 10,
-      "views_recent": 4549,
-      "likes_recent": 145,
+      "views_recent": 4990,
+      "likes_recent": 153,
       "comments_recent": 0
      },
      "posts": [
@@ -1251,8 +1251,8 @@
        "title": "ثلاثة آداب قبل أول لقمة | صحيح البخاري",
        "url": "https://youtube.com/shorts/9hTFrtya_iU",
        "published": "2026-11-29T04:30:40Z",
-       "views": 1,
-       "likes": 0,
+       "views": 439,
+       "likes": 8,
        "comments": 0
       },
       {
@@ -1278,7 +1278,7 @@
        "title": "الكمأة من المنّ: كيف تنفع العين؟ | Desert truffles in the Hadith — for the eyes?",
        "url": "https://youtube.com/shorts/u31BJSTwhvU",
        "published": "2026-11-26T04:34:52Z",
-       "views": 22,
+       "views": 25,
        "likes": 1,
        "comments": 0
       },
@@ -3482,8 +3482,8 @@
     "followers": 9,
     "views": 1164,
     "posts_count": 15,
-    "views_recent": 1177,
-    "likes_recent": 119,
+    "views_recent": 1183,
+    "likes_recent": 120,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3501,11 +3501,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 18,
+    "followers": 20,
     "views": 4309,
     "posts_count": 10,
-    "views_recent": 4549,
-    "likes_recent": 145,
+    "views_recent": 4990,
+    "likes_recent": 153,
     "comments_recent": 0
    }
   }
