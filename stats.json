@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T03:27:11+03:00",
+ "generated_at": "2026-11-29T04:27:09+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1037,7 +1037,7 @@
       "followers": 6,
       "views": 565,
       "posts_count": 19,
-      "views_recent": 1704,
+      "views_recent": 1702,
       "likes_recent": 18,
       "comments_recent": 0
      },
@@ -1056,7 +1056,7 @@
        "title": "هل يقرأ الذكاء الاصطناعي عمودًا بلا رقم؟",
        "url": "https://youtube.com/shorts/bMC46sHjZzo",
        "published": "2026-11-27T04:29:40Z",
-       "views": 69,
+       "views": 67,
        "likes": 2,
        "comments": 0
       },
@@ -1232,7 +1232,7 @@
       "followers": 18,
       "views": 4291,
       "posts_count": 9,
-      "views_recent": 4537,
+      "views_recent": 4539,
       "likes_recent": 144,
       "comments_recent": 0
      },
@@ -1251,7 +1251,7 @@
        "title": "فضل ماء زمزم: ماذا يعني طعام طُعم؟",
        "url": "https://youtube.com/shorts/NJZ0wAKbX4s",
        "published": "2026-11-27T04:29:06Z",
-       "views": 1275,
+       "views": 1277,
        "likes": 74,
        "comments": 0
       },
@@ -3478,7 +3478,7 @@
     "followers": 6,
     "views": 565,
     "posts_count": 19,
-    "views_recent": 1704,
+    "views_recent": 1702,
     "likes_recent": 18,
     "comments_recent": 0
    },
@@ -3486,7 +3486,7 @@
     "followers": 18,
     "views": 4291,
     "posts_count": 9,
-    "views_recent": 4537,
+    "views_recent": 4539,
     "likes_recent": 144,
     "comments_recent": 0
    }
