@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T04:27:09+03:00",
+ "generated_at": "2026-11-29T05:27:10+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -19,7 +19,7 @@
       "followers": 8,
       "views": null,
       "posts_count": null,
-      "views_recent": 11876
+      "views_recent": 11878
      },
      "posts": [
       {
@@ -45,7 +45,7 @@
        "title": "الزلاقة ١٠٨٦: يوم هزيمة ملك قشتالة #Shorts",
        "url": "https://youtube.com/shorts/LVJ_vxK-YWU",
        "published": "2026-11-27T04:29:08+00:00",
-       "views": 852,
+       "views": 854,
        "likes": 6,
        "comments": null
       },
@@ -1037,7 +1037,7 @@
       "followers": 6,
       "views": 565,
       "posts_count": 19,
-      "views_recent": 1702,
+      "views_recent": 1705,
       "likes_recent": 18,
       "comments_recent": 0
      },
@@ -1056,7 +1056,7 @@
        "title": "هل يقرأ الذكاء الاصطناعي عمودًا بلا رقم؟",
        "url": "https://youtube.com/shorts/bMC46sHjZzo",
        "published": "2026-11-27T04:29:40Z",
-       "views": 67,
+       "views": 70,
        "likes": 2,
        "comments": 0
       },
@@ -3436,7 +3436,7 @@
     "followers": 8,
     "views": null,
     "posts_count": null,
-    "views_recent": 11876
+    "views_recent": 11878
    },
    "Quran/youtube": {
     "followers": 1,
@@ -3478,7 +3478,7 @@
     "followers": 6,
     "views": 565,
     "posts_count": 19,
-    "views_recent": 1702,
+    "views_recent": 1705,
     "likes_recent": 18,
     "comments_recent": 0
    },
