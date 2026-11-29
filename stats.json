@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T09:27:12+03:00",
+ "generated_at": "2026-11-29T11:27:10+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -19,7 +19,7 @@
       "followers": 8,
       "views": null,
       "posts_count": null,
-      "views_recent": 11878
+      "views_recent": 11880
      },
      "posts": [
       {
@@ -63,7 +63,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33+00:00",
-       "views": 1258,
+       "views": 1260,
        "likes": 10,
        "comments": null
       },
@@ -791,8 +791,8 @@
       "followers": 9,
       "views": 1164,
       "posts_count": 15,
-      "views_recent": 1183,
-      "likes_recent": 120,
+      "views_recent": 1191,
+      "likes_recent": 123,
       "comments_recent": 0
      },
      "posts": [
@@ -801,8 +801,8 @@
        "title": "Every Act of Kindness is Charity | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/mkCMG66DOYk",
        "published": "2026-11-29T02:30:33Z",
-       "views": 18,
-       "likes": 4,
+       "views": 26,
+       "likes": 6,
        "comments": 0
       },
       {
@@ -811,7 +811,7 @@
        "url": "https://youtube.com/shorts/WXxXY3kv3mQ",
        "published": "2026-11-28T02:30:32Z",
        "views": 51,
-       "likes": 15,
+       "likes": 16,
        "comments": 0
       },
       {
@@ -1046,7 +1046,7 @@
       "followers": 6,
       "views": 1704,
       "posts_count": 19,
-      "views_recent": 1705,
+      "views_recent": 1706,
       "likes_recent": 18,
       "comments_recent": 0
      },
@@ -1065,7 +1065,7 @@
        "title": "هل يقرأ الذكاء الاصطناعي عمودًا بلا رقم؟",
        "url": "https://youtube.com/shorts/bMC46sHjZzo",
        "published": "2026-11-27T04:29:40Z",
-       "views": 70,
+       "views": 71,
        "likes": 2,
        "comments": 0
       },
@@ -1241,8 +1241,8 @@
       "followers": 20,
       "views": 4309,
       "posts_count": 10,
-      "views_recent": 4990,
-      "likes_recent": 153,
+      "views_recent": 5297,
+      "likes_recent": 168,
       "comments_recent": 0
      },
      "posts": [
@@ -1251,8 +1251,8 @@
        "title": "ثلاثة آداب قبل أول لقمة | صحيح البخاري",
        "url": "https://youtube.com/shorts/9hTFrtya_iU",
        "published": "2026-11-29T04:30:40Z",
-       "views": 439,
-       "likes": 8,
+       "views": 735,
+       "likes": 22,
        "comments": 0
       },
       {
@@ -1260,8 +1260,8 @@
        "title": "ماذا تقول بعد آخر رشفة؟ | صحيح مسلم",
        "url": "https://youtube.com/shorts/S98HP7SHcGw",
        "published": "2026-11-28T04:30:36Z",
-       "views": 1182,
-       "likes": 18,
+       "views": 1185,
+       "likes": 19,
        "comments": 0
       },
       {
@@ -1269,7 +1269,7 @@
        "title": "فضل ماء زمزم: ماذا يعني طعام طُعم؟",
        "url": "https://youtube.com/shorts/NJZ0wAKbX4s",
        "published": "2026-11-27T04:29:06Z",
-       "views": 1279,
+       "views": 1280,
        "likes": 75,
        "comments": 0
       },
@@ -1287,7 +1287,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 569,
+       "views": 576,
        "likes": 6,
        "comments": 0
       },
@@ -3454,7 +3454,7 @@
     "followers": 8,
     "views": null,
     "posts_count": null,
-    "views_recent": 11878
+    "views_recent": 11880
    },
    "Quran/youtube": {
     "followers": 1,
@@ -3482,8 +3482,8 @@
     "followers": 9,
     "views": 1164,
     "posts_count": 15,
-    "views_recent": 1183,
-    "likes_recent": 120,
+    "views_recent": 1191,
+    "likes_recent": 123,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3496,7 +3496,7 @@
     "followers": 6,
     "views": 1704,
     "posts_count": 19,
-    "views_recent": 1705,
+    "views_recent": 1706,
     "likes_recent": 18,
     "comments_recent": 0
    },
@@ -3504,8 +3504,8 @@
     "followers": 20,
     "views": 4309,
     "posts_count": 10,
-    "views_recent": 4990,
-    "likes_recent": 153,
+    "views_recent": 5297,
+    "likes_recent": 168,
     "comments_recent": 0
    }
   }
