@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T23:27:10+03:00",
+ "generated_at": "2026-12-01T00:27:09+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -347,7 +347,7 @@
       "followers": 60,
       "following": 0,
       "posts_count": 36,
-      "likes_recent": 3072,
+      "likes_recent": 3071,
       "comments_recent": 14,
       "views_recent": null
      },
@@ -438,7 +438,7 @@
        "url": "https://www.instagram.com/reel/DgGTf5OBSHj/",
        "published": "2026-11-23T21:05:51+0000",
        "type": "VIDEO",
-       "likes": 179,
+       "likes": 178,
        "comments": 1,
        "views": null
       },
@@ -791,7 +791,7 @@
       "followers": 10,
       "views": 1232,
       "posts_count": 14,
-      "views_recent": 1245,
+      "views_recent": 1253,
       "likes_recent": 136,
       "comments_recent": 0
      },
@@ -801,7 +801,7 @@
        "title": "Every Act of Kindness is Charity | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/mkCMG66DOYk",
        "published": "2026-11-29T02:30:33Z",
-       "views": 71,
+       "views": 79,
        "likes": 18,
        "comments": 0
       },
@@ -1241,7 +1241,7 @@
       "followers": 22,
       "views": 6077,
       "posts_count": 10,
-      "views_recent": 6315,
+      "views_recent": 6317,
       "likes_recent": 172,
       "comments_recent": 0
      },
@@ -1251,7 +1251,7 @@
        "title": "ثلاثة آداب قبل أول لقمة | صحيح البخاري",
        "url": "https://youtube.com/shorts/9hTFrtya_iU",
        "published": "2026-11-29T04:30:40Z",
-       "views": 1497,
+       "views": 1498,
        "likes": 24,
        "comments": 0
       },
@@ -1305,7 +1305,7 @@
        "title": "شو سر السواك لصحة الفم في الحديث؟ | Why did the Prophet ﷺ use the Siwak?",
        "url": "https://youtube.com/shorts/R9Dh1mhutJY",
        "published": "2026-11-23T04:32:32Z",
-       "views": 341,
+       "views": 342,
        "likes": 19,
        "comments": 0
       },
@@ -3565,6 +3565,66 @@
     "views": 6077,
     "posts_count": 10,
     "views_recent": 6315,
+    "likes_recent": 172,
+    "comments_recent": 0
+   }
+  },
+  "2026-12-01": {
+   "Pulse/youtube": {
+    "followers": 8,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 13049
+   },
+   "Quran/youtube": {
+    "followers": 1,
+    "views": 564,
+    "posts_count": 17,
+    "views_recent": 565,
+    "likes_recent": 10,
+    "comments_recent": 0
+   },
+   "Quran/instagram": {
+    "followers": 60,
+    "following": 0,
+    "posts_count": 36,
+    "likes_recent": 3071,
+    "comments_recent": 14,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 10,
+    "views": 1232,
+    "posts_count": 14,
+    "views_recent": 1253,
+    "likes_recent": 136,
+    "comments_recent": 0
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 58,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 9923
+   },
+   "AI/youtube": {
+    "followers": 6,
+    "views": 1806,
+    "posts_count": 19,
+    "views_recent": 1808,
+    "likes_recent": 19,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 22,
+    "views": 6077,
+    "posts_count": 10,
+    "views_recent": 6317,
     "likes_recent": 172,
     "comments_recent": 0
    }
