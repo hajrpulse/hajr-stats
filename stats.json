@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T20:27:11+03:00",
+ "generated_at": "2026-11-30T21:27:12+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -19,7 +19,7 @@
       "followers": 8,
       "views": null,
       "posts_count": null,
-      "views_recent": 13046
+      "views_recent": 13047
      },
      "posts": [
       {
@@ -72,7 +72,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33+00:00",
-       "views": 1263,
+       "views": 1264,
        "likes": 10,
        "comments": null
       },
@@ -788,11 +788,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
-      "followers": 9,
-      "views": 1224,
+      "followers": 10,
+      "views": 1232,
       "posts_count": 14,
-      "views_recent": 1236,
-      "likes_recent": 132,
+      "views_recent": 1241,
+      "likes_recent": 134,
       "comments_recent": 0
      },
      "posts": [
@@ -801,8 +801,8 @@
        "title": "Every Act of Kindness is Charity | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/mkCMG66DOYk",
        "published": "2026-11-29T02:30:33Z",
-       "views": 63,
-       "likes": 14,
+       "views": 68,
+       "likes": 16,
        "comments": 0
       },
       {
@@ -1044,7 +1044,7 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 6,
-      "views": 1708,
+      "views": 1806,
       "posts_count": 19,
       "views_recent": 1806,
       "likes_recent": 19,
@@ -1241,7 +1241,7 @@
       "followers": 22,
       "views": 6060,
       "posts_count": 10,
-      "views_recent": 6315,
+      "views_recent": 6313,
       "likes_recent": 172,
       "comments_recent": 0
      },
@@ -1251,7 +1251,7 @@
        "title": "ثلاثة آداب قبل أول لقمة | صحيح البخاري",
        "url": "https://youtube.com/shorts/9hTFrtya_iU",
        "published": "2026-11-29T04:30:40Z",
-       "views": 1498,
+       "views": 1497,
        "likes": 24,
        "comments": 0
       },
@@ -1260,7 +1260,7 @@
        "title": "ماذا تقول بعد آخر رشفة؟ | صحيح مسلم",
        "url": "https://youtube.com/shorts/S98HP7SHcGw",
        "published": "2026-11-28T04:30:36Z",
-       "views": 1395,
+       "views": 1393,
        "likes": 19,
        "comments": 0
       },
@@ -1269,7 +1269,7 @@
        "title": "فضل ماء زمزم: ماذا يعني طعام طُعم؟",
        "url": "https://youtube.com/shorts/NJZ0wAKbX4s",
        "published": "2026-11-27T04:29:06Z",
-       "views": 1301,
+       "views": 1302,
        "likes": 77,
        "comments": 0
       },
@@ -3514,7 +3514,7 @@
     "followers": 8,
     "views": null,
     "posts_count": null,
-    "views_recent": 13046
+    "views_recent": 13047
    },
    "Quran/youtube": {
     "followers": 1,
@@ -3539,11 +3539,11 @@
    },
    "Quran/tiktok": {},
    "Sunnah/youtube": {
-    "followers": 9,
-    "views": 1224,
+    "followers": 10,
+    "views": 1232,
     "posts_count": 14,
-    "views_recent": 1236,
-    "likes_recent": 132,
+    "views_recent": 1241,
+    "likes_recent": 134,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3554,7 +3554,7 @@
    },
    "AI/youtube": {
     "followers": 6,
-    "views": 1708,
+    "views": 1806,
     "posts_count": 19,
     "views_recent": 1806,
     "likes_recent": 19,
@@ -3564,7 +3564,7 @@
     "followers": 22,
     "views": 6060,
     "posts_count": 10,
-    "views_recent": 6315,
+    "views_recent": 6313,
     "likes_recent": 172,
     "comments_recent": 0
    }
