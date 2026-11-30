@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:27:09+03:00",
+ "generated_at": "2026-12-01T01:27:16+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -347,7 +347,7 @@
       "followers": 60,
       "following": 0,
       "posts_count": 36,
-      "likes_recent": 3071,
+      "likes_recent": 3072,
       "comments_recent": 14,
       "views_recent": null
      },
@@ -398,7 +398,7 @@
        "url": "https://www.instagram.com/reel/DgLc21zBtAJ/",
        "published": "2026-11-25T21:03:48+0000",
        "type": "VIDEO",
-       "likes": 123,
+       "likes": 124,
        "comments": 0,
        "views": null
       },
@@ -3588,7 +3588,7 @@
     "followers": 60,
     "following": 0,
     "posts_count": 36,
-    "likes_recent": 3071,
+    "likes_recent": 3072,
     "comments_recent": 14,
     "views_recent": null
    },
