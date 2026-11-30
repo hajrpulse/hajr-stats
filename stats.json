@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T22:27:12+03:00",
+ "generated_at": "2026-11-30T23:27:10+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -19,7 +19,7 @@
       "followers": 8,
       "views": null,
       "posts_count": null,
-      "views_recent": 13046
+      "views_recent": 13049
      },
      "posts": [
       {
@@ -72,7 +72,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33+00:00",
-       "views": 1264,
+       "views": 1267,
        "likes": 10,
        "comments": null
       },
@@ -174,7 +174,7 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 563,
+      "views": 564,
       "posts_count": 17,
       "views_recent": 565,
       "likes_recent": 10,
@@ -1239,9 +1239,9 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 22,
-      "views": 6060,
+      "views": 6077,
       "posts_count": 10,
-      "views_recent": 6313,
+      "views_recent": 6315,
       "likes_recent": 172,
       "comments_recent": 0
      },
@@ -1287,7 +1287,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 595,
+       "views": 597,
        "likes": 6,
        "comments": 0
       },
@@ -3514,11 +3514,11 @@
     "followers": 8,
     "views": null,
     "posts_count": null,
-    "views_recent": 13046
+    "views_recent": 13049
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 563,
+    "views": 564,
     "posts_count": 17,
     "views_recent": 565,
     "likes_recent": 10,
@@ -3562,9 +3562,9 @@
    },
    "Shifa/youtube": {
     "followers": 22,
-    "views": 6060,
+    "views": 6077,
     "posts_count": 10,
-    "views_recent": 6313,
+    "views_recent": 6315,
     "likes_recent": 172,
     "comments_recent": 0
    }
