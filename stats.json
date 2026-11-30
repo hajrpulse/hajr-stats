@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T06:27:09+03:00",
+ "generated_at": "2026-11-30T07:27:09+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -789,7 +789,7 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 9,
-      "views": 1210,
+      "views": 1224,
       "posts_count": 15,
       "views_recent": 1228,
       "likes_recent": 127,
@@ -952,7 +952,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9920
+      "views_recent": 9921
      },
      "posts": [
       {
@@ -1023,7 +1023,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 217,
+       "views": 218,
        "likes": 13,
        "comments": null
       }
@@ -1046,8 +1046,8 @@
       "followers": 6,
       "views": 1708,
       "posts_count": 19,
-      "views_recent": 1708,
-      "likes_recent": 18,
+      "views_recent": 1730,
+      "likes_recent": 19,
       "comments_recent": 0
      },
      "posts": [
@@ -1056,8 +1056,8 @@
        "title": "ثانية من كاميرا روبوت: كيف يتخيّل الذكاء الاصطناعي الحركة التالية؟",
        "url": "https://youtube.com/shorts/vjI3s3BI57Y",
        "published": "2026-11-28T10:30:40Z",
-       "views": 1105,
-       "likes": 6,
+       "views": 1126,
+       "likes": 7,
        "comments": 0
       },
       {
@@ -1092,7 +1092,7 @@
        "title": "Build Executive Pitch Decks in 45 Seconds With Gamma AI | HAJR AI #Shorts",
        "url": "https://youtube.com/shorts/4GceiV7N_Ow",
        "published": "2026-11-24T10:31:13Z",
-       "views": 11,
+       "views": 12,
        "likes": 0,
        "comments": 0
       },
@@ -1241,7 +1241,7 @@
       "followers": 21,
       "views": 6060,
       "posts_count": 10,
-      "views_recent": 6294,
+      "views_recent": 6296,
       "likes_recent": 171,
       "comments_recent": 0
      },
@@ -1251,7 +1251,7 @@
        "title": "ثلاثة آداب قبل أول لقمة | صحيح البخاري",
        "url": "https://youtube.com/shorts/9hTFrtya_iU",
        "published": "2026-11-29T04:30:40Z",
-       "views": 1480,
+       "views": 1482,
        "likes": 23,
        "comments": 0
       },
@@ -3540,7 +3540,7 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 9,
-    "views": 1210,
+    "views": 1224,
     "posts_count": 15,
     "views_recent": 1228,
     "likes_recent": 127,
@@ -3550,21 +3550,21 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9920
+    "views_recent": 9921
    },
    "AI/youtube": {
     "followers": 6,
     "views": 1708,
     "posts_count": 19,
-    "views_recent": 1708,
-    "likes_recent": 18,
+    "views_recent": 1730,
+    "likes_recent": 19,
     "comments_recent": 0
    },
    "Shifa/youtube": {
     "followers": 21,
     "views": 6060,
     "posts_count": 10,
-    "views_recent": 6294,
+    "views_recent": 6296,
     "likes_recent": 171,
     "comments_recent": 0
    }
