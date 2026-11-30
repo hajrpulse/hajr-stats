@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:27:13+03:00",
+ "generated_at": "2026-11-30T20:27:11+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -19,7 +19,7 @@
       "followers": 8,
       "views": null,
       "posts_count": null,
-      "views_recent": 13045
+      "views_recent": 13046
      },
      "posts": [
       {
@@ -36,7 +36,7 @@
        "title": "موهاكس ١٥٢٦: معركة أشعلت صراعًا على العرش #Shorts",
        "url": "https://youtube.com/shorts/LJrpN97Z360",
        "published": "2026-11-28T16:00:35+00:00",
-       "views": 448,
+       "views": 449,
        "likes": 2,
        "comments": null
       },
@@ -176,7 +176,7 @@
       "followers": 1,
       "views": 563,
       "posts_count": 17,
-      "views_recent": 564,
+      "views_recent": 565,
       "likes_recent": 10,
       "comments_recent": 0
      },
@@ -285,7 +285,7 @@
        "title": "سورة البقرة (34-35) بصوت محمد صديق المنشاوي #Shorts",
        "url": "https://youtube.com/shorts/G8I7vC4WfOc",
        "published": "2026-11-22T15:03:38Z",
-       "views": 18,
+       "views": 19,
        "likes": 1,
        "comments": 0
       },
@@ -792,7 +792,7 @@
       "views": 1224,
       "posts_count": 14,
       "views_recent": 1236,
-      "likes_recent": 131,
+      "likes_recent": 132,
       "comments_recent": 0
      },
      "posts": [
@@ -802,7 +802,7 @@
        "url": "https://youtube.com/shorts/mkCMG66DOYk",
        "published": "2026-11-29T02:30:33Z",
        "views": 63,
-       "likes": 13,
+       "likes": 14,
        "comments": 0
       },
       {
@@ -3514,13 +3514,13 @@
     "followers": 8,
     "views": null,
     "posts_count": null,
-    "views_recent": 13045
+    "views_recent": 13046
    },
    "Quran/youtube": {
     "followers": 1,
     "views": 563,
     "posts_count": 17,
-    "views_recent": 564,
+    "views_recent": 565,
     "likes_recent": 10,
     "comments_recent": 0
    },
@@ -3543,7 +3543,7 @@
     "views": 1224,
     "posts_count": 14,
     "views_recent": 1236,
-    "likes_recent": 131,
+    "likes_recent": 132,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
