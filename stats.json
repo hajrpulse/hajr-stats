@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T05:27:10+03:00",
+ "generated_at": "2026-11-30T06:27:09+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -19,7 +19,7 @@
       "followers": 8,
       "views": null,
       "posts_count": null,
-      "views_recent": 13036
+      "views_recent": 13038
      },
      "posts": [
       {
@@ -54,7 +54,7 @@
        "title": "الزلاقة ١٠٨٦: يوم هزيمة ملك قشتالة #Shorts",
        "url": "https://youtube.com/shorts/LVJ_vxK-YWU",
        "published": "2026-11-27T04:29:08+00:00",
-       "views": 849,
+       "views": 851,
        "likes": 6,
        "comments": null
       },
@@ -176,7 +176,7 @@
       "followers": 1,
       "views": 561,
       "posts_count": 17,
-      "views_recent": 563,
+      "views_recent": 564,
       "likes_recent": 10,
       "comments_recent": 0
      },
@@ -186,7 +186,7 @@
        "title": "سورة البقرة (62-65) بصوت سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/6k_YMY1c1lE",
        "published": "2026-11-27T21:00:52Z",
-       "views": 18,
+       "views": 19,
        "likes": 0,
        "comments": 0
       },
@@ -791,8 +791,8 @@
       "followers": 9,
       "views": 1210,
       "posts_count": 15,
-      "views_recent": 1226,
-      "likes_recent": 126,
+      "views_recent": 1228,
+      "likes_recent": 127,
       "comments_recent": 0
      },
      "posts": [
@@ -801,8 +801,8 @@
        "title": "Every Act of Kindness is Charity | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/mkCMG66DOYk",
        "published": "2026-11-29T02:30:33Z",
-       "views": 54,
-       "likes": 8,
+       "views": 56,
+       "likes": 9,
        "comments": 0
       },
       {
@@ -1046,7 +1046,7 @@
       "followers": 6,
       "views": 1708,
       "posts_count": 19,
-      "views_recent": 1707,
+      "views_recent": 1708,
       "likes_recent": 18,
       "comments_recent": 0
      },
@@ -1101,7 +1101,7 @@
        "title": "تصميم العروض التقديمية وملفات PDF بالذكاء الاصطناعي Gamma | هجر AI #Shorts",
        "url": "https://youtube.com/shorts/_VjbqD2_s6g",
        "published": "2026-11-23T10:31:55Z",
-       "views": 6,
+       "views": 7,
        "likes": 0,
        "comments": 0
       },
@@ -1239,9 +1239,9 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 21,
-      "views": 5823,
+      "views": 6060,
       "posts_count": 10,
-      "views_recent": 6295,
+      "views_recent": 6294,
       "likes_recent": 171,
       "comments_recent": 0
      },
@@ -1251,7 +1251,7 @@
        "title": "ثلاثة آداب قبل أول لقمة | صحيح البخاري",
        "url": "https://youtube.com/shorts/9hTFrtya_iU",
        "published": "2026-11-29T04:30:40Z",
-       "views": 1482,
+       "views": 1480,
        "likes": 23,
        "comments": 0
       },
@@ -1287,7 +1287,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 594,
+       "views": 595,
        "likes": 6,
        "comments": 0
       },
@@ -3514,13 +3514,13 @@
     "followers": 8,
     "views": null,
     "posts_count": null,
-    "views_recent": 13036
+    "views_recent": 13038
    },
    "Quran/youtube": {
     "followers": 1,
     "views": 561,
     "posts_count": 17,
-    "views_recent": 563,
+    "views_recent": 564,
     "likes_recent": 10,
     "comments_recent": 0
    },
@@ -3542,8 +3542,8 @@
     "followers": 9,
     "views": 1210,
     "posts_count": 15,
-    "views_recent": 1226,
-    "likes_recent": 126,
+    "views_recent": 1228,
+    "likes_recent": 127,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3556,15 +3556,15 @@
     "followers": 6,
     "views": 1708,
     "posts_count": 19,
-    "views_recent": 1707,
+    "views_recent": 1708,
     "likes_recent": 18,
     "comments_recent": 0
    },
    "Shifa/youtube": {
     "followers": 21,
-    "views": 5823,
+    "views": 6060,
     "posts_count": 10,
-    "views_recent": 6295,
+    "views_recent": 6294,
     "likes_recent": 171,
     "comments_recent": 0
    }
