@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T12:27:11+03:00",
+ "generated_at": "2026-11-30T13:27:11+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -952,7 +952,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9921
+      "views_recent": 9922
      },
      "posts": [
       {
@@ -996,7 +996,7 @@
        "title": "سيدي وستي جايين! | بيت أبو حمزة — الحلقة 3",
        "url": "https://youtube.com/shorts/WVQYQ2I0Xv4",
        "published": "2026-11-01T04:22:24+00:00",
-       "views": 96,
+       "views": 97,
        "likes": 11,
        "comments": null
       },
@@ -3550,7 +3550,7 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9921
+    "views_recent": 9922
    },
    "AI/youtube": {
     "followers": 6,
