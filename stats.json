@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T21:27:12+03:00",
+ "generated_at": "2026-11-30T22:27:12+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -19,7 +19,7 @@
       "followers": 8,
       "views": null,
       "posts_count": null,
-      "views_recent": 13047
+      "views_recent": 13046
      },
      "posts": [
       {
@@ -27,7 +27,7 @@
        "title": "رودس ١٥٢٢: جزيرة سلّمت مفاتيحها #Shorts",
        "url": "https://youtube.com/shorts/IsrgyLMWL4w",
        "published": "2026-11-29T16:00:29+00:00",
-       "views": 1169,
+       "views": 1168,
        "likes": 5,
        "comments": null
       },
@@ -347,7 +347,7 @@
       "followers": 60,
       "following": 0,
       "posts_count": 36,
-      "likes_recent": 3074,
+      "likes_recent": 3072,
       "comments_recent": 14,
       "views_recent": null
      },
@@ -518,7 +518,7 @@
        "url": "https://www.instagram.com/reel/Df8ALA_JiyU/",
        "published": "2026-11-19T21:04:40+0000",
        "type": "VIDEO",
-       "likes": 160,
+       "likes": 159,
        "comments": 0,
        "views": null
       },
@@ -528,7 +528,7 @@
        "url": "https://www.instagram.com/reel/Df7W1MTh0qf/",
        "published": "2026-11-19T15:03:42+0000",
        "type": "VIDEO",
-       "likes": 256,
+       "likes": 255,
        "comments": 0,
        "views": null
       },
@@ -791,8 +791,8 @@
       "followers": 10,
       "views": 1232,
       "posts_count": 14,
-      "views_recent": 1241,
-      "likes_recent": 134,
+      "views_recent": 1245,
+      "likes_recent": 136,
       "comments_recent": 0
      },
      "posts": [
@@ -801,8 +801,8 @@
        "title": "Every Act of Kindness is Charity | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/mkCMG66DOYk",
        "published": "2026-11-29T02:30:33Z",
-       "views": 68,
-       "likes": 16,
+       "views": 71,
+       "likes": 18,
        "comments": 0
       },
       {
@@ -855,7 +855,7 @@
        "title": "True Strength is Controlling Anger | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/ISceyd0j0gU",
        "published": "2026-11-23T02:32:10Z",
-       "views": 48,
+       "views": 49,
        "likes": 6,
        "comments": 0
       },
@@ -1046,7 +1046,7 @@
       "followers": 6,
       "views": 1806,
       "posts_count": 19,
-      "views_recent": 1806,
+      "views_recent": 1808,
       "likes_recent": 19,
       "comments_recent": 0
      },
@@ -1083,7 +1083,7 @@
        "title": "مزامنة النصوص مع الصوت بدقة الكلمة الواحدة عبر WhisperX | هجر AI #Shorts",
        "url": "https://youtube.com/shorts/Lhp0-3gK3qE",
        "published": "2026-11-25T10:33:49Z",
-       "views": 5,
+       "views": 7,
        "likes": 0,
        "comments": 0
       },
@@ -3514,7 +3514,7 @@
     "followers": 8,
     "views": null,
     "posts_count": null,
-    "views_recent": 13047
+    "views_recent": 13046
    },
    "Quran/youtube": {
     "followers": 1,
@@ -3528,7 +3528,7 @@
     "followers": 60,
     "following": 0,
     "posts_count": 36,
-    "likes_recent": 3074,
+    "likes_recent": 3072,
     "comments_recent": 14,
     "views_recent": null
    },
@@ -3542,8 +3542,8 @@
     "followers": 10,
     "views": 1232,
     "posts_count": 14,
-    "views_recent": 1241,
-    "likes_recent": 134,
+    "views_recent": 1245,
+    "likes_recent": 136,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3556,7 +3556,7 @@
     "followers": 6,
     "views": 1806,
     "posts_count": 19,
-    "views_recent": 1806,
+    "views_recent": 1808,
     "likes_recent": 19,
     "comments_recent": 0
    },
