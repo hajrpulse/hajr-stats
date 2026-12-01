@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T06:27:09+03:00",
+ "generated_at": "2026-12-01T07:27:11+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -788,11 +788,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
-      "followers": 10,
-      "views": 1232,
+      "followers": 11,
+      "views": 1256,
       "posts_count": 16,
-      "views_recent": 1256,
-      "likes_recent": 136,
+      "views_recent": 1280,
+      "likes_recent": 139,
       "comments_recent": 0
      },
      "posts": [
@@ -801,8 +801,8 @@
        "title": "The Parable of Good Companionship | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/Ezg2EQT_Z88",
        "published": "2026-12-01T02:30:23Z",
-       "views": 0,
-       "likes": 0,
+       "views": 23,
+       "likes": 3,
        "comments": 0
       },
       {
@@ -810,7 +810,7 @@
        "title": "Every Act of Kindness is Charity | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/mkCMG66DOYk",
        "published": "2026-11-29T02:30:33Z",
-       "views": 80,
+       "views": 81,
        "likes": 18,
        "comments": 0
       },
@@ -1250,7 +1250,7 @@
       "followers": 22,
       "views": 6077,
       "posts_count": 10,
-      "views_recent": 6321,
+      "views_recent": 6322,
       "likes_recent": 172,
       "comments_recent": 0
      },
@@ -1269,7 +1269,7 @@
        "title": "ماذا تقول بعد آخر رشفة؟ | صحيح مسلم",
        "url": "https://youtube.com/shorts/S98HP7SHcGw",
        "published": "2026-11-28T04:30:36Z",
-       "views": 1396,
+       "views": 1395,
        "likes": 19,
        "comments": 0
       },
@@ -1296,7 +1296,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 597,
+       "views": 599,
        "likes": 6,
        "comments": 0
       },
@@ -3608,11 +3608,11 @@
    },
    "Quran/tiktok": {},
    "Sunnah/youtube": {
-    "followers": 10,
-    "views": 1232,
+    "followers": 11,
+    "views": 1256,
     "posts_count": 16,
-    "views_recent": 1256,
-    "likes_recent": 136,
+    "views_recent": 1280,
+    "likes_recent": 139,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3633,7 +3633,7 @@
     "followers": 22,
     "views": 6077,
     "posts_count": 10,
-    "views_recent": 6321,
+    "views_recent": 6322,
     "likes_recent": 172,
     "comments_recent": 0
    }
