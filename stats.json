@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T20:27:11+03:00",
+ "generated_at": "2026-12-01T21:27:13+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -174,7 +174,7 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 565,
+      "views": 575,
       "posts_count": 17,
       "views_recent": 577,
       "likes_recent": 10,
@@ -961,7 +961,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9926
+      "views_recent": 9927
      },
      "posts": [
       {
@@ -996,7 +996,7 @@
        "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
        "url": "https://youtube.com/shorts/uLKPXVYHdoE",
        "published": "2026-11-02T11:45:06+00:00",
-       "views": 2294,
+       "views": 2295,
        "likes": 29,
        "comments": null
       },
@@ -1055,7 +1055,7 @@
       "followers": 6,
       "views": 1808,
       "posts_count": 19,
-      "views_recent": 1811,
+      "views_recent": 1812,
       "likes_recent": 19,
       "comments_recent": 0
      },
@@ -1065,7 +1065,7 @@
        "title": "ثانية من كاميرا روبوت: كيف يتخيّل الذكاء الاصطناعي الحركة التالية؟",
        "url": "https://youtube.com/shorts/vjI3s3BI57Y",
        "published": "2026-11-28T10:30:40Z",
-       "views": 1204,
+       "views": 1205,
        "likes": 7,
        "comments": 0
       },
@@ -3587,7 +3587,7 @@
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 565,
+    "views": 575,
     "posts_count": 17,
     "views_recent": 577,
     "likes_recent": 10,
@@ -3619,13 +3619,13 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9926
+    "views_recent": 9927
    },
    "AI/youtube": {
     "followers": 6,
     "views": 1808,
     "posts_count": 19,
-    "views_recent": 1811,
+    "views_recent": 1812,
     "likes_recent": 19,
     "comments_recent": 0
    },
