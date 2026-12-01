@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T21:27:13+03:00",
+ "generated_at": "2026-12-01T22:27:10+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -789,10 +789,10 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 11,
-      "views": 1256,
+      "views": 1333,
       "posts_count": 16,
-      "views_recent": 1346,
-      "likes_recent": 147,
+      "views_recent": 1370,
+      "likes_recent": 141,
       "comments_recent": 0
      },
      "posts": [
@@ -801,8 +801,8 @@
        "title": "The Parable of Good Companionship | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/Ezg2EQT_Z88",
        "published": "2026-12-01T02:30:23Z",
-       "views": 88,
-       "likes": 11,
+       "views": 112,
+       "likes": 12,
        "comments": 0
       },
       {
@@ -901,7 +901,7 @@
        "url": "https://youtube.com/shorts/4Vs8MXOM_DY",
        "published": "2026-11-19T02:34:15Z",
        "views": 87,
-       "likes": 7,
+       "likes": 0,
        "comments": 0
       },
       {
@@ -1053,7 +1053,7 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 6,
-      "views": 1808,
+      "views": 1810,
       "posts_count": 19,
       "views_recent": 1812,
       "likes_recent": 19,
@@ -1248,9 +1248,9 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 22,
-      "views": 6086,
+      "views": 6097,
       "posts_count": 10,
-      "views_recent": 6333,
+      "views_recent": 6338,
       "likes_recent": 172,
       "comments_recent": 0
      },
@@ -1296,7 +1296,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 600,
+       "views": 605,
        "likes": 6,
        "comments": 0
       },
@@ -3609,10 +3609,10 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 11,
-    "views": 1256,
+    "views": 1333,
     "posts_count": 16,
-    "views_recent": 1346,
-    "likes_recent": 147,
+    "views_recent": 1370,
+    "likes_recent": 141,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3623,7 +3623,7 @@
    },
    "AI/youtube": {
     "followers": 6,
-    "views": 1808,
+    "views": 1810,
     "posts_count": 19,
     "views_recent": 1812,
     "likes_recent": 19,
@@ -3631,9 +3631,9 @@
    },
    "Shifa/youtube": {
     "followers": 22,
-    "views": 6086,
+    "views": 6097,
     "posts_count": 10,
-    "views_recent": 6333,
+    "views_recent": 6338,
     "likes_recent": 172,
     "comments_recent": 0
    }
