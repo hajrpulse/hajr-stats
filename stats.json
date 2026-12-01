@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T01:27:10+03:00",
+ "generated_at": "2026-12-02T02:27:09+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -176,7 +176,7 @@
       "followers": 1,
       "views": 575,
       "posts_count": 17,
-      "views_recent": 577,
+      "views_recent": 582,
       "likes_recent": 10,
       "comments_recent": 0
      },
@@ -213,7 +213,7 @@
        "title": "سورة البقرة (58-59) بصوت محمد صديق المنشاوي #Shorts",
        "url": "https://youtube.com/shorts/RqIG9Eb6CmE",
        "published": "2026-11-26T15:02:53Z",
-       "views": 25,
+       "views": 30,
        "likes": 0,
        "comments": 0
       },
@@ -788,10 +788,10 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
-      "followers": 12,
+      "followers": 11,
       "views": 1333,
       "posts_count": 16,
-      "views_recent": 1388,
+      "views_recent": 1396,
       "likes_recent": 149,
       "comments_recent": 0
      },
@@ -801,7 +801,7 @@
        "title": "The Parable of Good Companionship | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/Ezg2EQT_Z88",
        "published": "2026-12-01T02:30:23Z",
-       "views": 130,
+       "views": 138,
        "likes": 13,
        "comments": 0
       },
@@ -3649,7 +3649,7 @@
     "followers": 1,
     "views": 575,
     "posts_count": 17,
-    "views_recent": 577,
+    "views_recent": 582,
     "likes_recent": 10,
     "comments_recent": 0
    },
@@ -3668,10 +3668,10 @@
    },
    "Quran/tiktok": {},
    "Sunnah/youtube": {
-    "followers": 12,
+    "followers": 11,
     "views": 1333,
     "posts_count": 16,
-    "views_recent": 1388,
+    "views_recent": 1396,
     "likes_recent": 149,
     "comments_recent": 0
    },
