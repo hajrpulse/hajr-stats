@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T23:27:11+03:00",
+ "generated_at": "2026-12-02T00:27:10+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -788,11 +788,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
-      "followers": 11,
+      "followers": 12,
       "views": 1333,
       "posts_count": 16,
-      "views_recent": 1377,
-      "likes_recent": 148,
+      "views_recent": 1388,
+      "likes_recent": 149,
       "comments_recent": 0
      },
      "posts": [
@@ -801,8 +801,8 @@
        "title": "The Parable of Good Companionship | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/Ezg2EQT_Z88",
        "published": "2026-12-01T02:30:23Z",
-       "views": 119,
-       "likes": 12,
+       "views": 130,
+       "likes": 13,
        "comments": 0
       },
       {
@@ -961,7 +961,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9928
+      "views_recent": 9929
      },
      "posts": [
       {
@@ -1014,7 +1014,7 @@
        "title": "رهف رسمت عالحيط الجديد! | بيت أبو حمزة — الحلقة 2",
        "url": "https://youtube.com/shorts/GbzvvFq84Fs",
        "published": "2026-10-31T20:37:16+00:00",
-       "views": 84,
+       "views": 85,
        "likes": 10,
        "comments": null
       },
@@ -3620,6 +3620,66 @@
     "views": null,
     "posts_count": null,
     "views_recent": 9928
+   },
+   "AI/youtube": {
+    "followers": 6,
+    "views": 1810,
+    "posts_count": 19,
+    "views_recent": 1812,
+    "likes_recent": 19,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 22,
+    "views": 6097,
+    "posts_count": 10,
+    "views_recent": 6342,
+    "likes_recent": 172,
+    "comments_recent": 0
+   }
+  },
+  "2026-12-02": {
+   "Pulse/youtube": {
+    "followers": 8,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 13261
+   },
+   "Quran/youtube": {
+    "followers": 1,
+    "views": 575,
+    "posts_count": 17,
+    "views_recent": 577,
+    "likes_recent": 10,
+    "comments_recent": 0
+   },
+   "Quran/instagram": {
+    "followers": 60,
+    "following": 0,
+    "posts_count": 36,
+    "likes_recent": 3072,
+    "comments_recent": 14,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 12,
+    "views": 1333,
+    "posts_count": 16,
+    "views_recent": 1388,
+    "likes_recent": 149,
+    "comments_recent": 0
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 58,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 9929
    },
    "AI/youtube": {
     "followers": 6,
