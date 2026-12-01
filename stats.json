@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T05:27:09+03:00",
+ "generated_at": "2026-12-01T06:27:09+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -19,7 +19,7 @@
       "followers": 8,
       "views": null,
       "posts_count": null,
-      "views_recent": 13049
+      "views_recent": 13050
      },
      "posts": [
       {
@@ -45,7 +45,7 @@
        "title": "المنصورة ١٢٥٠: من معركة المنصورة إلى أسر لويس التاسع #Shorts",
        "url": "https://youtube.com/shorts/1vxaeD5fIJk",
        "published": "2026-11-27T16:00:33+00:00",
-       "views": 143,
+       "views": 144,
        "likes": 3,
        "comments": null
       },
@@ -790,12 +790,21 @@
      "totals": {
       "followers": 10,
       "views": 1232,
-      "posts_count": 14,
+      "posts_count": 16,
       "views_recent": 1256,
       "likes_recent": 136,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "Ezg2EQT_Z88",
+       "title": "The Parable of Good Companionship | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
+       "url": "https://youtube.com/shorts/Ezg2EQT_Z88",
+       "published": "2026-12-01T02:30:23Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "mkCMG66DOYk",
        "title": "Every Act of Kindness is Charity | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
@@ -952,7 +961,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9923
+      "views_recent": 9924
      },
      "posts": [
       {
@@ -978,7 +987,7 @@
        "title": "الريموت المفقود! | بيت أبو حمزة — الحلقة 4",
        "url": "https://youtube.com/shorts/LWBsHc5WW1E",
        "published": "2026-11-08T11:53:31+00:00",
-       "views": 78,
+       "views": 79,
        "likes": 8,
        "comments": null
       },
@@ -1046,7 +1055,7 @@
       "followers": 6,
       "views": 1806,
       "posts_count": 19,
-      "views_recent": 1808,
+      "views_recent": 1809,
       "likes_recent": 19,
       "comments_recent": 0
      },
@@ -1056,7 +1065,7 @@
        "title": "ثانية من كاميرا روبوت: كيف يتخيّل الذكاء الاصطناعي الحركة التالية؟",
        "url": "https://youtube.com/shorts/vjI3s3BI57Y",
        "published": "2026-11-28T10:30:40Z",
-       "views": 1202,
+       "views": 1203,
        "likes": 7,
        "comments": 0
       },
@@ -1241,7 +1250,7 @@
       "followers": 22,
       "views": 6077,
       "posts_count": 10,
-      "views_recent": 6320,
+      "views_recent": 6321,
       "likes_recent": 172,
       "comments_recent": 0
      },
@@ -1251,7 +1260,7 @@
        "title": "ثلاثة آداب قبل أول لقمة | صحيح البخاري",
        "url": "https://youtube.com/shorts/9hTFrtya_iU",
        "published": "2026-11-29T04:30:40Z",
-       "views": 1499,
+       "views": 1500,
        "likes": 24,
        "comments": 0
       },
@@ -3574,7 +3583,7 @@
     "followers": 8,
     "views": null,
     "posts_count": null,
-    "views_recent": 13049
+    "views_recent": 13050
    },
    "Quran/youtube": {
     "followers": 1,
@@ -3601,7 +3610,7 @@
    "Sunnah/youtube": {
     "followers": 10,
     "views": 1232,
-    "posts_count": 14,
+    "posts_count": 16,
     "views_recent": 1256,
     "likes_recent": 136,
     "comments_recent": 0
@@ -3610,13 +3619,13 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9923
+    "views_recent": 9924
    },
    "AI/youtube": {
     "followers": 6,
     "views": 1806,
     "posts_count": 19,
-    "views_recent": 1808,
+    "views_recent": 1809,
     "likes_recent": 19,
     "comments_recent": 0
    },
@@ -3624,7 +3633,7 @@
     "followers": 22,
     "views": 6077,
     "posts_count": 10,
-    "views_recent": 6320,
+    "views_recent": 6321,
     "likes_recent": 172,
     "comments_recent": 0
    }
