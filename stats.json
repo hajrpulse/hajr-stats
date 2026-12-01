@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T07:27:11+03:00",
+ "generated_at": "2026-12-01T08:27:09+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -174,7 +174,7 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 564,
+      "views": 565,
       "posts_count": 17,
       "views_recent": 564,
       "likes_recent": 10,
@@ -791,7 +791,7 @@
       "followers": 11,
       "views": 1256,
       "posts_count": 16,
-      "views_recent": 1280,
+      "views_recent": 1289,
       "likes_recent": 139,
       "comments_recent": 0
      },
@@ -801,7 +801,7 @@
        "title": "The Parable of Good Companionship | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/Ezg2EQT_Z88",
        "published": "2026-12-01T02:30:23Z",
-       "views": 23,
+       "views": 32,
        "likes": 3,
        "comments": 0
       },
@@ -1053,7 +1053,7 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 6,
-      "views": 1806,
+      "views": 1808,
       "posts_count": 19,
       "views_recent": 1809,
       "likes_recent": 19,
@@ -1248,7 +1248,7 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 22,
-      "views": 6077,
+      "views": 6086,
       "posts_count": 10,
       "views_recent": 6322,
       "likes_recent": 172,
@@ -3587,7 +3587,7 @@
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 564,
+    "views": 565,
     "posts_count": 17,
     "views_recent": 564,
     "likes_recent": 10,
@@ -3611,7 +3611,7 @@
     "followers": 11,
     "views": 1256,
     "posts_count": 16,
-    "views_recent": 1280,
+    "views_recent": 1289,
     "likes_recent": 139,
     "comments_recent": 0
    },
@@ -3623,7 +3623,7 @@
    },
    "AI/youtube": {
     "followers": 6,
-    "views": 1806,
+    "views": 1808,
     "posts_count": 19,
     "views_recent": 1809,
     "likes_recent": 19,
@@ -3631,7 +3631,7 @@
    },
    "Shifa/youtube": {
     "followers": 22,
-    "views": 6077,
+    "views": 6086,
     "posts_count": 10,
     "views_recent": 6322,
     "likes_recent": 172,
