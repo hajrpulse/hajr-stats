@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T13:27:10+03:00",
+ "generated_at": "2026-12-01T14:27:11+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -791,8 +791,8 @@
       "followers": 11,
       "views": 1256,
       "posts_count": 16,
-      "views_recent": 1321,
-      "likes_recent": 145,
+      "views_recent": 1330,
+      "likes_recent": 146,
       "comments_recent": 0
      },
      "posts": [
@@ -801,8 +801,8 @@
        "title": "The Parable of Good Companionship | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/Ezg2EQT_Z88",
        "published": "2026-12-01T02:30:23Z",
-       "views": 63,
-       "likes": 9,
+       "views": 72,
+       "likes": 10,
        "comments": 0
       },
       {
@@ -1250,7 +1250,7 @@
       "followers": 22,
       "views": 6086,
       "posts_count": 10,
-      "views_recent": 6325,
+      "views_recent": 6326,
       "likes_recent": 172,
       "comments_recent": 0
      },
@@ -1287,7 +1287,7 @@
        "title": "الكمأة من المنّ: كيف تنفع العين؟ | Desert truffles in the Hadith — for the eyes?",
        "url": "https://youtube.com/shorts/u31BJSTwhvU",
        "published": "2026-11-26T04:34:52Z",
-       "views": 28,
+       "views": 29,
        "likes": 1,
        "comments": 0
       },
@@ -3611,8 +3611,8 @@
     "followers": 11,
     "views": 1256,
     "posts_count": 16,
-    "views_recent": 1321,
-    "likes_recent": 145,
+    "views_recent": 1330,
+    "likes_recent": 146,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3633,7 +3633,7 @@
     "followers": 22,
     "views": 6086,
     "posts_count": 10,
-    "views_recent": 6325,
+    "views_recent": 6326,
     "likes_recent": 172,
     "comments_recent": 0
    }
