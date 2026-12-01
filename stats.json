@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:27:10+03:00",
+ "generated_at": "2026-12-01T23:27:11+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -791,8 +791,8 @@
       "followers": 11,
       "views": 1333,
       "posts_count": 16,
-      "views_recent": 1370,
-      "likes_recent": 141,
+      "views_recent": 1377,
+      "likes_recent": 148,
       "comments_recent": 0
      },
      "posts": [
@@ -801,7 +801,7 @@
        "title": "The Parable of Good Companionship | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/Ezg2EQT_Z88",
        "published": "2026-12-01T02:30:23Z",
-       "views": 112,
+       "views": 119,
        "likes": 12,
        "comments": 0
       },
@@ -901,7 +901,7 @@
        "url": "https://youtube.com/shorts/4Vs8MXOM_DY",
        "published": "2026-11-19T02:34:15Z",
        "views": 87,
-       "likes": 0,
+       "likes": 7,
        "comments": 0
       },
       {
@@ -961,7 +961,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9927
+      "views_recent": 9928
      },
      "posts": [
       {
@@ -1032,7 +1032,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 220,
+       "views": 221,
        "likes": 13,
        "comments": null
       }
@@ -1250,7 +1250,7 @@
       "followers": 22,
       "views": 6097,
       "posts_count": 10,
-      "views_recent": 6338,
+      "views_recent": 6342,
       "likes_recent": 172,
       "comments_recent": 0
      },
@@ -1260,7 +1260,7 @@
        "title": "ثلاثة آداب قبل أول لقمة | صحيح البخاري",
        "url": "https://youtube.com/shorts/9hTFrtya_iU",
        "published": "2026-11-29T04:30:40Z",
-       "views": 1509,
+       "views": 1513,
        "likes": 24,
        "comments": 0
       },
@@ -3611,15 +3611,15 @@
     "followers": 11,
     "views": 1333,
     "posts_count": 16,
-    "views_recent": 1370,
-    "likes_recent": 141,
+    "views_recent": 1377,
+    "likes_recent": 148,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9927
+    "views_recent": 9928
    },
    "AI/youtube": {
     "followers": 6,
@@ -3633,7 +3633,7 @@
     "followers": 22,
     "views": 6097,
     "posts_count": 10,
-    "views_recent": 6338,
+    "views_recent": 6342,
     "likes_recent": 172,
     "comments_recent": 0
    }
