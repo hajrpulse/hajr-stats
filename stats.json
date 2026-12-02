@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T21:27:12+03:00",
+ "generated_at": "2026-12-02T22:27:11+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -19,7 +19,7 @@
       "followers": 8,
       "views": null,
       "posts_count": null,
-      "views_recent": 13263
+      "views_recent": 13266
      },
      "posts": [
       {
@@ -27,7 +27,7 @@
        "title": "رودس ١٥٢٢: جزيرة سلّمت مفاتيحها #Shorts",
        "url": "https://youtube.com/shorts/IsrgyLMWL4w",
        "published": "2026-11-29T16:00:29+00:00",
-       "views": 1379,
+       "views": 1381,
        "likes": 6,
        "comments": null
       },
@@ -72,7 +72,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33+00:00",
-       "views": 1267,
+       "views": 1268,
        "likes": 10,
        "comments": null
       },
@@ -791,8 +791,8 @@
       "followers": 13,
       "views": 1397,
       "posts_count": 16,
-      "views_recent": 1449,
-      "likes_recent": 158,
+      "views_recent": 1455,
+      "likes_recent": 159,
       "comments_recent": 0
      },
      "posts": [
@@ -801,8 +801,8 @@
        "title": "The Parable of Good Companionship | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/Ezg2EQT_Z88",
        "published": "2026-12-01T02:30:23Z",
-       "views": 191,
-       "likes": 22,
+       "views": 197,
+       "likes": 23,
        "comments": 0
       },
       {
@@ -1250,7 +1250,7 @@
       "followers": 22,
       "views": 6113,
       "posts_count": 10,
-      "views_recent": 6352,
+      "views_recent": 6354,
       "likes_recent": 172,
       "comments_recent": 0
      },
@@ -1260,7 +1260,7 @@
        "title": "ثلاثة آداب قبل أول لقمة | صحيح البخاري",
        "url": "https://youtube.com/shorts/9hTFrtya_iU",
        "published": "2026-11-29T04:30:40Z",
-       "views": 1519,
+       "views": 1521,
        "likes": 24,
        "comments": 0
       },
@@ -3643,7 +3643,7 @@
     "followers": 8,
     "views": null,
     "posts_count": null,
-    "views_recent": 13263
+    "views_recent": 13266
    },
    "Quran/youtube": {
     "followers": 1,
@@ -3671,8 +3671,8 @@
     "followers": 13,
     "views": 1397,
     "posts_count": 16,
-    "views_recent": 1449,
-    "likes_recent": 158,
+    "views_recent": 1455,
+    "likes_recent": 159,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3693,7 +3693,7 @@
     "followers": 22,
     "views": 6113,
     "posts_count": 10,
-    "views_recent": 6352,
+    "views_recent": 6354,
     "likes_recent": 172,
     "comments_recent": 0
    }
