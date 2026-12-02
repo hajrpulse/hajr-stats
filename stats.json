@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T05:27:09+03:00",
+ "generated_at": "2026-12-02T06:27:10+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -19,7 +19,7 @@
       "followers": 8,
       "views": null,
       "posts_count": null,
-      "views_recent": 13261
+      "views_recent": 13262
      },
      "posts": [
       {
@@ -63,7 +63,7 @@
        "title": "فتح مصر العثماني ١٥١٧ #Shorts",
        "url": "https://youtube.com/shorts/0ToFh7hlVHE",
        "published": "2026-11-26T16:00:43+00:00",
-       "views": 657,
+       "views": 658,
        "likes": 4,
        "comments": null
       },
@@ -810,7 +810,7 @@
        "title": "Every Act of Kindness is Charity | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/mkCMG66DOYk",
        "published": "2026-11-29T02:30:33Z",
-       "views": 81,
+       "views": 80,
        "likes": 18,
        "comments": 0
       },
@@ -819,7 +819,7 @@
        "title": "Brotherhood & Purifying the Heart | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/WXxXY3kv3mQ",
        "published": "2026-11-28T02:30:32Z",
-       "views": 58,
+       "views": 59,
        "likes": 17,
        "comments": 0
       },
@@ -1055,7 +1055,7 @@
       "followers": 6,
       "views": 1810,
       "posts_count": 19,
-      "views_recent": 1812,
+      "views_recent": 1814,
       "likes_recent": 19,
       "comments_recent": 0
      },
@@ -1065,7 +1065,7 @@
        "title": "ثانية من كاميرا روبوت: كيف يتخيّل الذكاء الاصطناعي الحركة التالية؟",
        "url": "https://youtube.com/shorts/vjI3s3BI57Y",
        "published": "2026-11-28T10:30:40Z",
-       "views": 1205,
+       "views": 1206,
        "likes": 7,
        "comments": 0
       },
@@ -1083,7 +1083,7 @@
        "title": "Word-Level Subtitle & Audio Mastering With WhisperX | HAJR AI #Shorts",
        "url": "https://youtube.com/shorts/vOw02l-CQyc",
        "published": "2026-11-26T10:31:59Z",
-       "views": 5,
+       "views": 6,
        "likes": 0,
        "comments": 0
       },
@@ -3643,7 +3643,7 @@
     "followers": 8,
     "views": null,
     "posts_count": null,
-    "views_recent": 13261
+    "views_recent": 13262
    },
    "Quran/youtube": {
     "followers": 1,
@@ -3685,7 +3685,7 @@
     "followers": 6,
     "views": 1810,
     "posts_count": 19,
-    "views_recent": 1812,
+    "views_recent": 1814,
     "likes_recent": 19,
     "comments_recent": 0
    },
