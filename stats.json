@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T23:27:12+03:00",
+ "generated_at": "2026-12-03T00:27:10+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -176,7 +176,6 @@
       "followers": 1,
       "views": 582,
       "posts_count": 17,
-      "rss_error": "rss feed unavailable",
       "views_recent": 589,
       "likes_recent": 10,
       "comments_recent": 0
@@ -790,7 +789,7 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 13,
-      "views": 1397,
+      "views": 1415,
       "posts_count": 16,
       "views_recent": 1455,
       "likes_recent": 159,
@@ -1249,9 +1248,9 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 22,
-      "views": 6113,
+      "views": 6117,
       "posts_count": 10,
-      "views_recent": 6356,
+      "views_recent": 6357,
       "likes_recent": 172,
       "comments_recent": 0
      },
@@ -1297,7 +1296,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 608,
+       "views": 609,
        "likes": 6,
        "comments": 0
       },
@@ -3696,6 +3695,66 @@
     "views": 6113,
     "posts_count": 10,
     "views_recent": 6356,
+    "likes_recent": 172,
+    "comments_recent": 0
+   }
+  },
+  "2026-12-03": {
+   "Pulse/youtube": {
+    "followers": 8,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 13266
+   },
+   "Quran/youtube": {
+    "followers": 1,
+    "views": 582,
+    "posts_count": 17,
+    "views_recent": 589,
+    "likes_recent": 10,
+    "comments_recent": 0
+   },
+   "Quran/instagram": {
+    "followers": 60,
+    "following": 0,
+    "posts_count": 36,
+    "likes_recent": 3071,
+    "comments_recent": 14,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 13,
+    "views": 1415,
+    "posts_count": 16,
+    "views_recent": 1455,
+    "likes_recent": 159,
+    "comments_recent": 0
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 58,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 9933
+   },
+   "AI/youtube": {
+    "followers": 6,
+    "views": 1813,
+    "posts_count": 19,
+    "views_recent": 1817,
+    "likes_recent": 19,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 22,
+    "views": 6117,
+    "posts_count": 10,
+    "views_recent": 6357,
     "likes_recent": 172,
     "comments_recent": 0
    }
