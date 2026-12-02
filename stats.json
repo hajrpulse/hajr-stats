@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T12:27:09+03:00",
+ "generated_at": "2026-12-02T13:27:10+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -792,7 +792,7 @@
       "views": 1397,
       "posts_count": 16,
       "views_recent": 1411,
-      "likes_recent": 151,
+      "likes_recent": 152,
       "comments_recent": 0
      },
      "posts": [
@@ -802,7 +802,7 @@
        "url": "https://youtube.com/shorts/Ezg2EQT_Z88",
        "published": "2026-12-01T02:30:23Z",
        "views": 153,
-       "likes": 15,
+       "likes": 16,
        "comments": 0
       },
       {
@@ -1055,7 +1055,7 @@
       "followers": 6,
       "views": 1813,
       "posts_count": 19,
-      "views_recent": 1814,
+      "views_recent": 1815,
       "likes_recent": 19,
       "comments_recent": 0
      },
@@ -1218,7 +1218,7 @@
        "title": "Automate Your Entire Business With n8n AI Agents | HAJR AI #Shorts",
        "url": "https://youtube.com/shorts/E1cZdXUUjaM",
        "published": "2026-11-01T10:32:50Z",
-       "views": 48,
+       "views": 49,
        "likes": 0,
        "comments": 0
       },
@@ -3672,7 +3672,7 @@
     "views": 1397,
     "posts_count": 16,
     "views_recent": 1411,
-    "likes_recent": 151,
+    "likes_recent": 152,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3685,7 +3685,7 @@
     "followers": 6,
     "views": 1813,
     "posts_count": 19,
-    "views_recent": 1814,
+    "views_recent": 1815,
     "likes_recent": 19,
     "comments_recent": 0
    },
