@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T11:27:09+03:00",
+ "generated_at": "2026-12-02T12:27:09+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -792,7 +792,7 @@
       "views": 1397,
       "posts_count": 16,
       "views_recent": 1411,
-      "likes_recent": 150,
+      "likes_recent": 151,
       "comments_recent": 0
      },
      "posts": [
@@ -802,7 +802,7 @@
        "url": "https://youtube.com/shorts/Ezg2EQT_Z88",
        "published": "2026-12-01T02:30:23Z",
        "views": 153,
-       "likes": 14,
+       "likes": 15,
        "comments": 0
       },
       {
@@ -1250,7 +1250,7 @@
       "followers": 22,
       "views": 6113,
       "posts_count": 10,
-      "views_recent": 6343,
+      "views_recent": 6345,
       "likes_recent": 172,
       "comments_recent": 0
      },
@@ -1260,7 +1260,7 @@
        "title": "ثلاثة آداب قبل أول لقمة | صحيح البخاري",
        "url": "https://youtube.com/shorts/9hTFrtya_iU",
        "published": "2026-11-29T04:30:40Z",
-       "views": 1513,
+       "views": 1515,
        "likes": 24,
        "comments": 0
       },
@@ -3672,7 +3672,7 @@
     "views": 1397,
     "posts_count": 16,
     "views_recent": 1411,
-    "likes_recent": 150,
+    "likes_recent": 151,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3693,7 +3693,7 @@
     "followers": 22,
     "views": 6113,
     "posts_count": 10,
-    "views_recent": 6343,
+    "views_recent": 6345,
     "likes_recent": 172,
     "comments_recent": 0
    }
