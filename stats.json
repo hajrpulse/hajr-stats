@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T17:27:11+03:00",
+ "generated_at": "2026-12-02T18:27:10+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -791,8 +791,8 @@
       "followers": 12,
       "views": 1397,
       "posts_count": 16,
-      "views_recent": 1423,
-      "likes_recent": 156,
+      "views_recent": 1433,
+      "likes_recent": 157,
       "comments_recent": 0
      },
      "posts": [
@@ -801,8 +801,8 @@
        "title": "The Parable of Good Companionship | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/Ezg2EQT_Z88",
        "published": "2026-12-01T02:30:23Z",
-       "views": 165,
-       "likes": 20,
+       "views": 175,
+       "likes": 21,
        "comments": 0
       },
       {
@@ -1250,7 +1250,7 @@
       "followers": 22,
       "views": 6113,
       "posts_count": 10,
-      "views_recent": 6348,
+      "views_recent": 6350,
       "likes_recent": 172,
       "comments_recent": 0
      },
@@ -1260,7 +1260,7 @@
        "title": "ثلاثة آداب قبل أول لقمة | صحيح البخاري",
        "url": "https://youtube.com/shorts/9hTFrtya_iU",
        "published": "2026-11-29T04:30:40Z",
-       "views": 1516,
+       "views": 1518,
        "likes": 24,
        "comments": 0
       },
@@ -3671,8 +3671,8 @@
     "followers": 12,
     "views": 1397,
     "posts_count": 16,
-    "views_recent": 1423,
-    "likes_recent": 156,
+    "views_recent": 1433,
+    "likes_recent": 157,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3693,7 +3693,7 @@
     "followers": 22,
     "views": 6113,
     "posts_count": 10,
-    "views_recent": 6348,
+    "views_recent": 6350,
     "likes_recent": 172,
     "comments_recent": 0
    }
