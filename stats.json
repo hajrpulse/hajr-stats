@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:27:11+03:00",
+ "generated_at": "2026-12-02T23:27:12+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -176,6 +176,7 @@
       "followers": 1,
       "views": 582,
       "posts_count": 17,
+      "rss_error": "rss feed unavailable",
       "views_recent": 589,
       "likes_recent": 10,
       "comments_recent": 0
@@ -961,7 +962,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9931
+      "views_recent": 9933
      },
      "posts": [
       {
@@ -1032,7 +1033,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 222,
+       "views": 224,
        "likes": 13,
        "comments": null
       }
@@ -1250,7 +1251,7 @@
       "followers": 22,
       "views": 6113,
       "posts_count": 10,
-      "views_recent": 6354,
+      "views_recent": 6356,
       "likes_recent": 172,
       "comments_recent": 0
      },
@@ -1296,7 +1297,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 606,
+       "views": 608,
        "likes": 6,
        "comments": 0
       },
@@ -3649,6 +3650,7 @@
     "followers": 1,
     "views": 582,
     "posts_count": 17,
+    "rss_error": "rss feed unavailable",
     "views_recent": 589,
     "likes_recent": 10,
     "comments_recent": 0
@@ -3679,7 +3681,7 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9931
+    "views_recent": 9933
    },
    "AI/youtube": {
     "followers": 6,
@@ -3693,7 +3695,7 @@
     "followers": 22,
     "views": 6113,
     "posts_count": 10,
-    "views_recent": 6354,
+    "views_recent": 6356,
     "likes_recent": 172,
     "comments_recent": 0
    }
