@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T20:27:11+03:00",
+ "generated_at": "2026-12-02T21:27:12+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -788,11 +788,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
-      "followers": 12,
+      "followers": 13,
       "views": 1397,
       "posts_count": 16,
-      "views_recent": 1448,
-      "likes_recent": 157,
+      "views_recent": 1449,
+      "likes_recent": 158,
       "comments_recent": 0
      },
      "posts": [
@@ -801,8 +801,8 @@
        "title": "The Parable of Good Companionship | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/Ezg2EQT_Z88",
        "published": "2026-12-01T02:30:23Z",
-       "views": 190,
-       "likes": 21,
+       "views": 191,
+       "likes": 22,
        "comments": 0
       },
       {
@@ -3668,11 +3668,11 @@
    },
    "Quran/tiktok": {},
    "Sunnah/youtube": {
-    "followers": 12,
+    "followers": 13,
     "views": 1397,
     "posts_count": 16,
-    "views_recent": 1448,
-    "likes_recent": 157,
+    "views_recent": 1449,
+    "likes_recent": 158,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
