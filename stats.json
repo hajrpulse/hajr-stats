@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T06:27:10+03:00",
+ "generated_at": "2026-12-02T07:27:09+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -174,7 +174,7 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 575,
+      "views": 582,
       "posts_count": 17,
       "views_recent": 582,
       "likes_recent": 10,
@@ -791,7 +791,7 @@
       "followers": 11,
       "views": 1333,
       "posts_count": 16,
-      "views_recent": 1405,
+      "views_recent": 1408,
       "likes_recent": 150,
       "comments_recent": 0
      },
@@ -801,7 +801,7 @@
        "title": "The Parable of Good Companionship | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/Ezg2EQT_Z88",
        "published": "2026-12-01T02:30:23Z",
-       "views": 147,
+       "views": 149,
        "likes": 14,
        "comments": 0
       },
@@ -810,7 +810,7 @@
        "title": "Every Act of Kindness is Charity | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/mkCMG66DOYk",
        "published": "2026-11-29T02:30:33Z",
-       "views": 80,
+       "views": 81,
        "likes": 18,
        "comments": 0
       },
@@ -1250,7 +1250,7 @@
       "followers": 22,
       "views": 6097,
       "posts_count": 10,
-      "views_recent": 6341,
+      "views_recent": 6342,
       "likes_recent": 172,
       "comments_recent": 0
      },
@@ -1260,7 +1260,7 @@
        "title": "ثلاثة آداب قبل أول لقمة | صحيح البخاري",
        "url": "https://youtube.com/shorts/9hTFrtya_iU",
        "published": "2026-11-29T04:30:40Z",
-       "views": 1512,
+       "views": 1513,
        "likes": 24,
        "comments": 0
       },
@@ -3647,7 +3647,7 @@
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 575,
+    "views": 582,
     "posts_count": 17,
     "views_recent": 582,
     "likes_recent": 10,
@@ -3671,7 +3671,7 @@
     "followers": 11,
     "views": 1333,
     "posts_count": 16,
-    "views_recent": 1405,
+    "views_recent": 1408,
     "likes_recent": 150,
     "comments_recent": 0
    },
@@ -3693,7 +3693,7 @@
     "followers": 22,
     "views": 6097,
     "posts_count": 10,
-    "views_recent": 6341,
+    "views_recent": 6342,
     "likes_recent": 172,
     "comments_recent": 0
    }
