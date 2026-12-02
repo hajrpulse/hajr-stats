@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T13:27:10+03:00",
+ "generated_at": "2026-12-02T14:27:10+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -19,7 +19,7 @@
       "followers": 8,
       "views": null,
       "posts_count": null,
-      "views_recent": 13262
+      "views_recent": 13263
      },
      "posts": [
       {
@@ -63,7 +63,7 @@
        "title": "فتح مصر العثماني ١٥١٧ #Shorts",
        "url": "https://youtube.com/shorts/0ToFh7hlVHE",
        "published": "2026-11-26T16:00:43+00:00",
-       "views": 658,
+       "views": 659,
        "likes": 4,
        "comments": null
       },
@@ -176,7 +176,7 @@
       "followers": 1,
       "views": 582,
       "posts_count": 17,
-      "views_recent": 582,
+      "views_recent": 589,
       "likes_recent": 10,
       "comments_recent": 0
      },
@@ -213,7 +213,7 @@
        "title": "سورة البقرة (58-59) بصوت محمد صديق المنشاوي #Shorts",
        "url": "https://youtube.com/shorts/RqIG9Eb6CmE",
        "published": "2026-11-26T15:02:53Z",
-       "views": 30,
+       "views": 37,
        "likes": 0,
        "comments": 0
       },
@@ -961,7 +961,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9929
+      "views_recent": 9930
      },
      "posts": [
       {
@@ -1032,7 +1032,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 221,
+       "views": 222,
        "likes": 13,
        "comments": null
       }
@@ -1250,7 +1250,7 @@
       "followers": 22,
       "views": 6113,
       "posts_count": 10,
-      "views_recent": 6345,
+      "views_recent": 6347,
       "likes_recent": 172,
       "comments_recent": 0
      },
@@ -1278,7 +1278,7 @@
        "title": "فضل ماء زمزم: ماذا يعني طعام طُعم؟",
        "url": "https://youtube.com/shorts/NJZ0wAKbX4s",
        "published": "2026-11-27T04:29:06Z",
-       "views": 1301,
+       "views": 1303,
        "likes": 77,
        "comments": 0
       },
@@ -3643,13 +3643,13 @@
     "followers": 8,
     "views": null,
     "posts_count": null,
-    "views_recent": 13262
+    "views_recent": 13263
    },
    "Quran/youtube": {
     "followers": 1,
     "views": 582,
     "posts_count": 17,
-    "views_recent": 582,
+    "views_recent": 589,
     "likes_recent": 10,
     "comments_recent": 0
    },
@@ -3679,7 +3679,7 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9929
+    "views_recent": 9930
    },
    "AI/youtube": {
     "followers": 6,
@@ -3693,7 +3693,7 @@
     "followers": 22,
     "views": 6113,
     "posts_count": 10,
-    "views_recent": 6345,
+    "views_recent": 6347,
     "likes_recent": 172,
     "comments_recent": 0
    }
