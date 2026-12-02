@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T00:27:10+03:00",
+ "generated_at": "2026-12-03T01:27:09+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -19,7 +19,7 @@
       "followers": 8,
       "views": null,
       "posts_count": null,
-      "views_recent": 13266
+      "views_recent": 13269
      },
      "posts": [
       {
@@ -27,7 +27,7 @@
        "title": "رودس ١٥٢٢: جزيرة سلّمت مفاتيحها #Shorts",
        "url": "https://youtube.com/shorts/IsrgyLMWL4w",
        "published": "2026-11-29T16:00:29+00:00",
-       "views": 1381,
+       "views": 1383,
        "likes": 6,
        "comments": null
       },
@@ -63,7 +63,7 @@
        "title": "فتح مصر العثماني ١٥١٧ #Shorts",
        "url": "https://youtube.com/shorts/0ToFh7hlVHE",
        "published": "2026-11-26T16:00:43+00:00",
-       "views": 659,
+       "views": 660,
        "likes": 4,
        "comments": null
       },
@@ -174,7 +174,7 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 582,
+      "views": 589,
       "posts_count": 17,
       "views_recent": 589,
       "likes_recent": 10,
@@ -791,7 +791,7 @@
       "followers": 13,
       "views": 1415,
       "posts_count": 16,
-      "views_recent": 1455,
+      "views_recent": 1473,
       "likes_recent": 159,
       "comments_recent": 0
      },
@@ -801,7 +801,7 @@
        "title": "The Parable of Good Companionship | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/Ezg2EQT_Z88",
        "published": "2026-12-01T02:30:23Z",
-       "views": 197,
+       "views": 215,
        "likes": 23,
        "comments": 0
       },
@@ -1053,7 +1053,7 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 6,
-      "views": 1813,
+      "views": 1816,
       "posts_count": 19,
       "views_recent": 1817,
       "likes_recent": 19,
@@ -3704,11 +3704,11 @@
     "followers": 8,
     "views": null,
     "posts_count": null,
-    "views_recent": 13266
+    "views_recent": 13269
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 582,
+    "views": 589,
     "posts_count": 17,
     "views_recent": 589,
     "likes_recent": 10,
@@ -3732,7 +3732,7 @@
     "followers": 13,
     "views": 1415,
     "posts_count": 16,
-    "views_recent": 1455,
+    "views_recent": 1473,
     "likes_recent": 159,
     "comments_recent": 0
    },
@@ -3744,7 +3744,7 @@
    },
    "AI/youtube": {
     "followers": 6,
-    "views": 1813,
+    "views": 1816,
     "posts_count": 19,
     "views_recent": 1817,
     "likes_recent": 19,
