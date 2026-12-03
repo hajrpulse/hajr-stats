@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T09:27:29+03:00",
+ "generated_at": "2026-12-03T10:27:27+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1026,7 +1026,7 @@
        "url": "https://youtube.com/shorts/DwqPvrWsM4Y",
        "published": "2026-11-09T19:12:06+00:00",
        "views": 88,
-       "likes": 6,
+       "likes": 7,
        "comments": null
       },
       {
@@ -1306,8 +1306,8 @@
       "followers": 22,
       "views": 6117,
       "posts_count": 11,
-      "views_recent": 6873,
-      "likes_recent": 188,
+      "views_recent": 7155,
+      "likes_recent": 196,
       "comments_recent": 0
      },
      "posts": [
@@ -1316,8 +1316,8 @@
        "title": "إذا لم يعجبك الطعام، ماذا تفعل؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/x8nYAnmL-L0",
        "published": "2026-12-03T04:30:58Z",
-       "views": 513,
-       "likes": 16,
+       "views": 795,
+       "likes": 24,
        "comments": 0
       },
       {
@@ -3821,8 +3821,8 @@
     "followers": 22,
     "views": 6117,
     "posts_count": 11,
-    "views_recent": 6873,
-    "likes_recent": 188,
+    "views_recent": 7155,
+    "likes_recent": 196,
     "comments_recent": 0
    }
   }
