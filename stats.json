@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T01:27:27+03:00",
+ "generated_at": "2026-12-04T02:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -401,7 +401,7 @@
       "followers": 60,
       "following": 0,
       "posts_count": 37,
-      "likes_recent": 2914,
+      "likes_recent": 2927,
       "comments_recent": 14,
       "views_recent": null
      },
@@ -412,7 +412,7 @@
        "url": "https://www.instagram.com/reel/DggMtyQvetk/",
        "published": "2026-12-03T22:26:57+0000",
        "type": "VIDEO",
-       "likes": 0,
+       "likes": 13,
        "comments": 0,
        "views": null
       },
@@ -622,6 +622,16 @@
      },
      "posts": [
       {
+       "id": "18138326707761259",
+       "title": "سورة البقرة (66-67) بصوت عبد الباسط عبد الصمد\n\nسورة البقرة — الآيات 66-67\nالقارئ: عبد الباسط عبد الصمد\n\nالمصدر: نص المصح",
+       "url": "https://www.threads.com/@hajrquran.official/post/DggM3k5hjtA",
+       "published": "2026-12-03T22:27:54+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
        "id": "18133419508870855",
        "title": "سورة البقرة (62-65) بصوت سعود الشريم\n\nسورة البقرة — الآيات 62-65\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
        "url": "https://www.threads.com/@hajrquran.official/post/DgQmXGRxSAZ",
@@ -810,16 +820,6 @@
        "views": null,
        "likes": null,
        "comments": null
-      },
-      {
-       "id": "18148269982595745",
-       "title": "سورة البقرة (21-22) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 21-22\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصحف (q",
-       "url": "https://www.threads.com/@hajrquran.official/post/Df4yWB1hM9A",
-       "published": "2026-11-18T15:06:09+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
       }
      ]
     },
@@ -847,7 +847,7 @@
       "followers": 16,
       "views": 1530,
       "posts_count": 17,
-      "views_recent": 1781,
+      "views_recent": 1792,
       "likes_recent": 187,
       "comments_recent": 0
      },
@@ -857,7 +857,7 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 296,
+       "views": 307,
        "likes": 28,
        "comments": 0
       },
@@ -3856,7 +3856,7 @@
     "followers": 60,
     "following": 0,
     "posts_count": 37,
-    "likes_recent": 2914,
+    "likes_recent": 2927,
     "comments_recent": 14,
     "views_recent": null
    },
@@ -3870,7 +3870,7 @@
     "followers": 16,
     "views": 1530,
     "posts_count": 17,
-    "views_recent": 1781,
+    "views_recent": 1792,
     "likes_recent": 187,
     "comments_recent": 0
    },
