@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T18:27:24+03:00",
+ "generated_at": "2026-12-03T22:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 13362,
       "posts_count": 24,
-      "views_recent": 13319,
+      "views_recent": 13320,
       "likes_recent": 104,
       "comments_recent": 2
      },
@@ -90,7 +90,7 @@
        "title": "فتح الأندلس ٧١١: عبور طارق #Shorts",
        "url": "https://youtube.com/shorts/ax4zeBtRu6k",
        "published": "2026-11-23T16:00:24Z",
-       "views": 1262,
+       "views": 1263,
        "likes": 7,
        "comments": 0
       },
@@ -835,11 +835,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
-      "followers": 14,
+      "followers": 15,
       "views": 1480,
       "posts_count": 17,
-      "views_recent": 1596,
-      "likes_recent": 169,
+      "views_recent": 1709,
+      "likes_recent": 180,
       "comments_recent": 0
      },
      "posts": [
@@ -848,8 +848,8 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 109,
-       "likes": 10,
+       "views": 224,
+       "likes": 21,
        "comments": 0
       },
       {
@@ -857,7 +857,7 @@
        "title": "The Parable of Good Companionship | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/Ezg2EQT_Z88",
        "published": "2026-12-01T02:30:23Z",
-       "views": 229,
+       "views": 227,
        "likes": 23,
        "comments": 0
       },
@@ -1017,7 +1017,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9934
+      "views_recent": 9936
      },
      "posts": [
       {
@@ -1034,7 +1034,7 @@
        "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
        "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
        "published": "2026-11-08T13:00:11+00:00",
-       "views": 6885,
+       "views": 6887,
        "likes": 127,
        "comments": null
       },
@@ -1306,7 +1306,7 @@
       "followers": 22,
       "views": 6127,
       "posts_count": 11,
-      "views_recent": 7637,
+      "views_recent": 7563,
       "likes_recent": 196,
       "comments_recent": 0
      },
@@ -1316,7 +1316,7 @@
        "title": "إذا لم يعجبك الطعام، ماذا تفعل؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/x8nYAnmL-L0",
        "published": "2026-12-03T04:30:58Z",
-       "views": 1273,
+       "views": 1198,
        "likes": 24,
        "comments": 0
       },
@@ -1361,7 +1361,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 612,
+       "views": 613,
        "likes": 6,
        "comments": 0
       },
@@ -3769,7 +3769,7 @@
     "followers": 8,
     "views": 13362,
     "posts_count": 24,
-    "views_recent": 13319,
+    "views_recent": 13320,
     "likes_recent": 104,
     "comments_recent": 2
    },
@@ -3796,18 +3796,18 @@
    },
    "Quran/tiktok": {},
    "Sunnah/youtube": {
-    "followers": 14,
+    "followers": 15,
     "views": 1480,
     "posts_count": 17,
-    "views_recent": 1596,
-    "likes_recent": 169,
+    "views_recent": 1709,
+    "likes_recent": 180,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9934
+    "views_recent": 9936
    },
    "AI/youtube": {
     "followers": 6,
@@ -3821,7 +3821,7 @@
     "followers": 22,
     "views": 6127,
     "posts_count": 11,
-    "views_recent": 7637,
+    "views_recent": 7563,
     "likes_recent": 196,
     "comments_recent": 0
    }
