@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T23:27:24+03:00",
+ "generated_at": "2026-12-04T00:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -219,13 +219,22 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 589,
-      "posts_count": 17,
+      "views": 590,
+      "posts_count": 18,
       "views_recent": 591,
       "likes_recent": 10,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "SRn1ZDqcJMA",
+       "title": "سورة البقرة (66-67) بصوت عبد الباسط عبد الصمد #Shorts",
+       "url": "https://youtube.com/shorts/SRn1ZDqcJMA",
+       "published": "2026-12-03T21:00:33Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "6k_YMY1c1lE",
        "title": "سورة البقرة (62-65) بصوت سعود الشريم #Shorts",
@@ -836,10 +845,10 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 15,
-      "views": 1480,
+      "views": 1530,
       "posts_count": 17,
-      "views_recent": 1737,
-      "likes_recent": 184,
+      "views_recent": 1762,
+      "likes_recent": 186,
       "comments_recent": 0
      },
      "posts": [
@@ -848,8 +857,8 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 252,
-       "likes": 25,
+       "views": 277,
+       "likes": 27,
        "comments": 0
       },
       {
@@ -1109,7 +1118,7 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 6,
-      "views": 1817,
+      "views": 1818,
       "posts_count": 19,
       "views_recent": 1821,
       "likes_recent": 19,
@@ -1304,10 +1313,10 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 22,
-      "views": 6127,
+      "views": 7404,
       "posts_count": 11,
       "views_recent": 7563,
-      "likes_recent": 196,
+      "likes_recent": 194,
       "comments_recent": 0
      },
      "posts": [
@@ -1317,7 +1326,7 @@
        "url": "https://youtube.com/shorts/x8nYAnmL-L0",
        "published": "2026-12-03T04:30:58Z",
        "views": 1198,
-       "likes": 24,
+       "likes": 22,
        "comments": 0
       },
       {
@@ -3823,6 +3832,68 @@
     "posts_count": 11,
     "views_recent": 7563,
     "likes_recent": 196,
+    "comments_recent": 0
+   }
+  },
+  "2026-12-04": {
+   "Pulse/youtube": {
+    "followers": 8,
+    "views": 13362,
+    "posts_count": 25,
+    "views_recent": 13311,
+    "likes_recent": 102,
+    "comments_recent": 2
+   },
+   "Quran/youtube": {
+    "followers": 1,
+    "views": 590,
+    "posts_count": 18,
+    "views_recent": 591,
+    "likes_recent": 10,
+    "comments_recent": 0
+   },
+   "Quran/instagram": {
+    "followers": 60,
+    "following": 0,
+    "posts_count": 36,
+    "likes_recent": 3071,
+    "comments_recent": 14,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 15,
+    "views": 1530,
+    "posts_count": 17,
+    "views_recent": 1762,
+    "likes_recent": 186,
+    "comments_recent": 0
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 58,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 9936
+   },
+   "AI/youtube": {
+    "followers": 6,
+    "views": 1818,
+    "posts_count": 19,
+    "views_recent": 1821,
+    "likes_recent": 19,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 22,
+    "views": 7404,
+    "posts_count": 11,
+    "views_recent": 7563,
+    "likes_recent": 194,
     "comments_recent": 0
    }
   }
