@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T11:27:21+03:00",
+ "generated_at": "2026-12-03T12:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,7 +15,7 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 8,
-      "views": 13356,
+      "views": 13362,
       "posts_count": 24,
       "views_recent": 13319,
       "likes_recent": 104,
@@ -838,7 +838,7 @@
       "followers": 14,
       "views": 1480,
       "posts_count": 17,
-      "views_recent": 1517,
+      "views_recent": 1523,
       "likes_recent": 163,
       "comments_recent": 0
      },
@@ -848,7 +848,7 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 30,
+       "views": 36,
        "likes": 4,
        "comments": 0
       },
@@ -1109,7 +1109,7 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 6,
-      "views": 1816,
+      "views": 1817,
       "posts_count": 19,
       "views_recent": 1818,
       "likes_recent": 19,
@@ -1304,7 +1304,7 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 22,
-      "views": 6117,
+      "views": 6127,
       "posts_count": 11,
       "views_recent": 7155,
       "likes_recent": 196,
@@ -3767,7 +3767,7 @@
   "2026-12-03": {
    "Pulse/youtube": {
     "followers": 8,
-    "views": 13356,
+    "views": 13362,
     "posts_count": 24,
     "views_recent": 13319,
     "likes_recent": 104,
@@ -3799,7 +3799,7 @@
     "followers": 14,
     "views": 1480,
     "posts_count": 17,
-    "views_recent": 1517,
+    "views_recent": 1523,
     "likes_recent": 163,
     "comments_recent": 0
    },
@@ -3811,7 +3811,7 @@
    },
    "AI/youtube": {
     "followers": 6,
-    "views": 1816,
+    "views": 1817,
     "posts_count": 19,
     "views_recent": 1818,
     "likes_recent": 19,
@@ -3819,7 +3819,7 @@
    },
    "Shifa/youtube": {
     "followers": 22,
-    "views": 6117,
+    "views": 6127,
     "posts_count": 11,
     "views_recent": 7155,
     "likes_recent": 196,
