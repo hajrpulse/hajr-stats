@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T00:27:23+03:00",
+ "generated_at": "2026-12-04T01:27:27+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -400,12 +400,22 @@
      "totals": {
       "followers": 60,
       "following": 0,
-      "posts_count": 36,
-      "likes_recent": 3071,
+      "posts_count": 37,
+      "likes_recent": 2914,
       "comments_recent": 14,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18361177081172077",
+       "title": "سورة البقرة (66-67) بصوت عبد الباسط عبد الصمد\n\nسورة البقرة — الآيات 66-67\nالقارئ: عبد الباسط عبد الصمد\n\nالمصدر: نص المصح",
+       "url": "https://www.instagram.com/reel/DggMtyQvetk/",
+       "published": "2026-12-03T22:26:57+0000",
+       "type": "VIDEO",
+       "likes": 0,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18130333978896459",
        "title": "سورة البقرة (62-65) بصوت سعود الشريم\n\nسورة البقرة — الآيات 62-65\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
@@ -594,16 +604,6 @@
        "type": "VIDEO",
        "likes": 228,
        "comments": 3,
-       "views": null
-      },
-      {
-       "id": "18114316604182142",
-       "title": "سورة البقرة (21-22) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 21-22\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصحف (q",
-       "url": "https://www.instagram.com/reel/Df4yH3IzRh8/",
-       "published": "2026-11-18T15:03:53+0000",
-       "type": "VIDEO",
-       "likes": 157,
-       "comments": 0,
        "views": null
       }
      ]
@@ -844,11 +844,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
-      "followers": 15,
+      "followers": 16,
       "views": 1530,
       "posts_count": 17,
-      "views_recent": 1762,
-      "likes_recent": 186,
+      "views_recent": 1781,
+      "likes_recent": 187,
       "comments_recent": 0
      },
      "posts": [
@@ -857,8 +857,8 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 277,
-       "likes": 27,
+       "views": 296,
+       "likes": 28,
        "comments": 0
       },
       {
@@ -1316,7 +1316,7 @@
       "views": 7404,
       "posts_count": 11,
       "views_recent": 7563,
-      "likes_recent": 194,
+      "likes_recent": 193,
       "comments_recent": 0
      },
      "posts": [
@@ -1326,7 +1326,7 @@
        "url": "https://youtube.com/shorts/x8nYAnmL-L0",
        "published": "2026-12-03T04:30:58Z",
        "views": 1198,
-       "likes": 22,
+       "likes": 21,
        "comments": 0
       },
       {
@@ -3855,8 +3855,8 @@
    "Quran/instagram": {
     "followers": 60,
     "following": 0,
-    "posts_count": 36,
-    "likes_recent": 3071,
+    "posts_count": 37,
+    "likes_recent": 2914,
     "comments_recent": 14,
     "views_recent": null
    },
@@ -3867,11 +3867,11 @@
    },
    "Quran/tiktok": {},
    "Sunnah/youtube": {
-    "followers": 15,
+    "followers": 16,
     "views": 1530,
     "posts_count": 17,
-    "views_recent": 1762,
-    "likes_recent": 186,
+    "views_recent": 1781,
+    "likes_recent": 187,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3893,7 +3893,7 @@
     "views": 7404,
     "posts_count": 11,
     "views_recent": 7563,
-    "likes_recent": 194,
+    "likes_recent": 193,
     "comments_recent": 0
    }
   }
