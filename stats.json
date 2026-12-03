@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T22:27:26+03:00",
+ "generated_at": "2026-12-03T23:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -16,12 +16,21 @@
      "totals": {
       "followers": 8,
       "views": 13362,
-      "posts_count": 24,
-      "views_recent": 13320,
-      "likes_recent": 104,
+      "posts_count": 25,
+      "views_recent": 13311,
+      "likes_recent": 102,
       "comments_recent": 2
      },
      "posts": [
+      {
+       "id": "Jjuyuo91yzw",
+       "title": "حين ربط العرب السفن! | معركة ذات الصواري (الجزء ١) #Shorts",
+       "url": "https://youtube.com/shorts/Jjuyuo91yzw",
+       "published": "2026-12-03T19:28:25Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "IsrgyLMWL4w",
        "title": "رودس ١٥٢٢: جزيرة سلّمت مفاتيحها #Shorts",
@@ -191,15 +200,6 @@
        "published": "2026-11-05T06:32:40Z",
        "views": 6,
        "likes": 0,
-       "comments": 0
-      },
-      {
-       "id": "X5Xx15E7TqE",
-       "title": "Build a 6-Month Financial Fortress Before You Invest! 🏰💰 | HAJR Pulse #Shorts",
-       "url": "https://youtube.com/shorts/X5Xx15E7TqE",
-       "published": "2026-11-04T06:32:39Z",
-       "views": 9,
-       "likes": 2,
        "comments": 0
       }
      ]
@@ -838,8 +838,8 @@
       "followers": 15,
       "views": 1480,
       "posts_count": 17,
-      "views_recent": 1709,
-      "likes_recent": 180,
+      "views_recent": 1737,
+      "likes_recent": 184,
       "comments_recent": 0
      },
      "posts": [
@@ -848,8 +848,8 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 224,
-       "likes": 21,
+       "views": 252,
+       "likes": 25,
        "comments": 0
       },
       {
@@ -1111,7 +1111,7 @@
       "followers": 6,
       "views": 1817,
       "posts_count": 19,
-      "views_recent": 1820,
+      "views_recent": 1821,
       "likes_recent": 19,
       "comments_recent": 0
      },
@@ -1121,7 +1121,7 @@
        "title": "ثانية من كاميرا روبوت: كيف يتخيّل الذكاء الاصطناعي الحركة التالية؟",
        "url": "https://youtube.com/shorts/vjI3s3BI57Y",
        "published": "2026-11-28T10:30:40Z",
-       "views": 1209,
+       "views": 1210,
        "likes": 7,
        "comments": 0
       },
@@ -3768,9 +3768,9 @@
    "Pulse/youtube": {
     "followers": 8,
     "views": 13362,
-    "posts_count": 24,
-    "views_recent": 13320,
-    "likes_recent": 104,
+    "posts_count": 25,
+    "views_recent": 13311,
+    "likes_recent": 102,
     "comments_recent": 2
    },
    "Quran/youtube": {
@@ -3799,8 +3799,8 @@
     "followers": 15,
     "views": 1480,
     "posts_count": 17,
-    "views_recent": 1709,
-    "likes_recent": 180,
+    "views_recent": 1737,
+    "likes_recent": 184,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3813,7 +3813,7 @@
     "followers": 6,
     "views": 1817,
     "posts_count": 19,
-    "views_recent": 1820,
+    "views_recent": 1821,
     "likes_recent": 19,
     "comments_recent": 0
    },
