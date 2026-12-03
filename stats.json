@@ -1,161 +1,206 @@
 {
- "generated_at": "2026-12-03T05:27:10+03:00",
+ "generated_at": "2026-12-03T06:27:40+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
    "name": "Pulse",
-   "folder": "C:\\hajr-pulse-auto",
+   "folder": "D:\\HAJR Channels\\_server-extras\\super-bot\\pulse-history\\secrets",
    "platforms": [
     {
      "platform": "youtube",
      "handle": "@HAJRPulse",
      "status": "ok",
-     "missing": [
-      "oauth_stats: no token.json"
-     ],
-     "source": "public_page+rss",
+     "missing": [],
+     "source": "public_page+rss+oauth",
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 8,
-      "views": null,
-      "posts_count": null,
-      "views_recent": 13270
+      "views": 13356,
+      "posts_count": 24,
+      "views_recent": 13320,
+      "likes_recent": 104,
+      "comments_recent": 2
      },
      "posts": [
       {
        "id": "IsrgyLMWL4w",
        "title": "رودس ١٥٢٢: جزيرة سلّمت مفاتيحها #Shorts",
        "url": "https://youtube.com/shorts/IsrgyLMWL4w",
-       "published": "2026-11-29T16:00:29+00:00",
+       "published": "2026-11-29T16:00:29Z",
        "views": 1383,
        "likes": 6,
-       "comments": null
+       "comments": 0
       },
       {
        "id": "LJrpN97Z360",
        "title": "موهاكس ١٥٢٦: معركة أشعلت صراعًا على العرش #Shorts",
        "url": "https://youtube.com/shorts/LJrpN97Z360",
-       "published": "2026-11-28T16:00:35+00:00",
+       "published": "2026-11-28T16:00:35Z",
        "views": 449,
        "likes": 2,
-       "comments": null
+       "comments": 0
       },
       {
        "id": "1vxaeD5fIJk",
        "title": "المنصورة ١٢٥٠: من معركة المنصورة إلى أسر لويس التاسع #Shorts",
        "url": "https://youtube.com/shorts/1vxaeD5fIJk",
-       "published": "2026-11-27T16:00:33+00:00",
+       "published": "2026-11-27T16:00:33Z",
        "views": 144,
        "likes": 3,
-       "comments": null
+       "comments": 0
       },
       {
        "id": "LVJ_vxK-YWU",
        "title": "الزلاقة ١٠٨٦: يوم هزيمة ملك قشتالة #Shorts",
        "url": "https://youtube.com/shorts/LVJ_vxK-YWU",
-       "published": "2026-11-27T04:29:08+00:00",
+       "published": "2026-11-27T04:29:08Z",
        "views": 851,
        "likes": 6,
-       "comments": null
+       "comments": 1
       },
       {
        "id": "0ToFh7hlVHE",
        "title": "فتح مصر العثماني ١٥١٧ #Shorts",
        "url": "https://youtube.com/shorts/0ToFh7hlVHE",
-       "published": "2026-11-26T16:00:43+00:00",
+       "published": "2026-11-26T16:00:43Z",
        "views": 660,
        "likes": 4,
-       "comments": null
+       "comments": 0
       },
       {
        "id": "c0kwny5Dx4Y",
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
-       "published": "2026-11-25T16:00:33+00:00",
+       "published": "2026-11-25T16:00:33Z",
        "views": 1269,
        "likes": 10,
-       "comments": null
+       "comments": 0
       },
       {
        "id": "ZirVRspFnOQ",
        "title": "حصار فيينا ١٦٨٣: اليوم الذي توقّف فيه الزحف #Shorts",
        "url": "https://youtube.com/shorts/ZirVRspFnOQ",
-       "published": "2026-11-24T16:01:20+00:00",
+       "published": "2026-11-24T16:01:20Z",
        "views": 1214,
        "likes": 10,
-       "comments": null
+       "comments": 0
       },
       {
        "id": "ax4zeBtRu6k",
        "title": "فتح الأندلس ٧١١: عبور طارق #Shorts",
        "url": "https://youtube.com/shorts/ax4zeBtRu6k",
-       "published": "2026-11-23T16:00:24+00:00",
+       "published": "2026-11-23T16:00:24Z",
        "views": 1262,
        "likes": 7,
-       "comments": null
+       "comments": 0
       },
       {
        "id": "ix0HEYurw-M",
        "title": "سقوط بغداد ١٢٥٨: يوم سقوط دار السلام #Shorts",
        "url": "https://youtube.com/shorts/ix0HEYurw-M",
-       "published": "2026-11-22T16:00:34+00:00",
+       "published": "2026-11-22T16:00:34Z",
        "views": 1203,
        "likes": 9,
-       "comments": null
+       "comments": 0
       },
       {
        "id": "xjDp1T_NBWA",
        "title": "ملاذكرد ١٠٧١: يوم اهتزّت فيه بيزنطة #Shorts",
        "url": "https://youtube.com/shorts/xjDp1T_NBWA",
-       "published": "2026-11-21T16:00:27+00:00",
+       "published": "2026-11-21T16:00:27Z",
        "views": 191,
        "likes": 0,
-       "comments": null
+       "comments": 0
       },
       {
        "id": "LLt0wVTrbek",
        "title": "اليرموك ٦٣٦: يومٌ غيّر الشام #Shorts",
        "url": "https://youtube.com/shorts/LLt0wVTrbek",
-       "published": "2026-11-20T16:00:29+00:00",
+       "published": "2026-11-20T16:00:29Z",
        "views": 1202,
        "likes": 12,
-       "comments": null
+       "comments": 0
       },
       {
        "id": "B6rNgWWoEqw",
        "title": "سقوط غرناطة ١٤٩٢: نهاية الأندلس #Shorts",
        "url": "https://youtube.com/shorts/B6rNgWWoEqw",
-       "published": "2026-11-19T16:00:31+00:00",
+       "published": "2026-11-19T16:00:31Z",
        "views": 1284,
        "likes": 11,
-       "comments": null
+       "comments": 0
       },
       {
        "id": "rN47PHJIXTQ",
        "title": "هل تعلم؟ أول هزيمة كبرى للمغول | عين جالوت ١٢٦٠ #Shorts",
        "url": "https://youtube.com/shorts/rN47PHJIXTQ",
-       "published": "2026-11-16T16:00:32+00:00",
+       "published": "2026-11-16T16:00:32Z",
        "views": 1167,
        "likes": 9,
-       "comments": null
+       "comments": 1
       },
       {
        "id": "ClPbArAYBwg",
        "title": "هل تعلم؟ جيشٌ سقط من العطش | حطين ١١٨٧ #Shorts",
        "url": "https://youtube.com/shorts/ClPbArAYBwg",
-       "published": "2026-11-15T16:35:29+00:00",
+       "published": "2026-11-15T16:35:29Z",
        "views": 970,
        "likes": 7,
-       "comments": null
+       "comments": 0
       },
       {
        "id": "N1KS2oMQhz8",
        "title": "The 50/30/20 Golden Rule to Master Your Salary & Build Wealth! 💰📊 | HAJR Pulse #Shorts",
        "url": "https://youtube.com/shorts/N1KS2oMQhz8",
-       "published": "2026-11-08T06:31:59+00:00",
+       "published": "2026-11-08T06:31:59Z",
        "views": 21,
        "likes": 2,
-       "comments": null
+       "comments": 0
+      },
+      {
+       "id": "YFJyxnMuqG4",
+       "title": "The 3 Golden Rules of Halal Investing & Clean Balance Sheets! ⚖️💼 | HAJR Pulse #Shorts",
+       "url": "https://youtube.com/shorts/YFJyxnMuqG4",
+       "published": "2026-11-07T06:32:09Z",
+       "views": 18,
+       "likes": 1,
+       "comments": 0
+      },
+      {
+       "id": "FSgnycxYDAY",
+       "title": "Parkinson's Law & The Eisenhower Matrix: Finish in Half the Time! ⚡📋 | HAJR Pulse #Shorts",
+       "url": "https://youtube.com/shorts/FSgnycxYDAY",
+       "published": "2026-11-06T06:32:29Z",
+       "views": 14,
+       "likes": 2,
+       "comments": 0
+      },
+      {
+       "id": "eAHTF4PsgGQ",
+       "title": "استراتيجية الذهب والأسواق العالمية والتمويل الحلال في ٢٠٢٦ (دليل شامل للمستثمر الذكي) | هجر بلس",
+       "url": "https://youtube.com/shorts/eAHTF4PsgGQ",
+       "published": "2026-11-06T00:33:57Z",
+       "views": 3,
+       "likes": 1,
+       "comments": 0
+      },
+      {
+       "id": "J1IpljIYFfk",
+       "title": "Where Trillions in Global Capital Are Flowing: 3 Mega-Sectors! 🌍🏗️ | HAJR Pulse #Shorts",
+       "url": "https://youtube.com/shorts/J1IpljIYFfk",
+       "published": "2026-11-05T06:32:40Z",
+       "views": 6,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "id": "X5Xx15E7TqE",
+       "title": "Build a 6-Month Financial Fortress Before You Invest! 🏰💰 | HAJR Pulse #Shorts",
+       "url": "https://youtube.com/shorts/X5Xx15E7TqE",
+       "published": "2026-11-04T06:32:39Z",
+       "views": 9,
+       "likes": 2,
+       "comments": 0
       }
      ]
     }
@@ -163,7 +208,7 @@
   },
   {
    "name": "Quran",
-   "folder": "C:\\HAJR Channels\\hajr-quran-auto",
+   "folder": "D:\\HAJR Channels\\hajr-quran-auto",
    "platforms": [
     {
      "platform": "youtube",
@@ -780,7 +825,7 @@
   },
   {
    "name": "Sunnah",
-   "folder": "C:\\HAJR Channels\\hajr-sunnah-auto\\sunnah_short",
+   "folder": "D:\\HAJR Channels\\hajr-sunnah-auto\\sunnah_short",
    "platforms": [
     {
      "platform": "youtube",
@@ -792,12 +837,21 @@
      "totals": {
       "followers": 13,
       "views": 1415,
-      "posts_count": 16,
+      "posts_count": 17,
       "views_recent": 1487,
       "likes_recent": 159,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "v7M1BFE9LDk",
+       "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
+       "url": "https://youtube.com/shorts/v7M1BFE9LDk",
+       "published": "2026-12-03T02:30:39Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "Ezg2EQT_Z88",
        "title": "The Parable of Good Companionship | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
@@ -948,7 +1002,7 @@
   },
   {
    "name": "BaytAbuHamza",
-   "folder": "C:\\HAJR Channels\\hajr-family-auto",
+   "folder": "D:\\HAJR Channels\\hajr-family-auto",
    "platforms": [
     {
      "platform": "youtube",
@@ -1044,7 +1098,7 @@
   },
   {
    "name": "AI",
-   "folder": "C:\\HAJR Channels\\hajr-ai-auto",
+   "folder": "D:\\HAJR Channels\\hajr-ai-auto",
    "platforms": [
     {
      "platform": "youtube",
@@ -1057,7 +1111,7 @@
       "followers": 6,
       "views": 1816,
       "posts_count": 19,
-      "views_recent": 1817,
+      "views_recent": 1818,
       "likes_recent": 19,
       "comments_recent": 0
      },
@@ -1076,7 +1130,7 @@
        "title": "هل يقرأ الذكاء الاصطناعي عمودًا بلا رقم؟",
        "url": "https://youtube.com/shorts/bMC46sHjZzo",
        "published": "2026-11-27T04:29:40Z",
-       "views": 71,
+       "views": 72,
        "likes": 2,
        "comments": 0
       },
@@ -1239,7 +1293,7 @@
   },
   {
    "name": "Shifa",
-   "folder": "C:\\HAJR Channels\\hajr-shifa-auto",
+   "folder": "D:\\HAJR Channels\\hajr-shifa-auto",
    "platforms": [
     {
      "platform": "youtube",
@@ -3704,9 +3758,11 @@
   "2026-12-03": {
    "Pulse/youtube": {
     "followers": 8,
-    "views": null,
-    "posts_count": null,
-    "views_recent": 13270
+    "views": 13356,
+    "posts_count": 24,
+    "views_recent": 13320,
+    "likes_recent": 104,
+    "comments_recent": 2
    },
    "Quran/youtube": {
     "followers": 1,
@@ -3733,7 +3789,7 @@
    "Sunnah/youtube": {
     "followers": 13,
     "views": 1415,
-    "posts_count": 16,
+    "posts_count": 17,
     "views_recent": 1487,
     "likes_recent": 159,
     "comments_recent": 0
@@ -3748,7 +3804,7 @@
     "followers": 6,
     "views": 1816,
     "posts_count": 19,
-    "views_recent": 1817,
+    "views_recent": 1818,
     "likes_recent": 19,
     "comments_recent": 0
    },
