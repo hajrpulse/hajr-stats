@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T07:27:25+03:00",
+ "generated_at": "2026-12-03T08:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 589,
       "posts_count": 17,
-      "views_recent": 589,
+      "views_recent": 590,
       "likes_recent": 10,
       "comments_recent": 0
      },
@@ -267,7 +267,7 @@
        "title": "سورة البقرة (57) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/42uAdcZH1L4",
        "published": "2026-11-25T21:02:31Z",
-       "views": 37,
+       "views": 38,
        "likes": 0,
        "comments": 0
       },
@@ -838,7 +838,7 @@
       "followers": 14,
       "views": 1415,
       "posts_count": 17,
-      "views_recent": 1511,
+      "views_recent": 1517,
       "likes_recent": 163,
       "comments_recent": 0
      },
@@ -848,7 +848,7 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 24,
+       "views": 30,
        "likes": 4,
        "comments": 0
       },
@@ -1305,12 +1305,21 @@
      "totals": {
       "followers": 22,
       "views": 6117,
-      "posts_count": 10,
-      "views_recent": 6360,
-      "likes_recent": 172,
+      "posts_count": 11,
+      "views_recent": 6484,
+      "likes_recent": 173,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "x8nYAnmL-L0",
+       "title": "إذا لم يعجبك الطعام، ماذا تفعل؟ | صحيح البخاري",
+       "url": "https://youtube.com/shorts/x8nYAnmL-L0",
+       "published": "2026-12-03T04:30:58Z",
+       "views": 124,
+       "likes": 1,
+       "comments": 0
+      },
       {
        "id": "9hTFrtya_iU",
        "title": "ثلاثة آداب قبل أول لقمة | صحيح البخاري",
@@ -3768,7 +3777,7 @@
     "followers": 1,
     "views": 589,
     "posts_count": 17,
-    "views_recent": 589,
+    "views_recent": 590,
     "likes_recent": 10,
     "comments_recent": 0
    },
@@ -3790,7 +3799,7 @@
     "followers": 14,
     "views": 1415,
     "posts_count": 17,
-    "views_recent": 1511,
+    "views_recent": 1517,
     "likes_recent": 163,
     "comments_recent": 0
    },
@@ -3811,9 +3820,9 @@
    "Shifa/youtube": {
     "followers": 22,
     "views": 6117,
-    "posts_count": 10,
-    "views_recent": 6360,
-    "likes_recent": 172,
+    "posts_count": 11,
+    "views_recent": 6484,
+    "likes_recent": 173,
     "comments_recent": 0
    }
   }
