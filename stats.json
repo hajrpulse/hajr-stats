@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T06:27:40+03:00",
+ "generated_at": "2026-12-03T07:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 13356,
       "posts_count": 24,
-      "views_recent": 13320,
+      "views_recent": 13319,
       "likes_recent": 104,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "رودس ١٥٢٢: جزيرة سلّمت مفاتيحها #Shorts",
        "url": "https://youtube.com/shorts/IsrgyLMWL4w",
        "published": "2026-11-29T16:00:29Z",
-       "views": 1383,
+       "views": 1382,
        "likes": 6,
        "comments": 0
       },
@@ -835,11 +835,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
-      "followers": 13,
+      "followers": 14,
       "views": 1415,
       "posts_count": 17,
-      "views_recent": 1487,
-      "likes_recent": 159,
+      "views_recent": 1511,
+      "likes_recent": 163,
       "comments_recent": 0
      },
      "posts": [
@@ -848,8 +848,8 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 0,
-       "likes": 0,
+       "views": 24,
+       "likes": 4,
        "comments": 0
       },
       {
@@ -1306,7 +1306,7 @@
       "followers": 22,
       "views": 6117,
       "posts_count": 10,
-      "views_recent": 6359,
+      "views_recent": 6360,
       "likes_recent": 172,
       "comments_recent": 0
      },
@@ -1316,7 +1316,7 @@
        "title": "ثلاثة آداب قبل أول لقمة | صحيح البخاري",
        "url": "https://youtube.com/shorts/9hTFrtya_iU",
        "published": "2026-11-29T04:30:40Z",
-       "views": 1523,
+       "views": 1524,
        "likes": 24,
        "comments": 0
       },
@@ -3760,7 +3760,7 @@
     "followers": 8,
     "views": 13356,
     "posts_count": 24,
-    "views_recent": 13320,
+    "views_recent": 13319,
     "likes_recent": 104,
     "comments_recent": 2
    },
@@ -3787,11 +3787,11 @@
    },
    "Quran/tiktok": {},
    "Sunnah/youtube": {
-    "followers": 13,
+    "followers": 14,
     "views": 1415,
     "posts_count": 17,
-    "views_recent": 1487,
-    "likes_recent": 159,
+    "views_recent": 1511,
+    "likes_recent": 163,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3812,7 +3812,7 @@
     "followers": 22,
     "views": 6117,
     "posts_count": 10,
-    "views_recent": 6359,
+    "views_recent": 6360,
     "likes_recent": 172,
     "comments_recent": 0
    }
