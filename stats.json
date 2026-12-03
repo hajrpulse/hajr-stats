@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T04:27:12+03:00",
+ "generated_at": "2026-12-03T05:27:10+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -19,7 +19,7 @@
       "followers": 8,
       "views": null,
       "posts_count": null,
-      "views_recent": 13269
+      "views_recent": 13270
      },
      "posts": [
       {
@@ -72,7 +72,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33+00:00",
-       "views": 1268,
+       "views": 1269,
        "likes": 10,
        "comments": null
       },
@@ -771,8 +771,10 @@
     },
     {
      "platform": "tiktok",
-     "status": "token_expired (bot refreshes it on next publish)",
-     "missing": []
+     "status": "missing_scope",
+     "missing": [
+      "user.info.stats scope: scope_not_authorized"
+     ]
     }
    ]
   },
@@ -3704,7 +3706,7 @@
     "followers": 8,
     "views": null,
     "posts_count": null,
-    "views_recent": 13269
+    "views_recent": 13270
    },
    "Quran/youtube": {
     "followers": 1,
