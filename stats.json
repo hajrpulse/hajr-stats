@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T08:27:21+03:00",
+ "generated_at": "2026-12-03T09:27:29+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -836,7 +836,7 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 14,
-      "views": 1415,
+      "views": 1480,
       "posts_count": 17,
       "views_recent": 1517,
       "likes_recent": 163,
@@ -1306,8 +1306,8 @@
       "followers": 22,
       "views": 6117,
       "posts_count": 11,
-      "views_recent": 6484,
-      "likes_recent": 173,
+      "views_recent": 6873,
+      "likes_recent": 188,
       "comments_recent": 0
      },
      "posts": [
@@ -1316,8 +1316,8 @@
        "title": "إذا لم يعجبك الطعام، ماذا تفعل؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/x8nYAnmL-L0",
        "published": "2026-12-03T04:30:58Z",
-       "views": 124,
-       "likes": 1,
+       "views": 513,
+       "likes": 16,
        "comments": 0
       },
       {
@@ -3797,7 +3797,7 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 14,
-    "views": 1415,
+    "views": 1480,
     "posts_count": 17,
     "views_recent": 1517,
     "likes_recent": 163,
@@ -3821,8 +3821,8 @@
     "followers": 22,
     "views": 6117,
     "posts_count": 11,
-    "views_recent": 6484,
-    "likes_recent": 173,
+    "views_recent": 6873,
+    "likes_recent": 188,
     "comments_recent": 0
    }
   }
