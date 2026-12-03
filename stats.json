@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T14:27:28+03:00",
+ "generated_at": "2026-12-03T15:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -838,8 +838,8 @@
       "followers": 14,
       "views": 1480,
       "posts_count": 17,
-      "views_recent": 1530,
-      "likes_recent": 164,
+      "views_recent": 1543,
+      "likes_recent": 166,
       "comments_recent": 0
      },
      "posts": [
@@ -848,8 +848,8 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 43,
-       "likes": 5,
+       "views": 56,
+       "likes": 7,
        "comments": 0
       },
       {
@@ -1017,7 +1017,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9933
+      "views_recent": 9934
      },
      "posts": [
       {
@@ -1025,7 +1025,7 @@
        "title": "أبو واصف وخصم الـ100% | بيت أبو حمزة — شورت 03",
        "url": "https://youtube.com/shorts/DwqPvrWsM4Y",
        "published": "2026-11-09T19:12:06+00:00",
-       "views": 88,
+       "views": 89,
        "likes": 7,
        "comments": null
       },
@@ -1306,7 +1306,7 @@
       "followers": 22,
       "views": 6127,
       "posts_count": 11,
-      "views_recent": 7155,
+      "views_recent": 7156,
       "likes_recent": 196,
       "comments_recent": 0
      },
@@ -1361,7 +1361,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 609,
+       "views": 610,
        "likes": 6,
        "comments": 0
       },
@@ -3799,15 +3799,15 @@
     "followers": 14,
     "views": 1480,
     "posts_count": 17,
-    "views_recent": 1530,
-    "likes_recent": 164,
+    "views_recent": 1543,
+    "likes_recent": 166,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9933
+    "views_recent": 9934
    },
    "AI/youtube": {
     "followers": 6,
@@ -3821,7 +3821,7 @@
     "followers": 22,
     "views": 6127,
     "posts_count": 11,
-    "views_recent": 7155,
+    "views_recent": 7156,
     "likes_recent": 196,
     "comments_recent": 0
    }
