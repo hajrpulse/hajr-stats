@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T13:27:25+03:00",
+ "generated_at": "2026-12-04T14:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 591,
       "posts_count": 18,
-      "views_recent": 594,
+      "views_recent": 595,
       "likes_recent": 11,
       "comments_recent": 0
      },
@@ -276,7 +276,7 @@
        "title": "سورة البقرة (57) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/42uAdcZH1L4",
        "published": "2026-11-25T21:02:31Z",
-       "views": 38,
+       "views": 39,
        "likes": 0,
        "comments": 0
       },
@@ -845,8 +845,8 @@
       "followers": 17,
       "views": 1788,
       "posts_count": 17,
-      "views_recent": 1882,
-      "likes_recent": 193,
+      "views_recent": 1885,
+      "likes_recent": 194,
       "comments_recent": 0
      },
      "posts": [
@@ -855,8 +855,8 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 396,
-       "likes": 34,
+       "views": 399,
+       "likes": 35,
        "comments": 0
       },
       {
@@ -1313,7 +1313,7 @@
       "followers": 22,
       "views": 7334,
       "posts_count": 11,
-      "views_recent": 7570,
+      "views_recent": 7571,
       "likes_recent": 193,
       "comments_recent": 0
      },
@@ -1341,7 +1341,7 @@
        "title": "ماذا تقول بعد آخر رشفة؟ | صحيح مسلم",
        "url": "https://youtube.com/shorts/S98HP7SHcGw",
        "published": "2026-11-28T04:30:36Z",
-       "views": 1395,
+       "views": 1396,
        "likes": 19,
        "comments": 0
       },
@@ -3846,7 +3846,7 @@
     "followers": 1,
     "views": 591,
     "posts_count": 18,
-    "views_recent": 594,
+    "views_recent": 595,
     "likes_recent": 11,
     "comments_recent": 0
    },
@@ -3868,8 +3868,8 @@
     "followers": 17,
     "views": 1788,
     "posts_count": 17,
-    "views_recent": 1882,
-    "likes_recent": 193,
+    "views_recent": 1885,
+    "likes_recent": 194,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3890,7 +3890,7 @@
     "followers": 22,
     "views": 7334,
     "posts_count": 11,
-    "views_recent": 7570,
+    "views_recent": 7571,
     "likes_recent": 193,
     "comments_recent": 0
    }
