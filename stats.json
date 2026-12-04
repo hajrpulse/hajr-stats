@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T07:28:24+03:00",
+ "generated_at": "2026-12-04T08:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -401,7 +401,7 @@
       "followers": 60,
       "following": 0,
       "posts_count": 37,
-      "likes_recent": 2928,
+      "likes_recent": 2929,
       "comments_recent": 14,
       "views_recent": null
      },
@@ -412,7 +412,7 @@
        "url": "https://www.instagram.com/reel/DggMtyQvetk/",
        "published": "2026-12-03T22:26:57+0000",
        "type": "VIDEO",
-       "likes": 14,
+       "likes": 15,
        "comments": 0,
        "views": null
       },
@@ -842,11 +842,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
-      "followers": 16,
+      "followers": 17,
       "views": 1788,
       "posts_count": 17,
-      "views_recent": 1867,
-      "likes_recent": 189,
+      "views_recent": 1876,
+      "likes_recent": 190,
       "comments_recent": 0
      },
      "posts": [
@@ -855,8 +855,8 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 381,
-       "likes": 30,
+       "views": 390,
+       "likes": 31,
        "comments": 0
       },
       {
@@ -1116,7 +1116,7 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 6,
-      "views": 1818,
+      "views": 1821,
       "posts_count": 19,
       "views_recent": 1822,
       "likes_recent": 19,
@@ -3854,7 +3854,7 @@
     "followers": 60,
     "following": 0,
     "posts_count": 37,
-    "likes_recent": 2928,
+    "likes_recent": 2929,
     "comments_recent": 14,
     "views_recent": null
    },
@@ -3865,11 +3865,11 @@
    },
    "Quran/tiktok": {},
    "Sunnah/youtube": {
-    "followers": 16,
+    "followers": 17,
     "views": 1788,
     "posts_count": 17,
-    "views_recent": 1867,
-    "likes_recent": 189,
+    "views_recent": 1876,
+    "likes_recent": 190,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3880,7 +3880,7 @@
    },
    "AI/youtube": {
     "followers": 6,
-    "views": 1818,
+    "views": 1821,
     "posts_count": 19,
     "views_recent": 1822,
     "likes_recent": 19,
