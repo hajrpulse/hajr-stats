@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:27:39+03:00",
+ "generated_at": "2026-12-04T18:27:32+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -220,12 +220,21 @@
      "totals": {
       "followers": 1,
       "views": 591,
-      "posts_count": 18,
+      "posts_count": 19,
       "views_recent": 595,
       "likes_recent": 11,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "oALXmQPFTh4",
+       "title": "سورة البقرة (68-69) بصوت مشاري راشد العفاسي #Shorts",
+       "url": "https://youtube.com/shorts/oALXmQPFTh4",
+       "published": "2026-12-04T15:02:04Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "SRn1ZDqcJMA",
        "title": "سورة البقرة (66-67) بصوت عبد الباسط عبد الصمد #Shorts",
@@ -400,12 +409,22 @@
      "totals": {
       "followers": 60,
       "following": 0,
-      "posts_count": 37,
-      "likes_recent": 2930,
-      "comments_recent": 14,
+      "posts_count": 38,
+      "likes_recent": 2704,
+      "comments_recent": 11,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18116431052617559",
+       "title": "سورة البقرة (68-69) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 68-69\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصحف (q",
+       "url": "https://www.instagram.com/reel/Dgh-0QeirnB/",
+       "published": "2026-12-04T15:04:02+0000",
+       "type": "VIDEO",
+       "likes": 2,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18361177081172077",
        "title": "سورة البقرة (66-67) بصوت عبد الباسط عبد الصمد\n\nسورة البقرة — الآيات 66-67\nالقارئ: عبد الباسط عبد الصمد\n\nالمصدر: نص المصح",
@@ -595,16 +614,6 @@
        "likes": 255,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18355975225284379",
-       "title": "سورة البقرة (23-24) بصوت ماهر المعيقلي\n\nسورة البقرة — الآيات 23-24\nالقارئ: ماهر المعيقلي\n\nالمصدر: نص المصحف (quran-uthma",
-       "url": "https://www.instagram.com/reel/Df5bLhEvCEx/",
-       "published": "2026-11-18T21:02:31+0000",
-       "type": "VIDEO",
-       "likes": 228,
-       "comments": 3,
-       "views": null
       }
      ]
     },
@@ -621,6 +630,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18149079700505543",
+       "title": "سورة البقرة (68-69) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 68-69\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصحف (q",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dgh---EKBBU",
+       "published": "2026-12-04T15:05:04+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18138326707761259",
        "title": "سورة البقرة (66-67) بصوت عبد الباسط عبد الصمد\n\nسورة البقرة — الآيات 66-67\nالقارئ: عبد الباسط عبد الصمد\n\nالمصدر: نص المصح",
@@ -810,16 +829,6 @@
        "views": null,
        "likes": null,
        "comments": null
-      },
-      {
-       "id": "18199721008395246",
-       "title": "سورة البقرة (23-24) بصوت ماهر المعيقلي\n\nسورة البقرة — الآيات 23-24\nالقارئ: ماهر المعيقلي\n\nالمصدر: نص المصحف (quran-uthma",
-       "url": "https://www.threads.com/@hajrquran.official/post/Df5bVuWhnIz",
-       "published": "2026-11-18T21:03:55+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
       }
      ]
     },
@@ -845,8 +854,8 @@
       "followers": 17,
       "views": 1788,
       "posts_count": 17,
-      "views_recent": 1891,
-      "likes_recent": 201,
+      "views_recent": 1898,
+      "likes_recent": 202,
       "comments_recent": 0
      },
      "posts": [
@@ -855,8 +864,8 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 405,
-       "likes": 42,
+       "views": 412,
+       "likes": 43,
        "comments": 0
       },
       {
@@ -1024,7 +1033,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9945
+      "views_recent": 9946
      },
      "posts": [
       {
@@ -1041,7 +1050,7 @@
        "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
        "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
        "published": "2026-11-08T13:00:11+00:00",
-       "views": 6890,
+       "views": 6891,
        "likes": 127,
        "comments": null
       },
@@ -3845,7 +3854,7 @@
    "Quran/youtube": {
     "followers": 1,
     "views": 591,
-    "posts_count": 18,
+    "posts_count": 19,
     "views_recent": 595,
     "likes_recent": 11,
     "comments_recent": 0
@@ -3853,9 +3862,9 @@
    "Quran/instagram": {
     "followers": 60,
     "following": 0,
-    "posts_count": 37,
-    "likes_recent": 2930,
-    "comments_recent": 14,
+    "posts_count": 38,
+    "likes_recent": 2704,
+    "comments_recent": 11,
     "views_recent": null
    },
    "Quran/threads": {
@@ -3868,15 +3877,15 @@
     "followers": 17,
     "views": 1788,
     "posts_count": 17,
-    "views_recent": 1891,
-    "likes_recent": 201,
+    "views_recent": 1898,
+    "likes_recent": 202,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9945
+    "views_recent": 9946
    },
    "AI/youtube": {
     "followers": 6,
