@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T15:27:20+03:00",
+ "generated_at": "2026-12-04T16:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -846,7 +846,7 @@
       "views": 1788,
       "posts_count": 17,
       "views_recent": 1890,
-      "likes_recent": 197,
+      "likes_recent": 200,
       "comments_recent": 0
      },
      "posts": [
@@ -856,7 +856,7 @@
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
        "views": 404,
-       "likes": 38,
+       "likes": 41,
        "comments": 0
       },
       {
@@ -3869,7 +3869,7 @@
     "views": 1788,
     "posts_count": 17,
     "views_recent": 1890,
-    "likes_recent": 197,
+    "likes_recent": 200,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
