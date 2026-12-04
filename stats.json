@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:27:23+03:00",
+ "generated_at": "2026-12-04T15:27:20+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -401,7 +401,7 @@
       "followers": 60,
       "following": 0,
       "posts_count": 37,
-      "likes_recent": 2929,
+      "likes_recent": 2930,
       "comments_recent": 14,
       "views_recent": null
      },
@@ -412,7 +412,7 @@
        "url": "https://www.instagram.com/reel/DggMtyQvetk/",
        "published": "2026-12-03T22:26:57+0000",
        "type": "VIDEO",
-       "likes": 15,
+       "likes": 16,
        "comments": 0,
        "views": null
       },
@@ -845,8 +845,8 @@
       "followers": 17,
       "views": 1788,
       "posts_count": 17,
-      "views_recent": 1885,
-      "likes_recent": 194,
+      "views_recent": 1890,
+      "likes_recent": 197,
       "comments_recent": 0
      },
      "posts": [
@@ -855,8 +855,8 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 399,
-       "likes": 35,
+       "views": 404,
+       "likes": 38,
        "comments": 0
       },
       {
@@ -1313,7 +1313,7 @@
       "followers": 22,
       "views": 7334,
       "posts_count": 11,
-      "views_recent": 7571,
+      "views_recent": 7572,
       "likes_recent": 193,
       "comments_recent": 0
      },
@@ -1359,7 +1359,7 @@
        "title": "الكمأة من المنّ: كيف تنفع العين؟ | Desert truffles in the Hadith — for the eyes?",
        "url": "https://youtube.com/shorts/u31BJSTwhvU",
        "published": "2026-11-26T04:34:52Z",
-       "views": 36,
+       "views": 37,
        "likes": 1,
        "comments": 0
       },
@@ -3854,7 +3854,7 @@
     "followers": 60,
     "following": 0,
     "posts_count": 37,
-    "likes_recent": 2929,
+    "likes_recent": 2930,
     "comments_recent": 14,
     "views_recent": null
    },
@@ -3868,8 +3868,8 @@
     "followers": 17,
     "views": 1788,
     "posts_count": 17,
-    "views_recent": 1885,
-    "likes_recent": 194,
+    "views_recent": 1890,
+    "likes_recent": 197,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3890,7 +3890,7 @@
     "followers": 22,
     "views": 7334,
     "posts_count": 11,
-    "views_recent": 7571,
+    "views_recent": 7572,
     "likes_recent": 193,
     "comments_recent": 0
    }
