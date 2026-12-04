@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T03:27:20+03:00",
+ "generated_at": "2026-12-04T04:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -847,8 +847,8 @@
       "followers": 16,
       "views": 1530,
       "posts_count": 17,
-      "views_recent": 1794,
-      "likes_recent": 188,
+      "views_recent": 1796,
+      "likes_recent": 189,
       "comments_recent": 0
      },
      "posts": [
@@ -857,8 +857,8 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 307,
-       "likes": 29,
+       "views": 309,
+       "likes": 30,
        "comments": 0
       },
       {
@@ -1120,7 +1120,7 @@
       "followers": 6,
       "views": 1818,
       "posts_count": 19,
-      "views_recent": 1821,
+      "views_recent": 1822,
       "likes_recent": 19,
       "comments_recent": 0
      },
@@ -1130,7 +1130,7 @@
        "title": "ثانية من كاميرا روبوت: كيف يتخيّل الذكاء الاصطناعي الحركة التالية؟",
        "url": "https://youtube.com/shorts/vjI3s3BI57Y",
        "published": "2026-11-28T10:30:40Z",
-       "views": 1210,
+       "views": 1211,
        "likes": 7,
        "comments": 0
       },
@@ -1315,7 +1315,7 @@
       "followers": 22,
       "views": 7404,
       "posts_count": 11,
-      "views_recent": 7563,
+      "views_recent": 7565,
       "likes_recent": 193,
       "comments_recent": 0
      },
@@ -1370,7 +1370,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 613,
+       "views": 615,
        "likes": 6,
        "comments": 0
       },
@@ -3870,8 +3870,8 @@
     "followers": 16,
     "views": 1530,
     "posts_count": 17,
-    "views_recent": 1794,
-    "likes_recent": 188,
+    "views_recent": 1796,
+    "likes_recent": 189,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3884,7 +3884,7 @@
     "followers": 6,
     "views": 1818,
     "posts_count": 19,
-    "views_recent": 1821,
+    "views_recent": 1822,
     "likes_recent": 19,
     "comments_recent": 0
    },
@@ -3892,7 +3892,7 @@
     "followers": 22,
     "views": 7404,
     "posts_count": 11,
-    "views_recent": 7563,
+    "views_recent": 7565,
     "likes_recent": 193,
     "comments_recent": 0
    }
