@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T09:27:20+03:00",
+ "generated_at": "2026-12-04T10:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -845,8 +845,8 @@
       "followers": 17,
       "views": 1788,
       "posts_count": 17,
-      "views_recent": 1876,
-      "likes_recent": 190,
+      "views_recent": 1882,
+      "likes_recent": 192,
       "comments_recent": 0
      },
      "posts": [
@@ -855,8 +855,8 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 390,
-       "likes": 31,
+       "views": 396,
+       "likes": 33,
        "comments": 0
       },
       {
@@ -1311,9 +1311,9 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 22,
-      "views": 7404,
+      "views": 7334,
       "posts_count": 11,
-      "views_recent": 7570,
+      "views_recent": 7569,
       "likes_recent": 193,
       "comments_recent": 0
      },
@@ -1359,7 +1359,7 @@
        "title": "الكمأة من المنّ: كيف تنفع العين؟ | Desert truffles in the Hadith — for the eyes?",
        "url": "https://youtube.com/shorts/u31BJSTwhvU",
        "published": "2026-11-26T04:34:52Z",
-       "views": 36,
+       "views": 35,
        "likes": 1,
        "comments": 0
       },
@@ -3868,8 +3868,8 @@
     "followers": 17,
     "views": 1788,
     "posts_count": 17,
-    "views_recent": 1876,
-    "likes_recent": 190,
+    "views_recent": 1882,
+    "likes_recent": 192,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3888,9 +3888,9 @@
    },
    "Shifa/youtube": {
     "followers": 22,
-    "views": 7404,
+    "views": 7334,
     "posts_count": 11,
-    "views_recent": 7570,
+    "views_recent": 7569,
     "likes_recent": 193,
     "comments_recent": 0
    }
