@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T12:27:21+03:00",
+ "generated_at": "2026-12-04T13:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 13363,
       "posts_count": 25,
-      "views_recent": 13312,
+      "views_recent": 13313,
       "likes_recent": 102,
       "comments_recent": 2
      },
@@ -81,7 +81,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33Z",
-       "views": 1269,
+       "views": 1270,
        "likes": 10,
        "comments": 0
       },
@@ -3838,7 +3838,7 @@
     "followers": 8,
     "views": 13363,
     "posts_count": 25,
-    "views_recent": 13312,
+    "views_recent": 13313,
     "likes_recent": 102,
     "comments_recent": 2
    },
