@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T02:27:21+03:00",
+ "generated_at": "2026-12-04T03:27:20+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -401,7 +401,7 @@
       "followers": 60,
       "following": 0,
       "posts_count": 37,
-      "likes_recent": 2927,
+      "likes_recent": 2928,
       "comments_recent": 14,
       "views_recent": null
      },
@@ -412,7 +412,7 @@
        "url": "https://www.instagram.com/reel/DggMtyQvetk/",
        "published": "2026-12-03T22:26:57+0000",
        "type": "VIDEO",
-       "likes": 13,
+       "likes": 14,
        "comments": 0,
        "views": null
       },
@@ -847,8 +847,8 @@
       "followers": 16,
       "views": 1530,
       "posts_count": 17,
-      "views_recent": 1792,
-      "likes_recent": 187,
+      "views_recent": 1794,
+      "likes_recent": 188,
       "comments_recent": 0
      },
      "posts": [
@@ -858,7 +858,7 @@
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
        "views": 307,
-       "likes": 28,
+       "likes": 29,
        "comments": 0
       },
       {
@@ -866,7 +866,7 @@
        "title": "The Parable of Good Companionship | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/Ezg2EQT_Z88",
        "published": "2026-12-01T02:30:23Z",
-       "views": 227,
+       "views": 229,
        "likes": 23,
        "comments": 0
       },
@@ -3856,7 +3856,7 @@
     "followers": 60,
     "following": 0,
     "posts_count": 37,
-    "likes_recent": 2927,
+    "likes_recent": 2928,
     "comments_recent": 14,
     "views_recent": null
    },
@@ -3870,8 +3870,8 @@
     "followers": 16,
     "views": 1530,
     "posts_count": 17,
-    "views_recent": 1792,
-    "likes_recent": 187,
+    "views_recent": 1794,
+    "likes_recent": 188,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
