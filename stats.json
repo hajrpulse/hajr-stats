@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:27:22+03:00",
+ "generated_at": "2026-12-05T14:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 598,
       "posts_count": 20,
-      "views_recent": 624,
+      "views_recent": 629,
       "likes_recent": 13,
       "comments_recent": 0
      },
@@ -240,7 +240,7 @@
        "title": "سورة البقرة (68-69) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/oALXmQPFTh4",
        "published": "2026-12-04T15:02:04Z",
-       "views": 12,
+       "views": 17,
        "likes": 1,
        "comments": 0
       },
@@ -862,11 +862,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
-      "followers": 22,
+      "followers": 24,
       "views": 2178,
       "posts_count": 18,
-      "views_recent": 2450,
-      "likes_recent": 251,
+      "views_recent": 2511,
+      "likes_recent": 264,
       "comments_recent": 0
      },
      "posts": [
@@ -875,8 +875,8 @@
        "title": "When Allah Wishes Good for Someone | Sahih al-Bukhari & Muslim Hadith #Shorts",
        "url": "https://youtube.com/shorts/j6mlCzyQsEM",
        "published": "2026-12-05T04:10:40Z",
-       "views": 174,
-       "likes": 36,
+       "views": 233,
+       "likes": 49,
        "comments": 0
       },
       {
@@ -893,7 +893,7 @@
        "title": "The Parable of Good Companionship | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/Ezg2EQT_Z88",
        "published": "2026-12-01T02:30:23Z",
-       "views": 228,
+       "views": 230,
        "likes": 23,
        "comments": 0
       },
@@ -1146,12 +1146,21 @@
      "totals": {
       "followers": 6,
       "views": 1824,
-      "posts_count": 19,
-      "views_recent": 1824,
+      "posts_count": 20,
+      "views_recent": 1785,
       "likes_recent": 19,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "S-Yv6mM_yio",
+       "title": "مولمو 3: ذكاء اصطناعي يرى العالم بأبعاد ثلاثية",
+       "url": "https://youtube.com/shorts/S-Yv6mM_yio",
+       "published": "2026-12-05T10:31:17Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "vjI3s3BI57Y",
        "title": "ثانية من كاميرا روبوت: كيف يتخيّل الذكاء الاصطناعي الحركة التالية؟",
@@ -1311,15 +1320,6 @@
        "url": "https://youtube.com/shorts/E1cZdXUUjaM",
        "published": "2026-11-01T10:32:50Z",
        "views": 49,
-       "likes": 0,
-       "comments": 0
-      },
-      {
-       "id": "qNxPKnzbfEw",
-       "title": "Build Full Apps 10x Faster With Cursor AI Agents | HAJR AI #Shorts",
-       "url": "https://youtube.com/shorts/qNxPKnzbfEw",
-       "published": "2026-10-25T09:01:55Z",
-       "views": 39,
        "likes": 0,
        "comments": 0
       }
@@ -3886,7 +3886,7 @@
     "followers": 1,
     "views": 598,
     "posts_count": 20,
-    "views_recent": 624,
+    "views_recent": 629,
     "likes_recent": 13,
     "comments_recent": 0
    },
@@ -3905,11 +3905,11 @@
    },
    "Quran/tiktok": {},
    "Sunnah/youtube": {
-    "followers": 22,
+    "followers": 24,
     "views": 2178,
     "posts_count": 18,
-    "views_recent": 2450,
-    "likes_recent": 251,
+    "views_recent": 2511,
+    "likes_recent": 264,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3921,8 +3921,8 @@
    "AI/youtube": {
     "followers": 6,
     "views": 1824,
-    "posts_count": 19,
-    "views_recent": 1824,
+    "posts_count": 20,
+    "views_recent": 1785,
     "likes_recent": 19,
     "comments_recent": 0
    },
