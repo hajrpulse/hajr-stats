@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T07:27:21+03:00",
+ "generated_at": "2026-12-05T08:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -219,9 +219,9 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 595,
+      "views": 598,
       "posts_count": 20,
-      "views_recent": 608,
+      "views_recent": 614,
       "likes_recent": 12,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (70-72) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/b6-GV4-a_EY",
        "published": "2026-12-05T00:56:13Z",
-       "views": 0,
+       "views": 4,
        "likes": 0,
        "comments": 0
       },
@@ -240,7 +240,7 @@
        "title": "سورة البقرة (68-69) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/oALXmQPFTh4",
        "published": "2026-12-04T15:02:04Z",
-       "views": 10,
+       "views": 12,
        "likes": 1,
        "comments": 0
       },
@@ -862,11 +862,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
-      "followers": 19,
+      "followers": 20,
       "views": 2178,
       "posts_count": 18,
-      "views_recent": 2264,
-      "likes_recent": 215,
+      "views_recent": 2304,
+      "likes_recent": 226,
       "comments_recent": 0
      },
      "posts": [
@@ -875,8 +875,8 @@
        "title": "When Allah Wishes Good for Someone | Sahih al-Bukhari & Muslim Hadith #Shorts",
        "url": "https://youtube.com/shorts/j6mlCzyQsEM",
        "published": "2026-12-05T04:10:40Z",
-       "views": 7,
-       "likes": 0,
+       "views": 47,
+       "likes": 11,
        "comments": 0
       },
       {
@@ -1340,7 +1340,7 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 22,
-      "views": 7341,
+      "views": 7345,
       "posts_count": 11,
       "views_recent": 7577,
       "likes_recent": 193,
@@ -3884,9 +3884,9 @@
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 595,
+    "views": 598,
     "posts_count": 20,
-    "views_recent": 608,
+    "views_recent": 614,
     "likes_recent": 12,
     "comments_recent": 0
    },
@@ -3905,11 +3905,11 @@
    },
    "Quran/tiktok": {},
    "Sunnah/youtube": {
-    "followers": 19,
+    "followers": 20,
     "views": 2178,
     "posts_count": 18,
-    "views_recent": 2264,
-    "likes_recent": 215,
+    "views_recent": 2304,
+    "likes_recent": 226,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3928,7 +3928,7 @@
    },
    "Shifa/youtube": {
     "followers": 22,
-    "views": 7341,
+    "views": 7345,
     "posts_count": 11,
     "views_recent": 7577,
     "likes_recent": 193,
