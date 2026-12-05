@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T03:27:29+03:00",
+ "generated_at": "2026-12-05T04:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -220,18 +220,27 @@
      "totals": {
       "followers": 1,
       "views": 595,
-      "posts_count": 19,
-      "views_recent": 603,
+      "posts_count": 20,
+      "views_recent": 608,
       "likes_recent": 12,
       "comments_recent": 0
      },
      "posts": [
       {
+       "id": "b6-GV4-a_EY",
+       "title": "سورة البقرة (70-72) بصوت أحمد بن علي العجمي #Shorts",
+       "url": "https://youtube.com/shorts/b6-GV4-a_EY",
+       "published": "2026-12-05T00:56:13Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
+      {
        "id": "oALXmQPFTh4",
        "title": "سورة البقرة (68-69) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/oALXmQPFTh4",
        "published": "2026-12-04T15:02:04Z",
-       "views": 5,
+       "views": 10,
        "likes": 1,
        "comments": 0
       },
@@ -409,19 +418,29 @@
      "totals": {
       "followers": 60,
       "following": 0,
-      "posts_count": 38,
-      "likes_recent": 2731,
+      "posts_count": 39,
+      "likes_recent": 2480,
       "comments_recent": 11,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18007976304035158",
+       "title": "سورة البقرة (70-72) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 70-72\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف (q",
+       "url": "https://www.instagram.com/reel/DgjCzv4As3K/",
+       "published": "2026-12-05T00:57:59+0000",
+       "type": "VIDEO",
+       "likes": 3,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18116431052617559",
        "title": "سورة البقرة (68-69) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 68-69\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصحف (q",
        "url": "https://www.instagram.com/reel/Dgh-0QeirnB/",
        "published": "2026-12-04T15:04:02+0000",
        "type": "VIDEO",
-       "likes": 30,
+       "likes": 31,
        "comments": 0,
        "views": null
       },
@@ -604,16 +623,6 @@
        "likes": 159,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18389187532231992",
-       "title": "سورة البقرة (25) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 25\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف (quran-uth",
-       "url": "https://www.instagram.com/reel/Df7W1MTh0qf/",
-       "published": "2026-11-19T15:03:42+0000",
-       "type": "VIDEO",
-       "likes": 255,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -630,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18474105898186385",
+       "title": "سورة البقرة (70-72) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 70-72\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف (q",
+       "url": "https://www.threads.com/@hajrquran.official/post/DgjC8ICBLPK",
+       "published": "2026-12-05T00:59:08+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18149079700505543",
        "title": "سورة البقرة (68-69) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 68-69\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصحف (q",
@@ -819,16 +838,6 @@
        "views": null,
        "likes": null,
        "comments": null
-      },
-      {
-       "id": "17932409793423988",
-       "title": "سورة البقرة (25) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 25\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف (quran-uth",
-       "url": "https://www.threads.com/@hajrquran.official/post/Df7XEWAM7xU",
-       "published": "2026-11-19T15:05:05+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
       }
      ]
     },
@@ -856,8 +865,8 @@
       "followers": 19,
       "views": 1889,
       "posts_count": 17,
-      "views_recent": 2182,
-      "likes_recent": 214,
+      "views_recent": 2248,
+      "likes_recent": 216,
       "comments_recent": 0
      },
      "posts": [
@@ -866,8 +875,8 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 695,
-       "likes": 55,
+       "views": 761,
+       "likes": 57,
        "comments": 0
       },
       {
@@ -3867,16 +3876,16 @@
    "Quran/youtube": {
     "followers": 1,
     "views": 595,
-    "posts_count": 19,
-    "views_recent": 603,
+    "posts_count": 20,
+    "views_recent": 608,
     "likes_recent": 12,
     "comments_recent": 0
    },
    "Quran/instagram": {
     "followers": 60,
     "following": 0,
-    "posts_count": 38,
-    "likes_recent": 2731,
+    "posts_count": 39,
+    "likes_recent": 2480,
     "comments_recent": 11,
     "views_recent": null
    },
@@ -3890,8 +3899,8 @@
     "followers": 19,
     "views": 1889,
     "posts_count": 17,
-    "views_recent": 2182,
-    "likes_recent": 214,
+    "views_recent": 2248,
+    "likes_recent": 216,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
