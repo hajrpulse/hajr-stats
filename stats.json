@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T11:27:25+03:00",
+ "generated_at": "2026-12-05T12:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 598,
       "posts_count": 20,
-      "views_recent": 618,
+      "views_recent": 623,
       "likes_recent": 13,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (70-72) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/b6-GV4-a_EY",
        "published": "2026-12-05T00:56:13Z",
-       "views": 7,
+       "views": 12,
        "likes": 1,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 60,
       "following": 0,
       "posts_count": 39,
-      "likes_recent": 2516,
+      "likes_recent": 2517,
       "comments_recent": 11,
       "views_recent": null
      },
@@ -440,7 +440,7 @@
        "url": "https://www.instagram.com/reel/Dgh-0QeirnB/",
        "published": "2026-12-04T15:04:02+0000",
        "type": "VIDEO",
-       "likes": 38,
+       "likes": 39,
        "comments": 0,
        "views": null
       },
@@ -862,11 +862,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
-      "followers": 21,
+      "followers": 22,
       "views": 2178,
       "posts_count": 18,
-      "views_recent": 2397,
-      "likes_recent": 245,
+      "views_recent": 2425,
+      "likes_recent": 249,
       "comments_recent": 0
      },
      "posts": [
@@ -875,8 +875,8 @@
        "title": "When Allah Wishes Good for Someone | Sahih al-Bukhari & Muslim Hadith #Shorts",
        "url": "https://youtube.com/shorts/j6mlCzyQsEM",
        "published": "2026-12-05T04:10:40Z",
-       "views": 121,
-       "likes": 30,
+       "views": 149,
+       "likes": 34,
        "comments": 0
       },
       {
@@ -3886,7 +3886,7 @@
     "followers": 1,
     "views": 598,
     "posts_count": 20,
-    "views_recent": 618,
+    "views_recent": 623,
     "likes_recent": 13,
     "comments_recent": 0
    },
@@ -3894,7 +3894,7 @@
     "followers": 60,
     "following": 0,
     "posts_count": 39,
-    "likes_recent": 2516,
+    "likes_recent": 2517,
     "comments_recent": 11,
     "views_recent": null
    },
@@ -3905,11 +3905,11 @@
    },
    "Quran/tiktok": {},
    "Sunnah/youtube": {
-    "followers": 21,
+    "followers": 22,
     "views": 2178,
     "posts_count": 18,
-    "views_recent": 2397,
-    "likes_recent": 245,
+    "views_recent": 2425,
+    "likes_recent": 249,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
