@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T08:27:26+03:00",
+ "generated_at": "2026-12-05T09:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,8 +221,8 @@
       "followers": 1,
       "views": 598,
       "posts_count": 20,
-      "views_recent": 614,
-      "likes_recent": 12,
+      "views_recent": 617,
+      "likes_recent": 13,
       "comments_recent": 0
      },
      "posts": [
@@ -231,8 +231,8 @@
        "title": "سورة البقرة (70-72) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/b6-GV4-a_EY",
        "published": "2026-12-05T00:56:13Z",
-       "views": 4,
-       "likes": 0,
+       "views": 7,
+       "likes": 1,
        "comments": 0
       },
       {
@@ -419,7 +419,7 @@
       "followers": 60,
       "following": 0,
       "posts_count": 39,
-      "likes_recent": 2513,
+      "likes_recent": 2514,
       "comments_recent": 11,
       "views_recent": null
      },
@@ -440,7 +440,7 @@
        "url": "https://www.instagram.com/reel/Dgh-0QeirnB/",
        "published": "2026-12-04T15:04:02+0000",
        "type": "VIDEO",
-       "likes": 35,
+       "likes": 36,
        "comments": 0,
        "views": null
       },
@@ -862,11 +862,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
-      "followers": 20,
+      "followers": 21,
       "views": 2178,
       "posts_count": 18,
-      "views_recent": 2304,
-      "likes_recent": 226,
+      "views_recent": 2352,
+      "likes_recent": 230,
       "comments_recent": 0
      },
      "posts": [
@@ -875,8 +875,8 @@
        "title": "When Allah Wishes Good for Someone | Sahih al-Bukhari & Muslim Hadith #Shorts",
        "url": "https://youtube.com/shorts/j6mlCzyQsEM",
        "published": "2026-12-05T04:10:40Z",
-       "views": 47,
-       "likes": 11,
+       "views": 81,
+       "likes": 15,
        "comments": 0
       },
       {
@@ -884,7 +884,7 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 769,
+       "views": 783,
        "likes": 56,
        "comments": 0
       },
@@ -3886,15 +3886,15 @@
     "followers": 1,
     "views": 598,
     "posts_count": 20,
-    "views_recent": 614,
-    "likes_recent": 12,
+    "views_recent": 617,
+    "likes_recent": 13,
     "comments_recent": 0
    },
    "Quran/instagram": {
     "followers": 60,
     "following": 0,
     "posts_count": 39,
-    "likes_recent": 2513,
+    "likes_recent": 2514,
     "comments_recent": 11,
     "views_recent": null
    },
@@ -3905,11 +3905,11 @@
    },
    "Quran/tiktok": {},
    "Sunnah/youtube": {
-    "followers": 20,
+    "followers": 21,
     "views": 2178,
     "posts_count": 18,
-    "views_recent": 2304,
-    "likes_recent": 226,
+    "views_recent": 2352,
+    "likes_recent": 230,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
