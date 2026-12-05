@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:27:21+03:00",
+ "generated_at": "2026-12-05T15:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 13371,
       "posts_count": 25,
-      "views_recent": 13320,
+      "views_recent": 13321,
       "likes_recent": 102,
       "comments_recent": 2
      },
@@ -81,7 +81,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33Z",
-       "views": 1271,
+       "views": 1272,
        "likes": 10,
        "comments": 0
       },
@@ -865,8 +865,8 @@
       "followers": 24,
       "views": 2178,
       "posts_count": 18,
-      "views_recent": 2511,
-      "likes_recent": 264,
+      "views_recent": 2585,
+      "likes_recent": 271,
       "comments_recent": 0
      },
      "posts": [
@@ -875,8 +875,8 @@
        "title": "When Allah Wishes Good for Someone | Sahih al-Bukhari & Muslim Hadith #Shorts",
        "url": "https://youtube.com/shorts/j6mlCzyQsEM",
        "published": "2026-12-05T04:10:40Z",
-       "views": 233,
-       "likes": 49,
+       "views": 307,
+       "likes": 56,
        "comments": 0
       },
       {
@@ -3878,7 +3878,7 @@
     "followers": 8,
     "views": 13371,
     "posts_count": 25,
-    "views_recent": 13320,
+    "views_recent": 13321,
     "likes_recent": 102,
     "comments_recent": 2
    },
@@ -3908,8 +3908,8 @@
     "followers": 24,
     "views": 2178,
     "posts_count": 18,
-    "views_recent": 2511,
-    "likes_recent": 264,
+    "views_recent": 2585,
+    "likes_recent": 271,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
