@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T04:27:26+03:00",
+ "generated_at": "2026-12-05T07:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,7 +15,7 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 8,
-      "views": 13366,
+      "views": 13371,
       "posts_count": 25,
       "views_recent": 13319,
       "likes_recent": 102,
@@ -419,7 +419,7 @@
       "followers": 60,
       "following": 0,
       "posts_count": 39,
-      "likes_recent": 2480,
+      "likes_recent": 2513,
       "comments_recent": 11,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DgjCzv4As3K/",
        "published": "2026-12-05T00:57:59+0000",
        "type": "VIDEO",
-       "likes": 3,
+       "likes": 32,
        "comments": 0,
        "views": null
       },
@@ -440,7 +440,7 @@
        "url": "https://www.instagram.com/reel/Dgh-0QeirnB/",
        "published": "2026-12-04T15:04:02+0000",
        "type": "VIDEO",
-       "likes": 31,
+       "likes": 35,
        "comments": 0,
        "views": null
       },
@@ -863,20 +863,29 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 19,
-      "views": 1889,
-      "posts_count": 17,
-      "views_recent": 2248,
-      "likes_recent": 216,
+      "views": 2178,
+      "posts_count": 18,
+      "views_recent": 2264,
+      "likes_recent": 215,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "j6mlCzyQsEM",
+       "title": "When Allah Wishes Good for Someone | Sahih al-Bukhari & Muslim Hadith #Shorts",
+       "url": "https://youtube.com/shorts/j6mlCzyQsEM",
+       "published": "2026-12-05T04:10:40Z",
+       "views": 7,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "v7M1BFE9LDk",
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 761,
-       "likes": 57,
+       "views": 769,
+       "likes": 56,
        "comments": 0
       },
       {
@@ -902,7 +911,7 @@
        "title": "Brotherhood & Purifying the Heart | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/WXxXY3kv3mQ",
        "published": "2026-11-28T02:30:32Z",
-       "views": 59,
+       "views": 60,
        "likes": 17,
        "comments": 0
       },
@@ -1136,7 +1145,7 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 6,
-      "views": 1822,
+      "views": 1824,
       "posts_count": 19,
       "views_recent": 1824,
       "likes_recent": 19,
@@ -1333,7 +1342,7 @@
       "followers": 22,
       "views": 7341,
       "posts_count": 11,
-      "views_recent": 7576,
+      "views_recent": 7577,
       "likes_recent": 193,
       "comments_recent": 0
      },
@@ -1343,7 +1352,7 @@
        "title": "إذا لم يعجبك الطعام، ماذا تفعل؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/x8nYAnmL-L0",
        "published": "2026-12-03T04:30:58Z",
-       "views": 1200,
+       "views": 1201,
        "likes": 21,
        "comments": 0
       },
@@ -3867,7 +3876,7 @@
   "2026-12-05": {
    "Pulse/youtube": {
     "followers": 8,
-    "views": 13366,
+    "views": 13371,
     "posts_count": 25,
     "views_recent": 13319,
     "likes_recent": 102,
@@ -3885,7 +3894,7 @@
     "followers": 60,
     "following": 0,
     "posts_count": 39,
-    "likes_recent": 2480,
+    "likes_recent": 2513,
     "comments_recent": 11,
     "views_recent": null
    },
@@ -3897,10 +3906,10 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 19,
-    "views": 1889,
-    "posts_count": 17,
-    "views_recent": 2248,
-    "likes_recent": 216,
+    "views": 2178,
+    "posts_count": 18,
+    "views_recent": 2264,
+    "likes_recent": 215,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3911,7 +3920,7 @@
    },
    "AI/youtube": {
     "followers": 6,
-    "views": 1822,
+    "views": 1824,
     "posts_count": 19,
     "views_recent": 1824,
     "likes_recent": 19,
@@ -3921,7 +3930,7 @@
     "followers": 22,
     "views": 7341,
     "posts_count": 11,
-    "views_recent": 7576,
+    "views_recent": 7577,
     "likes_recent": 193,
     "comments_recent": 0
    }
