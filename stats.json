@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T17:27:25+03:00",
+ "generated_at": "2026-12-05T18:27:29+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -219,19 +219,28 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 598,
-      "posts_count": 20,
-      "views_recent": 638,
+      "views": 635,
+      "posts_count": 21,
+      "views_recent": 606,
       "likes_recent": 14,
       "comments_recent": 0
      },
      "posts": [
       {
+       "id": "hbzho1MJYCY",
+       "title": "سورة البقرة (73) بصوت محمود خليل الحصري #Shorts",
+       "url": "https://youtube.com/shorts/hbzho1MJYCY",
+       "published": "2026-12-05T15:00:41Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
+      {
        "id": "b6-GV4-a_EY",
        "title": "سورة البقرة (70-72) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/b6-GV4-a_EY",
        "published": "2026-12-05T00:56:13Z",
-       "views": 21,
+       "views": 22,
        "likes": 2,
        "comments": 0
       },
@@ -240,7 +249,7 @@
        "title": "سورة البقرة (68-69) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/oALXmQPFTh4",
        "published": "2026-12-04T15:02:04Z",
-       "views": 17,
+       "views": 19,
        "likes": 1,
        "comments": 0
       },
@@ -396,15 +405,6 @@
        "views": 18,
        "likes": 1,
        "comments": 0
-      },
-      {
-       "id": "zSuSj5CnWtU",
-       "title": "سورة البقرة (26-27) بصوت سعود الشريم #Shorts",
-       "url": "https://youtube.com/shorts/zSuSj5CnWtU",
-       "published": "2026-11-19T21:03:01Z",
-       "views": 35,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 60,
       "following": 0,
-      "posts_count": 39,
-      "likes_recent": 2517,
+      "posts_count": 40,
+      "likes_recent": 2359,
       "comments_recent": 11,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18350880208280462",
+       "title": "سورة البقرة (73) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 73\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-uth",
+       "url": "https://www.instagram.com/reel/DgkjuM5RHgu/",
+       "published": "2026-12-05T15:04:50+0000",
+       "type": "VIDEO",
+       "likes": 1,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18007976304035158",
        "title": "سورة البقرة (70-72) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 70-72\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف (q",
@@ -613,16 +623,6 @@
        "likes": 44,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18353125111271753",
-       "title": "سورة البقرة (26-27) بصوت سعود الشريم\n\nسورة البقرة — الآيات 26-27\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
-       "url": "https://www.instagram.com/reel/Df8ALA_JiyU/",
-       "published": "2026-11-19T21:04:40+0000",
-       "type": "VIDEO",
-       "likes": 159,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18114004880620769",
+       "title": "سورة البقرة (73) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 73\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-uth",
+       "url": "https://www.threads.com/@hajrquran.official/post/DgkjZ7gJRLm",
+       "published": "2026-12-05T15:01:46+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18474105898186385",
        "title": "سورة البقرة (70-72) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 70-72\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف (q",
@@ -828,16 +838,6 @@
        "views": null,
        "likes": null,
        "comments": null
-      },
-      {
-       "id": "18112647005234152",
-       "title": "سورة البقرة (26-27) بصوت سعود الشريم\n\nسورة البقرة — الآيات 26-27\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
-       "url": "https://www.threads.com/@hajrquran.official/post/Df8AZhCQVaO",
-       "published": "2026-11-19T21:06:14+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
       }
      ]
     },
@@ -865,8 +865,8 @@
       "followers": 25,
       "views": 2178,
       "posts_count": 18,
-      "views_recent": 2625,
-      "likes_recent": 275,
+      "views_recent": 2707,
+      "likes_recent": 276,
       "comments_recent": 0
      },
      "posts": [
@@ -875,8 +875,8 @@
        "title": "When Allah Wishes Good for Someone | Sahih al-Bukhari & Muslim Hadith #Shorts",
        "url": "https://youtube.com/shorts/j6mlCzyQsEM",
        "published": "2026-12-05T04:10:40Z",
-       "views": 347,
-       "likes": 60,
+       "views": 429,
+       "likes": 61,
        "comments": 0
       },
       {
@@ -1342,7 +1342,7 @@
       "followers": 22,
       "views": 7345,
       "posts_count": 11,
-      "views_recent": 7577,
+      "views_recent": 7578,
       "likes_recent": 193,
       "comments_recent": 0
      },
@@ -1388,7 +1388,7 @@
        "title": "الكمأة من المنّ: كيف تنفع العين؟ | Desert truffles in the Hadith — for the eyes?",
        "url": "https://youtube.com/shorts/u31BJSTwhvU",
        "published": "2026-11-26T04:34:52Z",
-       "views": 38,
+       "views": 39,
        "likes": 1,
        "comments": 0
       },
@@ -3884,17 +3884,17 @@
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 598,
-    "posts_count": 20,
-    "views_recent": 638,
+    "views": 635,
+    "posts_count": 21,
+    "views_recent": 606,
     "likes_recent": 14,
     "comments_recent": 0
    },
    "Quran/instagram": {
     "followers": 60,
     "following": 0,
-    "posts_count": 39,
-    "likes_recent": 2517,
+    "posts_count": 40,
+    "likes_recent": 2359,
     "comments_recent": 11,
     "views_recent": null
    },
@@ -3908,8 +3908,8 @@
     "followers": 25,
     "views": 2178,
     "posts_count": 18,
-    "views_recent": 2625,
-    "likes_recent": 275,
+    "views_recent": 2707,
+    "likes_recent": 276,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3930,7 +3930,7 @@
     "followers": 22,
     "views": 7345,
     "posts_count": 11,
-    "views_recent": 7577,
+    "views_recent": 7578,
     "likes_recent": 193,
     "comments_recent": 0
    }
