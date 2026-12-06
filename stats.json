@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:27:29+03:00",
+ "generated_at": "2026-12-06T05:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,9 +15,9 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 8,
-      "views": 13371,
+      "views": 13373,
       "posts_count": 25,
-      "views_recent": 13321,
+      "views_recent": 13325,
       "likes_recent": 102,
       "comments_recent": 2
      },
@@ -36,7 +36,7 @@
        "title": "رودس ١٥٢٢: جزيرة سلّمت مفاتيحها #Shorts",
        "url": "https://youtube.com/shorts/IsrgyLMWL4w",
        "published": "2026-11-29T16:00:29Z",
-       "views": 1386,
+       "views": 1387,
        "likes": 6,
        "comments": 0
       },
@@ -54,7 +54,7 @@
        "title": "المنصورة ١٢٥٠: من معركة المنصورة إلى أسر لويس التاسع #Shorts",
        "url": "https://youtube.com/shorts/1vxaeD5fIJk",
        "published": "2026-11-27T16:00:33Z",
-       "views": 144,
+       "views": 146,
        "likes": 3,
        "comments": 0
       },
@@ -81,7 +81,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33Z",
-       "views": 1272,
+       "views": 1273,
        "likes": 10,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 635,
       "posts_count": 21,
-      "views_recent": 606,
+      "views_recent": 619,
       "likes_recent": 14,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (73) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/hbzho1MJYCY",
        "published": "2026-12-05T15:00:41Z",
-       "views": 0,
+       "views": 4,
        "likes": 0,
        "comments": 0
       },
@@ -240,7 +240,7 @@
        "title": "سورة البقرة (70-72) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/b6-GV4-a_EY",
        "published": "2026-12-05T00:56:13Z",
-       "views": 22,
+       "views": 28,
        "likes": 2,
        "comments": 0
       },
@@ -249,7 +249,7 @@
        "title": "سورة البقرة (68-69) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/oALXmQPFTh4",
        "published": "2026-12-04T15:02:04Z",
-       "views": 19,
+       "views": 22,
        "likes": 1,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 60,
       "following": 0,
       "posts_count": 40,
-      "likes_recent": 2359,
+      "likes_recent": 2390,
       "comments_recent": 11,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DgkjuM5RHgu/",
        "published": "2026-12-05T15:04:50+0000",
        "type": "VIDEO",
-       "likes": 1,
+       "likes": 31,
        "comments": 0,
        "views": null
       },
@@ -530,7 +530,7 @@
        "url": "https://www.instagram.com/reel/DgI4Jx4SxDI/",
        "published": "2026-11-24T21:04:34+0000",
        "type": "VIDEO",
-       "likes": 159,
+       "likes": 160,
        "comments": 1,
        "views": null
       },
@@ -843,10 +843,8 @@
     },
     {
      "platform": "tiktok",
-     "status": "missing_scope",
-     "missing": [
-      "user.info.stats scope: scope_not_authorized"
-     ]
+     "status": "token_expired (bot refreshes it on next publish)",
+     "missing": []
     }
    ]
   },
@@ -862,11 +860,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
-      "followers": 25,
-      "views": 2178,
+      "followers": 27,
+      "views": 2518,
       "posts_count": 18,
-      "views_recent": 2707,
-      "likes_recent": 276,
+      "views_recent": 3200,
+      "likes_recent": 305,
       "comments_recent": 0
      },
      "posts": [
@@ -875,8 +873,8 @@
        "title": "When Allah Wishes Good for Someone | Sahih al-Bukhari & Muslim Hadith #Shorts",
        "url": "https://youtube.com/shorts/j6mlCzyQsEM",
        "published": "2026-12-05T04:10:40Z",
-       "views": 429,
-       "likes": 61,
+       "views": 927,
+       "likes": 90,
        "comments": 0
       },
       {
@@ -884,7 +882,7 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 784,
+       "views": 779,
        "likes": 56,
        "comments": 0
       },
@@ -1145,9 +1143,9 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 6,
-      "views": 1824,
+      "views": 1826,
       "posts_count": 20,
-      "views_recent": 1785,
+      "views_recent": 1789,
       "likes_recent": 19,
       "comments_recent": 0
      },
@@ -1166,7 +1164,7 @@
        "title": "ثانية من كاميرا روبوت: كيف يتخيّل الذكاء الاصطناعي الحركة التالية؟",
        "url": "https://youtube.com/shorts/vjI3s3BI57Y",
        "published": "2026-11-28T10:30:40Z",
-       "views": 1212,
+       "views": 1213,
        "likes": 7,
        "comments": 0
       },
@@ -1265,7 +1263,7 @@
        "title": "بناء وإطلاق مشروع رقمي SaaS في يومين بالذكاء الاصطناعي | هجر AI #Shorts",
        "url": "https://youtube.com/shorts/zYCYHUqhAGA",
        "published": "2026-11-17T10:34:31Z",
-       "views": 20,
+       "views": 23,
        "likes": 1,
        "comments": 0
       },
@@ -1340,10 +1338,10 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 22,
-      "views": 7345,
+      "views": 7346,
       "posts_count": 11,
-      "views_recent": 7578,
-      "likes_recent": 193,
+      "views_recent": 7582,
+      "likes_recent": 192,
       "comments_recent": 0
      },
      "posts": [
@@ -1388,7 +1386,7 @@
        "title": "الكمأة من المنّ: كيف تنفع العين؟ | Desert truffles in the Hadith — for the eyes?",
        "url": "https://youtube.com/shorts/u31BJSTwhvU",
        "published": "2026-11-26T04:34:52Z",
-       "views": 39,
+       "views": 41,
        "likes": 1,
        "comments": 0
       },
@@ -1397,7 +1395,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 616,
+       "views": 618,
        "likes": 6,
        "comments": 0
       },
@@ -1407,7 +1405,7 @@
        "url": "https://youtube.com/shorts/bx09EdWjnwo",
        "published": "2026-11-24T04:34:45Z",
        "views": 41,
-       "likes": 1,
+       "likes": 0,
        "comments": 0
       },
       {
@@ -3874,11 +3872,22 @@
    "Shifa/youtube": {}
   },
   "2026-12-05": {
+   "Pulse/youtube": {},
+   "Quran/youtube": {},
+   "Quran/instagram": {},
+   "Quran/threads": {},
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {},
+   "BaytAbuHamza/youtube": {},
+   "AI/youtube": {},
+   "Shifa/youtube": {}
+  },
+  "2026-12-06": {
    "Pulse/youtube": {
     "followers": 8,
-    "views": 13371,
+    "views": 13373,
     "posts_count": 25,
-    "views_recent": 13321,
+    "views_recent": 13325,
     "likes_recent": 102,
     "comments_recent": 2
    },
@@ -3886,7 +3895,7 @@
     "followers": 1,
     "views": 635,
     "posts_count": 21,
-    "views_recent": 606,
+    "views_recent": 619,
     "likes_recent": 14,
     "comments_recent": 0
    },
@@ -3894,7 +3903,7 @@
     "followers": 60,
     "following": 0,
     "posts_count": 40,
-    "likes_recent": 2359,
+    "likes_recent": 2390,
     "comments_recent": 11,
     "views_recent": null
    },
@@ -3905,11 +3914,11 @@
    },
    "Quran/tiktok": {},
    "Sunnah/youtube": {
-    "followers": 25,
-    "views": 2178,
+    "followers": 27,
+    "views": 2518,
     "posts_count": 18,
-    "views_recent": 2707,
-    "likes_recent": 276,
+    "views_recent": 3200,
+    "likes_recent": 305,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -3920,18 +3929,18 @@
    },
    "AI/youtube": {
     "followers": 6,
-    "views": 1824,
+    "views": 1826,
     "posts_count": 20,
-    "views_recent": 1785,
+    "views_recent": 1789,
     "likes_recent": 19,
     "comments_recent": 0
    },
    "Shifa/youtube": {
     "followers": 22,
-    "views": 7345,
+    "views": 7346,
     "posts_count": 11,
-    "views_recent": 7578,
-    "likes_recent": 193,
+    "views_recent": 7582,
+    "likes_recent": 192,
     "comments_recent": 0
    }
   }
