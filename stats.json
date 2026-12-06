@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T09:27:19+03:00",
+ "generated_at": "2026-12-06T10:27:40+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 654,
       "posts_count": 21,
-      "views_recent": 622,
+      "views_recent": 624,
       "likes_recent": 14,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (73) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/hbzho1MJYCY",
        "published": "2026-12-05T15:00:41Z",
-       "views": 4,
+       "views": 6,
        "likes": 0,
        "comments": 0
       },
@@ -3904,7 +3904,7 @@
     "followers": 1,
     "views": 654,
     "posts_count": 21,
-    "views_recent": 622,
+    "views_recent": 624,
     "likes_recent": 14,
     "comments_recent": 0
    },
