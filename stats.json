@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T13:27:21+03:00",
+ "generated_at": "2026-12-06T14:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 654,
       "posts_count": 21,
-      "views_recent": 624,
+      "views_recent": 625,
       "likes_recent": 14,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (73) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/hbzho1MJYCY",
        "published": "2026-12-05T15:00:41Z",
-       "views": 6,
+       "views": 7,
        "likes": 0,
        "comments": 0
       },
@@ -1060,7 +1060,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9949
+      "views_recent": 9950
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
        "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
        "published": "2026-11-08T13:00:11+00:00",
-       "views": 6891,
+       "views": 6892,
        "likes": 127,
        "comments": null
       },
@@ -1151,14 +1151,23 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
-      "followers": 6,
+      "followers": 7,
       "views": 1828,
-      "posts_count": 20,
+      "posts_count": 21,
       "views_recent": 1789,
-      "likes_recent": 19,
+      "likes_recent": 20,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "NdY4bdaUaKA",
+       "title": "كيف يعمل الذكاء الاصطناعي على جهازك بدون إنترنت؟",
+       "url": "https://youtube.com/shorts/NdY4bdaUaKA",
+       "published": "2026-12-06T10:31:35Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "S-Yv6mM_yio",
        "title": "مولمو 3: ذكاء اصطناعي يرى العالم بأبعاد ثلاثية",
@@ -1183,7 +1192,7 @@
        "url": "https://youtube.com/shorts/bMC46sHjZzo",
        "published": "2026-11-27T04:29:40Z",
        "views": 72,
-       "likes": 2,
+       "likes": 3,
        "comments": 0
       },
       {
@@ -3904,7 +3913,7 @@
     "followers": 1,
     "views": 654,
     "posts_count": 21,
-    "views_recent": 624,
+    "views_recent": 625,
     "likes_recent": 14,
     "comments_recent": 0
    },
@@ -3934,14 +3943,14 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9949
+    "views_recent": 9950
    },
    "AI/youtube": {
-    "followers": 6,
+    "followers": 7,
     "views": 1828,
-    "posts_count": 20,
+    "posts_count": 21,
     "views_recent": 1789,
-    "likes_recent": 19,
+    "likes_recent": 20,
     "comments_recent": 0
    },
    "Shifa/youtube": {
