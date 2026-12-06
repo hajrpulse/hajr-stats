@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T07:27:20+03:00",
+ "generated_at": "2026-12-06T08:27:42+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -863,7 +863,7 @@
       "followers": 27,
       "views": 3229,
       "posts_count": 19,
-      "views_recent": 3234,
+      "views_recent": 3239,
       "likes_recent": 306,
       "comments_recent": 0
      },
@@ -873,7 +873,7 @@
        "title": "Hadith of Intentions | Actions Are by Intentions • Sahih Bukhari & Muslim #Shorts",
        "url": "https://youtube.com/shorts/OmwE2b3yGqI",
        "published": "2026-12-06T02:30:58Z",
-       "views": 4,
+       "views": 9,
        "likes": 1,
        "comments": 0
       },
@@ -1152,7 +1152,7 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 6,
-      "views": 1826,
+      "views": 1828,
       "posts_count": 20,
       "views_recent": 1789,
       "likes_recent": 19,
@@ -1347,7 +1347,7 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 22,
-      "views": 7346,
+      "views": 7349,
       "posts_count": 11,
       "views_recent": 7582,
       "likes_recent": 192,
@@ -3926,7 +3926,7 @@
     "followers": 27,
     "views": 3229,
     "posts_count": 19,
-    "views_recent": 3234,
+    "views_recent": 3239,
     "likes_recent": 306,
     "comments_recent": 0
    },
@@ -3938,7 +3938,7 @@
    },
    "AI/youtube": {
     "followers": 6,
-    "views": 1826,
+    "views": 1828,
     "posts_count": 20,
     "views_recent": 1789,
     "likes_recent": 19,
@@ -3946,7 +3946,7 @@
    },
    "Shifa/youtube": {
     "followers": 22,
-    "views": 7346,
+    "views": 7349,
     "posts_count": 11,
     "views_recent": 7582,
     "likes_recent": 192,
