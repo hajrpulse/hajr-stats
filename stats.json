@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T10:27:40+03:00",
+ "generated_at": "2026-12-06T11:27:32+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -214,197 +214,152 @@
      "platform": "youtube",
      "handle": "@HAJRTilawat",
      "status": "ok",
-     "missing": [],
-     "source": "public_page+rss+oauth",
+     "missing": [
+      "oauth_stats: 'items'"
+     ],
+     "source": "public_page+rss",
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 654,
-      "posts_count": 21,
-      "views_recent": 624,
-      "likes_recent": 14,
-      "comments_recent": 0
+      "views": null,
+      "posts_count": null,
+      "views_recent": 411
      },
      "posts": [
       {
        "id": "hbzho1MJYCY",
        "title": "سورة البقرة (73) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/hbzho1MJYCY",
-       "published": "2026-12-05T15:00:41Z",
+       "published": "2026-12-05T15:00:41+00:00",
        "views": 6,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "b6-GV4-a_EY",
        "title": "سورة البقرة (70-72) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/b6-GV4-a_EY",
-       "published": "2026-12-05T00:56:13Z",
+       "published": "2026-12-05T00:56:13+00:00",
        "views": 31,
        "likes": 2,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "oALXmQPFTh4",
        "title": "سورة البقرة (68-69) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/oALXmQPFTh4",
-       "published": "2026-12-04T15:02:04Z",
+       "published": "2026-12-04T15:02:04+00:00",
        "views": 22,
        "likes": 1,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "SRn1ZDqcJMA",
        "title": "سورة البقرة (66-67) بصوت عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/SRn1ZDqcJMA",
-       "published": "2026-12-03T21:00:33Z",
+       "published": "2026-12-03T21:00:33+00:00",
        "views": 4,
        "likes": 1,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "6k_YMY1c1lE",
        "title": "سورة البقرة (62-65) بصوت سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/6k_YMY1c1lE",
-       "published": "2026-11-27T21:00:52Z",
+       "published": "2026-11-27T21:00:52+00:00",
        "views": 19,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "ssXKJanIJak",
        "title": "سورة البقرة (61) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/ssXKJanIJak",
-       "published": "2026-11-27T04:29:08Z",
+       "published": "2026-11-27T04:29:08+00:00",
        "views": 21,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "Im61CFCd5CU",
        "title": "سورة البقرة (60) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/Im61CFCd5CU",
-       "published": "2026-11-26T21:01:38Z",
+       "published": "2026-11-26T21:01:38+00:00",
        "views": 69,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "RqIG9Eb6CmE",
        "title": "سورة البقرة (58-59) بصوت محمد صديق المنشاوي #Shorts",
        "url": "https://youtube.com/shorts/RqIG9Eb6CmE",
-       "published": "2026-11-26T15:02:53Z",
+       "published": "2026-11-26T15:02:53+00:00",
        "views": 38,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "42uAdcZH1L4",
        "title": "سورة البقرة (57) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/42uAdcZH1L4",
-       "published": "2026-11-25T21:02:31Z",
+       "published": "2026-11-25T21:02:31+00:00",
        "views": 42,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "XlVTknI72vQ",
        "title": "سورة البقرة (54-56) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/XlVTknI72vQ",
-       "published": "2026-11-25T15:03:06Z",
+       "published": "2026-11-25T15:03:06+00:00",
        "views": 0,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "WtdPog17jNQ",
        "title": "سورة البقرة (51-53) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/WtdPog17jNQ",
-       "published": "2026-11-24T21:02:21Z",
+       "published": "2026-11-24T21:02:21+00:00",
        "views": 53,
        "likes": 2,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "22P7NhUyQfY",
        "title": "سورة البقرة (49-50) بصوت عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/22P7NhUyQfY",
-       "published": "2026-11-24T15:02:47Z",
+       "published": "2026-11-24T15:02:47+00:00",
        "views": 34,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "FSrcyU2ypqw",
        "title": "سورة البقرة (43-48) بصوت سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/FSrcyU2ypqw",
-       "published": "2026-11-23T21:03:14Z",
+       "published": "2026-11-23T21:03:14+00:00",
        "views": 25,
        "likes": 1,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "NjYYBMviKx4",
        "title": "سورة البقرة (39-42) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/NjYYBMviKx4",
-       "published": "2026-11-23T15:03:21Z",
+       "published": "2026-11-23T15:03:21+00:00",
        "views": 30,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "aEPBj7CMU48",
        "title": "سورة البقرة (36-38) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/aEPBj7CMU48",
-       "published": "2026-11-22T21:02:52Z",
+       "published": "2026-11-22T21:02:52+00:00",
        "views": 17,
        "likes": 2,
-       "comments": 0
-      },
-      {
-       "id": "G8I7vC4WfOc",
-       "title": "سورة البقرة (34-35) بصوت محمد صديق المنشاوي #Shorts",
-       "url": "https://youtube.com/shorts/G8I7vC4WfOc",
-       "published": "2026-11-22T15:03:38Z",
-       "views": 19,
-       "likes": 1,
-       "comments": 0
-      },
-      {
-       "id": "7vSA1_kuMCU",
-       "title": "سورة البقرة (33) بصوت محمود خليل الحصري #Shorts",
-       "url": "https://youtube.com/shorts/7vSA1_kuMCU",
-       "published": "2026-11-21T21:02:52Z",
-       "views": 112,
-       "likes": 0,
-       "comments": 0
-      },
-      {
-       "id": "gX38Sv8-dkA",
-       "title": "سورة البقرة (31-32) بصوت أحمد بن علي العجمي #Shorts",
-       "url": "https://youtube.com/shorts/gX38Sv8-dkA",
-       "published": "2026-11-21T15:02:19Z",
-       "views": 0,
-       "likes": 0,
-       "comments": 0
-      },
-      {
-       "id": "2Gw_pSeU36k",
-       "title": "سورة البقرة (30) بصوت مشاري راشد العفاسي #Shorts",
-       "url": "https://youtube.com/shorts/2Gw_pSeU36k",
-       "published": "2026-11-20T21:02:08Z",
-       "views": 64,
-       "likes": 3,
-       "comments": 0
-      },
-      {
-       "id": "iJTEr_yBDQE",
-       "title": "سورة البقرة (28-29) بصوت عبد الباسط عبد الصمد #Shorts",
-       "url": "https://youtube.com/shorts/iJTEr_yBDQE",
-       "published": "2026-11-20T15:02:59Z",
-       "views": 18,
-       "likes": 1,
-       "comments": 0
+       "comments": null
       }
      ]
     },
@@ -3902,11 +3857,9 @@
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 654,
-    "posts_count": 21,
-    "views_recent": 624,
-    "likes_recent": 14,
-    "comments_recent": 0
+    "views": null,
+    "posts_count": null,
+    "views_recent": 411
    },
    "Quran/instagram": {
     "followers": 60,
