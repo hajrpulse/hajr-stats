@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T08:27:42+03:00",
+ "generated_at": "2026-12-06T09:27:19+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 654,
       "posts_count": 21,
-      "views_recent": 620,
+      "views_recent": 622,
       "likes_recent": 14,
       "comments_recent": 0
      },
@@ -240,7 +240,7 @@
        "title": "سورة البقرة (70-72) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/b6-GV4-a_EY",
        "published": "2026-12-05T00:56:13Z",
-       "views": 29,
+       "views": 31,
        "likes": 2,
        "comments": 0
       },
@@ -1060,7 +1060,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9948
+      "views_recent": 9949
      },
      "posts": [
       {
@@ -1131,7 +1131,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 225,
+       "views": 226,
        "likes": 13,
        "comments": null
       }
@@ -1350,7 +1350,7 @@
       "views": 7349,
       "posts_count": 11,
       "views_recent": 7582,
-      "likes_recent": 192,
+      "likes_recent": 193,
       "comments_recent": 0
      },
      "posts": [
@@ -1414,7 +1414,7 @@
        "url": "https://youtube.com/shorts/bx09EdWjnwo",
        "published": "2026-11-24T04:34:45Z",
        "views": 41,
-       "likes": 0,
+       "likes": 1,
        "comments": 0
       },
       {
@@ -3904,7 +3904,7 @@
     "followers": 1,
     "views": 654,
     "posts_count": 21,
-    "views_recent": 620,
+    "views_recent": 622,
     "likes_recent": 14,
     "comments_recent": 0
    },
@@ -3934,7 +3934,7 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9948
+    "views_recent": 9949
    },
    "AI/youtube": {
     "followers": 6,
@@ -3949,7 +3949,7 @@
     "views": 7349,
     "posts_count": 11,
     "views_recent": 7582,
-    "likes_recent": 192,
+    "likes_recent": 193,
     "comments_recent": 0
    }
   }
