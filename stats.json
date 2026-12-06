@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:27:23+03:00",
+ "generated_at": "2026-12-06T17:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -863,7 +863,7 @@
       "followers": 27,
       "views": 3229,
       "posts_count": 19,
-      "views_recent": 3248,
+      "views_recent": 3252,
       "likes_recent": 308,
       "comments_recent": 0
      },
@@ -882,7 +882,7 @@
        "title": "When Allah Wishes Good for Someone | Sahih al-Bukhari & Muslim Hadith #Shorts",
        "url": "https://youtube.com/shorts/j6mlCzyQsEM",
        "published": "2026-12-05T04:10:40Z",
-       "views": 957,
+       "views": 961,
        "likes": 90,
        "comments": 0
       },
@@ -1060,7 +1060,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9950
+      "views_recent": 9953
      },
      "posts": [
       {
@@ -1122,7 +1122,7 @@
        "title": "انقطع النت في بيت أبو حمزة! | بيت أبو حمزة — الحلقة 1",
        "url": "https://youtube.com/shorts/HBW_BB901X0",
        "published": "2026-10-24T23:06:13+00:00",
-       "views": 179,
+       "views": 180,
        "likes": 18,
        "comments": null
       },
@@ -1131,7 +1131,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 226,
+       "views": 228,
        "likes": 13,
        "comments": null
       }
@@ -1154,7 +1154,7 @@
       "followers": 7,
       "views": 1828,
       "posts_count": 21,
-      "views_recent": 1790,
+      "views_recent": 1791,
       "likes_recent": 21,
       "comments_recent": 0
      },
@@ -1191,7 +1191,7 @@
        "title": "هل يقرأ الذكاء الاصطناعي عمودًا بلا رقم؟",
        "url": "https://youtube.com/shorts/bMC46sHjZzo",
        "published": "2026-11-27T04:29:40Z",
-       "views": 72,
+       "views": 73,
        "likes": 3,
        "comments": 0
       },
@@ -3935,7 +3935,7 @@
     "followers": 27,
     "views": 3229,
     "posts_count": 19,
-    "views_recent": 3248,
+    "views_recent": 3252,
     "likes_recent": 308,
     "comments_recent": 0
    },
@@ -3943,13 +3943,13 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9950
+    "views_recent": 9953
    },
    "AI/youtube": {
     "followers": 7,
     "views": 1828,
     "posts_count": 21,
-    "views_recent": 1790,
+    "views_recent": 1791,
     "likes_recent": 21,
     "comments_recent": 0
    },
