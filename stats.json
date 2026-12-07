@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T13:27:24+03:00",
+ "generated_at": "2026-12-07T14:27:20+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1153,12 +1153,21 @@
      "totals": {
       "followers": 7,
       "views": 1834,
-      "posts_count": 21,
-      "views_recent": 1795,
+      "posts_count": 22,
+      "views_recent": 1785,
       "likes_recent": 22,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "iDHTI57wiFY",
+       "title": "لماذا تفشل نماذج الذكاء الاصطناعي؟ أداة AutoFA تكشف الأسباب",
+       "url": "https://youtube.com/shorts/iDHTI57wiFY",
+       "published": "2026-12-07T10:31:40Z",
+       "views": 39,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "NdY4bdaUaKA",
        "title": "كيف يعمل الذكاء الاصطناعي على جهازك بدون إنترنت؟",
@@ -1328,15 +1337,6 @@
        "published": "2026-11-03T10:32:30Z",
        "views": 48,
        "likes": 2,
-       "comments": 0
-      },
-      {
-       "id": "E1cZdXUUjaM",
-       "title": "Automate Your Entire Business With n8n AI Agents | HAJR AI #Shorts",
-       "url": "https://youtube.com/shorts/E1cZdXUUjaM",
-       "published": "2026-11-01T10:32:50Z",
-       "views": 49,
-       "likes": 0,
        "comments": 0
       }
      ]
@@ -4010,8 +4010,8 @@
    "AI/youtube": {
     "followers": 7,
     "views": 1834,
-    "posts_count": 21,
-    "views_recent": 1795,
+    "posts_count": 22,
+    "views_recent": 1785,
     "likes_recent": 22,
     "comments_recent": 0
    },
