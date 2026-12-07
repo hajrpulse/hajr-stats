@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T16:27:30+03:00",
+ "generated_at": "2026-12-07T17:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 666,
       "posts_count": 23,
-      "views_recent": 561,
+      "views_recent": 563,
       "likes_recent": 10,
       "comments_recent": 0
      },
@@ -249,7 +249,7 @@
        "title": "سورة البقرة (73) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/hbzho1MJYCY",
        "published": "2026-12-05T15:00:41Z",
-       "views": 15,
+       "views": 17,
        "likes": 0,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 61,
       "following": 0,
       "posts_count": 42,
-      "likes_recent": 2157,
+      "likes_recent": 2158,
       "comments_recent": 9,
       "views_recent": null
      },
@@ -440,7 +440,7 @@
        "url": "https://www.instagram.com/reel/DgnIKB7K00z/",
        "published": "2026-12-06T15:01:42+0000",
        "type": "VIDEO",
-       "likes": 9,
+       "likes": 10,
        "comments": 0,
        "views": null
       },
@@ -864,7 +864,7 @@
       "views": 3443,
       "posts_count": 18,
       "views_recent": 3470,
-      "likes_recent": 321,
+      "likes_recent": 322,
       "comments_recent": 0
      },
      "posts": [
@@ -874,7 +874,7 @@
        "url": "https://youtube.com/shorts/OmwE2b3yGqI",
        "published": "2026-12-06T02:30:58Z",
        "views": 241,
-       "likes": 15,
+       "likes": 16,
        "comments": 0
       },
       {
@@ -1357,12 +1357,21 @@
      "totals": {
       "followers": 22,
       "views": 7252,
-      "posts_count": 11,
-      "views_recent": 7486,
-      "likes_recent": 194,
+      "posts_count": 12,
+      "views_recent": 7582,
+      "likes_recent": 196,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "XvdysYkDJNE",
+       "title": "ما فضل البدء باليمين في العناية الشخصية؟ | صحيح البخاري",
+       "url": "https://youtube.com/shorts/XvdysYkDJNE",
+       "published": "2026-12-07T13:45:24Z",
+       "views": 96,
+       "likes": 2,
+       "comments": 0
+      },
       {
        "id": "x8nYAnmL-L0",
        "title": "إذا لم يعجبك الطعام، ماذا تفعل؟ | صحيح البخاري",
@@ -3975,7 +3984,7 @@
     "followers": 1,
     "views": 666,
     "posts_count": 23,
-    "views_recent": 561,
+    "views_recent": 563,
     "likes_recent": 10,
     "comments_recent": 0
    },
@@ -3983,7 +3992,7 @@
     "followers": 61,
     "following": 0,
     "posts_count": 42,
-    "likes_recent": 2157,
+    "likes_recent": 2158,
     "comments_recent": 9,
     "views_recent": null
    },
@@ -3998,7 +4007,7 @@
     "views": 3443,
     "posts_count": 18,
     "views_recent": 3470,
-    "likes_recent": 321,
+    "likes_recent": 322,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -4018,9 +4027,9 @@
    "Shifa/youtube": {
     "followers": 22,
     "views": 7252,
-    "posts_count": 11,
-    "views_recent": 7486,
-    "likes_recent": 194,
+    "posts_count": 12,
+    "views_recent": 7582,
+    "likes_recent": 196,
     "comments_recent": 0
    }
   }
