@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T11:27:24+03:00",
+ "generated_at": "2026-12-07T12:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -219,7 +219,7 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 660,
+      "views": 666,
       "posts_count": 23,
       "views_recent": 558,
       "likes_recent": 10,
@@ -863,7 +863,7 @@
       "followers": 27,
       "views": 3443,
       "posts_count": 18,
-      "views_recent": 3468,
+      "views_recent": 3469,
       "likes_recent": 320,
       "comments_recent": 0
      },
@@ -882,7 +882,7 @@
        "title": "When Allah Wishes Good for Someone | Sahih al-Bukhari & Muslim Hadith #Shorts",
        "url": "https://youtube.com/shorts/j6mlCzyQsEM",
        "published": "2026-12-05T04:10:40Z",
-       "views": 958,
+       "views": 959,
        "likes": 91,
        "comments": 0
       },
@@ -3973,7 +3973,7 @@
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 660,
+    "views": 666,
     "posts_count": 23,
     "views_recent": 558,
     "likes_recent": 10,
@@ -3997,7 +3997,7 @@
     "followers": 27,
     "views": 3443,
     "posts_count": 18,
-    "views_recent": 3468,
+    "views_recent": 3469,
     "likes_recent": 320,
     "comments_recent": 0
    },
