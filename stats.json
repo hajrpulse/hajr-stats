@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T01:27:20+03:00",
+ "generated_at": "2026-12-08T02:27:20+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -419,7 +419,7 @@
       "followers": 63,
       "following": 0,
       "posts_count": 44,
-      "likes_recent": 2104,
+      "likes_recent": 2106,
       "comments_recent": 6,
       "views_recent": null
      },
@@ -440,7 +440,7 @@
        "url": "https://www.instagram.com/reel/DgqRFpFBw95/",
        "published": "2026-12-07T20:17:26+0000",
        "type": "VIDEO",
-       "likes": 212,
+       "likes": 214,
        "comments": 1,
        "views": null
       },
@@ -1367,7 +1367,7 @@
       "followers": 22,
       "views": 7255,
       "posts_count": 12,
-      "views_recent": 7893,
+      "views_recent": 7899,
       "likes_recent": 204,
       "comments_recent": 0
      },
@@ -1422,7 +1422,7 @@
        "title": "ما فضل البدء باليمين في العناية الشخصية؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XvdysYkDJNE",
        "published": "2026-12-07T13:45:24Z",
-       "views": 518,
+       "views": 524,
        "likes": 15,
        "comments": 0
       },
@@ -4081,7 +4081,7 @@
     "followers": 63,
     "following": 0,
     "posts_count": 44,
-    "likes_recent": 2104,
+    "likes_recent": 2106,
     "comments_recent": 6,
     "views_recent": null
    },
@@ -4117,7 +4117,7 @@
     "followers": 22,
     "views": 7255,
     "posts_count": 12,
-    "views_recent": 7893,
+    "views_recent": 7899,
     "likes_recent": 204,
     "comments_recent": 0
    }
