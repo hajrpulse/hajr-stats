@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T00:27:26+03:00",
+ "generated_at": "2026-12-08T01:27:20+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -419,8 +419,8 @@
       "followers": 63,
       "following": 0,
       "posts_count": 44,
-      "likes_recent": 2076,
-      "comments_recent": 5,
+      "likes_recent": 2104,
+      "comments_recent": 6,
       "views_recent": null
      },
      "posts": [
@@ -440,8 +440,8 @@
        "url": "https://www.instagram.com/reel/DgqRFpFBw95/",
        "published": "2026-12-07T20:17:26+0000",
        "type": "VIDEO",
-       "likes": 184,
-       "comments": 0,
+       "likes": 212,
+       "comments": 1,
        "views": null
       },
       {
@@ -4081,8 +4081,8 @@
     "followers": 63,
     "following": 0,
     "posts_count": 44,
-    "likes_recent": 2076,
-    "comments_recent": 5,
+    "likes_recent": 2104,
+    "comments_recent": 6,
     "views_recent": null
    },
    "Quran/threads": {
