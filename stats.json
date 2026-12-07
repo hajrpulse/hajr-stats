@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T09:27:20+03:00",
+ "generated_at": "2026-12-07T10:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 13386,
       "posts_count": 26,
-      "views_recent": 13376,
+      "views_recent": 13389,
       "likes_recent": 106,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "معركة ذات الصواري الجزء الثاني | ماذا جرى بعد اشتباك الأسطولين؟ #Shorts",
        "url": "https://youtube.com/shorts/mhBVKd4gxAM",
        "published": "2026-12-07T02:38:59Z",
-       "views": 44,
+       "views": 57,
        "likes": 3,
        "comments": 0
       },
@@ -864,7 +864,7 @@
       "views": 3443,
       "posts_count": 18,
       "views_recent": 3468,
-      "likes_recent": 319,
+      "likes_recent": 320,
       "comments_recent": 0
      },
      "posts": [
@@ -883,7 +883,7 @@
        "url": "https://youtube.com/shorts/j6mlCzyQsEM",
        "published": "2026-12-05T04:10:40Z",
        "views": 958,
-       "likes": 90,
+       "likes": 91,
        "comments": 0
       },
       {
@@ -1060,7 +1060,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9953
+      "views_recent": 9954
      },
      "posts": [
       {
@@ -1131,7 +1131,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 228,
+       "views": 229,
        "likes": 13,
        "comments": null
       }
@@ -1152,7 +1152,7 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 7,
-      "views": 1829,
+      "views": 1834,
       "posts_count": 21,
       "views_recent": 1795,
       "likes_recent": 22,
@@ -3967,7 +3967,7 @@
     "followers": 8,
     "views": 13386,
     "posts_count": 26,
-    "views_recent": 13376,
+    "views_recent": 13389,
     "likes_recent": 106,
     "comments_recent": 2
    },
@@ -3998,18 +3998,18 @@
     "views": 3443,
     "posts_count": 18,
     "views_recent": 3468,
-    "likes_recent": 319,
+    "likes_recent": 320,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9953
+    "views_recent": 9954
    },
    "AI/youtube": {
     "followers": 7,
-    "views": 1829,
+    "views": 1834,
     "posts_count": 21,
     "views_recent": 1795,
     "likes_recent": 22,
