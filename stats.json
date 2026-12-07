@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T23:27:19+03:00",
+ "generated_at": "2026-12-08T00:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -220,12 +220,21 @@
      "totals": {
       "followers": 1,
       "views": 678,
-      "posts_count": 24,
-      "views_recent": 569,
+      "posts_count": 25,
+      "views_recent": 457,
       "likes_recent": 11,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "4jucsJByjug",
+       "title": "سورة البقرة (81-83) بصوت سعود الشريم #Shorts",
+       "url": "https://youtube.com/shorts/4jucsJByjug",
+       "published": "2026-12-07T21:00:38Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "88k3gK7Jgro",
        "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس #Shorts",
@@ -396,15 +405,6 @@
        "views": 19,
        "likes": 1,
        "comments": 0
-      },
-      {
-       "id": "7vSA1_kuMCU",
-       "title": "سورة البقرة (33) بصوت محمود خليل الحصري #Shorts",
-       "url": "https://youtube.com/shorts/7vSA1_kuMCU",
-       "published": "2026-11-21T21:02:52Z",
-       "views": 112,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -416,21 +416,31 @@
      ],
      "handle": "@hajrquran.official",
      "totals": {
-      "followers": 61,
+      "followers": 63,
       "following": 0,
-      "posts_count": 43,
-      "likes_recent": 2030,
-      "comments_recent": 9,
+      "posts_count": 44,
+      "likes_recent": 2076,
+      "comments_recent": 5,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18136351555769352",
+       "title": "سورة البقرة (81-83) بصوت سعود الشريم\n\nسورة البقرة — الآيات 81-83\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
+       "url": "https://www.instagram.com/reel/DgqWHwZyWlX/",
+       "published": "2026-12-07T21:01:26+0000",
+       "type": "VIDEO",
+       "likes": 2,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18185319211437011",
        "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 78-80\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف (qur",
        "url": "https://www.instagram.com/reel/DgqRFpFBw95/",
        "published": "2026-12-07T20:17:26+0000",
        "type": "VIDEO",
-       "likes": 0,
+       "likes": 184,
        "comments": 0,
        "views": null
       },
@@ -440,7 +450,7 @@
        "url": "https://www.instagram.com/reel/DgnxXT-RJW3/",
        "published": "2026-12-06T21:01:32+0000",
        "type": "VIDEO",
-       "likes": 38,
+       "likes": 39,
        "comments": 0,
        "views": null
       },
@@ -450,7 +460,7 @@
        "url": "https://www.instagram.com/reel/DgnIKB7K00z/",
        "published": "2026-12-06T15:01:42+0000",
        "type": "VIDEO",
-       "likes": 10,
+       "likes": 11,
        "comments": 0,
        "views": null
       },
@@ -460,7 +470,7 @@
        "url": "https://www.instagram.com/reel/DgkjuM5RHgu/",
        "published": "2026-12-05T15:04:50+0000",
        "type": "VIDEO",
-       "likes": 31,
+       "likes": 32,
        "comments": 0,
        "views": null
       },
@@ -613,16 +623,6 @@
        "likes": 120,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18342602017285567",
-       "title": "سورة البقرة (33) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 33\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-uth",
-       "url": "https://www.instagram.com/reel/DgBJwSfBZ4o/",
-       "published": "2026-11-21T21:04:31+0000",
-       "type": "VIDEO",
-       "likes": 143,
-       "comments": 4,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18197940655406200",
+       "title": "سورة البقرة (81-83) بصوت سعود الشريم\n\nسورة البقرة — الآيات 81-83\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
+       "url": "https://www.threads.com/@hajrquran.official/post/DgqWPlmi7Z4",
+       "published": "2026-12-07T21:02:20+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18050680907835626",
        "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 78-80\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف (qur",
@@ -828,16 +838,6 @@
        "views": null,
        "likes": null,
        "comments": null
-      },
-      {
-       "id": "18075675032750502",
-       "title": "سورة البقرة (33) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 33\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-uth",
-       "url": "https://www.threads.com/@hajrquran.official/post/DgBJ93KhM3d",
-       "published": "2026-11-21T21:06:27+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
       }
      ]
     },
@@ -863,7 +863,7 @@
       "followers": 27,
       "views": 3470,
       "posts_count": 18,
-      "views_recent": 3068,
+      "views_recent": 3084,
       "likes_recent": 286,
       "comments_recent": 0
      },
@@ -918,7 +918,7 @@
        "title": "Hadith of Intentions | Actions Are by Intentions • Sahih Bukhari & Muslim #Shorts",
        "url": "https://youtube.com/shorts/OmwE2b3yGqI",
        "published": "2026-12-06T02:30:58Z",
-       "views": 366,
+       "views": 382,
        "likes": 19,
        "comments": 0
       },
@@ -1367,7 +1367,7 @@
       "followers": 22,
       "views": 7255,
       "posts_count": 12,
-      "views_recent": 7888,
+      "views_recent": 7893,
       "likes_recent": 204,
       "comments_recent": 0
      },
@@ -1476,7 +1476,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 628,
+       "views": 633,
        "likes": 6,
        "comments": 0
       },
@@ -4056,6 +4056,68 @@
     "views": 7255,
     "posts_count": 12,
     "views_recent": 7888,
+    "likes_recent": 204,
+    "comments_recent": 0
+   }
+  },
+  "2026-12-08": {
+   "Pulse/youtube": {
+    "followers": 8,
+    "views": 13464,
+    "posts_count": 26,
+    "views_recent": 13408,
+    "likes_recent": 105,
+    "comments_recent": 2
+   },
+   "Quran/youtube": {
+    "followers": 1,
+    "views": 678,
+    "posts_count": 25,
+    "views_recent": 457,
+    "likes_recent": 11,
+    "comments_recent": 0
+   },
+   "Quran/instagram": {
+    "followers": 63,
+    "following": 0,
+    "posts_count": 44,
+    "likes_recent": 2076,
+    "comments_recent": 5,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 27,
+    "views": 3470,
+    "posts_count": 18,
+    "views_recent": 3084,
+    "likes_recent": 286,
+    "comments_recent": 0
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 58,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 9954
+   },
+   "AI/youtube": {
+    "followers": 7,
+    "views": 1834,
+    "posts_count": 22,
+    "views_recent": 1824,
+    "likes_recent": 22,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 22,
+    "views": 7255,
+    "posts_count": 12,
+    "views_recent": 7893,
     "likes_recent": 204,
     "comments_recent": 0
    }
