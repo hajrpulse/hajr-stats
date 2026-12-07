@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T17:27:24+03:00",
+ "generated_at": "2026-12-07T18:27:28+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 13391,
       "posts_count": 26,
-      "views_recent": 13404,
+      "views_recent": 13405,
       "likes_recent": 105,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "معركة ذات الصواري الجزء الثاني | ماذا جرى بعد اشتباك الأسطولين؟ #Shorts",
        "url": "https://youtube.com/shorts/mhBVKd4gxAM",
        "published": "2026-12-07T02:38:59Z",
-       "views": 71,
+       "views": 72,
        "likes": 2,
        "comments": 0
       },
@@ -220,12 +220,21 @@
      "totals": {
       "followers": 1,
       "views": 666,
-      "posts_count": 23,
+      "posts_count": 24,
       "views_recent": 563,
       "likes_recent": 10,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "88k3gK7Jgro",
+       "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس #Shorts",
+       "url": "https://youtube.com/shorts/88k3gK7Jgro",
+       "published": "2026-12-07T15:02:10Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "PxMR6NElol8",
        "title": "سورة البقرة (75-77) بصوت ماهر المعيقلي #Shorts",
@@ -394,15 +403,6 @@
        "url": "https://youtube.com/shorts/7vSA1_kuMCU",
        "published": "2026-11-21T21:02:52Z",
        "views": 112,
-       "likes": 0,
-       "comments": 0
-      },
-      {
-       "id": "gX38Sv8-dkA",
-       "title": "سورة البقرة (31-32) بصوت أحمد بن علي العجمي #Shorts",
-       "url": "https://youtube.com/shorts/gX38Sv8-dkA",
-       "published": "2026-11-21T15:02:19Z",
-       "views": 0,
        "likes": 0,
        "comments": 0
       }
@@ -1154,7 +1154,7 @@
       "followers": 7,
       "views": 1834,
       "posts_count": 22,
-      "views_recent": 1822,
+      "views_recent": 1823,
       "likes_recent": 22,
       "comments_recent": 0
      },
@@ -1164,7 +1164,7 @@
        "title": "لماذا تفشل نماذج الذكاء الاصطناعي؟ أداة AutoFA تكشف الأسباب",
        "url": "https://youtube.com/shorts/iDHTI57wiFY",
        "published": "2026-12-07T10:31:40Z",
-       "views": 76,
+       "views": 77,
        "likes": 0,
        "comments": 0
       },
@@ -1358,8 +1358,8 @@
       "followers": 22,
       "views": 7252,
       "posts_count": 12,
-      "views_recent": 7582,
-      "likes_recent": 196,
+      "views_recent": 7648,
+      "likes_recent": 200,
       "comments_recent": 0
      },
      "posts": [
@@ -1368,8 +1368,8 @@
        "title": "ما فضل البدء باليمين في العناية الشخصية؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XvdysYkDJNE",
        "published": "2026-12-07T13:45:24Z",
-       "views": 96,
-       "likes": 2,
+       "views": 162,
+       "likes": 6,
        "comments": 0
       },
       {
@@ -3976,14 +3976,14 @@
     "followers": 8,
     "views": 13391,
     "posts_count": 26,
-    "views_recent": 13404,
+    "views_recent": 13405,
     "likes_recent": 105,
     "comments_recent": 2
    },
    "Quran/youtube": {
     "followers": 1,
     "views": 666,
-    "posts_count": 23,
+    "posts_count": 24,
     "views_recent": 563,
     "likes_recent": 10,
     "comments_recent": 0
@@ -4020,7 +4020,7 @@
     "followers": 7,
     "views": 1834,
     "posts_count": 22,
-    "views_recent": 1822,
+    "views_recent": 1823,
     "likes_recent": 22,
     "comments_recent": 0
    },
@@ -4028,8 +4028,8 @@
     "followers": 22,
     "views": 7252,
     "posts_count": 12,
-    "views_recent": 7582,
-    "likes_recent": 196,
+    "views_recent": 7648,
+    "likes_recent": 200,
     "comments_recent": 0
    }
   }
