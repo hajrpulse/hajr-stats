@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T22:27:26+03:00",
+ "generated_at": "2026-12-07T23:27:19+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 13464,
       "posts_count": 26,
-      "views_recent": 13407,
+      "views_recent": 13408,
       "likes_recent": 105,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "معركة ذات الصواري الجزء الثاني | ماذا جرى بعد اشتباك الأسطولين؟ #Shorts",
        "url": "https://youtube.com/shorts/mhBVKd4gxAM",
        "published": "2026-12-07T02:38:59Z",
-       "views": 73,
+       "views": 74,
        "likes": 2,
        "comments": 0
       },
@@ -221,8 +221,8 @@
       "followers": 1,
       "views": 678,
       "posts_count": 24,
-      "views_recent": 567,
-      "likes_recent": 10,
+      "views_recent": 569,
+      "likes_recent": 11,
       "comments_recent": 0
      },
      "posts": [
@@ -231,8 +231,8 @@
        "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/88k3gK7Jgro",
        "published": "2026-12-07T15:02:10Z",
-       "views": 4,
-       "likes": 0,
+       "views": 6,
+       "likes": 1,
        "comments": 0
       },
       {
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 61,
       "following": 0,
-      "posts_count": 42,
-      "likes_recent": 2158,
+      "posts_count": 43,
+      "likes_recent": 2030,
       "comments_recent": 9,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18185319211437011",
+       "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 78-80\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف (qur",
+       "url": "https://www.instagram.com/reel/DgqRFpFBw95/",
+       "published": "2026-12-07T20:17:26+0000",
+       "type": "VIDEO",
+       "likes": 0,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18023666162958940",
        "title": "سورة البقرة (75-77) بصوت ماهر المعيقلي\n\nسورة البقرة — الآيات 75-77\nالقارئ: ماهر المعيقلي\n\nالمصدر: نص المصحف (quran-uthma",
@@ -613,16 +623,6 @@
        "likes": 143,
        "comments": 4,
        "views": null
-      },
-      {
-       "id": "18225284701353087",
-       "title": "سورة البقرة (31-32) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 31-32\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف (q",
-       "url": "https://www.instagram.com/reel/DgAgchBBrB8/",
-       "published": "2026-11-21T15:03:30+0000",
-       "type": "VIDEO",
-       "likes": 128,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18050680907835626",
+       "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 78-80\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف (qur",
+       "url": "https://www.threads.com/@hajrquran.official/post/DgqRPQahAna",
+       "published": "2026-12-07T20:18:31+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18014342598002851",
        "title": "سورة البقرة (75-77) بصوت ماهر المعيقلي\n\nسورة البقرة — الآيات 75-77\nالقارئ: ماهر المعيقلي\n\nالمصدر: نص المصحف (quran-uthma",
@@ -828,16 +838,6 @@
        "views": null,
        "likes": null,
        "comments": null
-      },
-      {
-       "id": "17918810721508113",
-       "title": "سورة البقرة (31-32) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 31-32\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف (q",
-       "url": "https://www.threads.com/@hajrquran.official/post/DgAgocpsZee",
-       "published": "2026-11-21T15:04:52+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
       }
      ]
     },
@@ -863,18 +863,63 @@
       "followers": 27,
       "views": 3470,
       "posts_count": 18,
-      "views_recent": 3552,
-      "likes_recent": 323,
+      "views_recent": 3068,
+      "likes_recent": 286,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "73_xrvT6F-E",
+       "title": "Make Dua Between the Adhan and Iqamah | Sunan Abi Dawud #Shorts",
+       "url": "https://youtube.com/shorts/73_xrvT6F-E",
+       "published": "2026-12-07T19:32:23Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "id": "OuP1QLPKIt0",
+       "title": "Better Than the Entire World: 2 Rak'ahs Before Fajr | Sahih Muslim #Shorts",
+       "url": "https://youtube.com/shorts/OuP1QLPKIt0",
+       "published": "2026-12-07T19:31:57Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "id": "RP7UF5ABFwo",
+       "title": "A Morning Dua After Fajr | Sunan Ibn Majah #Shorts",
+       "url": "https://youtube.com/shorts/RP7UF5ABFwo",
+       "published": "2026-12-07T19:31:32Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "id": "qr9ZtOgV_Gk",
+       "title": "The Heaviest Thing on Your Scale | Sunan al-Tirmidhi #Shorts",
+       "url": "https://youtube.com/shorts/qr9ZtOgV_Gk",
+       "published": "2026-12-07T19:30:52Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "id": "4c2WHPq4JNs",
+       "title": "A Daily Dhikr for Forgiveness | Sahih Bukhari & Muslim #Shorts",
+       "url": "https://youtube.com/shorts/4c2WHPq4JNs",
+       "published": "2026-12-07T19:30:33Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "OmwE2b3yGqI",
        "title": "Hadith of Intentions | Actions Are by Intentions • Sahih Bukhari & Muslim #Shorts",
        "url": "https://youtube.com/shorts/OmwE2b3yGqI",
        "published": "2026-12-06T02:30:58Z",
-       "views": 323,
-       "likes": 17,
+       "views": 366,
+       "likes": 19,
        "comments": 0
       },
       {
@@ -1001,42 +1046,6 @@
        "published": "2026-11-19T02:34:15Z",
        "views": 87,
        "likes": 7,
-       "comments": 0
-      },
-      {
-       "id": "aOTK7vokHI0",
-       "title": "Two Words Beloved to the Most Merciful | Sahih Bukhari & Muslim #Shorts",
-       "url": "https://youtube.com/shorts/aOTK7vokHI0",
-       "published": "2026-11-18T02:33:41Z",
-       "views": 78,
-       "likes": 7,
-       "comments": 0
-      },
-      {
-       "id": "iJ21drdKDwU",
-       "title": "The True Muslim & Muhajir | Sahih al-Bukhari & Muslim Hadith #Shorts",
-       "url": "https://youtube.com/shorts/iJ21drdKDwU",
-       "published": "2026-11-17T02:33:48Z",
-       "views": 100,
-       "likes": 7,
-       "comments": 0
-      },
-      {
-       "id": "mhAa-KvDONk",
-       "title": "Love for Your Brother What You Love for Yourself | Sahih Bukhari & Muslim #Shorts",
-       "url": "https://youtube.com/shorts/mhAa-KvDONk",
-       "published": "2026-11-16T02:33:08Z",
-       "views": 92,
-       "likes": 11,
-       "comments": 0
-      },
-      {
-       "id": "MuOGmvxvOuk",
-       "title": "Speak Good or Remain Silent | Sahih al-Bukhari & Muslim Hadith #Shorts",
-       "url": "https://youtube.com/shorts/MuOGmvxvOuk",
-       "published": "2026-11-15T05:52:38Z",
-       "views": 257,
-       "likes": 14,
        "comments": 0
       }
      ]
@@ -1358,7 +1367,7 @@
       "followers": 22,
       "views": 7255,
       "posts_count": 12,
-      "views_recent": 7875,
+      "views_recent": 7888,
       "likes_recent": 204,
       "comments_recent": 0
      },
@@ -1413,7 +1422,7 @@
        "title": "ما فضل البدء باليمين في العناية الشخصية؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XvdysYkDJNE",
        "published": "2026-12-07T13:45:24Z",
-       "views": 505,
+       "views": 518,
        "likes": 15,
        "comments": 0
       },
@@ -3994,7 +4003,7 @@
     "followers": 8,
     "views": 13464,
     "posts_count": 26,
-    "views_recent": 13407,
+    "views_recent": 13408,
     "likes_recent": 105,
     "comments_recent": 2
    },
@@ -4002,15 +4011,15 @@
     "followers": 1,
     "views": 678,
     "posts_count": 24,
-    "views_recent": 567,
-    "likes_recent": 10,
+    "views_recent": 569,
+    "likes_recent": 11,
     "comments_recent": 0
    },
    "Quran/instagram": {
     "followers": 61,
     "following": 0,
-    "posts_count": 42,
-    "likes_recent": 2158,
+    "posts_count": 43,
+    "likes_recent": 2030,
     "comments_recent": 9,
     "views_recent": null
    },
@@ -4024,8 +4033,8 @@
     "followers": 27,
     "views": 3470,
     "posts_count": 18,
-    "views_recent": 3552,
-    "likes_recent": 323,
+    "views_recent": 3068,
+    "likes_recent": 286,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -4046,7 +4055,7 @@
     "followers": 22,
     "views": 7255,
     "posts_count": 12,
-    "views_recent": 7875,
+    "views_recent": 7888,
     "likes_recent": 204,
     "comments_recent": 0
    }
