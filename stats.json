@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T20:27:27+03:00",
+ "generated_at": "2026-12-07T21:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 666,
       "posts_count": 24,
-      "views_recent": 564,
+      "views_recent": 567,
       "likes_recent": 10,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/88k3gK7Jgro",
        "published": "2026-12-07T15:02:10Z",
-       "views": 1,
+       "views": 4,
        "likes": 0,
        "comments": 0
       },
@@ -863,8 +863,8 @@
       "followers": 27,
       "views": 3470,
       "posts_count": 18,
-      "views_recent": 3499,
-      "likes_recent": 322,
+      "views_recent": 3547,
+      "likes_recent": 323,
       "comments_recent": 0
      },
      "posts": [
@@ -873,8 +873,8 @@
        "title": "Hadith of Intentions | Actions Are by Intentions • Sahih Bukhari & Muslim #Shorts",
        "url": "https://youtube.com/shorts/OmwE2b3yGqI",
        "published": "2026-12-06T02:30:58Z",
-       "views": 270,
-       "likes": 16,
+       "views": 318,
+       "likes": 17,
        "comments": 0
       },
       {
@@ -1358,8 +1358,8 @@
       "followers": 22,
       "views": 7252,
       "posts_count": 12,
-      "views_recent": 7888,
-      "likes_recent": 210,
+      "views_recent": 7903,
+      "likes_recent": 209,
       "comments_recent": 0
      },
      "posts": [
@@ -1368,8 +1368,8 @@
        "title": "ما فضل البدء باليمين في العناية الشخصية؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XvdysYkDJNE",
        "published": "2026-12-07T13:45:24Z",
-       "views": 392,
-       "likes": 16,
+       "views": 407,
+       "likes": 15,
        "comments": 0
       },
       {
@@ -3984,7 +3984,7 @@
     "followers": 1,
     "views": 666,
     "posts_count": 24,
-    "views_recent": 564,
+    "views_recent": 567,
     "likes_recent": 10,
     "comments_recent": 0
    },
@@ -4006,8 +4006,8 @@
     "followers": 27,
     "views": 3470,
     "posts_count": 18,
-    "views_recent": 3499,
-    "likes_recent": 322,
+    "views_recent": 3547,
+    "likes_recent": 323,
     "comments_recent": 0
    },
    "BaytAbuHamza/youtube": {
@@ -4028,8 +4028,8 @@
     "followers": 22,
     "views": 7252,
     "posts_count": 12,
-    "views_recent": 7888,
-    "likes_recent": 210,
+    "views_recent": 7903,
+    "likes_recent": 209,
     "comments_recent": 0
    }
   }
