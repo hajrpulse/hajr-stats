@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T23:27:29+03:00",
+ "generated_at": "2026-12-07T05:27:39+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 8,
       "views": 13386,
       "posts_count": 25,
-      "views_recent": 13332,
-      "likes_recent": 102,
+      "views_recent": 13337,
+      "likes_recent": 103,
       "comments_recent": 2
      },
      "posts": [
@@ -27,8 +27,8 @@
        "title": "حين ربط العرب السفن! | معركة ذات الصواري (الجزء ١) #Shorts",
        "url": "https://youtube.com/shorts/Jjuyuo91yzw",
        "published": "2026-12-03T19:28:25Z",
-       "views": 0,
-       "likes": 0,
+       "views": 1,
+       "likes": 1,
        "comments": 0
       },
       {
@@ -45,7 +45,7 @@
        "title": "موهاكس ١٥٢٦: معركة أشعلت صراعًا على العرش #Shorts",
        "url": "https://youtube.com/shorts/LJrpN97Z360",
        "published": "2026-11-28T16:00:35Z",
-       "views": 453,
+       "views": 454,
        "likes": 2,
        "comments": 0
       },
@@ -81,7 +81,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33Z",
-       "views": 1273,
+       "views": 1276,
        "likes": 10,
        "comments": 0
       },
@@ -220,18 +220,27 @@
      "totals": {
       "followers": 1,
       "views": 660,
-      "posts_count": 22,
-      "views_recent": 608,
-      "likes_recent": 13,
+      "posts_count": 23,
+      "views_recent": 556,
+      "likes_recent": 10,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "PxMR6NElol8",
+       "title": "سورة البقرة (75-77) بصوت ماهر المعيقلي #Shorts",
+       "url": "https://youtube.com/shorts/PxMR6NElol8",
+       "published": "2026-12-06T21:00:55Z",
+       "views": 3,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "HSMa-WtIdks",
        "title": "سورة البقرة (74) بصوت محمد صديق المنشاوي #Shorts",
        "url": "https://youtube.com/shorts/HSMa-WtIdks",
        "published": "2026-12-06T15:00:45Z",
-       "views": 0,
+       "views": 2,
        "likes": 0,
        "comments": 0
       },
@@ -240,7 +249,7 @@
        "title": "سورة البقرة (73) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/hbzho1MJYCY",
        "published": "2026-12-05T15:00:41Z",
-       "views": 8,
+       "views": 13,
        "likes": 0,
        "comments": 0
       },
@@ -249,7 +258,7 @@
        "title": "سورة البقرة (70-72) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/b6-GV4-a_EY",
        "published": "2026-12-05T00:56:13Z",
-       "views": 32,
+       "views": 34,
        "likes": 2,
        "comments": 0
       },
@@ -396,15 +405,6 @@
        "views": 0,
        "likes": 0,
        "comments": 0
-      },
-      {
-       "id": "2Gw_pSeU36k",
-       "title": "سورة البقرة (30) بصوت مشاري راشد العفاسي #Shorts",
-       "url": "https://youtube.com/shorts/2Gw_pSeU36k",
-       "published": "2026-11-20T21:02:08Z",
-       "views": 64,
-       "likes": 3,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 61,
       "following": 0,
-      "posts_count": 41,
-      "likes_recent": 2355,
-      "comments_recent": 11,
+      "posts_count": 42,
+      "likes_recent": 2156,
+      "comments_recent": 9,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18023666162958940",
+       "title": "سورة البقرة (75-77) بصوت ماهر المعيقلي\n\nسورة البقرة — الآيات 75-77\nالقارئ: ماهر المعيقلي\n\nالمصدر: نص المصحف (quran-uthma",
+       "url": "https://www.instagram.com/reel/DgnxXT-RJW3/",
+       "published": "2026-12-06T21:01:32+0000",
+       "type": "VIDEO",
+       "likes": 37,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18121034165117279",
        "title": "سورة البقرة (74) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 74\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصحف (quran-u",
@@ -613,16 +623,6 @@
        "likes": 128,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "17960969394255956",
-       "title": "سورة البقرة (30) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 30\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصحف (quran-u",
-       "url": "https://www.instagram.com/reel/Df-k4WRBfy-/",
-       "published": "2026-11-20T21:03:28+0000",
-       "type": "VIDEO",
-       "likes": 236,
-       "comments": 2,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18014342598002851",
+       "title": "سورة البقرة (75-77) بصوت ماهر المعيقلي\n\nسورة البقرة — الآيات 75-77\nالقارئ: ماهر المعيقلي\n\nالمصدر: نص المصحف (quran-uthma",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dgnxf2xSkXA",
+       "published": "2026-12-06T21:03:00+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18040729790900494",
        "title": "سورة البقرة (74) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 74\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصحف (quran-u",
@@ -828,16 +838,6 @@
        "views": null,
        "likes": null,
        "comments": null
-      },
-      {
-       "id": "18130902044310368",
-       "title": "سورة البقرة (30) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 30\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصحف (quran-u",
-       "url": "https://www.threads.com/@hajrquran.official/post/Df-lBiEpm4N",
-       "published": "2026-11-20T21:04:44+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
       }
      ]
     },
@@ -863,8 +863,8 @@
       "followers": 27,
       "views": 3245,
       "posts_count": 19,
-      "views_recent": 3368,
-      "likes_recent": 318,
+      "views_recent": 3463,
+      "likes_recent": 319,
       "comments_recent": 0
      },
      "posts": [
@@ -873,8 +873,8 @@
        "title": "Hadith of Intentions | Actions Are by Intentions • Sahih Bukhari & Muslim #Shorts",
        "url": "https://youtube.com/shorts/OmwE2b3yGqI",
        "published": "2026-12-06T02:30:58Z",
-       "views": 140,
-       "likes": 13,
+       "views": 237,
+       "likes": 14,
        "comments": 0
       },
       {
@@ -891,7 +891,7 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 776,
+       "views": 774,
        "likes": 56,
        "comments": 0
       },
@@ -1154,8 +1154,8 @@
       "followers": 7,
       "views": 1829,
       "posts_count": 21,
-      "views_recent": 1792,
-      "likes_recent": 21,
+      "views_recent": 1795,
+      "likes_recent": 22,
       "comments_recent": 0
      },
      "posts": [
@@ -1164,8 +1164,8 @@
        "title": "كيف يعمل الذكاء الاصطناعي على جهازك بدون إنترنت؟",
        "url": "https://youtube.com/shorts/NdY4bdaUaKA",
        "published": "2026-12-06T10:31:35Z",
-       "views": 0,
-       "likes": 0,
+       "views": 2,
+       "likes": 1,
        "comments": 0
       },
       {
@@ -1263,7 +1263,7 @@
        "title": "تحليل وتلخيص 50 ملف PDF في دقائق عبر NotebookLM | هجر AI #Shorts",
        "url": "https://youtube.com/shorts/B6qZ0gXGEuw",
        "published": "2026-11-19T10:34:11Z",
-       "views": 197,
+       "views": 198,
        "likes": 1,
        "comments": 0
       },
@@ -1358,8 +1358,8 @@
       "followers": 22,
       "views": 7249,
       "posts_count": 11,
-      "views_recent": 7480,
-      "likes_recent": 193,
+      "views_recent": 7486,
+      "likes_recent": 194,
       "comments_recent": 0
      },
      "posts": [
@@ -1368,8 +1368,8 @@
        "title": "إذا لم يعجبك الطعام، ماذا تفعل؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/x8nYAnmL-L0",
        "published": "2026-12-03T04:30:58Z",
-       "views": 1099,
-       "likes": 21,
+       "views": 1100,
+       "likes": 22,
        "comments": 0
       },
       {
@@ -1404,7 +1404,7 @@
        "title": "الكمأة من المنّ: كيف تنفع العين؟ | Desert truffles in the Hadith — for the eyes?",
        "url": "https://youtube.com/shorts/u31BJSTwhvU",
        "published": "2026-11-26T04:34:52Z",
-       "views": 40,
+       "views": 41,
        "likes": 1,
        "comments": 0
       },
@@ -1413,7 +1413,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 618,
+       "views": 622,
        "likes": 6,
        "comments": 0
       },
@@ -3959,6 +3959,68 @@
     "posts_count": 11,
     "views_recent": 7480,
     "likes_recent": 193,
+    "comments_recent": 0
+   }
+  },
+  "2026-12-07": {
+   "Pulse/youtube": {
+    "followers": 8,
+    "views": 13386,
+    "posts_count": 25,
+    "views_recent": 13337,
+    "likes_recent": 103,
+    "comments_recent": 2
+   },
+   "Quran/youtube": {
+    "followers": 1,
+    "views": 660,
+    "posts_count": 23,
+    "views_recent": 556,
+    "likes_recent": 10,
+    "comments_recent": 0
+   },
+   "Quran/instagram": {
+    "followers": 61,
+    "following": 0,
+    "posts_count": 42,
+    "likes_recent": 2156,
+    "comments_recent": 9,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 27,
+    "views": 3245,
+    "posts_count": 19,
+    "views_recent": 3463,
+    "likes_recent": 319,
+    "comments_recent": 0
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 58,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 9953
+   },
+   "AI/youtube": {
+    "followers": 7,
+    "views": 1829,
+    "posts_count": 21,
+    "views_recent": 1795,
+    "likes_recent": 22,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 22,
+    "views": 7249,
+    "posts_count": 11,
+    "views_recent": 7486,
+    "likes_recent": 194,
     "comments_recent": 0
    }
   }
