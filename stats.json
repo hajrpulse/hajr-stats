@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:27:14+03:00",
+ "generated_at": "2026-12-08T23:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -219,7 +219,7 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 680,
+      "views": 718,
       "posts_count": 26,
       "views_recent": 488,
       "likes_recent": 10,
@@ -861,10 +861,10 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 27,
-      "views": 3645,
+      "views": 3730,
       "posts_count": 20,
-      "views_recent": 3287,
-      "likes_recent": 294,
+      "views_recent": 3292,
+      "likes_recent": 295,
       "comments_recent": 1
      },
      "posts": [
@@ -873,8 +873,8 @@
        "title": "A Daily Dhikr for Forgiveness | Sahih Bukhari & Muslim #Shorts",
        "url": "https://youtube.com/shorts/4c2WHPq4JNs",
        "published": "2026-12-08T07:00:24Z",
-       "views": 132,
-       "likes": 8,
+       "views": 137,
+       "likes": 9,
        "comments": 1
       },
       {
@@ -1367,8 +1367,8 @@
       "followers": 26,
       "views": 7803,
       "posts_count": 13,
-      "views_recent": 8532,
-      "likes_recent": 231,
+      "views_recent": 8709,
+      "likes_recent": 230,
       "comments_recent": 1
      },
      "posts": [
@@ -1377,8 +1377,8 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 610,
-       "likes": 27,
+       "views": 780,
+       "likes": 26,
        "comments": 1
       },
       {
@@ -1458,7 +1458,7 @@
        "title": "فضل ماء زمزم: ماذا يعني طعام طُعم؟",
        "url": "https://youtube.com/shorts/NJZ0wAKbX4s",
        "published": "2026-11-27T04:29:06Z",
-       "views": 1303,
+       "views": 1305,
        "likes": 77,
        "comments": 0
       },
@@ -1467,7 +1467,7 @@
        "title": "الكمأة من المنّ: كيف تنفع العين؟ | Desert truffles in the Hadith — for the eyes?",
        "url": "https://youtube.com/shorts/u31BJSTwhvU",
        "published": "2026-11-26T04:34:52Z",
-       "views": 44,
+       "views": 45,
        "likes": 1,
        "comments": 0
       },
@@ -1476,7 +1476,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 638,
+       "views": 642,
        "likes": 6,
        "comments": 0
       },
@@ -4071,7 +4071,7 @@
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 680,
+    "views": 718,
     "posts_count": 26,
     "views_recent": 488,
     "likes_recent": 10,
@@ -4093,10 +4093,10 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 27,
-    "views": 3645,
+    "views": 3730,
     "posts_count": 20,
-    "views_recent": 3287,
-    "likes_recent": 294,
+    "views_recent": 3292,
+    "likes_recent": 295,
     "comments_recent": 1
    },
    "BaytAbuHamza/youtube": {
@@ -4117,8 +4117,8 @@
     "followers": 26,
     "views": 7803,
     "posts_count": 13,
-    "views_recent": 8532,
-    "likes_recent": 231,
+    "views_recent": 8709,
+    "likes_recent": 230,
     "comments_recent": 1
    }
   }
