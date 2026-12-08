@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T06:27:25+03:00",
+ "generated_at": "2026-12-08T09:27:54+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 678,
       "posts_count": 25,
-      "views_recent": 474,
+      "views_recent": 475,
       "likes_recent": 11,
       "comments_recent": 0
      },
@@ -258,7 +258,7 @@
        "title": "سورة البقرة (74) بصوت محمد صديق المنشاوي #Shorts",
        "url": "https://youtube.com/shorts/HSMa-WtIdks",
        "published": "2026-12-06T15:00:45Z",
-       "views": 5,
+       "views": 6,
        "likes": 0,
        "comments": 0
       },
@@ -861,9 +861,9 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 27,
-      "views": 3470,
-      "posts_count": 18,
-      "views_recent": 3138,
+      "views": 3645,
+      "posts_count": 19,
+      "views_recent": 3157,
       "likes_recent": 286,
       "comments_recent": 0
      },
@@ -918,7 +918,7 @@
        "title": "Hadith of Intentions | Actions Are by Intentions • Sahih Bukhari & Muslim #Shorts",
        "url": "https://youtube.com/shorts/OmwE2b3yGqI",
        "published": "2026-12-06T02:30:58Z",
-       "views": 436,
+       "views": 455,
        "likes": 19,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9955
+      "views_recent": 9956
      },
      "posts": [
       {
@@ -1086,7 +1086,7 @@
        "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
        "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
        "published": "2026-11-08T13:00:11+00:00",
-       "views": 6892,
+       "views": 6893,
        "likes": 127,
        "comments": null
       },
@@ -1163,7 +1163,7 @@
       "followers": 7,
       "views": 1834,
       "posts_count": 22,
-      "views_recent": 1824,
+      "views_recent": 1825,
       "likes_recent": 23,
       "comments_recent": 0
      },
@@ -1173,7 +1173,7 @@
        "title": "لماذا تفشل نماذج الذكاء الاصطناعي؟ أداة AutoFA تكشف الأسباب",
        "url": "https://youtube.com/shorts/iDHTI57wiFY",
        "published": "2026-12-07T10:31:40Z",
-       "views": 78,
+       "views": 79,
        "likes": 1,
        "comments": 0
       },
@@ -1365,9 +1365,9 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 22,
-      "views": 7255,
+      "views": 7796,
       "posts_count": 12,
-      "views_recent": 7903,
+      "views_recent": 7906,
       "likes_recent": 204,
       "comments_recent": 0
      },
@@ -1431,7 +1431,7 @@
        "title": "إذا لم يعجبك الطعام، ماذا تفعل؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/x8nYAnmL-L0",
        "published": "2026-12-03T04:30:58Z",
-       "views": 1102,
+       "views": 1103,
        "likes": 22,
        "comments": 0
       },
@@ -1467,7 +1467,7 @@
        "title": "الكمأة من المنّ: كيف تنفع العين؟ | Desert truffles in the Hadith — for the eyes?",
        "url": "https://youtube.com/shorts/u31BJSTwhvU",
        "published": "2026-11-26T04:34:52Z",
-       "views": 43,
+       "views": 44,
        "likes": 1,
        "comments": 0
       },
@@ -1476,7 +1476,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 633,
+       "views": 634,
        "likes": 6,
        "comments": 0
       },
@@ -4073,7 +4073,7 @@
     "followers": 1,
     "views": 678,
     "posts_count": 25,
-    "views_recent": 474,
+    "views_recent": 475,
     "likes_recent": 11,
     "comments_recent": 0
    },
@@ -4093,9 +4093,9 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 27,
-    "views": 3470,
-    "posts_count": 18,
-    "views_recent": 3138,
+    "views": 3645,
+    "posts_count": 19,
+    "views_recent": 3157,
     "likes_recent": 286,
     "comments_recent": 0
    },
@@ -4103,21 +4103,21 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9955
+    "views_recent": 9956
    },
    "AI/youtube": {
     "followers": 7,
     "views": 1834,
     "posts_count": 22,
-    "views_recent": 1824,
+    "views_recent": 1825,
     "likes_recent": 23,
     "comments_recent": 0
    },
    "Shifa/youtube": {
     "followers": 22,
-    "views": 7255,
+    "views": 7796,
     "posts_count": 12,
-    "views_recent": 7903,
+    "views_recent": 7906,
     "likes_recent": 204,
     "comments_recent": 0
    }
