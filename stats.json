@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:27:20+03:00",
+ "generated_at": "2026-12-08T03:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 678,
       "posts_count": 25,
-      "views_recent": 457,
+      "views_recent": 465,
       "likes_recent": 11,
       "comments_recent": 0
      },
@@ -240,7 +240,7 @@
        "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/88k3gK7Jgro",
        "published": "2026-12-07T15:02:10Z",
-       "views": 6,
+       "views": 14,
        "likes": 1,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 63,
       "following": 0,
       "posts_count": 44,
-      "likes_recent": 2106,
+      "likes_recent": 2107,
       "comments_recent": 6,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DgqWHwZyWlX/",
        "published": "2026-12-07T21:01:26+0000",
        "type": "VIDEO",
-       "likes": 2,
+       "likes": 3,
        "comments": 0,
        "views": null
       },
@@ -4073,7 +4073,7 @@
     "followers": 1,
     "views": 678,
     "posts_count": 25,
-    "views_recent": 457,
+    "views_recent": 465,
     "likes_recent": 11,
     "comments_recent": 0
    },
@@ -4081,7 +4081,7 @@
     "followers": 63,
     "following": 0,
     "posts_count": 44,
-    "likes_recent": 2106,
+    "likes_recent": 2107,
     "comments_recent": 6,
     "views_recent": null
    },
