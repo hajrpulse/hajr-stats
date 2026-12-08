@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T17:27:25+03:00",
+ "generated_at": "2026-12-08T18:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -220,12 +220,21 @@
      "totals": {
       "followers": 1,
       "views": 680,
-      "posts_count": 25,
-      "views_recent": 493,
-      "likes_recent": 11,
+      "posts_count": 26,
+      "views_recent": 477,
+      "likes_recent": 10,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "7eAtMJuxnzc",
+       "title": "سورة البقرة (84) بصوت عبد الباسط عبد الصمد #Shorts",
+       "url": "https://youtube.com/shorts/7eAtMJuxnzc",
+       "published": "2026-12-08T15:00:44Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "4jucsJByjug",
        "title": "سورة البقرة (81-83) بصوت سعود الشريم #Shorts",
@@ -240,7 +249,7 @@
        "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/88k3gK7Jgro",
        "published": "2026-12-07T15:02:10Z",
-       "views": 31,
+       "views": 35,
        "likes": 1,
        "comments": 0
       },
@@ -249,7 +258,7 @@
        "title": "سورة البقرة (75-77) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/PxMR6NElol8",
        "published": "2026-12-06T21:00:55Z",
-       "views": 3,
+       "views": 4,
        "likes": 0,
        "comments": 0
       },
@@ -285,7 +294,7 @@
        "title": "سورة البقرة (68-69) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/oALXmQPFTh4",
        "published": "2026-12-04T15:02:04Z",
-       "views": 26,
+       "views": 24,
        "likes": 1,
        "comments": 0
       },
@@ -396,15 +405,6 @@
        "views": 17,
        "likes": 2,
        "comments": 0
-      },
-      {
-       "id": "G8I7vC4WfOc",
-       "title": "سورة البقرة (34-35) بصوت محمد صديق المنشاوي #Shorts",
-       "url": "https://youtube.com/shorts/G8I7vC4WfOc",
-       "published": "2026-11-22T15:03:38Z",
-       "views": 19,
-       "likes": 1,
-       "comments": 0
       }
      ]
     },
@@ -419,7 +419,7 @@
       "followers": 63,
       "following": 0,
       "posts_count": 44,
-      "likes_recent": 2107,
+      "likes_recent": 2109,
       "comments_recent": 6,
       "views_recent": null
      },
@@ -440,7 +440,7 @@
        "url": "https://www.instagram.com/reel/DgqRFpFBw95/",
        "published": "2026-12-07T20:17:26+0000",
        "type": "VIDEO",
-       "likes": 214,
+       "likes": 216,
        "comments": 1,
        "views": null
       },
@@ -863,8 +863,8 @@
       "followers": 27,
       "views": 3645,
       "posts_count": 20,
-      "views_recent": 3234,
-      "likes_recent": 292,
+      "views_recent": 3241,
+      "likes_recent": 293,
       "comments_recent": 1
      },
      "posts": [
@@ -873,8 +873,8 @@
        "title": "A Daily Dhikr for Forgiveness | Sahih Bukhari & Muslim #Shorts",
        "url": "https://youtube.com/shorts/4c2WHPq4JNs",
        "published": "2026-12-08T07:00:24Z",
-       "views": 80,
-       "likes": 6,
+       "views": 87,
+       "likes": 7,
        "comments": 1
       },
       {
@@ -1366,20 +1366,20 @@
      "totals": {
       "followers": 22,
       "views": 7796,
-      "posts_count": 12,
-      "views_recent": 7907,
-      "likes_recent": 204,
-      "comments_recent": 0
+      "posts_count": 13,
+      "views_recent": 7965,
+      "likes_recent": 206,
+      "comments_recent": 1
      },
      "posts": [
       {
        "id": "XuuI_OZXoAM",
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
-       "published": "2026-12-07T18:42:27Z",
-       "views": 0,
-       "likes": 0,
-       "comments": 0
+       "published": "2026-12-08T14:30:36Z",
+       "views": 55,
+       "likes": 2,
+       "comments": 1
       },
       {
        "id": "zINCRcw-Tfc",
@@ -1422,7 +1422,7 @@
        "title": "ما فضل البدء باليمين في العناية الشخصية؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XvdysYkDJNE",
        "published": "2026-12-07T13:45:24Z",
-       "views": 528,
+       "views": 531,
        "likes": 15,
        "comments": 0
       },
@@ -4072,16 +4072,16 @@
    "Quran/youtube": {
     "followers": 1,
     "views": 680,
-    "posts_count": 25,
-    "views_recent": 493,
-    "likes_recent": 11,
+    "posts_count": 26,
+    "views_recent": 477,
+    "likes_recent": 10,
     "comments_recent": 0
    },
    "Quran/instagram": {
     "followers": 63,
     "following": 0,
     "posts_count": 44,
-    "likes_recent": 2107,
+    "likes_recent": 2109,
     "comments_recent": 6,
     "views_recent": null
    },
@@ -4095,8 +4095,8 @@
     "followers": 27,
     "views": 3645,
     "posts_count": 20,
-    "views_recent": 3234,
-    "likes_recent": 292,
+    "views_recent": 3241,
+    "likes_recent": 293,
     "comments_recent": 1
    },
    "BaytAbuHamza/youtube": {
@@ -4116,10 +4116,10 @@
    "Shifa/youtube": {
     "followers": 22,
     "views": 7796,
-    "posts_count": 12,
-    "views_recent": 7907,
-    "likes_recent": 204,
-    "comments_recent": 0
+    "posts_count": 13,
+    "views_recent": 7965,
+    "likes_recent": 206,
+    "comments_recent": 1
    }
   }
  }
