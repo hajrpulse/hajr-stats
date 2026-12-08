@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T18:27:25+03:00",
+ "generated_at": "2026-12-08T22:18:29+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 680,
       "posts_count": 26,
-      "views_recent": 477,
+      "views_recent": 488,
       "likes_recent": 10,
       "comments_recent": 0
      },
@@ -240,7 +240,7 @@
        "title": "سورة البقرة (81-83) بصوت سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/4jucsJByjug",
        "published": "2026-12-07T21:00:38Z",
-       "views": 4,
+       "views": 5,
        "likes": 0,
        "comments": 0
       },
@@ -249,7 +249,7 @@
        "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/88k3gK7Jgro",
        "published": "2026-12-07T15:02:10Z",
-       "views": 35,
+       "views": 36,
        "likes": 1,
        "comments": 0
       },
@@ -294,7 +294,7 @@
        "title": "سورة البقرة (68-69) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/oALXmQPFTh4",
        "published": "2026-12-04T15:02:04Z",
-       "views": 24,
+       "views": 33,
        "likes": 1,
        "comments": 0
       },
@@ -863,8 +863,8 @@
       "followers": 27,
       "views": 3645,
       "posts_count": 20,
-      "views_recent": 3241,
-      "likes_recent": 293,
+      "views_recent": 3287,
+      "likes_recent": 294,
       "comments_recent": 1
      },
      "posts": [
@@ -873,8 +873,8 @@
        "title": "A Daily Dhikr for Forgiveness | Sahih Bukhari & Muslim #Shorts",
        "url": "https://youtube.com/shorts/4c2WHPq4JNs",
        "published": "2026-12-08T07:00:24Z",
-       "views": 87,
-       "likes": 7,
+       "views": 132,
+       "likes": 8,
        "comments": 1
       },
       {
@@ -936,7 +936,7 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 772,
+       "views": 773,
        "likes": 56,
        "comments": 0
       },
@@ -1161,7 +1161,7 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 7,
-      "views": 1912,
+      "views": 1913,
       "posts_count": 22,
       "views_recent": 1825,
       "likes_recent": 23,
@@ -1364,11 +1364,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 22,
-      "views": 7796,
+      "followers": 26,
+      "views": 7803,
       "posts_count": 13,
-      "views_recent": 7965,
-      "likes_recent": 206,
+      "views_recent": 8527,
+      "likes_recent": 231,
       "comments_recent": 1
      },
      "posts": [
@@ -1377,8 +1377,8 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 55,
-       "likes": 2,
+       "views": 605,
+       "likes": 27,
        "comments": 1
       },
       {
@@ -1422,7 +1422,7 @@
        "title": "ما فضل البدء باليمين في العناية الشخصية؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XvdysYkDJNE",
        "published": "2026-12-07T13:45:24Z",
-       "views": 531,
+       "views": 539,
        "likes": 15,
        "comments": 0
       },
@@ -1431,7 +1431,7 @@
        "title": "إذا لم يعجبك الطعام، ماذا تفعل؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/x8nYAnmL-L0",
        "published": "2026-12-03T04:30:58Z",
-       "views": 1103,
+       "views": 1104,
        "likes": 22,
        "comments": 0
       },
@@ -1476,7 +1476,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 635,
+       "views": 638,
        "likes": 6,
        "comments": 0
       },
@@ -4073,7 +4073,7 @@
     "followers": 1,
     "views": 680,
     "posts_count": 26,
-    "views_recent": 477,
+    "views_recent": 488,
     "likes_recent": 10,
     "comments_recent": 0
    },
@@ -4095,8 +4095,8 @@
     "followers": 27,
     "views": 3645,
     "posts_count": 20,
-    "views_recent": 3241,
-    "likes_recent": 293,
+    "views_recent": 3287,
+    "likes_recent": 294,
     "comments_recent": 1
    },
    "BaytAbuHamza/youtube": {
@@ -4107,18 +4107,18 @@
    },
    "AI/youtube": {
     "followers": 7,
-    "views": 1912,
+    "views": 1913,
     "posts_count": 22,
     "views_recent": 1825,
     "likes_recent": 23,
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 22,
-    "views": 7796,
+    "followers": 26,
+    "views": 7803,
     "posts_count": 13,
-    "views_recent": 7965,
-    "likes_recent": 206,
+    "views_recent": 8527,
+    "likes_recent": 231,
     "comments_recent": 1
    }
   }
