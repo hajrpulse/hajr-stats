@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T04:27:24+03:00",
+ "generated_at": "2026-12-08T05:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 678,
       "posts_count": 25,
-      "views_recent": 467,
+      "views_recent": 472,
       "likes_recent": 11,
       "comments_recent": 0
      },
@@ -240,7 +240,7 @@
        "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/88k3gK7Jgro",
        "published": "2026-12-07T15:02:10Z",
-       "views": 14,
+       "views": 19,
        "likes": 1,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9954
+      "views_recent": 9955
      },
      "posts": [
       {
@@ -1122,7 +1122,7 @@
        "title": "رهف رسمت عالحيط الجديد! | بيت أبو حمزة — الحلقة 2",
        "url": "https://youtube.com/shorts/GbzvvFq84Fs",
        "published": "2026-10-31T20:37:16+00:00",
-       "views": 86,
+       "views": 87,
        "likes": 10,
        "comments": null
       },
@@ -1367,7 +1367,7 @@
       "followers": 22,
       "views": 7255,
       "posts_count": 12,
-      "views_recent": 7899,
+      "views_recent": 7903,
       "likes_recent": 204,
       "comments_recent": 0
      },
@@ -1422,7 +1422,7 @@
        "title": "ما فضل البدء باليمين في العناية الشخصية؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XvdysYkDJNE",
        "published": "2026-12-07T13:45:24Z",
-       "views": 524,
+       "views": 528,
        "likes": 15,
        "comments": 0
       },
@@ -4073,7 +4073,7 @@
     "followers": 1,
     "views": 678,
     "posts_count": 25,
-    "views_recent": 467,
+    "views_recent": 472,
     "likes_recent": 11,
     "comments_recent": 0
    },
@@ -4103,7 +4103,7 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9954
+    "views_recent": 9955
    },
    "AI/youtube": {
     "followers": 7,
@@ -4117,7 +4117,7 @@
     "followers": 22,
     "views": 7255,
     "posts_count": 12,
-    "views_recent": 7899,
+    "views_recent": 7903,
     "likes_recent": 204,
     "comments_recent": 0
    }
