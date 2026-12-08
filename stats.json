@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T11:27:38+03:00",
+ "generated_at": "2026-12-08T12:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 680,
       "posts_count": 25,
-      "views_recent": 475,
+      "views_recent": 480,
       "likes_recent": 11,
       "comments_recent": 0
      },
@@ -240,7 +240,7 @@
        "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/88k3gK7Jgro",
        "published": "2026-12-07T15:02:10Z",
-       "views": 19,
+       "views": 24,
        "likes": 1,
        "comments": 0
       },
@@ -863,8 +863,8 @@
       "followers": 27,
       "views": 3645,
       "posts_count": 20,
-      "views_recent": 3172,
-      "likes_recent": 288,
+      "views_recent": 3174,
+      "likes_recent": 289,
       "comments_recent": 1
      },
      "posts": [
@@ -873,8 +873,8 @@
        "title": "A Daily Dhikr for Forgiveness | Sahih Bukhari & Muslim #Shorts",
        "url": "https://youtube.com/shorts/4c2WHPq4JNs",
        "published": "2026-12-08T07:00:24Z",
-       "views": 15,
-       "likes": 2,
+       "views": 17,
+       "likes": 3,
        "comments": 1
       },
       {
@@ -4073,7 +4073,7 @@
     "followers": 1,
     "views": 680,
     "posts_count": 25,
-    "views_recent": 475,
+    "views_recent": 480,
     "likes_recent": 11,
     "comments_recent": 0
    },
@@ -4095,8 +4095,8 @@
     "followers": 27,
     "views": 3645,
     "posts_count": 20,
-    "views_recent": 3172,
-    "likes_recent": 288,
+    "views_recent": 3174,
+    "likes_recent": 289,
     "comments_recent": 1
    },
    "BaytAbuHamza/youtube": {
