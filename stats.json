@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T10:27:23+03:00",
+ "generated_at": "2026-12-08T11:27:38+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -863,8 +863,8 @@
       "followers": 27,
       "views": 3645,
       "posts_count": 20,
-      "views_recent": 3162,
-      "likes_recent": 286,
+      "views_recent": 3172,
+      "likes_recent": 288,
       "comments_recent": 1
      },
      "posts": [
@@ -873,8 +873,8 @@
        "title": "A Daily Dhikr for Forgiveness | Sahih Bukhari & Muslim #Shorts",
        "url": "https://youtube.com/shorts/4c2WHPq4JNs",
        "published": "2026-12-08T07:00:24Z",
-       "views": 5,
-       "likes": 0,
+       "views": 15,
+       "likes": 2,
        "comments": 1
       },
       {
@@ -1367,7 +1367,7 @@
       "followers": 22,
       "views": 7796,
       "posts_count": 12,
-      "views_recent": 7906,
+      "views_recent": 7907,
       "likes_recent": 204,
       "comments_recent": 0
      },
@@ -1476,7 +1476,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 634,
+       "views": 635,
        "likes": 6,
        "comments": 0
       },
@@ -4095,8 +4095,8 @@
     "followers": 27,
     "views": 3645,
     "posts_count": 20,
-    "views_recent": 3162,
-    "likes_recent": 286,
+    "views_recent": 3172,
+    "likes_recent": 288,
     "comments_recent": 1
    },
    "BaytAbuHamza/youtube": {
@@ -4117,7 +4117,7 @@
     "followers": 22,
     "views": 7796,
     "posts_count": 12,
-    "views_recent": 7906,
+    "views_recent": 7907,
     "likes_recent": 204,
     "comments_recent": 0
    }
