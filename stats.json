@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:27:22+03:00",
+ "generated_at": "2026-12-09T00:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 718,
       "posts_count": 26,
-      "views_recent": 488,
+      "views_recent": 495,
       "likes_recent": 10,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (84) بصوت عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/7eAtMJuxnzc",
        "published": "2026-12-08T15:00:44Z",
-       "views": 0,
+       "views": 3,
        "likes": 0,
        "comments": 0
       },
@@ -258,7 +258,7 @@
        "title": "سورة البقرة (75-77) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/PxMR6NElol8",
        "published": "2026-12-06T21:00:55Z",
-       "views": 4,
+       "views": 5,
        "likes": 0,
        "comments": 0
       },
@@ -276,7 +276,7 @@
        "title": "سورة البقرة (73) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/hbzho1MJYCY",
        "published": "2026-12-05T15:00:41Z",
-       "views": 18,
+       "views": 20,
        "likes": 0,
        "comments": 0
       },
@@ -303,7 +303,7 @@
        "title": "سورة البقرة (66-67) بصوت عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/SRn1ZDqcJMA",
        "published": "2026-12-03T21:00:33Z",
-       "views": 4,
+       "views": 5,
        "likes": 1,
        "comments": 0
       },
@@ -863,8 +863,8 @@
       "followers": 27,
       "views": 3730,
       "posts_count": 20,
-      "views_recent": 3292,
-      "likes_recent": 295,
+      "views_recent": 3304,
+      "likes_recent": 296,
       "comments_recent": 1
      },
      "posts": [
@@ -873,8 +873,8 @@
        "title": "A Daily Dhikr for Forgiveness | Sahih Bukhari & Muslim #Shorts",
        "url": "https://youtube.com/shorts/4c2WHPq4JNs",
        "published": "2026-12-08T07:00:24Z",
-       "views": 137,
-       "likes": 9,
+       "views": 148,
+       "likes": 10,
        "comments": 1
       },
       {
@@ -936,7 +936,7 @@
        "title": "Truthfulness Leads to Paradise | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/v7M1BFE9LDk",
        "published": "2026-12-03T02:30:39Z",
-       "views": 773,
+       "views": 774,
        "likes": 56,
        "comments": 0
       },
@@ -1367,7 +1367,7 @@
       "followers": 26,
       "views": 7803,
       "posts_count": 13,
-      "views_recent": 8709,
+      "views_recent": 8747,
       "likes_recent": 230,
       "comments_recent": 1
      },
@@ -1377,7 +1377,7 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 780,
+       "views": 815,
        "likes": 26,
        "comments": 1
       },
@@ -1476,7 +1476,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 642,
+       "views": 645,
        "likes": 6,
        "comments": 0
       },
@@ -4118,6 +4118,68 @@
     "views": 7803,
     "posts_count": 13,
     "views_recent": 8709,
+    "likes_recent": 230,
+    "comments_recent": 1
+   }
+  },
+  "2026-12-09": {
+   "Pulse/youtube": {
+    "followers": 8,
+    "views": 13468,
+    "posts_count": 26,
+    "views_recent": 13408,
+    "likes_recent": 105,
+    "comments_recent": 2
+   },
+   "Quran/youtube": {
+    "followers": 1,
+    "views": 718,
+    "posts_count": 26,
+    "views_recent": 495,
+    "likes_recent": 10,
+    "comments_recent": 0
+   },
+   "Quran/instagram": {
+    "followers": 63,
+    "following": 0,
+    "posts_count": 44,
+    "likes_recent": 2109,
+    "comments_recent": 6,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 27,
+    "views": 3730,
+    "posts_count": 20,
+    "views_recent": 3304,
+    "likes_recent": 296,
+    "comments_recent": 1
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 58,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 9956
+   },
+   "AI/youtube": {
+    "followers": 7,
+    "views": 1913,
+    "posts_count": 22,
+    "views_recent": 1825,
+    "likes_recent": 23,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 26,
+    "views": 7803,
+    "posts_count": 13,
+    "views_recent": 8747,
     "likes_recent": 230,
     "comments_recent": 1
    }
