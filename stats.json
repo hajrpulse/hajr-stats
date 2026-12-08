@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:27:26+03:00",
+ "generated_at": "2026-12-08T16:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 680,
       "posts_count": 25,
-      "views_recent": 489,
+      "views_recent": 491,
       "likes_recent": 11,
       "comments_recent": 0
      },
@@ -267,7 +267,7 @@
        "title": "سورة البقرة (73) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/hbzho1MJYCY",
        "published": "2026-12-05T15:00:41Z",
-       "views": 17,
+       "views": 18,
        "likes": 0,
        "comments": 0
       },
@@ -285,7 +285,7 @@
        "title": "سورة البقرة (68-69) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/oALXmQPFTh4",
        "published": "2026-12-04T15:02:04Z",
-       "views": 23,
+       "views": 24,
        "likes": 1,
        "comments": 0
       },
@@ -863,8 +863,8 @@
       "followers": 27,
       "views": 3645,
       "posts_count": 20,
-      "views_recent": 3190,
-      "likes_recent": 290,
+      "views_recent": 3231,
+      "likes_recent": 292,
       "comments_recent": 1
      },
      "posts": [
@@ -873,8 +873,8 @@
        "title": "A Daily Dhikr for Forgiveness | Sahih Bukhari & Muslim #Shorts",
        "url": "https://youtube.com/shorts/4c2WHPq4JNs",
        "published": "2026-12-08T07:00:24Z",
-       "views": 36,
-       "likes": 4,
+       "views": 77,
+       "likes": 6,
        "comments": 1
       },
       {
@@ -4073,7 +4073,7 @@
     "followers": 1,
     "views": 680,
     "posts_count": 25,
-    "views_recent": 489,
+    "views_recent": 491,
     "likes_recent": 11,
     "comments_recent": 0
    },
@@ -4095,8 +4095,8 @@
     "followers": 27,
     "views": 3645,
     "posts_count": 20,
-    "views_recent": 3190,
-    "likes_recent": 290,
+    "views_recent": 3231,
+    "likes_recent": 292,
     "comments_recent": 1
    },
    "BaytAbuHamza/youtube": {
