@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T09:27:54+03:00",
+ "generated_at": "2026-12-08T10:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,7 +15,7 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 8,
-      "views": 13464,
+      "views": 13468,
       "posts_count": 26,
       "views_recent": 13408,
       "likes_recent": 105,
@@ -219,7 +219,7 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 678,
+      "views": 680,
       "posts_count": 25,
       "views_recent": 475,
       "likes_recent": 11,
@@ -862,12 +862,21 @@
      "totals": {
       "followers": 27,
       "views": 3645,
-      "posts_count": 19,
-      "views_recent": 3157,
+      "posts_count": 20,
+      "views_recent": 3162,
       "likes_recent": 286,
-      "comments_recent": 0
+      "comments_recent": 1
      },
      "posts": [
+      {
+       "id": "4c2WHPq4JNs",
+       "title": "A Daily Dhikr for Forgiveness | Sahih Bukhari & Muslim #Shorts",
+       "url": "https://youtube.com/shorts/4c2WHPq4JNs",
+       "published": "2026-12-08T07:00:24Z",
+       "views": 5,
+       "likes": 0,
+       "comments": 1
+      },
       {
        "id": "73_xrvT6F-E",
        "title": "Make Dua Between the Adhan and Iqamah | Sunan Abi Dawud #Shorts",
@@ -900,15 +909,6 @@
        "title": "The Heaviest Thing on Your Scale | Sunan al-Tirmidhi #Shorts",
        "url": "https://youtube.com/shorts/qr9ZtOgV_Gk",
        "published": "2026-12-07T19:30:52Z",
-       "views": 0,
-       "likes": 0,
-       "comments": 0
-      },
-      {
-       "id": "4c2WHPq4JNs",
-       "title": "A Daily Dhikr for Forgiveness | Sahih Bukhari & Muslim #Shorts",
-       "url": "https://youtube.com/shorts/4c2WHPq4JNs",
-       "published": "2026-12-07T19:30:33Z",
        "views": 0,
        "likes": 0,
        "comments": 0
@@ -1161,7 +1161,7 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 7,
-      "views": 1834,
+      "views": 1912,
       "posts_count": 22,
       "views_recent": 1825,
       "likes_recent": 23,
@@ -4063,7 +4063,7 @@
   "2026-12-08": {
    "Pulse/youtube": {
     "followers": 8,
-    "views": 13464,
+    "views": 13468,
     "posts_count": 26,
     "views_recent": 13408,
     "likes_recent": 105,
@@ -4071,7 +4071,7 @@
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 678,
+    "views": 680,
     "posts_count": 25,
     "views_recent": 475,
     "likes_recent": 11,
@@ -4094,10 +4094,10 @@
    "Sunnah/youtube": {
     "followers": 27,
     "views": 3645,
-    "posts_count": 19,
-    "views_recent": 3157,
+    "posts_count": 20,
+    "views_recent": 3162,
     "likes_recent": 286,
-    "comments_recent": 0
+    "comments_recent": 1
    },
    "BaytAbuHamza/youtube": {
     "followers": 58,
@@ -4107,7 +4107,7 @@
    },
    "AI/youtube": {
     "followers": 7,
-    "views": 1834,
+    "views": 1912,
     "posts_count": 22,
     "views_recent": 1825,
     "likes_recent": 23,
