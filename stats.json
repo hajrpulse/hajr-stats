@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:27:25+03:00",
+ "generated_at": "2026-12-09T17:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1069,7 +1069,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9959
+      "views_recent": 9963
      },
      "posts": [
       {
@@ -1104,7 +1104,7 @@
        "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
        "url": "https://youtube.com/shorts/uLKPXVYHdoE",
        "published": "2026-11-02T11:45:06+00:00",
-       "views": 2299,
+       "views": 2301,
        "likes": 30,
        "comments": null
       },
@@ -1140,7 +1140,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 229,
+       "views": 231,
        "likes": 13,
        "comments": null
       }
@@ -1367,7 +1367,7 @@
       "followers": 26,
       "views": 8680,
       "posts_count": 13,
-      "views_recent": 8816,
+      "views_recent": 8822,
       "likes_recent": 231,
       "comments_recent": 1
      },
@@ -1422,7 +1422,7 @@
        "title": "ما فضل البدء باليمين في العناية الشخصية؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XvdysYkDJNE",
        "published": "2026-12-07T13:45:24Z",
-       "views": 553,
+       "views": 559,
        "likes": 16,
        "comments": 0
       },
@@ -4165,7 +4165,7 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9959
+    "views_recent": 9963
    },
    "AI/youtube": {
     "followers": 7,
@@ -4179,7 +4179,7 @@
     "followers": 26,
     "views": 8680,
     "posts_count": 13,
-    "views_recent": 8816,
+    "views_recent": 8822,
     "likes_recent": 231,
     "comments_recent": 1
    }
