@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:27:25+03:00",
+ "generated_at": "2026-12-09T21:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 13469,
       "posts_count": 26,
-      "views_recent": 13409,
+      "views_recent": 13411,
       "likes_recent": 105,
       "comments_recent": 2
      },
@@ -81,7 +81,7 @@
        "title": "فتح مصر العثماني ١٥١٧ #Shorts",
        "url": "https://youtube.com/shorts/0ToFh7hlVHE",
        "published": "2026-11-26T16:00:43Z",
-       "views": 661,
+       "views": 662,
        "likes": 4,
        "comments": 0
       },
@@ -90,7 +90,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33Z",
-       "views": 1277,
+       "views": 1278,
        "likes": 10,
        "comments": 0
       },
@@ -863,7 +863,7 @@
       "followers": 28,
       "views": 3868,
       "posts_count": 21,
-      "views_recent": 3408,
+      "views_recent": 3413,
       "likes_recent": 302,
       "comments_recent": 2
      },
@@ -882,7 +882,7 @@
        "title": "A Daily Dhikr for Forgiveness | Sahih Bukhari & Muslim #Shorts",
        "url": "https://youtube.com/shorts/4c2WHPq4JNs",
        "published": "2026-12-08T07:00:24Z",
-       "views": 221,
+       "views": 226,
        "likes": 11,
        "comments": 1
       },
@@ -1069,7 +1069,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9963
+      "views_recent": 9964
      },
      "posts": [
       {
@@ -1131,7 +1131,7 @@
        "title": "انقطع النت في بيت أبو حمزة! | بيت أبو حمزة — الحلقة 1",
        "url": "https://youtube.com/shorts/HBW_BB901X0",
        "published": "2026-10-24T23:06:13+00:00",
-       "views": 180,
+       "views": 181,
        "likes": 18,
        "comments": null
       },
@@ -1364,11 +1364,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 26,
-      "views": 8680,
+      "followers": 28,
+      "views": 8711,
       "posts_count": 14,
-      "views_recent": 9050,
-      "likes_recent": 236,
+      "views_recent": 9739,
+      "likes_recent": 263,
       "comments_recent": 2
      },
      "posts": [
@@ -1377,8 +1377,8 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 227,
-       "likes": 5,
+       "views": 901,
+       "likes": 30,
        "comments": 1
       },
       {
@@ -1386,8 +1386,8 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 869,
-       "likes": 26,
+       "views": 881,
+       "likes": 28,
        "comments": 1
       },
       {
@@ -1422,7 +1422,7 @@
        "title": "ما فضل البدء باليمين في العناية الشخصية؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XvdysYkDJNE",
        "published": "2026-12-07T13:45:24Z",
-       "views": 559,
+       "views": 561,
        "likes": 16,
        "comments": 0
       },
@@ -1476,7 +1476,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 646,
+       "views": 647,
        "likes": 6,
        "comments": 0
       },
@@ -4127,7 +4127,7 @@
     "followers": 8,
     "views": 13469,
     "posts_count": 26,
-    "views_recent": 13409,
+    "views_recent": 13411,
     "likes_recent": 105,
     "comments_recent": 2
    },
@@ -4157,7 +4157,7 @@
     "followers": 28,
     "views": 3868,
     "posts_count": 21,
-    "views_recent": 3408,
+    "views_recent": 3413,
     "likes_recent": 302,
     "comments_recent": 2
    },
@@ -4165,7 +4165,7 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9963
+    "views_recent": 9964
    },
    "AI/youtube": {
     "followers": 7,
@@ -4176,11 +4176,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 26,
-    "views": 8680,
+    "followers": 28,
+    "views": 8711,
     "posts_count": 14,
-    "views_recent": 9050,
-    "likes_recent": 236,
+    "views_recent": 9739,
+    "likes_recent": 263,
     "comments_recent": 2
    }
   }
