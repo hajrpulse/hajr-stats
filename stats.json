@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:27:24+03:00",
+ "generated_at": "2026-12-09T18:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 751,
       "posts_count": 26,
-      "views_recent": 534,
+      "views_recent": 540,
       "likes_recent": 12,
       "comments_recent": 0
      },
@@ -249,7 +249,7 @@
        "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/88k3gK7Jgro",
        "published": "2026-12-07T15:02:10Z",
-       "views": 56,
+       "views": 62,
        "likes": 2,
        "comments": 0
       },
@@ -863,7 +863,7 @@
       "followers": 28,
       "views": 3868,
       "posts_count": 21,
-      "views_recent": 3399,
+      "views_recent": 3408,
       "likes_recent": 302,
       "comments_recent": 2
      },
@@ -873,7 +873,7 @@
        "title": "The Heaviest Thing on Your Scale | Sunan al-Tirmidhi #Shorts",
        "url": "https://youtube.com/shorts/qr9ZtOgV_Gk",
        "published": "2026-12-09T07:00:25Z",
-       "views": 28,
+       "views": 37,
        "likes": 5,
        "comments": 1
       },
@@ -1366,12 +1366,21 @@
      "totals": {
       "followers": 26,
       "views": 8680,
-      "posts_count": 13,
-      "views_recent": 8822,
-      "likes_recent": 231,
-      "comments_recent": 1
+      "posts_count": 14,
+      "views_recent": 9050,
+      "likes_recent": 236,
+      "comments_recent": 2
      },
      "posts": [
+      {
+       "id": "3c1txVdK1Vk",
+       "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
+       "url": "https://youtube.com/shorts/3c1txVdK1Vk",
+       "published": "2026-12-09T14:30:09Z",
+       "views": 227,
+       "likes": 5,
+       "comments": 1
+      },
       {
        "id": "XuuI_OZXoAM",
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
@@ -1404,15 +1413,6 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-07T18:39:36Z",
-       "views": 0,
-       "likes": 0,
-       "comments": 0
-      },
-      {
-       "id": "3c1txVdK1Vk",
-       "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
-       "url": "https://youtube.com/shorts/3c1txVdK1Vk",
-       "published": "2026-12-07T18:38:36Z",
        "views": 0,
        "likes": 0,
        "comments": 0
@@ -1476,7 +1476,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 645,
+       "views": 646,
        "likes": 6,
        "comments": 0
       },
@@ -4135,7 +4135,7 @@
     "followers": 1,
     "views": 751,
     "posts_count": 26,
-    "views_recent": 534,
+    "views_recent": 540,
     "likes_recent": 12,
     "comments_recent": 0
    },
@@ -4157,7 +4157,7 @@
     "followers": 28,
     "views": 3868,
     "posts_count": 21,
-    "views_recent": 3399,
+    "views_recent": 3408,
     "likes_recent": 302,
     "comments_recent": 2
    },
@@ -4178,10 +4178,10 @@
    "Shifa/youtube": {
     "followers": 26,
     "views": 8680,
-    "posts_count": 13,
-    "views_recent": 8822,
-    "likes_recent": 231,
-    "comments_recent": 1
+    "posts_count": 14,
+    "views_recent": 9050,
+    "likes_recent": 236,
+    "comments_recent": 2
    }
   }
  }
