@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T09:27:19+03:00",
+ "generated_at": "2026-12-09T10:27:19+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -223,7 +223,7 @@
       "views": 751,
       "posts_count": 26,
       "rss_error": "rss feed unavailable",
-      "views_recent": 505,
+      "views_recent": 507,
       "likes_recent": 10,
       "comments_recent": 0
      },
@@ -233,7 +233,7 @@
        "title": "سورة البقرة (84) بصوت عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/7eAtMJuxnzc",
        "published": "2026-12-08T15:00:44Z",
-       "views": 5,
+       "views": 6,
        "likes": 0,
        "comments": 0
       },
@@ -251,7 +251,7 @@
        "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/88k3gK7Jgro",
        "published": "2026-12-07T15:02:10Z",
-       "views": 44,
+       "views": 45,
        "likes": 1,
        "comments": 0
       },
@@ -421,7 +421,7 @@
       "followers": 63,
       "following": 0,
       "posts_count": 44,
-      "likes_recent": 2111,
+      "likes_recent": 2115,
       "comments_recent": 6,
       "views_recent": null
      },
@@ -432,7 +432,7 @@
        "url": "https://www.instagram.com/reel/DgqWHwZyWlX/",
        "published": "2026-12-07T21:01:26+0000",
        "type": "VIDEO",
-       "likes": 3,
+       "likes": 4,
        "comments": 0,
        "views": null
       },
@@ -442,7 +442,7 @@
        "url": "https://www.instagram.com/reel/DgqRFpFBw95/",
        "published": "2026-12-07T20:17:26+0000",
        "type": "VIDEO",
-       "likes": 216,
+       "likes": 217,
        "comments": 1,
        "views": null
       },
@@ -462,7 +462,7 @@
        "url": "https://www.instagram.com/reel/DgnIKB7K00z/",
        "published": "2026-12-06T15:01:42+0000",
        "type": "VIDEO",
-       "likes": 11,
+       "likes": 12,
        "comments": 0,
        "views": null
       },
@@ -492,7 +492,7 @@
        "url": "https://www.instagram.com/reel/Dgh-0QeirnB/",
        "published": "2026-12-04T15:04:02+0000",
        "type": "VIDEO",
-       "likes": 39,
+       "likes": 40,
        "comments": 0,
        "views": null
       },
@@ -864,13 +864,22 @@
      "totals": {
       "followers": 27,
       "views": 3868,
-      "posts_count": 20,
+      "posts_count": 21,
       "rss_error": "rss feed unavailable",
-      "views_recent": 3370,
+      "views_recent": 3372,
       "likes_recent": 297,
-      "comments_recent": 1
+      "comments_recent": 2
      },
      "posts": [
+      {
+       "id": "qr9ZtOgV_Gk",
+       "title": "The Heaviest Thing on Your Scale | Sunan al-Tirmidhi #Shorts",
+       "url": "https://youtube.com/shorts/qr9ZtOgV_Gk",
+       "published": "2026-12-09T07:00:25Z",
+       "views": 4,
+       "likes": 0,
+       "comments": 1
+      },
       {
        "id": "4c2WHPq4JNs",
        "title": "A Daily Dhikr for Forgiveness | Sahih Bukhari & Muslim #Shorts",
@@ -908,15 +917,6 @@
        "comments": 0
       },
       {
-       "id": "qr9ZtOgV_Gk",
-       "title": "The Heaviest Thing on Your Scale | Sunan al-Tirmidhi #Shorts",
-       "url": "https://youtube.com/shorts/qr9ZtOgV_Gk",
-       "published": "2026-12-07T19:30:52Z",
-       "views": 0,
-       "likes": 0,
-       "comments": 0
-      },
-      {
        "id": "OmwE2b3yGqI",
        "title": "Hadith of Intentions | Actions Are by Intentions • Sahih Bukhari & Muslim #Shorts",
        "url": "https://youtube.com/shorts/OmwE2b3yGqI",
@@ -930,7 +930,7 @@
        "title": "When Allah Wishes Good for Someone | Sahih al-Bukhari & Muslim Hadith #Shorts",
        "url": "https://youtube.com/shorts/j6mlCzyQsEM",
        "published": "2026-12-05T04:10:40Z",
-       "views": 958,
+       "views": 956,
        "likes": 91,
        "comments": 0
       },
@@ -1301,7 +1301,7 @@
       "posts_count": 13,
       "rss_error": "rss feed unavailable",
       "views_recent": 8802,
-      "likes_recent": 230,
+      "likes_recent": 231,
       "comments_recent": 1
      },
      "posts": [
@@ -1356,7 +1356,7 @@
        "url": "https://youtube.com/shorts/XvdysYkDJNE",
        "published": "2026-12-07T13:45:24Z",
        "views": 549,
-       "likes": 15,
+       "likes": 16,
        "comments": 0
       },
       {
@@ -4070,7 +4070,7 @@
     "views": 751,
     "posts_count": 26,
     "rss_error": "rss feed unavailable",
-    "views_recent": 505,
+    "views_recent": 507,
     "likes_recent": 10,
     "comments_recent": 0
    },
@@ -4078,7 +4078,7 @@
     "followers": 63,
     "following": 0,
     "posts_count": 44,
-    "likes_recent": 2111,
+    "likes_recent": 2115,
     "comments_recent": 6,
     "views_recent": null
    },
@@ -4091,11 +4091,11 @@
    "Sunnah/youtube": {
     "followers": 27,
     "views": 3868,
-    "posts_count": 20,
+    "posts_count": 21,
     "rss_error": "rss feed unavailable",
-    "views_recent": 3370,
+    "views_recent": 3372,
     "likes_recent": 297,
-    "comments_recent": 1
+    "comments_recent": 2
    },
    "BaytAbuHamza/youtube": {
     "followers": 58,
@@ -4119,7 +4119,7 @@
     "posts_count": 13,
     "rss_error": "rss feed unavailable",
     "views_recent": 8802,
-    "likes_recent": 230,
+    "likes_recent": 231,
     "comments_recent": 1
    }
   }
