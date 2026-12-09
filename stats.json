@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T10:27:19+03:00",
+ "generated_at": "2026-12-09T11:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,6 @@
       "followers": 8,
       "views": 13469,
       "posts_count": 26,
-      "rss_error": "rss feed unavailable",
       "views_recent": 13409,
       "likes_recent": 105,
       "comments_recent": 2
@@ -222,9 +221,8 @@
       "followers": 1,
       "views": 751,
       "posts_count": 26,
-      "rss_error": "rss feed unavailable",
-      "views_recent": 507,
-      "likes_recent": 10,
+      "views_recent": 508,
+      "likes_recent": 11,
       "comments_recent": 0
      },
      "posts": [
@@ -296,7 +294,7 @@
        "title": "سورة البقرة (68-69) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/oALXmQPFTh4",
        "published": "2026-12-04T15:02:04Z",
-       "views": 33,
+       "views": 34,
        "likes": 1,
        "comments": 0
       },
@@ -378,7 +376,7 @@
        "url": "https://youtube.com/shorts/22P7NhUyQfY",
        "published": "2026-11-24T15:02:47Z",
        "views": 34,
-       "likes": 0,
+       "likes": 1,
        "comments": 0
       },
       {
@@ -865,9 +863,8 @@
       "followers": 27,
       "views": 3868,
       "posts_count": 21,
-      "rss_error": "rss feed unavailable",
-      "views_recent": 3372,
-      "likes_recent": 297,
+      "views_recent": 3378,
+      "likes_recent": 298,
       "comments_recent": 2
      },
      "posts": [
@@ -876,8 +873,8 @@
        "title": "The Heaviest Thing on Your Scale | Sunan al-Tirmidhi #Shorts",
        "url": "https://youtube.com/shorts/qr9ZtOgV_Gk",
        "published": "2026-12-09T07:00:25Z",
-       "views": 4,
-       "likes": 0,
+       "views": 10,
+       "likes": 1,
        "comments": 1
       },
       {
@@ -1072,10 +1069,82 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "rss_error": "rss feed unavailable",
-      "views_recent": 0
+      "views_recent": 9958
      },
-     "posts": []
+     "posts": [
+      {
+       "id": "DwqPvrWsM4Y",
+       "title": "أبو واصف وخصم الـ100% | بيت أبو حمزة — شورت 03",
+       "url": "https://youtube.com/shorts/DwqPvrWsM4Y",
+       "published": "2026-11-09T19:12:06+00:00",
+       "views": 91,
+       "likes": 7,
+       "comments": null
+      },
+      {
+       "id": "WhlqA0Uxb9M",
+       "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
+       "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
+       "published": "2026-11-08T13:00:11+00:00",
+       "views": 6893,
+       "likes": 127,
+       "comments": null
+      },
+      {
+       "id": "LWBsHc5WW1E",
+       "title": "الريموت المفقود! | بيت أبو حمزة — الحلقة 4",
+       "url": "https://youtube.com/shorts/LWBsHc5WW1E",
+       "published": "2026-11-08T11:53:31+00:00",
+       "views": 81,
+       "likes": 8,
+       "comments": null
+      },
+      {
+       "id": "uLKPXVYHdoE",
+       "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
+       "url": "https://youtube.com/shorts/uLKPXVYHdoE",
+       "published": "2026-11-02T11:45:06+00:00",
+       "views": 2299,
+       "likes": 30,
+       "comments": null
+      },
+      {
+       "id": "WVQYQ2I0Xv4",
+       "title": "سيدي وستي جايين! | بيت أبو حمزة — الحلقة 3",
+       "url": "https://youtube.com/shorts/WVQYQ2I0Xv4",
+       "published": "2026-11-01T04:22:24+00:00",
+       "views": 98,
+       "likes": 11,
+       "comments": null
+      },
+      {
+       "id": "GbzvvFq84Fs",
+       "title": "رهف رسمت عالحيط الجديد! | بيت أبو حمزة — الحلقة 2",
+       "url": "https://youtube.com/shorts/GbzvvFq84Fs",
+       "published": "2026-10-31T20:37:16+00:00",
+       "views": 87,
+       "likes": 10,
+       "comments": null
+      },
+      {
+       "id": "HBW_BB901X0",
+       "title": "انقطع النت في بيت أبو حمزة! | بيت أبو حمزة — الحلقة 1",
+       "url": "https://youtube.com/shorts/HBW_BB901X0",
+       "published": "2026-10-24T23:06:13+00:00",
+       "views": 180,
+       "likes": 18,
+       "comments": null
+      },
+      {
+       "id": "IrN8NAUu0GM",
+       "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
+       "url": "https://youtube.com/shorts/IrN8NAUu0GM",
+       "published": "2026-10-24T20:28:27+00:00",
+       "views": 229,
+       "likes": 13,
+       "comments": null
+      }
+     ]
     }
    ]
   },
@@ -1094,7 +1163,6 @@
       "followers": 7,
       "views": 1913,
       "posts_count": 22,
-      "rss_error": "rss feed unavailable",
       "views_recent": 1825,
       "likes_recent": 23,
       "comments_recent": 0
@@ -1299,8 +1367,7 @@
       "followers": 26,
       "views": 8680,
       "posts_count": 13,
-      "rss_error": "rss feed unavailable",
-      "views_recent": 8802,
+      "views_recent": 8803,
       "likes_recent": 231,
       "comments_recent": 1
      },
@@ -1355,7 +1422,7 @@
        "title": "ما فضل البدء باليمين في العناية الشخصية؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XvdysYkDJNE",
        "published": "2026-12-07T13:45:24Z",
-       "views": 549,
+       "views": 550,
        "likes": 16,
        "comments": 0
       },
@@ -4060,7 +4127,6 @@
     "followers": 8,
     "views": 13469,
     "posts_count": 26,
-    "rss_error": "rss feed unavailable",
     "views_recent": 13409,
     "likes_recent": 105,
     "comments_recent": 2
@@ -4069,9 +4135,8 @@
     "followers": 1,
     "views": 751,
     "posts_count": 26,
-    "rss_error": "rss feed unavailable",
-    "views_recent": 507,
-    "likes_recent": 10,
+    "views_recent": 508,
+    "likes_recent": 11,
     "comments_recent": 0
    },
    "Quran/instagram": {
@@ -4092,23 +4157,20 @@
     "followers": 27,
     "views": 3868,
     "posts_count": 21,
-    "rss_error": "rss feed unavailable",
-    "views_recent": 3372,
-    "likes_recent": 297,
+    "views_recent": 3378,
+    "likes_recent": 298,
     "comments_recent": 2
    },
    "BaytAbuHamza/youtube": {
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "rss_error": "rss feed unavailable",
-    "views_recent": 0
+    "views_recent": 9958
    },
    "AI/youtube": {
     "followers": 7,
     "views": 1913,
     "posts_count": 22,
-    "rss_error": "rss feed unavailable",
     "views_recent": 1825,
     "likes_recent": 23,
     "comments_recent": 0
@@ -4117,8 +4179,7 @@
     "followers": 26,
     "views": 8680,
     "posts_count": 13,
-    "rss_error": "rss feed unavailable",
-    "views_recent": 8802,
+    "views_recent": 8803,
     "likes_recent": 231,
     "comments_recent": 1
    }
