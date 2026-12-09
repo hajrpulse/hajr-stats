@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T22:27:22+03:00",
+ "generated_at": "2026-12-09T23:27:27+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -419,7 +419,7 @@
       "followers": 63,
       "following": 0,
       "posts_count": 44,
-      "likes_recent": 2115,
+      "likes_recent": 2114,
       "comments_recent": 6,
       "views_recent": null
      },
@@ -590,7 +590,7 @@
        "url": "https://www.instagram.com/reel/DgGTf5OBSHj/",
        "published": "2026-11-23T21:05:51+0000",
        "type": "VIDEO",
-       "likes": 177,
+       "likes": 176,
        "comments": 1,
        "views": null
       },
@@ -861,9 +861,9 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 28,
-      "views": 3868,
+      "views": 3898,
       "posts_count": 21,
-      "views_recent": 3416,
+      "views_recent": 3417,
       "likes_recent": 303,
       "comments_recent": 2
      },
@@ -873,7 +873,7 @@
        "title": "The Heaviest Thing on Your Scale | Sunan al-Tirmidhi #Shorts",
        "url": "https://youtube.com/shorts/qr9ZtOgV_Gk",
        "published": "2026-12-09T07:00:25Z",
-       "views": 40,
+       "views": 41,
        "likes": 6,
        "comments": 1
       },
@@ -4143,7 +4143,7 @@
     "followers": 63,
     "following": 0,
     "posts_count": 44,
-    "likes_recent": 2115,
+    "likes_recent": 2114,
     "comments_recent": 6,
     "views_recent": null
    },
@@ -4155,9 +4155,9 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 28,
-    "views": 3868,
+    "views": 3898,
     "posts_count": 21,
-    "views_recent": 3416,
+    "views_recent": 3417,
     "likes_recent": 303,
     "comments_recent": 2
    },
