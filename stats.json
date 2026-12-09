@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:27:23+03:00",
+ "generated_at": "2026-12-09T22:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -219,7 +219,7 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 751,
+      "views": 779,
       "posts_count": 26,
       "views_recent": 540,
       "likes_recent": 12,
@@ -863,8 +863,8 @@
       "followers": 28,
       "views": 3868,
       "posts_count": 21,
-      "views_recent": 3413,
-      "likes_recent": 302,
+      "views_recent": 3416,
+      "likes_recent": 303,
       "comments_recent": 2
      },
      "posts": [
@@ -873,8 +873,8 @@
        "title": "The Heaviest Thing on Your Scale | Sunan al-Tirmidhi #Shorts",
        "url": "https://youtube.com/shorts/qr9ZtOgV_Gk",
        "published": "2026-12-09T07:00:25Z",
-       "views": 37,
-       "likes": 5,
+       "views": 40,
+       "likes": 6,
        "comments": 1
       },
       {
@@ -1367,7 +1367,7 @@
       "followers": 28,
       "views": 8711,
       "posts_count": 14,
-      "views_recent": 9739,
+      "views_recent": 9988,
       "likes_recent": 263,
       "comments_recent": 2
      },
@@ -1377,7 +1377,7 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 901,
+       "views": 1150,
        "likes": 30,
        "comments": 1
       },
@@ -4133,7 +4133,7 @@
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 751,
+    "views": 779,
     "posts_count": 26,
     "views_recent": 540,
     "likes_recent": 12,
@@ -4157,8 +4157,8 @@
     "followers": 28,
     "views": 3868,
     "posts_count": 21,
-    "views_recent": 3413,
-    "likes_recent": 302,
+    "views_recent": 3416,
+    "likes_recent": 303,
     "comments_recent": 2
    },
    "BaytAbuHamza/youtube": {
@@ -4179,7 +4179,7 @@
     "followers": 28,
     "views": 8711,
     "posts_count": 14,
-    "views_recent": 9739,
+    "views_recent": 9988,
     "likes_recent": 263,
     "comments_recent": 2
    }
