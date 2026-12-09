@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T04:27:18+03:00",
+ "generated_at": "2026-12-09T07:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 718,
       "posts_count": 26,
-      "views_recent": 503,
+      "views_recent": 505,
       "likes_recent": 10,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (84) بصوت عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/7eAtMJuxnzc",
        "published": "2026-12-08T15:00:44Z",
-       "views": 4,
+       "views": 5,
        "likes": 0,
        "comments": 0
       },
@@ -249,7 +249,7 @@
        "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/88k3gK7Jgro",
        "published": "2026-12-07T15:02:10Z",
-       "views": 43,
+       "views": 44,
        "likes": 1,
        "comments": 0
       },
@@ -863,7 +863,7 @@
       "followers": 27,
       "views": 3730,
       "posts_count": 20,
-      "views_recent": 3331,
+      "views_recent": 3370,
       "likes_recent": 297,
       "comments_recent": 1
      },
@@ -873,7 +873,7 @@
        "title": "A Daily Dhikr for Forgiveness | Sahih Bukhari & Muslim #Shorts",
        "url": "https://youtube.com/shorts/4c2WHPq4JNs",
        "published": "2026-12-08T07:00:24Z",
-       "views": 182,
+       "views": 221,
        "likes": 11,
        "comments": 1
       },
@@ -1367,7 +1367,7 @@
       "followers": 26,
       "views": 7803,
       "posts_count": 13,
-      "views_recent": 8801,
+      "views_recent": 8802,
       "likes_recent": 230,
       "comments_recent": 1
      },
@@ -1377,7 +1377,7 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 859,
+       "views": 860,
        "likes": 26,
        "comments": 1
       },
@@ -4135,7 +4135,7 @@
     "followers": 1,
     "views": 718,
     "posts_count": 26,
-    "views_recent": 503,
+    "views_recent": 505,
     "likes_recent": 10,
     "comments_recent": 0
    },
@@ -4157,7 +4157,7 @@
     "followers": 27,
     "views": 3730,
     "posts_count": 20,
-    "views_recent": 3331,
+    "views_recent": 3370,
     "likes_recent": 297,
     "comments_recent": 1
    },
@@ -4179,7 +4179,7 @@
     "followers": 26,
     "views": 7803,
     "posts_count": 13,
-    "views_recent": 8801,
+    "views_recent": 8802,
     "likes_recent": 230,
     "comments_recent": 1
    }
