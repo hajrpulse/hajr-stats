@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T13:27:22+03:00",
+ "generated_at": "2026-12-09T14:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 751,
       "posts_count": 26,
-      "views_recent": 516,
+      "views_recent": 526,
       "likes_recent": 11,
       "comments_recent": 0
      },
@@ -249,7 +249,7 @@
        "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/88k3gK7Jgro",
        "published": "2026-12-07T15:02:10Z",
-       "views": 45,
+       "views": 54,
        "likes": 1,
        "comments": 0
       },
@@ -285,7 +285,7 @@
        "title": "سورة البقرة (70-72) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/b6-GV4-a_EY",
        "published": "2026-12-05T00:56:13Z",
-       "views": 34,
+       "views": 35,
        "likes": 2,
        "comments": 0
       },
@@ -860,11 +860,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
-      "followers": 27,
+      "followers": 28,
       "views": 3868,
       "posts_count": 21,
-      "views_recent": 3382,
-      "likes_recent": 299,
+      "views_recent": 3399,
+      "likes_recent": 302,
       "comments_recent": 2
      },
      "posts": [
@@ -873,8 +873,8 @@
        "title": "The Heaviest Thing on Your Scale | Sunan al-Tirmidhi #Shorts",
        "url": "https://youtube.com/shorts/qr9ZtOgV_Gk",
        "published": "2026-12-09T07:00:25Z",
-       "views": 14,
-       "likes": 2,
+       "views": 28,
+       "likes": 5,
        "comments": 1
       },
       {
@@ -927,7 +927,7 @@
        "title": "When Allah Wishes Good for Someone | Sahih al-Bukhari & Muslim Hadith #Shorts",
        "url": "https://youtube.com/shorts/j6mlCzyQsEM",
        "published": "2026-12-05T04:10:40Z",
-       "views": 956,
+       "views": 959,
        "likes": 91,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9958
+      "views_recent": 9959
      },
      "posts": [
       {
@@ -1113,7 +1113,7 @@
        "title": "سيدي وستي جايين! | بيت أبو حمزة — الحلقة 3",
        "url": "https://youtube.com/shorts/WVQYQ2I0Xv4",
        "published": "2026-11-01T04:22:24+00:00",
-       "views": 98,
+       "views": 99,
        "likes": 11,
        "comments": null
       },
@@ -1367,7 +1367,7 @@
       "followers": 26,
       "views": 8680,
       "posts_count": 13,
-      "views_recent": 8803,
+      "views_recent": 8813,
       "likes_recent": 231,
       "comments_recent": 1
      },
@@ -1377,7 +1377,7 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 860,
+       "views": 866,
        "likes": 26,
        "comments": 1
       },
@@ -1422,7 +1422,7 @@
        "title": "ما فضل البدء باليمين في العناية الشخصية؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XvdysYkDJNE",
        "published": "2026-12-07T13:45:24Z",
-       "views": 550,
+       "views": 553,
        "likes": 16,
        "comments": 0
       },
@@ -1431,7 +1431,7 @@
        "title": "إذا لم يعجبك الطعام، ماذا تفعل؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/x8nYAnmL-L0",
        "published": "2026-12-03T04:30:58Z",
-       "views": 1104,
+       "views": 1105,
        "likes": 22,
        "comments": 0
       },
@@ -4135,7 +4135,7 @@
     "followers": 1,
     "views": 751,
     "posts_count": 26,
-    "views_recent": 516,
+    "views_recent": 526,
     "likes_recent": 11,
     "comments_recent": 0
    },
@@ -4154,18 +4154,18 @@
    },
    "Quran/tiktok": {},
    "Sunnah/youtube": {
-    "followers": 27,
+    "followers": 28,
     "views": 3868,
     "posts_count": 21,
-    "views_recent": 3382,
-    "likes_recent": 299,
+    "views_recent": 3399,
+    "likes_recent": 302,
     "comments_recent": 2
    },
    "BaytAbuHamza/youtube": {
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9958
+    "views_recent": 9959
    },
    "AI/youtube": {
     "followers": 7,
@@ -4179,7 +4179,7 @@
     "followers": 26,
     "views": 8680,
     "posts_count": 13,
-    "views_recent": 8803,
+    "views_recent": 8813,
     "likes_recent": 231,
     "comments_recent": 1
    }
