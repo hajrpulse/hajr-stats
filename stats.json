@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T15:27:24+03:00",
+ "generated_at": "2026-12-09T16:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 751,
       "posts_count": 26,
-      "views_recent": 530,
+      "views_recent": 534,
       "likes_recent": 12,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (84) بصوت عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/7eAtMJuxnzc",
        "published": "2026-12-08T15:00:44Z",
-       "views": 12,
+       "views": 15,
        "likes": 0,
        "comments": 0
       },
@@ -240,7 +240,7 @@
        "title": "سورة البقرة (81-83) بصوت سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/4jucsJByjug",
        "published": "2026-12-07T21:00:38Z",
-       "views": 7,
+       "views": 8,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9963
+      "views_recent": 9959
      },
      "posts": [
       {
@@ -1104,7 +1104,7 @@
        "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
        "url": "https://youtube.com/shorts/uLKPXVYHdoE",
        "published": "2026-11-02T11:45:06+00:00",
-       "views": 2301,
+       "views": 2299,
        "likes": 30,
        "comments": null
       },
@@ -1140,7 +1140,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 231,
+       "views": 229,
        "likes": 13,
        "comments": null
       }
@@ -1367,7 +1367,7 @@
       "followers": 26,
       "views": 8680,
       "posts_count": 13,
-      "views_recent": 8813,
+      "views_recent": 8816,
       "likes_recent": 231,
       "comments_recent": 1
      },
@@ -1377,7 +1377,7 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 866,
+       "views": 869,
        "likes": 26,
        "comments": 1
       },
@@ -4135,7 +4135,7 @@
     "followers": 1,
     "views": 751,
     "posts_count": 26,
-    "views_recent": 530,
+    "views_recent": 534,
     "likes_recent": 12,
     "comments_recent": 0
    },
@@ -4165,7 +4165,7 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9963
+    "views_recent": 9959
    },
    "AI/youtube": {
     "followers": 7,
@@ -4179,7 +4179,7 @@
     "followers": 26,
     "views": 8680,
     "posts_count": 13,
-    "views_recent": 8813,
+    "views_recent": 8816,
     "likes_recent": 231,
     "comments_recent": 1
    }
