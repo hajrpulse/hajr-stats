@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T23:27:27+03:00",
+ "generated_at": "2026-12-10T00:27:19+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 13469,
       "posts_count": 26,
-      "views_recent": 13411,
+      "views_recent": 13412,
       "likes_recent": 105,
       "comments_recent": 2
      },
@@ -117,7 +117,7 @@
        "title": "سقوط بغداد ١٢٥٨: يوم سقوط دار السلام #Shorts",
        "url": "https://youtube.com/shorts/ix0HEYurw-M",
        "published": "2026-11-22T16:00:34Z",
-       "views": 1203,
+       "views": 1204,
        "likes": 9,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 779,
       "posts_count": 26,
-      "views_recent": 540,
+      "views_recent": 541,
       "likes_recent": 12,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (84) بصوت عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/7eAtMJuxnzc",
        "published": "2026-12-08T15:00:44Z",
-       "views": 15,
+       "views": 16,
        "likes": 0,
        "comments": 0
       },
@@ -1367,7 +1367,7 @@
       "followers": 28,
       "views": 8711,
       "posts_count": 14,
-      "views_recent": 9988,
+      "views_recent": 10022,
       "likes_recent": 263,
       "comments_recent": 2
      },
@@ -1386,7 +1386,7 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 881,
+       "views": 915,
        "likes": 28,
        "comments": 1
       },
@@ -4180,6 +4180,68 @@
     "views": 8711,
     "posts_count": 14,
     "views_recent": 9988,
+    "likes_recent": 263,
+    "comments_recent": 2
+   }
+  },
+  "2026-12-10": {
+   "Pulse/youtube": {
+    "followers": 8,
+    "views": 13469,
+    "posts_count": 26,
+    "views_recent": 13412,
+    "likes_recent": 105,
+    "comments_recent": 2
+   },
+   "Quran/youtube": {
+    "followers": 1,
+    "views": 779,
+    "posts_count": 26,
+    "views_recent": 541,
+    "likes_recent": 12,
+    "comments_recent": 0
+   },
+   "Quran/instagram": {
+    "followers": 63,
+    "following": 0,
+    "posts_count": 44,
+    "likes_recent": 2114,
+    "comments_recent": 6,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 28,
+    "views": 3898,
+    "posts_count": 21,
+    "views_recent": 3417,
+    "likes_recent": 303,
+    "comments_recent": 2
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 58,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 9964
+   },
+   "AI/youtube": {
+    "followers": 7,
+    "views": 1913,
+    "posts_count": 22,
+    "views_recent": 1825,
+    "likes_recent": 23,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 28,
+    "views": 8711,
+    "posts_count": 14,
+    "views_recent": 10022,
     "likes_recent": 263,
     "comments_recent": 2
    }
