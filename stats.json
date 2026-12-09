@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T08:27:23+03:00",
+ "generated_at": "2026-12-09T09:27:19+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,6 +17,7 @@
       "followers": 8,
       "views": 13469,
       "posts_count": 26,
+      "rss_error": "rss feed unavailable",
       "views_recent": 13409,
       "likes_recent": 105,
       "comments_recent": 2
@@ -221,6 +222,7 @@
       "followers": 1,
       "views": 751,
       "posts_count": 26,
+      "rss_error": "rss feed unavailable",
       "views_recent": 505,
       "likes_recent": 10,
       "comments_recent": 0
@@ -861,8 +863,9 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 27,
-      "views": 3730,
+      "views": 3868,
       "posts_count": 20,
+      "rss_error": "rss feed unavailable",
       "views_recent": 3370,
       "likes_recent": 297,
       "comments_recent": 1
@@ -1069,82 +1072,10 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9956
+      "rss_error": "rss feed unavailable",
+      "views_recent": 0
      },
-     "posts": [
-      {
-       "id": "DwqPvrWsM4Y",
-       "title": "أبو واصف وخصم الـ100% | بيت أبو حمزة — شورت 03",
-       "url": "https://youtube.com/shorts/DwqPvrWsM4Y",
-       "published": "2026-11-09T19:12:06+00:00",
-       "views": 91,
-       "likes": 7,
-       "comments": null
-      },
-      {
-       "id": "WhlqA0Uxb9M",
-       "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
-       "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
-       "published": "2026-11-08T13:00:11+00:00",
-       "views": 6893,
-       "likes": 127,
-       "comments": null
-      },
-      {
-       "id": "LWBsHc5WW1E",
-       "title": "الريموت المفقود! | بيت أبو حمزة — الحلقة 4",
-       "url": "https://youtube.com/shorts/LWBsHc5WW1E",
-       "published": "2026-11-08T11:53:31+00:00",
-       "views": 81,
-       "likes": 8,
-       "comments": null
-      },
-      {
-       "id": "uLKPXVYHdoE",
-       "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
-       "url": "https://youtube.com/shorts/uLKPXVYHdoE",
-       "published": "2026-11-02T11:45:06+00:00",
-       "views": 2297,
-       "likes": 30,
-       "comments": null
-      },
-      {
-       "id": "WVQYQ2I0Xv4",
-       "title": "سيدي وستي جايين! | بيت أبو حمزة — الحلقة 3",
-       "url": "https://youtube.com/shorts/WVQYQ2I0Xv4",
-       "published": "2026-11-01T04:22:24+00:00",
-       "views": 98,
-       "likes": 11,
-       "comments": null
-      },
-      {
-       "id": "GbzvvFq84Fs",
-       "title": "رهف رسمت عالحيط الجديد! | بيت أبو حمزة — الحلقة 2",
-       "url": "https://youtube.com/shorts/GbzvvFq84Fs",
-       "published": "2026-10-31T20:37:16+00:00",
-       "views": 87,
-       "likes": 10,
-       "comments": null
-      },
-      {
-       "id": "HBW_BB901X0",
-       "title": "انقطع النت في بيت أبو حمزة! | بيت أبو حمزة — الحلقة 1",
-       "url": "https://youtube.com/shorts/HBW_BB901X0",
-       "published": "2026-10-24T23:06:13+00:00",
-       "views": 180,
-       "likes": 18,
-       "comments": null
-      },
-      {
-       "id": "IrN8NAUu0GM",
-       "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
-       "url": "https://youtube.com/shorts/IrN8NAUu0GM",
-       "published": "2026-10-24T20:28:27+00:00",
-       "views": 229,
-       "likes": 13,
-       "comments": null
-      }
-     ]
+     "posts": []
     }
    ]
   },
@@ -1163,6 +1094,7 @@
       "followers": 7,
       "views": 1913,
       "posts_count": 22,
+      "rss_error": "rss feed unavailable",
       "views_recent": 1825,
       "likes_recent": 23,
       "comments_recent": 0
@@ -1367,6 +1299,7 @@
       "followers": 26,
       "views": 8680,
       "posts_count": 13,
+      "rss_error": "rss feed unavailable",
       "views_recent": 8802,
       "likes_recent": 230,
       "comments_recent": 1
@@ -4127,6 +4060,7 @@
     "followers": 8,
     "views": 13469,
     "posts_count": 26,
+    "rss_error": "rss feed unavailable",
     "views_recent": 13409,
     "likes_recent": 105,
     "comments_recent": 2
@@ -4135,6 +4069,7 @@
     "followers": 1,
     "views": 751,
     "posts_count": 26,
+    "rss_error": "rss feed unavailable",
     "views_recent": 505,
     "likes_recent": 10,
     "comments_recent": 0
@@ -4155,8 +4090,9 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 27,
-    "views": 3730,
+    "views": 3868,
     "posts_count": 20,
+    "rss_error": "rss feed unavailable",
     "views_recent": 3370,
     "likes_recent": 297,
     "comments_recent": 1
@@ -4165,12 +4101,14 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9956
+    "rss_error": "rss feed unavailable",
+    "views_recent": 0
    },
    "AI/youtube": {
     "followers": 7,
     "views": 1913,
     "posts_count": 22,
+    "rss_error": "rss feed unavailable",
     "views_recent": 1825,
     "likes_recent": 23,
     "comments_recent": 0
@@ -4179,6 +4117,7 @@
     "followers": 26,
     "views": 8680,
     "posts_count": 13,
+    "rss_error": "rss feed unavailable",
     "views_recent": 8802,
     "likes_recent": 230,
     "comments_recent": 1
