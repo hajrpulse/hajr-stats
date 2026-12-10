@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T10:27:19+03:00",
+ "generated_at": "2026-12-10T11:27:20+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1069,15 +1069,24 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9967
+      "views_recent": 9974
      },
      "posts": [
+      {
+       "id": "WwIEUPZXdn4",
+       "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
+       "url": "https://youtube.com/shorts/WwIEUPZXdn4",
+       "published": "2026-12-10T07:32:45+00:00",
+       "views": 3,
+       "likes": 0,
+       "comments": null
+      },
       {
        "id": "UCh492BTsVw",
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 2,
+       "views": 6,
        "likes": 0,
        "comments": null
       },
@@ -1376,7 +1385,7 @@
       "followers": 29,
       "views": 10013,
       "posts_count": 14,
-      "views_recent": 10225,
+      "views_recent": 10253,
       "likes_recent": 266,
       "comments_recent": 2
      },
@@ -1386,7 +1395,7 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1316,
+       "views": 1344,
        "likes": 32,
        "comments": 1
       },
@@ -4236,7 +4245,7 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9967
+    "views_recent": 9974
    },
    "AI/youtube": {
     "followers": 7,
@@ -4250,7 +4259,7 @@
     "followers": 29,
     "views": 10013,
     "posts_count": 14,
-    "views_recent": 10225,
+    "views_recent": 10253,
     "likes_recent": 266,
     "comments_recent": 2
    }
