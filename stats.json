@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T02:27:20+03:00",
+ "generated_at": "2026-12-10T03:27:20+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -416,7 +416,7 @@
      ],
      "handle": "@hajrquran.official",
      "totals": {
-      "followers": 63,
+      "followers": 62,
       "following": 0,
       "posts_count": 44,
       "likes_recent": 2114,
@@ -1072,6 +1072,15 @@
       "views_recent": 9964
      },
      "posts": [
+      {
+       "id": "UCh492BTsVw",
+       "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
+       "url": "https://youtube.com/shorts/UCh492BTsVw",
+       "published": "2026-12-10T00:07:13+00:00",
+       "views": 0,
+       "likes": 0,
+       "comments": null
+      },
       {
        "id": "DwqPvrWsM4Y",
        "title": "أبو واصف وخصم الـ100% | بيت أبو حمزة — شورت 03",
@@ -4202,7 +4211,7 @@
     "comments_recent": 0
    },
    "Quran/instagram": {
-    "followers": 63,
+    "followers": 62,
     "following": 0,
     "posts_count": 44,
     "likes_recent": 2114,
