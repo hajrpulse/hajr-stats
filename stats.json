@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:27:20+03:00",
+ "generated_at": "2026-12-10T16:27:19+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 8,
       "views": 13472,
       "posts_count": 27,
-      "views_recent": 13844,
-      "likes_recent": 107,
+      "views_recent": 14101,
+      "likes_recent": 108,
       "comments_recent": 2
      },
      "posts": [
@@ -27,8 +27,8 @@
        "title": "أنقرة ١٤٠٢: يوم وقع السلطان بايزيد في الأسر #Shorts",
        "url": "https://youtube.com/shorts/lEv5qbgaEaY",
        "published": "2026-12-10T10:32:08Z",
-       "views": 434,
-       "likes": 3,
+       "views": 689,
+       "likes": 4,
        "comments": 0
       },
       {
@@ -99,7 +99,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33Z",
-       "views": 1279,
+       "views": 1281,
        "likes": 10,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 791,
       "posts_count": 29,
-      "views_recent": 469,
+      "views_recent": 475,
       "likes_recent": 9,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (88) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/DxA5TrUcxWU",
        "published": "2026-12-10T10:24:38Z",
-       "views": 0,
+       "views": 4,
        "likes": 0,
        "comments": 0
       },
@@ -258,7 +258,7 @@
        "title": "سورة البقرة (84) بصوت عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/7eAtMJuxnzc",
        "published": "2026-12-08T15:00:44Z",
-       "views": 16,
+       "views": 18,
        "likes": 0,
        "comments": 0
       },
@@ -860,11 +860,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
-      "followers": 28,
+      "followers": 29,
       "views": 3940,
       "posts_count": 22,
-      "views_recent": 3469,
-      "likes_recent": 312,
+      "views_recent": 3480,
+      "likes_recent": 314,
       "comments_recent": 2
      },
      "posts": [
@@ -873,8 +873,8 @@
        "title": "A Morning Dua After Fajr | Sunan Ibn Majah #Shorts",
        "url": "https://youtube.com/shorts/RP7UF5ABFwo",
        "published": "2026-12-10T07:00:30Z",
-       "views": 49,
-       "likes": 8,
+       "views": 60,
+       "likes": 10,
        "comments": 0
       },
       {
@@ -4207,15 +4207,15 @@
     "followers": 8,
     "views": 13472,
     "posts_count": 27,
-    "views_recent": 13844,
-    "likes_recent": 107,
+    "views_recent": 14101,
+    "likes_recent": 108,
     "comments_recent": 2
    },
    "Quran/youtube": {
     "followers": 1,
     "views": 791,
     "posts_count": 29,
-    "views_recent": 469,
+    "views_recent": 475,
     "likes_recent": 9,
     "comments_recent": 0
    },
@@ -4234,11 +4234,11 @@
    },
    "Quran/tiktok": {},
    "Sunnah/youtube": {
-    "followers": 28,
+    "followers": 29,
     "views": 3940,
     "posts_count": 22,
-    "views_recent": 3469,
-    "likes_recent": 312,
+    "views_recent": 3480,
+    "likes_recent": 314,
     "comments_recent": 2
    },
    "BaytAbuHamza/youtube": {
