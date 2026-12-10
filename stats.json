@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T12:27:29+03:00",
+ "generated_at": "2026-12-10T13:27:59+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 13472,
       "posts_count": 26,
-      "views_recent": 13412,
+      "views_recent": 13413,
       "likes_recent": 105,
       "comments_recent": 2
      },
@@ -90,7 +90,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33Z",
-       "views": 1278,
+       "views": 1279,
        "likes": 10,
        "comments": 0
       },
@@ -220,12 +220,39 @@
      "totals": {
       "followers": 1,
       "views": 791,
-      "posts_count": 26,
-      "views_recent": 541,
-      "likes_recent": 12,
+      "posts_count": 29,
+      "views_recent": 469,
+      "likes_recent": 9,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "DxA5TrUcxWU",
+       "title": "سورة البقرة (88) بصوت محمود خليل الحصري #Shorts",
+       "url": "https://youtube.com/shorts/DxA5TrUcxWU",
+       "published": "2026-12-10T10:24:38Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "id": "S7zf66xB0aI",
+       "title": "سورة البقرة (86-87) بصوت أحمد بن علي العجمي #Shorts",
+       "url": "https://youtube.com/shorts/S7zf66xB0aI",
+       "published": "2026-12-10T10:21:02Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "id": "O-Y-n6F23TE",
+       "title": "سورة البقرة (85) بصوت مشاري راشد العفاسي #Shorts",
+       "url": "https://youtube.com/shorts/O-Y-n6F23TE",
+       "published": "2026-12-10T09:57:58Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "7eAtMJuxnzc",
        "title": "سورة البقرة (84) بصوت عبد الباسط عبد الصمد #Shorts",
@@ -378,33 +405,6 @@
        "views": 36,
        "likes": 1,
        "comments": 0
-      },
-      {
-       "id": "FSrcyU2ypqw",
-       "title": "سورة البقرة (43-48) بصوت سعود الشريم #Shorts",
-       "url": "https://youtube.com/shorts/FSrcyU2ypqw",
-       "published": "2026-11-23T21:03:14Z",
-       "views": 25,
-       "likes": 1,
-       "comments": 0
-      },
-      {
-       "id": "NjYYBMviKx4",
-       "title": "سورة البقرة (39-42) بصوت عبد الرحمن السديس #Shorts",
-       "url": "https://youtube.com/shorts/NjYYBMviKx4",
-       "published": "2026-11-23T15:03:21Z",
-       "views": 30,
-       "likes": 0,
-       "comments": 0
-      },
-      {
-       "id": "aEPBj7CMU48",
-       "title": "سورة البقرة (36-38) بصوت ماهر المعيقلي #Shorts",
-       "url": "https://youtube.com/shorts/aEPBj7CMU48",
-       "published": "2026-11-22T21:02:52Z",
-       "views": 17,
-       "likes": 2,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,52 @@
      "totals": {
       "followers": 62,
       "following": 0,
-      "posts_count": 44,
-      "likes_recent": 2114,
-      "comments_recent": 6,
+      "posts_count": 48,
+      "likes_recent": 1595,
+      "comments_recent": 5,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "17907637149672984",
+       "title": "سورة البقرة (88) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 88\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-uth",
+       "url": "https://www.instagram.com/reel/Dgw7uOhMnhO/",
+       "published": "2026-12-10T10:25:10+0000",
+       "type": "VIDEO",
+       "likes": 0,
+       "comments": 0,
+       "views": null
+      },
+      {
+       "id": "18136991956666729",
+       "title": "سورة البقرة (86-87) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 86-87\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف (q",
+       "url": "https://www.instagram.com/reel/Dgw7UPoMMnh/",
+       "published": "2026-12-10T10:21:53+0000",
+       "type": "VIDEO",
+       "likes": 0,
+       "comments": 0,
+       "views": null
+      },
+      {
+       "id": "18134007871872429",
+       "title": "سورة البقرة (84) بصوت عبد الباسط عبد الصمد\n\nسورة البقرة — الآيات 84\nالقارئ: عبد الباسط عبد الصمد\n\nالمصدر: نص المصحف (qur",
+       "url": "https://www.instagram.com/reel/Dgw6tvrxP9W/",
+       "published": "2026-12-10T10:16:22+0000",
+       "type": "VIDEO",
+       "likes": 0,
+       "comments": 0,
+       "views": null
+      },
+      {
+       "id": "18074752892788442",
+       "title": "سورة البقرة (85) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 85\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصحف (quran-u",
+       "url": "https://www.instagram.com/reel/Dgw6a1Zthfh/",
+       "published": "2026-12-10T10:14:07+0000",
+       "type": "VIDEO",
+       "likes": 0,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18136351555769352",
        "title": "سورة البقرة (81-83) بصوت سعود الشريم\n\nسورة البقرة — الآيات 81-83\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
@@ -583,46 +623,6 @@
        "likes": 42,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "17925617919452120",
-       "title": "سورة البقرة (43-48) بصوت سعود الشريم\n\nسورة البقرة — الآيات 43-48\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
-       "url": "https://www.instagram.com/reel/DgGTf5OBSHj/",
-       "published": "2026-11-23T21:05:51+0000",
-       "type": "VIDEO",
-       "likes": 176,
-       "comments": 1,
-       "views": null
-      },
-      {
-       "id": "18486687310113485",
-       "title": "سورة البقرة (39-42) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 39-42\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف (qur",
-       "url": "https://www.instagram.com/reel/DgFqLNxxCWc/",
-       "published": "2026-11-23T15:04:51+0000",
-       "type": "VIDEO",
-       "likes": 4,
-       "comments": 0,
-       "views": null
-      },
-      {
-       "id": "18137652340738820",
-       "title": "سورة البقرة (36-38) بصوت ماهر المعيقلي\n\nسورة البقرة — الآيات 36-38\nالقارئ: ماهر المعيقلي\n\nالمصدر: نص المصحف (quran-uthma",
-       "url": "https://www.instagram.com/reel/DgDugxOhHxC/",
-       "published": "2026-11-22T21:04:17+0000",
-       "type": "VIDEO",
-       "likes": 219,
-       "comments": 0,
-       "views": null
-      },
-      {
-       "id": "17966483337230427",
-       "title": "سورة البقرة (34-35) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 34-35\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصحف (q",
-       "url": "https://www.instagram.com/reel/DgDFiZJBLtS/",
-       "published": "2026-11-22T15:06:15+0000",
-       "type": "VIDEO",
-       "likes": 120,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,46 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "17879361495638642",
+       "title": "سورة البقرة (88) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 88\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-uth",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dgw70dwJJRH",
+       "published": "2026-12-10T10:26:01+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18140196850637045",
+       "title": "سورة البقرة (86-87) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 86-87\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف (q",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dgw7ccrxUV2",
+       "published": "2026-12-10T10:22:44+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18117394055258336",
+       "title": "سورة البقرة (84) بصوت عبد الباسط عبد الصمد\n\nسورة البقرة — الآيات 84\nالقارئ: عبد الباسط عبد الصمد\n\nالمصدر: نص المصحف (qur",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dgw60uShRHV",
+       "published": "2026-12-10T10:17:17+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18104161790536230",
+       "title": "سورة البقرة (85) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 85\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصحف (quran-u",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dgw6j6pB5oG",
+       "published": "2026-12-10T10:15:19+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18197940655406200",
        "title": "سورة البقرة (81-83) بصوت سعود الشريم\n\nسورة البقرة — الآيات 81-83\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
@@ -798,46 +838,6 @@
        "views": null,
        "likes": null,
        "comments": null
-      },
-      {
-       "id": "18140259472648197",
-       "title": "سورة البقرة (43-48) بصوت سعود الشريم\n\nسورة البقرة — الآيات 43-48\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
-       "url": "https://www.threads.com/@hajrquran.official/post/DgGTuobhc05",
-       "published": "2026-11-23T21:07:32+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "18184672045431989",
-       "title": "سورة البقرة (39-42) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 39-42\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف (qur",
-       "url": "https://www.threads.com/@hajrquran.official/post/DgFqaq1Idl7",
-       "published": "2026-11-23T15:06:58+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "17957569410277127",
-       "title": "سورة البقرة (36-38) بصوت ماهر المعيقلي\n\nسورة البقرة — الآيات 36-38\nالقارئ: ماهر المعيقلي\n\nالمصدر: نص المصحف (quran-uthma",
-       "url": "https://www.threads.com/@hajrquran.official/post/DgDuuwXx7PY",
-       "published": "2026-11-22T21:05:45+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "18109948244308306",
-       "title": "سورة البقرة (34-35) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 34-35\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصحف (q",
-       "url": "https://www.threads.com/@hajrquran.official/post/DgDFzTXBgY4",
-       "published": "2026-11-22T15:08:25+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
       }
      ]
     },
@@ -863,8 +863,8 @@
       "followers": 28,
       "views": 3940,
       "posts_count": 22,
-      "views_recent": 3425,
-      "likes_recent": 305,
+      "views_recent": 3446,
+      "likes_recent": 308,
       "comments_recent": 2
      },
      "posts": [
@@ -873,8 +873,8 @@
        "title": "A Morning Dua After Fajr | Sunan Ibn Majah #Shorts",
        "url": "https://youtube.com/shorts/RP7UF5ABFwo",
        "published": "2026-12-10T07:00:30Z",
-       "views": 5,
-       "likes": 1,
+       "views": 26,
+       "likes": 4,
        "comments": 0
       },
       {
@@ -1069,7 +1069,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9976
+      "views_recent": 9979
      },
      "posts": [
       {
@@ -1104,7 +1104,7 @@
        "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
        "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
        "published": "2026-11-08T13:00:11+00:00",
-       "views": 6893,
+       "views": 6894,
        "likes": 126,
        "comments": null
       },
@@ -1122,7 +1122,7 @@
        "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
        "url": "https://youtube.com/shorts/uLKPXVYHdoE",
        "published": "2026-11-02T11:45:06+00:00",
-       "views": 2301,
+       "views": 2303,
        "likes": 30,
        "comments": null
       },
@@ -4207,24 +4207,24 @@
     "followers": 8,
     "views": 13472,
     "posts_count": 26,
-    "views_recent": 13412,
+    "views_recent": 13413,
     "likes_recent": 105,
     "comments_recent": 2
    },
    "Quran/youtube": {
     "followers": 1,
     "views": 791,
-    "posts_count": 26,
-    "views_recent": 541,
-    "likes_recent": 12,
+    "posts_count": 29,
+    "views_recent": 469,
+    "likes_recent": 9,
     "comments_recent": 0
    },
    "Quran/instagram": {
     "followers": 62,
     "following": 0,
-    "posts_count": 44,
-    "likes_recent": 2114,
-    "comments_recent": 6,
+    "posts_count": 48,
+    "likes_recent": 1595,
+    "comments_recent": 5,
     "views_recent": null
    },
    "Quran/threads": {
@@ -4237,15 +4237,15 @@
     "followers": 28,
     "views": 3940,
     "posts_count": 22,
-    "views_recent": 3425,
-    "likes_recent": 305,
+    "views_recent": 3446,
+    "likes_recent": 308,
     "comments_recent": 2
    },
    "BaytAbuHamza/youtube": {
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9976
+    "views_recent": 9979
    },
    "AI/youtube": {
     "followers": 7,
