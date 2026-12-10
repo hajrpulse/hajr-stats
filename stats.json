@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:27:23+03:00",
+ "generated_at": "2026-12-11T00:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -220,12 +220,21 @@
      "totals": {
       "followers": 1,
       "views": 791,
-      "posts_count": 31,
-      "views_recent": 396,
+      "posts_count": 32,
+      "views_recent": 399,
       "likes_recent": 6,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "DZAY555lykA",
+       "title": "سورة البقرة (90) بصوت ماهر المعيقلي #Shorts",
+       "url": "https://youtube.com/shorts/DZAY555lykA",
+       "published": "2026-12-10T21:00:44Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "S30RTAaytaI",
        "title": "سورة البقرة (85) بصوت محمد صديق المنشاوي #Shorts",
@@ -258,7 +267,7 @@
        "title": "سورة البقرة (86-87) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/S7zf66xB0aI",
        "published": "2026-12-10T10:21:02Z",
-       "views": 5,
+       "views": 7,
        "likes": 0,
        "comments": 0
       },
@@ -348,7 +357,7 @@
        "title": "سورة البقرة (66-67) بصوت عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/SRn1ZDqcJMA",
        "published": "2026-12-03T21:00:33Z",
-       "views": 5,
+       "views": 6,
        "likes": 1,
        "comments": 0
       },
@@ -394,15 +403,6 @@
        "url": "https://youtube.com/shorts/42uAdcZH1L4",
        "published": "2026-11-25T21:02:31Z",
        "views": 42,
-       "likes": 0,
-       "comments": 0
-      },
-      {
-       "id": "XlVTknI72vQ",
-       "title": "سورة البقرة (54-56) بصوت أحمد بن علي العجمي #Shorts",
-       "url": "https://youtube.com/shorts/XlVTknI72vQ",
-       "published": "2026-11-25T15:03:06Z",
-       "views": 0,
        "likes": 0,
        "comments": 0
       }
@@ -1069,7 +1069,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 10012
+      "views_recent": 10008
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 15,
+       "views": 13,
        "likes": 2,
        "comments": null
       },
@@ -1131,7 +1131,7 @@
        "title": "سيدي وستي جايين! | بيت أبو حمزة — الحلقة 3",
        "url": "https://youtube.com/shorts/WVQYQ2I0Xv4",
        "published": "2026-11-01T04:22:24+00:00",
-       "views": 101,
+       "views": 99,
        "likes": 11,
        "comments": null
       },
@@ -1385,7 +1385,7 @@
       "followers": 31,
       "views": 10172,
       "posts_count": 15,
-      "views_recent": 10474,
+      "views_recent": 10485,
       "likes_recent": 271,
       "comments_recent": 3
      },
@@ -1404,7 +1404,7 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1400,
+       "views": 1411,
        "likes": 32,
        "comments": 1
       },
@@ -4260,6 +4260,68 @@
     "views": 10172,
     "posts_count": 15,
     "views_recent": 10474,
+    "likes_recent": 271,
+    "comments_recent": 3
+   }
+  },
+  "2026-12-11": {
+   "Pulse/youtube": {
+    "followers": 8,
+    "views": 13475,
+    "posts_count": 27,
+    "views_recent": 14375,
+    "likes_recent": 108,
+    "comments_recent": 2
+   },
+   "Quran/youtube": {
+    "followers": 1,
+    "views": 791,
+    "posts_count": 32,
+    "views_recent": 399,
+    "likes_recent": 6,
+    "comments_recent": 0
+   },
+   "Quran/instagram": {
+    "followers": 62,
+    "following": 0,
+    "posts_count": 49,
+    "likes_recent": 1684,
+    "comments_recent": 5,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 29,
+    "views": 3983,
+    "posts_count": 22,
+    "views_recent": 3518,
+    "likes_recent": 316,
+    "comments_recent": 2
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 58,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 10008
+   },
+   "AI/youtube": {
+    "followers": 7,
+    "views": 1914,
+    "posts_count": 22,
+    "views_recent": 1831,
+    "likes_recent": 23,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 31,
+    "views": 10172,
+    "posts_count": 15,
+    "views_recent": 10485,
     "likes_recent": 271,
     "comments_recent": 3
    }
