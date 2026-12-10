@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:27:22+03:00",
+ "generated_at": "2026-12-10T19:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 8,
       "views": 13472,
       "posts_count": 27,
-      "views_recent": 14326,
-      "likes_recent": 109,
+      "views_recent": 14374,
+      "likes_recent": 108,
       "comments_recent": 2
      },
      "posts": [
@@ -27,8 +27,8 @@
        "title": "أنقرة ١٤٠٢: يوم وقع السلطان بايزيد في الأسر #Shorts",
        "url": "https://youtube.com/shorts/lEv5qbgaEaY",
        "published": "2026-12-10T10:32:08Z",
-       "views": 914,
-       "likes": 5,
+       "views": 962,
+       "likes": 4,
        "comments": 0
       },
       {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 791,
       "posts_count": 30,
-      "views_recent": 440,
+      "views_recent": 441,
       "likes_recent": 8,
       "comments_recent": 0
      },
@@ -249,7 +249,7 @@
        "title": "سورة البقرة (86-87) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/S7zf66xB0aI",
        "published": "2026-12-10T10:21:02Z",
-       "views": 0,
+       "views": 1,
        "likes": 0,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 62,
       "following": 0,
       "posts_count": 49,
-      "likes_recent": 1665,
+      "likes_recent": 1684,
       "comments_recent": 5,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DgxbXSYukq1/",
        "published": "2026-12-10T15:01:39+0000",
        "type": "VIDEO",
-       "likes": 4,
+       "likes": 23,
        "comments": 0,
        "views": null
       },
@@ -861,9 +861,9 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 29,
-      "views": 3940,
+      "views": 3983,
       "posts_count": 22,
-      "views_recent": 3485,
+      "views_recent": 3486,
       "likes_recent": 316,
       "comments_recent": 2
      },
@@ -882,7 +882,7 @@
        "title": "The Heaviest Thing on Your Scale | Sunan al-Tirmidhi #Shorts",
        "url": "https://youtube.com/shorts/qr9ZtOgV_Gk",
        "published": "2026-12-09T07:00:25Z",
-       "views": 52,
+       "views": 53,
        "likes": 7,
        "comments": 1
       },
@@ -1069,7 +1069,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9982
+      "views_recent": 9985
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 5,
+       "views": 6,
        "likes": 2,
        "comments": null
       },
@@ -1086,7 +1086,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 8,
+       "views": 10,
        "likes": 1,
        "comments": null
       },
@@ -1179,7 +1179,7 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 7,
-      "views": 1913,
+      "views": 1914,
       "posts_count": 22,
       "views_recent": 1831,
       "likes_recent": 23,
@@ -1385,7 +1385,7 @@
       "followers": 31,
       "views": 10013,
       "posts_count": 15,
-      "views_recent": 10363,
+      "views_recent": 10434,
       "likes_recent": 271,
       "comments_recent": 3
      },
@@ -1395,7 +1395,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 64,
+       "views": 135,
        "likes": 4,
        "comments": 1
       },
@@ -4207,15 +4207,15 @@
     "followers": 8,
     "views": 13472,
     "posts_count": 27,
-    "views_recent": 14326,
-    "likes_recent": 109,
+    "views_recent": 14374,
+    "likes_recent": 108,
     "comments_recent": 2
    },
    "Quran/youtube": {
     "followers": 1,
     "views": 791,
     "posts_count": 30,
-    "views_recent": 440,
+    "views_recent": 441,
     "likes_recent": 8,
     "comments_recent": 0
    },
@@ -4223,7 +4223,7 @@
     "followers": 62,
     "following": 0,
     "posts_count": 49,
-    "likes_recent": 1665,
+    "likes_recent": 1684,
     "comments_recent": 5,
     "views_recent": null
    },
@@ -4235,9 +4235,9 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 29,
-    "views": 3940,
+    "views": 3983,
     "posts_count": 22,
-    "views_recent": 3485,
+    "views_recent": 3486,
     "likes_recent": 316,
     "comments_recent": 2
    },
@@ -4245,11 +4245,11 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9982
+    "views_recent": 9985
    },
    "AI/youtube": {
     "followers": 7,
-    "views": 1913,
+    "views": 1914,
     "posts_count": 22,
     "views_recent": 1831,
     "likes_recent": 23,
@@ -4259,7 +4259,7 @@
     "followers": 31,
     "views": 10013,
     "posts_count": 15,
-    "views_recent": 10363,
+    "views_recent": 10434,
     "likes_recent": 271,
     "comments_recent": 3
    }
