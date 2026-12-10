@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T01:27:26+03:00",
+ "generated_at": "2026-12-11T02:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -419,7 +419,7 @@
       "followers": 62,
       "following": 0,
       "posts_count": 49,
-      "likes_recent": 1685,
+      "likes_recent": 1690,
       "comments_recent": 5,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DgxbXSYukq1/",
        "published": "2026-12-10T15:01:39+0000",
        "type": "VIDEO",
-       "likes": 23,
+       "likes": 24,
        "comments": 0,
        "views": null
       },
@@ -440,7 +440,7 @@
        "url": "https://www.instagram.com/reel/Dgw7uOhMnhO/",
        "published": "2026-12-10T10:25:10+0000",
        "type": "VIDEO",
-       "likes": 36,
+       "likes": 37,
        "comments": 0,
        "views": null
       },
@@ -450,7 +450,7 @@
        "url": "https://www.instagram.com/reel/Dgw7UPoMMnh/",
        "published": "2026-12-10T10:21:53+0000",
        "type": "VIDEO",
-       "likes": 27,
+       "likes": 28,
        "comments": 0,
        "views": null
       },
@@ -460,7 +460,7 @@
        "url": "https://www.instagram.com/reel/Dgw6tvrxP9W/",
        "published": "2026-12-10T10:16:22+0000",
        "type": "VIDEO",
-       "likes": 23,
+       "likes": 24,
        "comments": 0,
        "views": null
       },
@@ -470,7 +470,7 @@
        "url": "https://www.instagram.com/reel/Dgw6a1Zthfh/",
        "published": "2026-12-10T10:14:07+0000",
        "type": "VIDEO",
-       "likes": 23,
+       "likes": 24,
        "comments": 0,
        "views": null
       },
@@ -1069,7 +1069,7 @@
       "followers": 59,
       "views": null,
       "posts_count": null,
-      "views_recent": 10010
+      "views_recent": 10012
      },
      "posts": [
       {
@@ -1131,7 +1131,7 @@
        "title": "سيدي وستي جايين! | بيت أبو حمزة — الحلقة 3",
        "url": "https://youtube.com/shorts/WVQYQ2I0Xv4",
        "published": "2026-11-01T04:22:24+00:00",
-       "views": 99,
+       "views": 101,
        "likes": 11,
        "comments": null
       },
@@ -1385,7 +1385,7 @@
       "followers": 31,
       "views": 10172,
       "posts_count": 15,
-      "views_recent": 10485,
+      "views_recent": 10488,
       "likes_recent": 271,
       "comments_recent": 3
      },
@@ -1395,7 +1395,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 148,
+       "views": 151,
        "likes": 4,
        "comments": 1
       },
@@ -4285,7 +4285,7 @@
     "followers": 62,
     "following": 0,
     "posts_count": 49,
-    "likes_recent": 1685,
+    "likes_recent": 1690,
     "comments_recent": 5,
     "views_recent": null
    },
@@ -4307,7 +4307,7 @@
     "followers": 59,
     "views": null,
     "posts_count": null,
-    "views_recent": 10010
+    "views_recent": 10012
    },
    "AI/youtube": {
     "followers": 7,
@@ -4321,7 +4321,7 @@
     "followers": 31,
     "views": 10172,
     "posts_count": 15,
-    "views_recent": 10485,
+    "views_recent": 10488,
     "likes_recent": 271,
     "comments_recent": 3
    }
