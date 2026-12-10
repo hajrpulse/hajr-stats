@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T13:27:59+03:00",
+ "generated_at": "2026-12-10T14:27:20+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -14,14 +14,23 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
-      "followers": 8,
+      "followers": 9,
       "views": 13472,
-      "posts_count": 26,
-      "views_recent": 13413,
-      "likes_recent": 105,
+      "posts_count": 27,
+      "views_recent": 13622,
+      "likes_recent": 107,
       "comments_recent": 2
      },
      "posts": [
+      {
+       "id": "lEv5qbgaEaY",
+       "title": "أنقرة ١٤٠٢: يوم وقع السلطان بايزيد في الأسر #Shorts",
+       "url": "https://youtube.com/shorts/lEv5qbgaEaY",
+       "published": "2026-12-10T10:32:08Z",
+       "views": 212,
+       "likes": 3,
+       "comments": 0
+      },
       {
        "id": "mhBVKd4gxAM",
        "title": "معركة ذات الصواري الجزء الثاني | ماذا جرى بعد اشتباك الأسطولين؟ #Shorts",
@@ -191,15 +200,6 @@
        "published": "2026-11-06T06:32:29Z",
        "views": 14,
        "likes": 2,
-       "comments": 0
-      },
-      {
-       "id": "eAHTF4PsgGQ",
-       "title": "استراتيجية الذهب والأسواق العالمية والتمويل الحلال في ٢٠٢٦ (دليل شامل للمستثمر الذكي) | هجر بلس",
-       "url": "https://youtube.com/shorts/eAHTF4PsgGQ",
-       "published": "2026-11-06T00:33:57Z",
-       "views": 3,
-       "likes": 1,
        "comments": 0
       }
      ]
@@ -419,7 +419,7 @@
       "followers": 62,
       "following": 0,
       "posts_count": 48,
-      "likes_recent": 1595,
+      "likes_recent": 1701,
       "comments_recent": 5,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/Dgw7uOhMnhO/",
        "published": "2026-12-10T10:25:10+0000",
        "type": "VIDEO",
-       "likes": 0,
+       "likes": 35,
        "comments": 0,
        "views": null
       },
@@ -440,7 +440,7 @@
        "url": "https://www.instagram.com/reel/Dgw7UPoMMnh/",
        "published": "2026-12-10T10:21:53+0000",
        "type": "VIDEO",
-       "likes": 0,
+       "likes": 26,
        "comments": 0,
        "views": null
       },
@@ -450,7 +450,7 @@
        "url": "https://www.instagram.com/reel/Dgw6tvrxP9W/",
        "published": "2026-12-10T10:16:22+0000",
        "type": "VIDEO",
-       "likes": 0,
+       "likes": 23,
        "comments": 0,
        "views": null
       },
@@ -460,7 +460,7 @@
        "url": "https://www.instagram.com/reel/Dgw6a1Zthfh/",
        "published": "2026-12-10T10:14:07+0000",
        "type": "VIDEO",
-       "likes": 0,
+       "likes": 22,
        "comments": 0,
        "views": null
       },
@@ -863,8 +863,8 @@
       "followers": 28,
       "views": 3940,
       "posts_count": 22,
-      "views_recent": 3446,
-      "likes_recent": 308,
+      "views_recent": 3456,
+      "likes_recent": 310,
       "comments_recent": 2
      },
      "posts": [
@@ -873,8 +873,8 @@
        "title": "A Morning Dua After Fajr | Sunan Ibn Majah #Shorts",
        "url": "https://youtube.com/shorts/RP7UF5ABFwo",
        "published": "2026-12-10T07:00:30Z",
-       "views": 26,
-       "likes": 4,
+       "views": 36,
+       "likes": 6,
        "comments": 0
       },
       {
@@ -1069,7 +1069,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9979
+      "views_recent": 9981
      },
      "posts": [
       {
@@ -1077,8 +1077,8 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 3,
-       "likes": 0,
+       "views": 4,
+       "likes": 1,
        "comments": null
       },
       {
@@ -1095,7 +1095,7 @@
        "title": "أبو واصف وخصم الـ100% | بيت أبو حمزة — شورت 03",
        "url": "https://youtube.com/shorts/DwqPvrWsM4Y",
        "published": "2026-11-09T19:12:06+00:00",
-       "views": 91,
+       "views": 92,
        "likes": 7,
        "comments": null
       },
@@ -1385,7 +1385,7 @@
       "followers": 29,
       "views": 10013,
       "posts_count": 14,
-      "views_recent": 10253,
+      "views_recent": 10275,
       "likes_recent": 266,
       "comments_recent": 2
      },
@@ -1395,7 +1395,7 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1344,
+       "views": 1366,
        "likes": 32,
        "comments": 1
       },
@@ -4204,11 +4204,11 @@
   },
   "2026-12-10": {
    "Pulse/youtube": {
-    "followers": 8,
+    "followers": 9,
     "views": 13472,
-    "posts_count": 26,
-    "views_recent": 13413,
-    "likes_recent": 105,
+    "posts_count": 27,
+    "views_recent": 13622,
+    "likes_recent": 107,
     "comments_recent": 2
    },
    "Quran/youtube": {
@@ -4223,7 +4223,7 @@
     "followers": 62,
     "following": 0,
     "posts_count": 48,
-    "likes_recent": 1595,
+    "likes_recent": 1701,
     "comments_recent": 5,
     "views_recent": null
    },
@@ -4237,15 +4237,15 @@
     "followers": 28,
     "views": 3940,
     "posts_count": 22,
-    "views_recent": 3446,
-    "likes_recent": 308,
+    "views_recent": 3456,
+    "likes_recent": 310,
     "comments_recent": 2
    },
    "BaytAbuHamza/youtube": {
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9979
+    "views_recent": 9981
    },
    "AI/youtube": {
     "followers": 7,
@@ -4259,7 +4259,7 @@
     "followers": 29,
     "views": 10013,
     "posts_count": 14,
-    "views_recent": 10253,
+    "views_recent": 10275,
     "likes_recent": 266,
     "comments_recent": 2
    }
