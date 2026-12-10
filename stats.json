@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T14:27:20+03:00",
+ "generated_at": "2026-12-10T15:27:20+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -14,10 +14,10 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
-      "followers": 9,
+      "followers": 8,
       "views": 13472,
       "posts_count": 27,
-      "views_recent": 13622,
+      "views_recent": 13844,
       "likes_recent": 107,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "أنقرة ١٤٠٢: يوم وقع السلطان بايزيد في الأسر #Shorts",
        "url": "https://youtube.com/shorts/lEv5qbgaEaY",
        "published": "2026-12-10T10:32:08Z",
-       "views": 212,
+       "views": 434,
        "likes": 3,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 62,
       "following": 0,
       "posts_count": 48,
-      "likes_recent": 1701,
+      "likes_recent": 1702,
       "comments_recent": 5,
       "views_recent": null
      },
@@ -460,7 +460,7 @@
        "url": "https://www.instagram.com/reel/Dgw6a1Zthfh/",
        "published": "2026-12-10T10:14:07+0000",
        "type": "VIDEO",
-       "likes": 22,
+       "likes": 23,
        "comments": 0,
        "views": null
       },
@@ -863,8 +863,8 @@
       "followers": 28,
       "views": 3940,
       "posts_count": 22,
-      "views_recent": 3456,
-      "likes_recent": 310,
+      "views_recent": 3469,
+      "likes_recent": 312,
       "comments_recent": 2
      },
      "posts": [
@@ -873,8 +873,8 @@
        "title": "A Morning Dua After Fajr | Sunan Ibn Majah #Shorts",
        "url": "https://youtube.com/shorts/RP7UF5ABFwo",
        "published": "2026-12-10T07:00:30Z",
-       "views": 36,
-       "likes": 6,
+       "views": 49,
+       "likes": 8,
        "comments": 0
       },
       {
@@ -1069,7 +1069,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9981
+      "views_recent": 9982
      },
      "posts": [
       {
@@ -1077,8 +1077,8 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 4,
-       "likes": 1,
+       "views": 5,
+       "likes": 2,
        "comments": null
       },
       {
@@ -4204,10 +4204,10 @@
   },
   "2026-12-10": {
    "Pulse/youtube": {
-    "followers": 9,
+    "followers": 8,
     "views": 13472,
     "posts_count": 27,
-    "views_recent": 13622,
+    "views_recent": 13844,
     "likes_recent": 107,
     "comments_recent": 2
    },
@@ -4223,7 +4223,7 @@
     "followers": 62,
     "following": 0,
     "posts_count": 48,
-    "likes_recent": 1701,
+    "likes_recent": 1702,
     "comments_recent": 5,
     "views_recent": null
    },
@@ -4237,15 +4237,15 @@
     "followers": 28,
     "views": 3940,
     "posts_count": 22,
-    "views_recent": 3456,
-    "likes_recent": 310,
+    "views_recent": 3469,
+    "likes_recent": 312,
     "comments_recent": 2
    },
    "BaytAbuHamza/youtube": {
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9981
+    "views_recent": 9982
    },
    "AI/youtube": {
     "followers": 7,
