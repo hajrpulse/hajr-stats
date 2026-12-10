@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T03:27:20+03:00",
+ "generated_at": "2026-12-10T04:27:20+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1069,7 +1069,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9964
+      "views_recent": 9966
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 0,
+       "views": 2,
        "likes": 0,
        "comments": null
       },
@@ -4236,7 +4236,7 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9964
+    "views_recent": 9966
    },
    "AI/youtube": {
     "followers": 7,
