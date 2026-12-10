@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T07:27:24+03:00",
+ "generated_at": "2026-12-10T08:27:20+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1069,7 +1069,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9966
+      "views_recent": 9967
      },
      "posts": [
       {
@@ -1149,7 +1149,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 231,
+       "views": 232,
        "likes": 13,
        "comments": null
       }
@@ -1374,10 +1374,10 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 29,
-      "views": 8711,
+      "views": 10013,
       "posts_count": 14,
-      "views_recent": 10205,
-      "likes_recent": 265,
+      "views_recent": 10221,
+      "likes_recent": 266,
       "comments_recent": 2
      },
      "posts": [
@@ -1386,8 +1386,8 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1300,
-       "likes": 31,
+       "views": 1316,
+       "likes": 32,
        "comments": 1
       },
       {
@@ -4236,7 +4236,7 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9966
+    "views_recent": 9967
    },
    "AI/youtube": {
     "followers": 7,
@@ -4248,10 +4248,10 @@
    },
    "Shifa/youtube": {
     "followers": 29,
-    "views": 8711,
+    "views": 10013,
     "posts_count": 14,
-    "views_recent": 10205,
-    "likes_recent": 265,
+    "views_recent": 10221,
+    "likes_recent": 266,
     "comments_recent": 2
    }
   }
