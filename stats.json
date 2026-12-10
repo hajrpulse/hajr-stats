@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:27:26+03:00",
+ "generated_at": "2026-12-10T23:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -220,18 +220,27 @@
      "totals": {
       "followers": 1,
       "views": 791,
-      "posts_count": 30,
-      "views_recent": 448,
-      "likes_recent": 8,
+      "posts_count": 31,
+      "views_recent": 396,
+      "likes_recent": 6,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "S30RTAaytaI",
+       "title": "سورة البقرة (85) بصوت محمد صديق المنشاوي #Shorts",
+       "url": "https://youtube.com/shorts/S30RTAaytaI",
+       "published": "2026-12-10T20:08:28Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "k4kLzwF5fcE",
        "title": "سورة البقرة (89) بصوت محمد صديق المنشاوي #Shorts",
        "url": "https://youtube.com/shorts/k4kLzwF5fcE",
        "published": "2026-12-10T15:00:47Z",
-       "views": 0,
+       "views": 1,
        "likes": 0,
        "comments": 0
       },
@@ -395,15 +404,6 @@
        "published": "2026-11-25T15:03:06Z",
        "views": 0,
        "likes": 0,
-       "comments": 0
-      },
-      {
-       "id": "WtdPog17jNQ",
-       "title": "سورة البقرة (51-53) بصوت مشاري راشد العفاسي #Shorts",
-       "url": "https://youtube.com/shorts/WtdPog17jNQ",
-       "published": "2026-11-24T21:02:21Z",
-       "views": 53,
-       "likes": 2,
        "comments": 0
       }
      ]
@@ -1069,7 +1069,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 10002
+      "views_recent": 10012
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 13,
+       "views": 15,
        "likes": 2,
        "comments": null
       },
@@ -1086,7 +1086,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 10,
+       "views": 16,
        "likes": 1,
        "comments": null
       },
@@ -1131,7 +1131,7 @@
        "title": "سيدي وستي جايين! | بيت أبو حمزة — الحلقة 3",
        "url": "https://youtube.com/shorts/WVQYQ2I0Xv4",
        "published": "2026-11-01T04:22:24+00:00",
-       "views": 99,
+       "views": 101,
        "likes": 11,
        "comments": null
       },
@@ -1385,7 +1385,7 @@
       "followers": 31,
       "views": 10172,
       "posts_count": 15,
-      "views_recent": 10460,
+      "views_recent": 10474,
       "likes_recent": 271,
       "comments_recent": 3
      },
@@ -1395,7 +1395,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 135,
+       "views": 148,
        "likes": 4,
        "comments": 1
       },
@@ -1476,7 +1476,7 @@
        "title": "فضل ماء زمزم: ماذا يعني طعام طُعم؟",
        "url": "https://youtube.com/shorts/NJZ0wAKbX4s",
        "published": "2026-11-27T04:29:06Z",
-       "views": 1305,
+       "views": 1306,
        "likes": 77,
        "comments": 0
       },
@@ -4214,9 +4214,9 @@
    "Quran/youtube": {
     "followers": 1,
     "views": 791,
-    "posts_count": 30,
-    "views_recent": 448,
-    "likes_recent": 8,
+    "posts_count": 31,
+    "views_recent": 396,
+    "likes_recent": 6,
     "comments_recent": 0
    },
    "Quran/instagram": {
@@ -4245,7 +4245,7 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 10002
+    "views_recent": 10012
    },
    "AI/youtube": {
     "followers": 7,
@@ -4259,7 +4259,7 @@
     "followers": 31,
     "views": 10172,
     "posts_count": 15,
-    "views_recent": 10460,
+    "views_recent": 10474,
     "likes_recent": 271,
     "comments_recent": 3
    }
