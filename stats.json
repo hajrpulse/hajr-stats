@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:27:20+03:00",
+ "generated_at": "2026-12-10T12:27:29+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -863,7 +863,7 @@
       "followers": 28,
       "views": 3940,
       "posts_count": 22,
-      "views_recent": 3424,
+      "views_recent": 3425,
       "likes_recent": 305,
       "comments_recent": 2
      },
@@ -882,7 +882,7 @@
        "title": "The Heaviest Thing on Your Scale | Sunan al-Tirmidhi #Shorts",
        "url": "https://youtube.com/shorts/qr9ZtOgV_Gk",
        "published": "2026-12-09T07:00:25Z",
-       "views": 51,
+       "views": 52,
        "likes": 7,
        "comments": 1
       },
@@ -1069,7 +1069,7 @@
       "followers": 58,
       "views": null,
       "posts_count": null,
-      "views_recent": 9974
+      "views_recent": 9976
      },
      "posts": [
       {
@@ -1086,8 +1086,8 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 6,
-       "likes": 0,
+       "views": 8,
+       "likes": 1,
        "comments": null
       },
       {
@@ -1181,7 +1181,7 @@
       "followers": 7,
       "views": 1913,
       "posts_count": 22,
-      "views_recent": 1825,
+      "views_recent": 1826,
       "likes_recent": 23,
       "comments_recent": 0
      },
@@ -1317,7 +1317,7 @@
        "title": "بناء وإطلاق مشروع رقمي SaaS في يومين بالذكاء الاصطناعي | هجر AI #Shorts",
        "url": "https://youtube.com/shorts/zYCYHUqhAGA",
        "published": "2026-11-17T10:34:31Z",
-       "views": 23,
+       "views": 24,
        "likes": 1,
        "comments": 0
       },
@@ -4237,7 +4237,7 @@
     "followers": 28,
     "views": 3940,
     "posts_count": 22,
-    "views_recent": 3424,
+    "views_recent": 3425,
     "likes_recent": 305,
     "comments_recent": 2
    },
@@ -4245,13 +4245,13 @@
     "followers": 58,
     "views": null,
     "posts_count": null,
-    "views_recent": 9974
+    "views_recent": 9976
    },
    "AI/youtube": {
     "followers": 7,
     "views": 1913,
     "posts_count": 22,
-    "views_recent": 1825,
+    "views_recent": 1826,
     "likes_recent": 23,
     "comments_recent": 0
    },
