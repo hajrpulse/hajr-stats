@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T06:27:20+03:00",
+ "generated_at": "2026-12-10T07:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1376,8 +1376,8 @@
       "followers": 29,
       "views": 8711,
       "posts_count": 14,
-      "views_recent": 10189,
-      "likes_recent": 264,
+      "views_recent": 10205,
+      "likes_recent": 265,
       "comments_recent": 2
      },
      "posts": [
@@ -1386,8 +1386,8 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1292,
-       "likes": 30,
+       "views": 1300,
+       "likes": 31,
        "comments": 1
       },
       {
@@ -1395,7 +1395,7 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 940,
+       "views": 947,
        "likes": 29,
        "comments": 1
       },
@@ -1485,7 +1485,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 647,
+       "views": 648,
        "likes": 6,
        "comments": 0
       },
@@ -4250,8 +4250,8 @@
     "followers": 29,
     "views": 8711,
     "posts_count": 14,
-    "views_recent": 10189,
-    "likes_recent": 264,
+    "views_recent": 10205,
+    "likes_recent": 265,
     "comments_recent": 2
    }
   }
