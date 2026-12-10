@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:27:30+03:00",
+ "generated_at": "2026-12-10T18:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 13472,
       "posts_count": 27,
-      "views_recent": 14163,
+      "views_recent": 14326,
       "likes_recent": 109,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "أنقرة ١٤٠٢: يوم وقع السلطان بايزيد في الأسر #Shorts",
        "url": "https://youtube.com/shorts/lEv5qbgaEaY",
        "published": "2026-12-10T10:32:08Z",
-       "views": 751,
+       "views": 914,
        "likes": 5,
        "comments": 0
       },
@@ -220,18 +220,27 @@
      "totals": {
       "followers": 1,
       "views": 791,
-      "posts_count": 29,
-      "views_recent": 475,
-      "likes_recent": 9,
+      "posts_count": 30,
+      "views_recent": 440,
+      "likes_recent": 8,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "k4kLzwF5fcE",
+       "title": "سورة البقرة (89) بصوت محمد صديق المنشاوي #Shorts",
+       "url": "https://youtube.com/shorts/k4kLzwF5fcE",
+       "published": "2026-12-10T15:00:47Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "DxA5TrUcxWU",
        "title": "سورة البقرة (88) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/DxA5TrUcxWU",
        "published": "2026-12-10T10:24:38Z",
-       "views": 4,
+       "views": 5,
        "likes": 0,
        "comments": 0
       },
@@ -396,15 +405,6 @@
        "views": 53,
        "likes": 2,
        "comments": 0
-      },
-      {
-       "id": "22P7NhUyQfY",
-       "title": "سورة البقرة (49-50) بصوت عبد الباسط عبد الصمد #Shorts",
-       "url": "https://youtube.com/shorts/22P7NhUyQfY",
-       "published": "2026-11-24T15:02:47Z",
-       "views": 36,
-       "likes": 1,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 62,
       "following": 0,
-      "posts_count": 48,
-      "likes_recent": 1703,
+      "posts_count": 49,
+      "likes_recent": 1665,
       "comments_recent": 5,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18076883204787596",
+       "title": "سورة البقرة (89) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 89\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصحف (quran-u",
+       "url": "https://www.instagram.com/reel/DgxbXSYukq1/",
+       "published": "2026-12-10T15:01:39+0000",
+       "type": "VIDEO",
+       "likes": 4,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "17907637149672984",
        "title": "سورة البقرة (88) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 88\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-uth",
@@ -613,16 +623,6 @@
        "likes": 160,
        "comments": 1,
        "views": null
-      },
-      {
-       "id": "18123178580280912",
-       "title": "سورة البقرة (49-50) بصوت عبد الباسط عبد الصمد\n\nسورة البقرة — الآيات 49-50\nالقارئ: عبد الباسط عبد الصمد\n\nالمصدر: نص المصح",
-       "url": "https://www.instagram.com/reel/DgIO7UipeWP/",
-       "published": "2026-11-24T15:04:28+0000",
-       "type": "VIDEO",
-       "likes": 42,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18487724119118863",
+       "title": "سورة البقرة (89) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 89\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصحف (quran-u",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dgxbfjjhk0I",
+       "published": "2026-12-10T15:02:46+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "17879361495638642",
        "title": "سورة البقرة (88) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 88\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-uth",
@@ -828,16 +838,6 @@
        "views": null,
        "likes": null,
        "comments": null
-      },
-      {
-       "id": "18184913176428882",
-       "title": "سورة البقرة (49-50) بصوت عبد الباسط عبد الصمد\n\nسورة البقرة — الآيات 49-50\nالقارئ: عبد الباسط عبد الصمد\n\nالمصدر: نص المصح",
-       "url": "https://www.threads.com/@hajrquran.official/post/DgIPKODqXIT",
-       "published": "2026-11-24T15:06:33+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
       }
      ]
     },
@@ -860,10 +860,10 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
-      "followers": 30,
+      "followers": 29,
       "views": 3940,
       "posts_count": 22,
-      "views_recent": 3482,
+      "views_recent": 3485,
       "likes_recent": 316,
       "comments_recent": 2
      },
@@ -873,7 +873,7 @@
        "title": "A Morning Dua After Fajr | Sunan Ibn Majah #Shorts",
        "url": "https://youtube.com/shorts/RP7UF5ABFwo",
        "published": "2026-12-10T07:00:30Z",
-       "views": 62,
+       "views": 65,
        "likes": 12,
        "comments": 0
       },
@@ -1181,7 +1181,7 @@
       "followers": 7,
       "views": 1913,
       "posts_count": 22,
-      "views_recent": 1826,
+      "views_recent": 1831,
       "likes_recent": 23,
       "comments_recent": 0
      },
@@ -1308,7 +1308,7 @@
        "title": "Launch a Micro-SaaS in 48 Hours With v0 & Supabase | HAJR AI #Shorts",
        "url": "https://youtube.com/shorts/ucCS6vk3DLw",
        "published": "2026-11-18T10:32:06Z",
-       "views": 10,
+       "views": 15,
        "likes": 0,
        "comments": 0
       },
@@ -1382,20 +1382,29 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 29,
+      "followers": 31,
       "views": 10013,
-      "posts_count": 14,
-      "views_recent": 10280,
-      "likes_recent": 267,
-      "comments_recent": 2
+      "posts_count": 15,
+      "views_recent": 10363,
+      "likes_recent": 271,
+      "comments_recent": 3
      },
      "posts": [
+      {
+       "id": "Lg9S2qg0b48",
+       "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
+       "url": "https://youtube.com/shorts/Lg9S2qg0b48",
+       "published": "2026-12-10T14:30:01Z",
+       "views": 64,
+       "likes": 4,
+       "comments": 1
+      },
       {
        "id": "3c1txVdK1Vk",
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1366,
+       "views": 1385,
        "likes": 32,
        "comments": 1
       },
@@ -1422,15 +1431,6 @@
        "title": "جملة واحدة بعد الأكل تغفر الذنوب | سنن الترمذي",
        "url": "https://youtube.com/shorts/LhNI4gUPYI4",
        "published": "2026-12-07T18:40:05Z",
-       "views": 0,
-       "likes": 0,
-       "comments": 0
-      },
-      {
-       "id": "Lg9S2qg0b48",
-       "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
-       "url": "https://youtube.com/shorts/Lg9S2qg0b48",
-       "published": "2026-12-07T18:39:36Z",
        "views": 0,
        "likes": 0,
        "comments": 0
@@ -4207,23 +4207,23 @@
     "followers": 8,
     "views": 13472,
     "posts_count": 27,
-    "views_recent": 14163,
+    "views_recent": 14326,
     "likes_recent": 109,
     "comments_recent": 2
    },
    "Quran/youtube": {
     "followers": 1,
     "views": 791,
-    "posts_count": 29,
-    "views_recent": 475,
-    "likes_recent": 9,
+    "posts_count": 30,
+    "views_recent": 440,
+    "likes_recent": 8,
     "comments_recent": 0
    },
    "Quran/instagram": {
     "followers": 62,
     "following": 0,
-    "posts_count": 48,
-    "likes_recent": 1703,
+    "posts_count": 49,
+    "likes_recent": 1665,
     "comments_recent": 5,
     "views_recent": null
    },
@@ -4234,10 +4234,10 @@
    },
    "Quran/tiktok": {},
    "Sunnah/youtube": {
-    "followers": 30,
+    "followers": 29,
     "views": 3940,
     "posts_count": 22,
-    "views_recent": 3482,
+    "views_recent": 3485,
     "likes_recent": 316,
     "comments_recent": 2
    },
@@ -4251,17 +4251,17 @@
     "followers": 7,
     "views": 1913,
     "posts_count": 22,
-    "views_recent": 1826,
+    "views_recent": 1831,
     "likes_recent": 23,
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 29,
+    "followers": 31,
     "views": 10013,
-    "posts_count": 14,
-    "views_recent": 10280,
-    "likes_recent": 267,
-    "comments_recent": 2
+    "posts_count": 15,
+    "views_recent": 10363,
+    "likes_recent": 271,
+    "comments_recent": 3
    }
   }
  }
