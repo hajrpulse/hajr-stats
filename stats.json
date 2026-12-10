@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T08:27:20+03:00",
+ "generated_at": "2026-12-10T09:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,7 +15,7 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 8,
-      "views": 13469,
+      "views": 13472,
       "posts_count": 26,
       "views_recent": 13412,
       "likes_recent": 105,
@@ -219,7 +219,7 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 779,
+      "views": 791,
       "posts_count": 26,
       "views_recent": 541,
       "likes_recent": 12,
@@ -861,7 +861,7 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 28,
-      "views": 3898,
+      "views": 3940,
       "posts_count": 21,
       "views_recent": 3419,
       "likes_recent": 304,
@@ -4196,7 +4196,7 @@
   "2026-12-10": {
    "Pulse/youtube": {
     "followers": 8,
-    "views": 13469,
+    "views": 13472,
     "posts_count": 26,
     "views_recent": 13412,
     "likes_recent": 105,
@@ -4204,7 +4204,7 @@
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 779,
+    "views": 791,
     "posts_count": 26,
     "views_recent": 541,
     "likes_recent": 12,
@@ -4226,7 +4226,7 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 28,
-    "views": 3898,
+    "views": 3940,
     "posts_count": 21,
     "views_recent": 3419,
     "likes_recent": 304,
