@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:27:26+03:00",
+ "generated_at": "2026-12-11T16:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -419,7 +419,7 @@
       "followers": 62,
       "following": 0,
       "posts_count": 49,
-      "likes_recent": 1691,
+      "likes_recent": 1693,
       "comments_recent": 5,
       "views_recent": null
      },
@@ -460,7 +460,7 @@
        "url": "https://www.instagram.com/reel/Dgw6tvrxP9W/",
        "published": "2026-12-10T10:16:22+0000",
        "type": "VIDEO",
-       "likes": 24,
+       "likes": 25,
        "comments": 0,
        "views": null
       },
@@ -470,7 +470,7 @@
        "url": "https://www.instagram.com/reel/Dgw6a1Zthfh/",
        "published": "2026-12-10T10:14:07+0000",
        "type": "VIDEO",
-       "likes": 24,
+       "likes": 25,
        "comments": 0,
        "views": null
       },
@@ -1385,7 +1385,7 @@
       "followers": 31,
       "views": 10395,
       "posts_count": 15,
-      "views_recent": 10516,
+      "views_recent": 10518,
       "likes_recent": 272,
       "comments_recent": 3
      },
@@ -1440,7 +1440,7 @@
        "title": "ما فضل البدء باليمين في العناية الشخصية؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XvdysYkDJNE",
        "published": "2026-12-07T13:45:24Z",
-       "views": 561,
+       "views": 562,
        "likes": 16,
        "comments": 0
       },
@@ -1449,7 +1449,7 @@
        "title": "إذا لم يعجبك الطعام، ماذا تفعل؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/x8nYAnmL-L0",
        "published": "2026-12-03T04:30:58Z",
-       "views": 1106,
+       "views": 1107,
        "likes": 22,
        "comments": 0
       },
@@ -4285,7 +4285,7 @@
     "followers": 62,
     "following": 0,
     "posts_count": 49,
-    "likes_recent": 1691,
+    "likes_recent": 1693,
     "comments_recent": 5,
     "views_recent": null
    },
@@ -4321,7 +4321,7 @@
     "followers": 31,
     "views": 10395,
     "posts_count": 15,
-    "views_recent": 10516,
+    "views_recent": 10518,
     "likes_recent": 272,
     "comments_recent": 3
    }
