@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T17:27:28+03:00",
+ "generated_at": "2026-12-11T18:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -220,12 +220,21 @@
      "totals": {
       "followers": 1,
       "views": 810,
-      "posts_count": 32,
-      "views_recent": 442,
+      "posts_count": 33,
+      "views_recent": 401,
       "likes_recent": 6,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "9w3iLdEF23s",
+       "title": "سورة البقرة (91-92) بصوت عبد الرحمن السديس #Shorts",
+       "url": "https://youtube.com/shorts/9w3iLdEF23s",
+       "published": "2026-12-11T15:00:35Z",
+       "views": 1,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "DZAY555lykA",
        "title": "سورة البقرة (90) بصوت ماهر المعيقلي #Shorts",
@@ -394,15 +403,6 @@
        "url": "https://youtube.com/shorts/RqIG9Eb6CmE",
        "published": "2026-11-26T15:02:53Z",
        "views": 38,
-       "likes": 0,
-       "comments": 0
-      },
-      {
-       "id": "42uAdcZH1L4",
-       "title": "سورة البقرة (57) بصوت محمود خليل الحصري #Shorts",
-       "url": "https://youtube.com/shorts/42uAdcZH1L4",
-       "published": "2026-11-25T21:02:31Z",
-       "views": 42,
        "likes": 0,
        "comments": 0
       }
@@ -860,7 +860,7 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
-      "followers": 31,
+      "followers": 32,
       "views": 4057,
       "posts_count": 23,
       "views_recent": 3589,
@@ -1066,10 +1066,10 @@
      "source": "public_page+rss",
      "channel_id": "UCqOaBMVJ3AkNnq25DylDBLQ",
      "totals": {
-      "followers": 59,
+      "followers": 61,
       "views": null,
       "posts_count": null,
-      "views_recent": 10134
+      "views_recent": 10674
      },
      "posts": [
       {
@@ -1077,8 +1077,8 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 108,
-       "likes": 2,
+       "views": 648,
+       "likes": 17,
        "comments": null
       },
       {
@@ -1393,12 +1393,21 @@
      "totals": {
       "followers": 31,
       "views": 10395,
-      "posts_count": 15,
-      "views_recent": 10518,
+      "posts_count": 16,
+      "views_recent": 10551,
       "likes_recent": 272,
-      "comments_recent": 3
+      "comments_recent": 4
      },
      "posts": [
+      {
+       "id": "LhNI4gUPYI4",
+       "title": "جملة واحدة بعد الأكل تغفر الذنوب | سنن الترمذي",
+       "url": "https://youtube.com/shorts/LhNI4gUPYI4",
+       "published": "2026-12-11T14:30:21Z",
+       "views": 25,
+       "likes": 0,
+       "comments": 1
+      },
       {
        "id": "Lg9S2qg0b48",
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
@@ -1413,7 +1422,7 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1430,
+       "views": 1436,
        "likes": 33,
        "comments": 1
       },
@@ -1431,15 +1440,6 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-07T18:40:48Z",
-       "views": 0,
-       "likes": 0,
-       "comments": 0
-      },
-      {
-       "id": "LhNI4gUPYI4",
-       "title": "جملة واحدة بعد الأكل تغفر الذنوب | سنن الترمذي",
-       "url": "https://youtube.com/shorts/LhNI4gUPYI4",
-       "published": "2026-12-07T18:40:05Z",
        "views": 0,
        "likes": 0,
        "comments": 0
@@ -1503,7 +1503,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 652,
+       "views": 654,
        "likes": 6,
        "comments": 0
       },
@@ -4285,8 +4285,8 @@
    "Quran/youtube": {
     "followers": 1,
     "views": 810,
-    "posts_count": 32,
-    "views_recent": 442,
+    "posts_count": 33,
+    "views_recent": 401,
     "likes_recent": 6,
     "comments_recent": 0
    },
@@ -4305,7 +4305,7 @@
    },
    "Quran/tiktok": {},
    "Sunnah/youtube": {
-    "followers": 31,
+    "followers": 32,
     "views": 4057,
     "posts_count": 23,
     "views_recent": 3589,
@@ -4313,10 +4313,10 @@
     "comments_recent": 2
    },
    "BaytAbuHamza/youtube": {
-    "followers": 59,
+    "followers": 61,
     "views": null,
     "posts_count": null,
-    "views_recent": 10134
+    "views_recent": 10674
    },
    "AI/youtube": {
     "followers": 7,
@@ -4329,10 +4329,10 @@
    "Shifa/youtube": {
     "followers": 31,
     "views": 10395,
-    "posts_count": 15,
-    "views_recent": 10518,
+    "posts_count": 16,
+    "views_recent": 10551,
     "likes_recent": 272,
-    "comments_recent": 3
+    "comments_recent": 4
    }
   }
  }
