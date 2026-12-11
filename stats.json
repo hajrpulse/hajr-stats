@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:27:24+03:00",
+ "generated_at": "2026-12-11T23:27:33+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 8,
       "views": 14438,
       "posts_count": 28,
-      "views_recent": 14815,
-      "likes_recent": 110,
+      "views_recent": 15067,
+      "likes_recent": 113,
       "comments_recent": 2
      },
      "posts": [
@@ -27,8 +27,8 @@
        "title": "العقاب ١٢١٢: المعركة التي قلبت ميزان الأندلس #Shorts",
        "url": "https://youtube.com/shorts/DxXzsZVgOi4",
        "published": "2026-12-11T16:00:31Z",
-       "views": 454,
-       "likes": 4,
+       "views": 707,
+       "likes": 7,
        "comments": 0
       },
       {
@@ -36,7 +36,7 @@
        "title": "أنقرة ١٤٠٢: يوم وقع السلطان بايزيد في الأسر #Shorts",
        "url": "https://youtube.com/shorts/lEv5qbgaEaY",
        "published": "2026-12-10T10:32:08Z",
-       "views": 963,
+       "views": 962,
        "likes": 4,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 850,
       "posts_count": 33,
-      "views_recent": 408,
+      "views_recent": 410,
       "likes_recent": 6,
       "comments_recent": 0
      },
@@ -240,7 +240,7 @@
        "title": "سورة البقرة (90) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/DZAY555lykA",
        "published": "2026-12-10T21:00:44Z",
-       "views": 24,
+       "views": 26,
        "likes": 0,
        "comments": 0
       },
@@ -418,12 +418,32 @@
      "totals": {
       "followers": 62,
       "following": 0,
-      "posts_count": 49,
-      "likes_recent": 1693,
-      "comments_recent": 5,
+      "posts_count": 51,
+      "likes_recent": 1432,
+      "comments_recent": 4,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18658818694003426",
+       "title": "سورة البقرة (91-92) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 91-92\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف (qur",
+       "url": "https://www.instagram.com/reel/Dg0f2mCpAuk/",
+       "published": "2026-12-11T19:38:56+0000",
+       "type": "VIDEO",
+       "likes": 42,
+       "comments": 0,
+       "views": null
+      },
+      {
+       "id": "17930066736202689",
+       "title": "سورة البقرة (90) بصوت ماهر المعيقلي\n\nسورة البقرة — الآيات 90\nالقارئ: ماهر المعيقلي\n\nالمصدر: نص المصحف (quran-uthmani) وا",
+       "url": "https://www.instagram.com/reel/Dg0fnM9MU17/",
+       "published": "2026-12-11T19:36:28+0000",
+       "type": "VIDEO",
+       "likes": 32,
+       "comments": 1,
+       "views": null
+      },
       {
        "id": "18076883204787596",
        "title": "سورة البقرة (89) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 89\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصحف (quran-u",
@@ -603,26 +623,6 @@
        "likes": 124,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18142927141750544",
-       "title": "سورة البقرة (54-56) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 54-56\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف (q",
-       "url": "https://www.instagram.com/reel/DgKzwApBv-p/",
-       "published": "2026-11-25T15:04:44+0000",
-       "type": "VIDEO",
-       "likes": 175,
-       "comments": 1,
-       "views": null
-      },
-      {
-       "id": "18198355663351608",
-       "title": "سورة البقرة (51-53) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 51-53\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصحف (q",
-       "url": "https://www.instagram.com/reel/DgI4Jx4SxDI/",
-       "published": "2026-11-24T21:04:34+0000",
-       "type": "VIDEO",
-       "likes": 160,
-       "comments": 1,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,26 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18177784726414277",
+       "title": "سورة البقرة (91-92) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 91-92\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف (qur",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dg0f_yGhFgu",
+       "published": "2026-12-11T19:39:51+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18169517575494210",
+       "title": "سورة البقرة (90) بصوت ماهر المعيقلي\n\nسورة البقرة — الآيات 90\nالقارئ: ماهر المعيقلي\n\nالمصدر: نص المصحف (quran-uthmani) وا",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dg0ftyUgkyQ",
+       "published": "2026-12-11T19:37:23+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18487724119118863",
        "title": "سورة البقرة (89) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 89\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصحف (quran-u",
@@ -814,26 +834,6 @@
        "title": "سورة البقرة (57) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 57\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-uth",
        "url": "https://www.threads.com/@hajrquran.official/post/DgLdDmbhMtd",
        "published": "2026-11-25T21:05:14+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "18134183822480321",
-       "title": "سورة البقرة (54-56) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 54-56\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف (q",
-       "url": "https://www.threads.com/@hajrquran.official/post/DgKz_bezSi0",
-       "published": "2026-11-25T15:06:49+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "17912511417578483",
-       "title": "سورة البقرة (51-53) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 51-53\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصحف (q",
-       "url": "https://www.threads.com/@hajrquran.official/post/DgI4V06ugKT",
-       "published": "2026-11-24T21:05:57+0000",
        "type": "VIDEO",
        "views": null,
        "likes": null,
@@ -1069,7 +1069,7 @@
       "followers": 62,
       "views": null,
       "posts_count": null,
-      "views_recent": 11181
+      "views_recent": 11217
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1118,
+       "views": 1127,
        "likes": 22,
        "comments": null
       },
@@ -1095,7 +1095,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 27,
+       "views": 29,
        "likes": 2,
        "comments": null
       },
@@ -1104,7 +1104,7 @@
        "title": "أبو واصف وخصم الـ100% | بيت أبو حمزة — شورت 03",
        "url": "https://youtube.com/shorts/DwqPvrWsM4Y",
        "published": "2026-11-09T19:12:06+00:00",
-       "views": 100,
+       "views": 113,
        "likes": 7,
        "comments": null
       },
@@ -1113,7 +1113,7 @@
        "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
        "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
        "published": "2026-11-08T13:00:11+00:00",
-       "views": 6902,
+       "views": 6906,
        "likes": 127,
        "comments": null
       },
@@ -1131,7 +1131,7 @@
        "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
        "url": "https://youtube.com/shorts/uLKPXVYHdoE",
        "published": "2026-11-02T11:45:06+00:00",
-       "views": 2313,
+       "views": 2315,
        "likes": 30,
        "comments": null
       },
@@ -1158,7 +1158,7 @@
        "title": "انقطع النت في بيت أبو حمزة! | بيت أبو حمزة — الحلقة 1",
        "url": "https://youtube.com/shorts/HBW_BB901X0",
        "published": "2026-10-24T23:06:13+00:00",
-       "views": 183,
+       "views": 185,
        "likes": 18,
        "comments": null
       },
@@ -1167,7 +1167,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 235,
+       "views": 239,
        "likes": 13,
        "comments": null
       }
@@ -1190,7 +1190,7 @@
       "followers": 7,
       "views": 1921,
       "posts_count": 22,
-      "views_recent": 1833,
+      "views_recent": 1834,
       "likes_recent": 23,
       "comments_recent": 0
      },
@@ -1326,7 +1326,7 @@
        "title": "بناء وإطلاق مشروع رقمي SaaS في يومين بالذكاء الاصطناعي | هجر AI #Shorts",
        "url": "https://youtube.com/shorts/zYCYHUqhAGA",
        "published": "2026-11-17T10:34:31Z",
-       "views": 24,
+       "views": 25,
        "likes": 1,
        "comments": 0
       },
@@ -1394,7 +1394,7 @@
       "followers": 32,
       "views": 10413,
       "posts_count": 16,
-      "views_recent": 10689,
+      "views_recent": 10688,
       "likes_recent": 277,
       "comments_recent": 4
      },
@@ -1422,7 +1422,7 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1440,
+       "views": 1439,
        "likes": 34,
        "comments": 1
       },
@@ -4278,24 +4278,24 @@
     "followers": 8,
     "views": 14438,
     "posts_count": 28,
-    "views_recent": 14815,
-    "likes_recent": 110,
+    "views_recent": 15067,
+    "likes_recent": 113,
     "comments_recent": 2
    },
    "Quran/youtube": {
     "followers": 1,
     "views": 850,
     "posts_count": 33,
-    "views_recent": 408,
+    "views_recent": 410,
     "likes_recent": 6,
     "comments_recent": 0
    },
    "Quran/instagram": {
     "followers": 62,
     "following": 0,
-    "posts_count": 49,
-    "likes_recent": 1693,
-    "comments_recent": 5,
+    "posts_count": 51,
+    "likes_recent": 1432,
+    "comments_recent": 4,
     "views_recent": null
    },
    "Quran/threads": {
@@ -4316,13 +4316,13 @@
     "followers": 62,
     "views": null,
     "posts_count": null,
-    "views_recent": 11181
+    "views_recent": 11217
    },
    "AI/youtube": {
     "followers": 7,
     "views": 1921,
     "posts_count": 22,
-    "views_recent": 1833,
+    "views_recent": 1834,
     "likes_recent": 23,
     "comments_recent": 0
    },
@@ -4330,7 +4330,7 @@
     "followers": 32,
     "views": 10413,
     "posts_count": 16,
-    "views_recent": 10689,
+    "views_recent": 10688,
     "likes_recent": 277,
     "comments_recent": 4
    }
