@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T23:27:33+03:00",
+ "generated_at": "2026-12-12T00:27:29+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 14438,
       "posts_count": 28,
-      "views_recent": 15067,
+      "views_recent": 15197,
       "likes_recent": 113,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "العقاب ١٢١٢: المعركة التي قلبت ميزان الأندلس #Shorts",
        "url": "https://youtube.com/shorts/DxXzsZVgOi4",
        "published": "2026-12-11T16:00:31Z",
-       "views": 707,
+       "views": 837,
        "likes": 7,
        "comments": 0
       },
@@ -220,12 +220,21 @@
      "totals": {
       "followers": 1,
       "views": 850,
-      "posts_count": 33,
-      "views_recent": 410,
+      "posts_count": 34,
+      "views_recent": 373,
       "likes_recent": 6,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "xHBKd9LpMKw",
+       "title": "سورة البقرة (93-95) بصوت سعود الشريم #Shorts",
+       "url": "https://youtube.com/shorts/xHBKd9LpMKw",
+       "published": "2026-12-11T21:00:35Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "9w3iLdEF23s",
        "title": "سورة البقرة (91-92) بصوت عبد الرحمن السديس #Shorts",
@@ -357,7 +366,7 @@
        "title": "سورة البقرة (68-69) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/oALXmQPFTh4",
        "published": "2026-12-04T15:02:04Z",
-       "views": 34,
+       "views": 35,
        "likes": 1,
        "comments": 0
       },
@@ -396,15 +405,6 @@
        "views": 69,
        "likes": 0,
        "comments": 0
-      },
-      {
-       "id": "RqIG9Eb6CmE",
-       "title": "سورة البقرة (58-59) بصوت محمد صديق المنشاوي #Shorts",
-       "url": "https://youtube.com/shorts/RqIG9Eb6CmE",
-       "published": "2026-11-26T15:02:53Z",
-       "views": 38,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,19 +418,29 @@
      "totals": {
       "followers": 62,
       "following": 0,
-      "posts_count": 51,
-      "likes_recent": 1432,
+      "posts_count": 52,
+      "likes_recent": 1327,
       "comments_recent": 4,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18137956585781637",
+       "title": "سورة البقرة (93-95) بصوت سعود الشريم\n\nسورة البقرة — الآيات 93-95\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
+       "url": "https://www.instagram.com/reel/Dg0pVKzuAdp/",
+       "published": "2026-12-11T21:01:45+0000",
+       "type": "VIDEO",
+       "likes": 11,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18658818694003426",
        "title": "سورة البقرة (91-92) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 91-92\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف (qur",
        "url": "https://www.instagram.com/reel/Dg0f2mCpAuk/",
        "published": "2026-12-11T19:38:56+0000",
        "type": "VIDEO",
-       "likes": 42,
+       "likes": 49,
        "comments": 0,
        "views": null
       },
@@ -440,7 +450,7 @@
        "url": "https://www.instagram.com/reel/Dg0fnM9MU17/",
        "published": "2026-12-11T19:36:28+0000",
        "type": "VIDEO",
-       "likes": 32,
+       "likes": 33,
        "comments": 1,
        "views": null
       },
@@ -613,16 +623,6 @@
        "likes": 110,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18183844492438274",
-       "title": "سورة البقرة (57) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 57\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-uth",
-       "url": "https://www.instagram.com/reel/DgLc21zBtAJ/",
-       "published": "2026-11-25T21:03:48+0000",
-       "type": "VIDEO",
-       "likes": 124,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18128450174516480",
+       "title": "سورة البقرة (93-95) بصوت سعود الشريم\n\nسورة البقرة — الآيات 93-95\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dg0pmGwhLRL",
+       "published": "2026-12-11T21:03:44+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18177784726414277",
        "title": "سورة البقرة (91-92) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 91-92\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف (qur",
@@ -828,16 +838,6 @@
        "views": null,
        "likes": null,
        "comments": null
-      },
-      {
-       "id": "18120265226325811",
-       "title": "سورة البقرة (57) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 57\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-uth",
-       "url": "https://www.threads.com/@hajrquran.official/post/DgLdDmbhMtd",
-       "published": "2026-11-25T21:05:14+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
       }
      ]
     },
@@ -882,7 +882,7 @@
        "title": "A Morning Dua After Fajr | Sunan Ibn Majah #Shorts",
        "url": "https://youtube.com/shorts/RP7UF5ABFwo",
        "published": "2026-12-10T07:00:30Z",
-       "views": 114,
+       "views": 112,
        "likes": 14,
        "comments": 0
       },
@@ -927,7 +927,7 @@
        "title": "When Allah Wishes Good for Someone | Sahih al-Bukhari & Muslim Hadith #Shorts",
        "url": "https://youtube.com/shorts/j6mlCzyQsEM",
        "published": "2026-12-05T04:10:40Z",
-       "views": 959,
+       "views": 961,
        "likes": 91,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 62,
       "views": null,
       "posts_count": null,
-      "views_recent": 11217
+      "views_recent": 11228
      },
      "posts": [
       {
@@ -1086,7 +1086,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 20,
+       "views": 22,
        "likes": 2,
        "comments": null
       },
@@ -1104,7 +1104,7 @@
        "title": "أبو واصف وخصم الـ100% | بيت أبو حمزة — شورت 03",
        "url": "https://youtube.com/shorts/DwqPvrWsM4Y",
        "published": "2026-11-09T19:12:06+00:00",
-       "views": 113,
+       "views": 114,
        "likes": 7,
        "comments": null
       },
@@ -1113,7 +1113,7 @@
        "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
        "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
        "published": "2026-11-08T13:00:11+00:00",
-       "views": 6906,
+       "views": 6908,
        "likes": 127,
        "comments": null
       },
@@ -1122,7 +1122,7 @@
        "title": "الريموت اختفى! مين المتهم؟ | بيت أبو حمزة — الحلقة 4",
        "url": "https://youtube.com/shorts/LWBsHc5WW1E",
        "published": "2026-11-08T11:53:31+00:00",
-       "views": 83,
+       "views": 84,
        "likes": 8,
        "comments": null
       },
@@ -1131,7 +1131,7 @@
        "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
        "url": "https://youtube.com/shorts/uLKPXVYHdoE",
        "published": "2026-11-02T11:45:06+00:00",
-       "views": 2315,
+       "views": 2316,
        "likes": 30,
        "comments": null
       },
@@ -1140,7 +1140,7 @@
        "title": "سيدي وستي وصلوا فجأة! البيت انقلب | بيت أبو حمزة — الحلقة 3",
        "url": "https://youtube.com/shorts/WVQYQ2I0Xv4",
        "published": "2026-11-01T04:22:24+00:00",
-       "views": 110,
+       "views": 111,
        "likes": 11,
        "comments": null
       },
@@ -1149,7 +1149,7 @@
        "title": "رهف رسمت على الحيط الجديد! شو صار بعدين؟ | بيت أبو حمزة — الحلقة 2",
        "url": "https://youtube.com/shorts/GbzvvFq84Fs",
        "published": "2026-10-31T20:37:16+00:00",
-       "views": 90,
+       "views": 91,
        "likes": 10,
        "comments": null
       },
@@ -1158,7 +1158,7 @@
        "title": "انقطع النت في بيت أبو حمزة! | بيت أبو حمزة — الحلقة 1",
        "url": "https://youtube.com/shorts/HBW_BB901X0",
        "published": "2026-10-24T23:06:13+00:00",
-       "views": 185,
+       "views": 186,
        "likes": 18,
        "comments": null
       },
@@ -1167,7 +1167,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 239,
+       "views": 240,
        "likes": 13,
        "comments": null
       }
@@ -1394,7 +1394,7 @@
       "followers": 32,
       "views": 10413,
       "posts_count": 16,
-      "views_recent": 10688,
+      "views_recent": 10720,
       "likes_recent": 277,
       "comments_recent": 4
      },
@@ -1404,7 +1404,7 @@
        "title": "جملة واحدة بعد الأكل تغفر الذنوب | سنن الترمذي",
        "url": "https://youtube.com/shorts/LhNI4gUPYI4",
        "published": "2026-12-11T14:30:21Z",
-       "views": 149,
+       "views": 179,
        "likes": 4,
        "comments": 1
       },
@@ -1422,7 +1422,7 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1439,
+       "views": 1440,
        "likes": 34,
        "comments": 1
       },
@@ -1431,7 +1431,7 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 962,
+       "views": 963,
        "likes": 30,
        "comments": 1
       },
@@ -4331,6 +4331,68 @@
     "views": 10413,
     "posts_count": 16,
     "views_recent": 10688,
+    "likes_recent": 277,
+    "comments_recent": 4
+   }
+  },
+  "2026-12-12": {
+   "Pulse/youtube": {
+    "followers": 8,
+    "views": 14438,
+    "posts_count": 28,
+    "views_recent": 15197,
+    "likes_recent": 113,
+    "comments_recent": 2
+   },
+   "Quran/youtube": {
+    "followers": 1,
+    "views": 850,
+    "posts_count": 34,
+    "views_recent": 373,
+    "likes_recent": 6,
+    "comments_recent": 0
+   },
+   "Quran/instagram": {
+    "followers": 62,
+    "following": 0,
+    "posts_count": 52,
+    "likes_recent": 1327,
+    "comments_recent": 4,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 32,
+    "views": 4109,
+    "posts_count": 23,
+    "views_recent": 3591,
+    "likes_recent": 324,
+    "comments_recent": 2
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 62,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 11228
+   },
+   "AI/youtube": {
+    "followers": 7,
+    "views": 1921,
+    "posts_count": 22,
+    "views_recent": 1834,
+    "likes_recent": 23,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 32,
+    "views": 10413,
+    "posts_count": 16,
+    "views_recent": 10720,
     "likes_recent": 277,
     "comments_recent": 4
    }
