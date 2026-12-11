@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T18:27:22+03:00",
+ "generated_at": "2026-12-11T19:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -16,12 +16,21 @@
      "totals": {
       "followers": 8,
       "views": 14438,
-      "posts_count": 27,
+      "posts_count": 28,
       "views_recent": 14375,
-      "likes_recent": 108,
+      "likes_recent": 106,
       "comments_recent": 2
      },
      "posts": [
+      {
+       "id": "DxXzsZVgOi4",
+       "title": "العقاب ١٢١٢: المعركة التي قلبت ميزان الأندلس #Shorts",
+       "url": "https://youtube.com/shorts/DxXzsZVgOi4",
+       "published": "2026-12-11T16:00:31Z",
+       "views": 14,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "lEv5qbgaEaY",
        "title": "أنقرة ١٤٠٢: يوم وقع السلطان بايزيد في الأسر #Shorts",
@@ -192,15 +201,6 @@
        "views": 18,
        "likes": 1,
        "comments": 0
-      },
-      {
-       "id": "FSgnycxYDAY",
-       "title": "Parkinson's Law & The Eisenhower Matrix: Finish in Half the Time! ⚡📋 | HAJR Pulse #Shorts",
-       "url": "https://youtube.com/shorts/FSgnycxYDAY",
-       "published": "2026-11-06T06:32:29Z",
-       "views": 14,
-       "likes": 2,
-       "comments": 0
       }
      ]
     }
@@ -219,9 +219,9 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 810,
+      "views": 850,
       "posts_count": 33,
-      "views_recent": 401,
+      "views_recent": 403,
       "likes_recent": 6,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (91-92) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/9w3iLdEF23s",
        "published": "2026-12-11T15:00:35Z",
-       "views": 1,
+       "views": 2,
        "likes": 0,
        "comments": 0
       },
@@ -276,7 +276,7 @@
        "title": "سورة البقرة (86-87) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/S7zf66xB0aI",
        "published": "2026-12-10T10:21:02Z",
-       "views": 14,
+       "views": 15,
        "likes": 0,
        "comments": 0
       },
@@ -861,7 +861,7 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 32,
-      "views": 4057,
+      "views": 4109,
       "posts_count": 23,
       "views_recent": 3589,
       "likes_recent": 324,
@@ -1066,10 +1066,10 @@
      "source": "public_page+rss",
      "channel_id": "UCqOaBMVJ3AkNnq25DylDBLQ",
      "totals": {
-      "followers": 61,
+      "followers": 62,
       "views": null,
       "posts_count": null,
-      "views_recent": 10674
+      "views_recent": 10862
      },
      "posts": [
       {
@@ -1077,8 +1077,8 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 648,
-       "likes": 17,
+       "views": 835,
+       "likes": 20,
        "comments": null
       },
       {
@@ -1095,7 +1095,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 17,
+       "views": 18,
        "likes": 1,
        "comments": null
       },
@@ -1391,11 +1391,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 31,
-      "views": 10395,
+      "followers": 32,
+      "views": 10413,
       "posts_count": 16,
-      "views_recent": 10551,
-      "likes_recent": 272,
+      "views_recent": 10570,
+      "likes_recent": 273,
       "comments_recent": 4
      },
      "posts": [
@@ -1404,8 +1404,8 @@
        "title": "جملة واحدة بعد الأكل تغفر الذنوب | سنن الترمذي",
        "url": "https://youtube.com/shorts/LhNI4gUPYI4",
        "published": "2026-12-11T14:30:21Z",
-       "views": 25,
-       "likes": 0,
+       "views": 43,
+       "likes": 1,
        "comments": 1
       },
       {
@@ -1431,7 +1431,7 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 961,
+       "views": 962,
        "likes": 30,
        "comments": 1
       },
@@ -4277,16 +4277,16 @@
    "Pulse/youtube": {
     "followers": 8,
     "views": 14438,
-    "posts_count": 27,
+    "posts_count": 28,
     "views_recent": 14375,
-    "likes_recent": 108,
+    "likes_recent": 106,
     "comments_recent": 2
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 810,
+    "views": 850,
     "posts_count": 33,
-    "views_recent": 401,
+    "views_recent": 403,
     "likes_recent": 6,
     "comments_recent": 0
    },
@@ -4306,17 +4306,17 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 32,
-    "views": 4057,
+    "views": 4109,
     "posts_count": 23,
     "views_recent": 3589,
     "likes_recent": 324,
     "comments_recent": 2
    },
    "BaytAbuHamza/youtube": {
-    "followers": 61,
+    "followers": 62,
     "views": null,
     "posts_count": null,
-    "views_recent": 10674
+    "views_recent": 10862
    },
    "AI/youtube": {
     "followers": 7,
@@ -4327,11 +4327,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 31,
-    "views": 10395,
+    "followers": 32,
+    "views": 10413,
     "posts_count": 16,
-    "views_recent": 10551,
-    "likes_recent": 272,
+    "views_recent": 10570,
+    "likes_recent": 273,
     "comments_recent": 4
    }
   }
