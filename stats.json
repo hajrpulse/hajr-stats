@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:27:22+03:00",
+ "generated_at": "2026-12-11T17:27:28+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 810,
       "posts_count": 32,
-      "views_recent": 438,
+      "views_recent": 442,
       "likes_recent": 6,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (90) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/DZAY555lykA",
        "published": "2026-12-10T21:00:44Z",
-       "views": 20,
+       "views": 24,
        "likes": 0,
        "comments": 0
       },
@@ -863,7 +863,7 @@
       "followers": 31,
       "views": 4057,
       "posts_count": 23,
-      "views_recent": 3581,
+      "views_recent": 3589,
       "likes_recent": 324,
       "comments_recent": 2
      },
@@ -873,7 +873,7 @@
        "title": "Better Than the Entire World: 2 Rak'ahs Before Fajr | Sahih Muslim #Shorts",
        "url": "https://youtube.com/shorts/OuP1QLPKIt0",
        "published": "2026-12-11T07:00:14Z",
-       "views": 39,
+       "views": 47,
        "likes": 6,
        "comments": 0
       },
@@ -1069,9 +1069,18 @@
       "followers": 59,
       "views": null,
       "posts_count": null,
-      "views_recent": 10026
+      "views_recent": 10134
      },
      "posts": [
+      {
+       "id": "M9-rI68Zg3o",
+       "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
+       "url": "https://youtube.com/shorts/M9-rI68Zg3o",
+       "published": "2026-12-11T14:00:22+00:00",
+       "views": 108,
+       "likes": 2,
+       "comments": null
+      },
       {
        "id": "WwIEUPZXdn4",
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
@@ -4277,7 +4286,7 @@
     "followers": 1,
     "views": 810,
     "posts_count": 32,
-    "views_recent": 438,
+    "views_recent": 442,
     "likes_recent": 6,
     "comments_recent": 0
    },
@@ -4299,7 +4308,7 @@
     "followers": 31,
     "views": 4057,
     "posts_count": 23,
-    "views_recent": 3581,
+    "views_recent": 3589,
     "likes_recent": 324,
     "comments_recent": 2
    },
@@ -4307,7 +4316,7 @@
     "followers": 59,
     "views": null,
     "posts_count": null,
-    "views_recent": 10026
+    "views_recent": 10134
    },
    "AI/youtube": {
     "followers": 7,
