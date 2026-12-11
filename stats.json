@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T02:27:22+03:00",
+ "generated_at": "2026-12-11T12:20:42+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,7 +15,7 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 8,
-      "views": 13475,
+      "views": 14438,
       "posts_count": 27,
       "views_recent": 14375,
       "likes_recent": 108,
@@ -219,9 +219,9 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 791,
+      "views": 810,
       "posts_count": 32,
-      "views_recent": 413,
+      "views_recent": 432,
       "likes_recent": 6,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (90) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/DZAY555lykA",
        "published": "2026-12-10T21:00:44Z",
-       "views": 14,
+       "views": 20,
        "likes": 0,
        "comments": 0
       },
@@ -258,7 +258,7 @@
        "title": "سورة البقرة (88) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/DxA5TrUcxWU",
        "published": "2026-12-10T10:24:38Z",
-       "views": 6,
+       "views": 13,
        "likes": 0,
        "comments": 0
       },
@@ -267,7 +267,7 @@
        "title": "سورة البقرة (86-87) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/S7zf66xB0aI",
        "published": "2026-12-10T10:21:02Z",
-       "views": 7,
+       "views": 13,
        "likes": 0,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 62,
       "following": 0,
       "posts_count": 49,
-      "likes_recent": 1690,
+      "likes_recent": 1691,
       "comments_recent": 5,
       "views_recent": null
      },
@@ -440,7 +440,7 @@
        "url": "https://www.instagram.com/reel/Dgw7uOhMnhO/",
        "published": "2026-12-10T10:25:10+0000",
        "type": "VIDEO",
-       "likes": 37,
+       "likes": 38,
        "comments": 0,
        "views": null
       },
@@ -860,21 +860,30 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
-      "followers": 29,
-      "views": 3983,
-      "posts_count": 22,
-      "views_recent": 3524,
-      "likes_recent": 317,
+      "followers": 31,
+      "views": 4057,
+      "posts_count": 23,
+      "views_recent": 3559,
+      "likes_recent": 322,
       "comments_recent": 2
      },
      "posts": [
+      {
+       "id": "OuP1QLPKIt0",
+       "title": "Better Than the Entire World: 2 Rak'ahs Before Fajr | Sahih Muslim #Shorts",
+       "url": "https://youtube.com/shorts/OuP1QLPKIt0",
+       "published": "2026-12-11T07:00:14Z",
+       "views": 19,
+       "likes": 4,
+       "comments": 0
+      },
       {
        "id": "RP7UF5ABFwo",
        "title": "A Morning Dua After Fajr | Sunan Ibn Majah #Shorts",
        "url": "https://youtube.com/shorts/RP7UF5ABFwo",
        "published": "2026-12-10T07:00:30Z",
-       "views": 103,
-       "likes": 13,
+       "views": 114,
+       "likes": 14,
        "comments": 0
       },
       {
@@ -882,7 +891,7 @@
        "title": "The Heaviest Thing on Your Scale | Sunan al-Tirmidhi #Shorts",
        "url": "https://youtube.com/shorts/qr9ZtOgV_Gk",
        "published": "2026-12-09T07:00:25Z",
-       "views": 53,
+       "views": 59,
        "likes": 7,
        "comments": 1
       },
@@ -905,20 +914,11 @@
        "comments": 0
       },
       {
-       "id": "OuP1QLPKIt0",
-       "title": "Better Than the Entire World: 2 Rak'ahs Before Fajr | Sahih Muslim #Shorts",
-       "url": "https://youtube.com/shorts/OuP1QLPKIt0",
-       "published": "2026-12-07T19:31:57Z",
-       "views": 0,
-       "likes": 0,
-       "comments": 0
-      },
-      {
        "id": "OmwE2b3yGqI",
        "title": "Hadith of Intentions | Actions Are by Intentions • Sahih Bukhari & Muslim #Shorts",
        "url": "https://youtube.com/shorts/OmwE2b3yGqI",
        "published": "2026-12-06T02:30:58Z",
-       "views": 448,
+       "views": 447,
        "likes": 19,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 59,
       "views": null,
       "posts_count": null,
-      "views_recent": 10012
+      "views_recent": 10020
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 15,
+       "views": 16,
        "likes": 2,
        "comments": null
       },
@@ -1104,7 +1104,7 @@
        "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
        "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
        "published": "2026-11-08T13:00:11+00:00",
-       "views": 6895,
+       "views": 6897,
        "likes": 126,
        "comments": null
       },
@@ -1113,7 +1113,7 @@
        "title": "الريموت المفقود! | بيت أبو حمزة — الحلقة 4",
        "url": "https://youtube.com/shorts/LWBsHc5WW1E",
        "published": "2026-11-08T11:53:31+00:00",
-       "views": 82,
+       "views": 83,
        "likes": 8,
        "comments": null
       },
@@ -1122,7 +1122,7 @@
        "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
        "url": "https://youtube.com/shorts/uLKPXVYHdoE",
        "published": "2026-11-02T11:45:06+00:00",
-       "views": 2306,
+       "views": 2308,
        "likes": 30,
        "comments": null
       },
@@ -1131,7 +1131,7 @@
        "title": "سيدي وستي جايين! | بيت أبو حمزة — الحلقة 3",
        "url": "https://youtube.com/shorts/WVQYQ2I0Xv4",
        "published": "2026-11-01T04:22:24+00:00",
-       "views": 101,
+       "views": 102,
        "likes": 11,
        "comments": null
       },
@@ -1158,7 +1158,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 233,
+       "views": 234,
        "likes": 13,
        "comments": null
       }
@@ -1179,9 +1179,9 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 7,
-      "views": 1914,
+      "views": 1919,
       "posts_count": 22,
-      "views_recent": 1831,
+      "views_recent": 1833,
       "likes_recent": 23,
       "comments_recent": 0
      },
@@ -1308,7 +1308,7 @@
        "title": "Launch a Micro-SaaS in 48 Hours With v0 & Supabase | HAJR AI #Shorts",
        "url": "https://youtube.com/shorts/ucCS6vk3DLw",
        "published": "2026-11-18T10:32:06Z",
-       "views": 15,
+       "views": 17,
        "likes": 0,
        "comments": 0
       },
@@ -1383,10 +1383,10 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 31,
-      "views": 10172,
+      "views": 10395,
       "posts_count": 15,
-      "views_recent": 10488,
-      "likes_recent": 271,
+      "views_recent": 10507,
+      "likes_recent": 272,
       "comments_recent": 3
      },
      "posts": [
@@ -1395,7 +1395,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 151,
+       "views": 153,
        "likes": 4,
        "comments": 1
       },
@@ -1404,8 +1404,8 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1411,
-       "likes": 32,
+       "views": 1427,
+       "likes": 33,
        "comments": 1
       },
       {
@@ -1449,7 +1449,7 @@
        "title": "إذا لم يعجبك الطعام، ماذا تفعل؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/x8nYAnmL-L0",
        "published": "2026-12-03T04:30:58Z",
-       "views": 1105,
+       "views": 1106,
        "likes": 22,
        "comments": 0
       },
@@ -4267,7 +4267,7 @@
   "2026-12-11": {
    "Pulse/youtube": {
     "followers": 8,
-    "views": 13475,
+    "views": 14438,
     "posts_count": 27,
     "views_recent": 14375,
     "likes_recent": 108,
@@ -4275,9 +4275,9 @@
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 791,
+    "views": 810,
     "posts_count": 32,
-    "views_recent": 413,
+    "views_recent": 432,
     "likes_recent": 6,
     "comments_recent": 0
    },
@@ -4285,7 +4285,7 @@
     "followers": 62,
     "following": 0,
     "posts_count": 49,
-    "likes_recent": 1690,
+    "likes_recent": 1691,
     "comments_recent": 5,
     "views_recent": null
    },
@@ -4296,33 +4296,33 @@
    },
    "Quran/tiktok": {},
    "Sunnah/youtube": {
-    "followers": 29,
-    "views": 3983,
-    "posts_count": 22,
-    "views_recent": 3524,
-    "likes_recent": 317,
+    "followers": 31,
+    "views": 4057,
+    "posts_count": 23,
+    "views_recent": 3559,
+    "likes_recent": 322,
     "comments_recent": 2
    },
    "BaytAbuHamza/youtube": {
     "followers": 59,
     "views": null,
     "posts_count": null,
-    "views_recent": 10012
+    "views_recent": 10020
    },
    "AI/youtube": {
     "followers": 7,
-    "views": 1914,
+    "views": 1919,
     "posts_count": 22,
-    "views_recent": 1831,
+    "views_recent": 1833,
     "likes_recent": 23,
     "comments_recent": 0
    },
    "Shifa/youtube": {
     "followers": 31,
-    "views": 10172,
+    "views": 10395,
     "posts_count": 15,
-    "views_recent": 10488,
-    "likes_recent": 271,
+    "views_recent": 10507,
+    "likes_recent": 272,
     "comments_recent": 3
    }
   }
