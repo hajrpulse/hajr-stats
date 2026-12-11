@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:27:23+03:00",
+ "generated_at": "2026-12-11T14:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -863,8 +863,8 @@
       "followers": 31,
       "views": 4057,
       "posts_count": 23,
-      "views_recent": 3573,
-      "likes_recent": 323,
+      "views_recent": 3579,
+      "likes_recent": 324,
       "comments_recent": 2
      },
      "posts": [
@@ -873,8 +873,8 @@
        "title": "Better Than the Entire World: 2 Rak'ahs Before Fajr | Sahih Muslim #Shorts",
        "url": "https://youtube.com/shorts/OuP1QLPKIt0",
        "published": "2026-12-11T07:00:14Z",
-       "views": 33,
-       "likes": 5,
+       "views": 39,
+       "likes": 6,
        "comments": 0
       },
       {
@@ -1069,7 +1069,7 @@
       "followers": 59,
       "views": null,
       "posts_count": null,
-      "views_recent": 10020
+      "views_recent": 10026
      },
      "posts": [
       {
@@ -1086,7 +1086,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 16,
+       "views": 17,
        "likes": 1,
        "comments": null
       },
@@ -1131,7 +1131,7 @@
        "title": "سيدي وستي جايين! | بيت أبو حمزة — الحلقة 3",
        "url": "https://youtube.com/shorts/WVQYQ2I0Xv4",
        "published": "2026-11-01T04:22:24+00:00",
-       "views": 102,
+       "views": 104,
        "likes": 11,
        "comments": null
       },
@@ -1140,7 +1140,7 @@
        "title": "رهف رسمت عالحيط الجديد! | بيت أبو حمزة — الحلقة 2",
        "url": "https://youtube.com/shorts/GbzvvFq84Fs",
        "published": "2026-10-31T20:37:16+00:00",
-       "views": 87,
+       "views": 88,
        "likes": 10,
        "comments": null
       },
@@ -1149,7 +1149,7 @@
        "title": "انقطع النت في بيت أبو حمزة! | بيت أبو حمزة — الحلقة 1",
        "url": "https://youtube.com/shorts/HBW_BB901X0",
        "published": "2026-10-24T23:06:13+00:00",
-       "views": 182,
+       "views": 183,
        "likes": 18,
        "comments": null
       },
@@ -1158,7 +1158,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 234,
+       "views": 235,
        "likes": 13,
        "comments": null
       }
@@ -4299,15 +4299,15 @@
     "followers": 31,
     "views": 4057,
     "posts_count": 23,
-    "views_recent": 3573,
-    "likes_recent": 323,
+    "views_recent": 3579,
+    "likes_recent": 324,
     "comments_recent": 2
    },
    "BaytAbuHamza/youtube": {
     "followers": 59,
     "views": null,
     "posts_count": null,
-    "views_recent": 10020
+    "views_recent": 10026
    },
    "AI/youtube": {
     "followers": 7,
