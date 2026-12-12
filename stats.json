@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T11:27:29+03:00",
+ "generated_at": "2026-12-12T12:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -628,9 +628,218 @@
     },
     {
      "platform": "threads",
-     "status": "error",
-     "missing": [],
-     "error": "HTTPSConnectionPool(host='graph.threads.net', port=443): Max retries exceeded with url: /v1.0/me?fields=id%2Cusername&access_token=*** (Caused by NameResolutionError(\"HTTPSConnection(host='graph.threa"
+     "status": "ok",
+     "missing": [
+      "account insights (needs threads_manage_insights): HTTP 403: Application does not have permission for this action"
+     ],
+     "handle": "@hajrquran.official",
+     "totals": {
+      "followers": null,
+      "views": null,
+      "posts_count_recent": 20
+     },
+     "posts": [
+      {
+       "id": "18128450174516480",
+       "title": "سورة البقرة (93-95) بصوت سعود الشريم\n\nسورة البقرة — الآيات 93-95\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dg0pmGwhLRL",
+       "published": "2026-12-11T21:03:44+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18177784726414277",
+       "title": "سورة البقرة (91-92) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 91-92\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف (qur",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dg0f_yGhFgu",
+       "published": "2026-12-11T19:39:51+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18169517575494210",
+       "title": "سورة البقرة (90) بصوت ماهر المعيقلي\n\nسورة البقرة — الآيات 90\nالقارئ: ماهر المعيقلي\n\nالمصدر: نص المصحف (quran-uthmani) وا",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dg0ftyUgkyQ",
+       "published": "2026-12-11T19:37:23+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18487724119118863",
+       "title": "سورة البقرة (89) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 89\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصحف (quran-u",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dgxbfjjhk0I",
+       "published": "2026-12-10T15:02:46+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "17879361495638642",
+       "title": "سورة البقرة (88) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 88\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-uth",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dgw70dwJJRH",
+       "published": "2026-12-10T10:26:01+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18140196850637045",
+       "title": "سورة البقرة (86-87) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 86-87\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف (q",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dgw7ccrxUV2",
+       "published": "2026-12-10T10:22:44+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18117394055258336",
+       "title": "سورة البقرة (84) بصوت عبد الباسط عبد الصمد\n\nسورة البقرة — الآيات 84\nالقارئ: عبد الباسط عبد الصمد\n\nالمصدر: نص المصحف (qur",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dgw60uShRHV",
+       "published": "2026-12-10T10:17:17+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18104161790536230",
+       "title": "سورة البقرة (85) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 85\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصحف (quran-u",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dgw6j6pB5oG",
+       "published": "2026-12-10T10:15:19+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18197940655406200",
+       "title": "سورة البقرة (81-83) بصوت سعود الشريم\n\nسورة البقرة — الآيات 81-83\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
+       "url": "https://www.threads.com/@hajrquran.official/post/DgqWPlmi7Z4",
+       "published": "2026-12-07T21:02:20+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18050680907835626",
+       "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 78-80\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف (qur",
+       "url": "https://www.threads.com/@hajrquran.official/post/DgqRPQahAna",
+       "published": "2026-12-07T20:18:31+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18014342598002851",
+       "title": "سورة البقرة (75-77) بصوت ماهر المعيقلي\n\nسورة البقرة — الآيات 75-77\nالقارئ: ماهر المعيقلي\n\nالمصدر: نص المصحف (quran-uthma",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dgnxf2xSkXA",
+       "published": "2026-12-06T21:03:00+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18040729790900494",
+       "title": "سورة البقرة (74) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 74\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصحف (quran-u",
+       "url": "https://www.threads.com/@hajrquran.official/post/DgnITv3okZ2",
+       "published": "2026-12-06T15:02:43+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18114004880620769",
+       "title": "سورة البقرة (73) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 73\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-uth",
+       "url": "https://www.threads.com/@hajrquran.official/post/DgkjZ7gJRLm",
+       "published": "2026-12-05T15:01:46+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18474105898186385",
+       "title": "سورة البقرة (70-72) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 70-72\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف (q",
+       "url": "https://www.threads.com/@hajrquran.official/post/DgjC8ICBLPK",
+       "published": "2026-12-05T00:59:08+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18149079700505543",
+       "title": "سورة البقرة (68-69) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 68-69\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصحف (q",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dgh---EKBBU",
+       "published": "2026-12-04T15:05:04+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18138326707761259",
+       "title": "سورة البقرة (66-67) بصوت عبد الباسط عبد الصمد\n\nسورة البقرة — الآيات 66-67\nالقارئ: عبد الباسط عبد الصمد\n\nالمصدر: نص المصح",
+       "url": "https://www.threads.com/@hajrquran.official/post/DggM3k5hjtA",
+       "published": "2026-12-03T22:27:54+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18133419508870855",
+       "title": "سورة البقرة (62-65) بصوت سعود الشريم\n\nسورة البقرة — الآيات 62-65\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
+       "url": "https://www.threads.com/@hajrquran.official/post/DgQmXGRxSAZ",
+       "published": "2026-11-27T21:02:46+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18142592491726874",
+       "title": "سورة البقرة (61) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 61\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف (quran-uth",
+       "url": "https://www.threads.com/@hajrquran.official/post/DgO0_2RJs6F",
+       "published": "2026-11-27T04:32:36+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18000514449023967",
+       "title": "سورة البقرة (60) بصوت ماهر المعيقلي\n\nسورة البقرة — الآيات 60\nالقارئ: ماهر المعيقلي\n\nالمصدر: نص المصحف (quran-uthmani) وا",
+       "url": "https://www.threads.com/@hajrquran.official/post/DgOBpSLPiQE",
+       "published": "2026-11-26T21:03:27+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
+       "id": "18110435630205624",
+       "title": "سورة البقرة (58-59) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 58-59\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصحف (q",
+       "url": "https://www.threads.com/@hajrquran.official/post/DgNYyRPCJyJ",
+       "published": "2026-11-26T15:06:33+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      }
+     ]
     },
     {
      "platform": "tiktok",
@@ -857,10 +1066,10 @@
      "source": "public_page+rss",
      "channel_id": "UCqOaBMVJ3AkNnq25DylDBLQ",
      "totals": {
-      "followers": 62,
+      "followers": 63,
       "views": null,
       "posts_count": null,
-      "views_recent": 11281
+      "views_recent": 11291
      },
      "posts": [
       {
@@ -868,7 +1077,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1174,
+       "views": 1184,
        "likes": 22,
        "comments": null
       },
@@ -1185,7 +1394,7 @@
       "followers": 32,
       "views": 10629,
       "posts_count": 16,
-      "views_recent": 10743,
+      "views_recent": 10745,
       "likes_recent": 277,
       "comments_recent": 4
      },
@@ -1204,7 +1413,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 159,
+       "views": 161,
        "likes": 4,
        "comments": 1
       },
@@ -4151,7 +4360,11 @@
     "comments_recent": 4,
     "views_recent": null
    },
-   "Quran/threads": {},
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 32,
@@ -4162,10 +4375,10 @@
     "comments_recent": 2
    },
    "BaytAbuHamza/youtube": {
-    "followers": 62,
+    "followers": 63,
     "views": null,
     "posts_count": null,
-    "views_recent": 11281
+    "views_recent": 11291
    },
    "AI/youtube": {
     "followers": 7,
@@ -4179,7 +4392,7 @@
     "followers": 32,
     "views": 10629,
     "posts_count": 16,
-    "views_recent": 10743,
+    "views_recent": 10745,
     "likes_recent": 277,
     "comments_recent": 4
    }
