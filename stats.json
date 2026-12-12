@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T15:27:25+03:00",
+ "generated_at": "2026-12-12T16:27:29+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 872,
       "posts_count": 34,
-      "views_recent": 395,
+      "views_recent": 399,
       "likes_recent": 6,
       "comments_recent": 0
      },
@@ -240,7 +240,7 @@
        "title": "سورة البقرة (91-92) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/9w3iLdEF23s",
        "published": "2026-12-11T15:00:35Z",
-       "views": 15,
+       "views": 18,
        "likes": 0,
        "comments": 0
       },
@@ -276,7 +276,7 @@
        "title": "سورة البقرة (88) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/DxA5TrUcxWU",
        "published": "2026-12-10T10:24:38Z",
-       "views": 21,
+       "views": 22,
        "likes": 0,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 62,
       "following": 0,
       "posts_count": 52,
-      "likes_recent": 1362,
+      "likes_recent": 1363,
       "comments_recent": 4,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/Dg0pVKzuAdp/",
        "published": "2026-12-11T21:01:45+0000",
        "type": "VIDEO",
-       "likes": 43,
+       "likes": 44,
        "comments": 0,
        "views": null
       },
@@ -1069,7 +1069,7 @@
       "followers": 63,
       "views": null,
       "posts_count": null,
-      "views_recent": 11334
+      "views_recent": 11397
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1225,
+       "views": 1285,
        "likes": 22,
        "comments": null
       },
@@ -1095,7 +1095,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 34,
+       "views": 37,
        "likes": 2,
        "comments": null
       },
@@ -1394,7 +1394,7 @@
       "followers": 32,
       "views": 10629,
       "posts_count": 16,
-      "views_recent": 10751,
+      "views_recent": 10752,
       "likes_recent": 277,
       "comments_recent": 4
      },
@@ -1422,7 +1422,7 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1461,
+       "views": 1462,
        "likes": 34,
        "comments": 1
       },
@@ -4348,7 +4348,7 @@
     "followers": 1,
     "views": 872,
     "posts_count": 34,
-    "views_recent": 395,
+    "views_recent": 399,
     "likes_recent": 6,
     "comments_recent": 0
    },
@@ -4356,7 +4356,7 @@
     "followers": 62,
     "following": 0,
     "posts_count": 52,
-    "likes_recent": 1362,
+    "likes_recent": 1363,
     "comments_recent": 4,
     "views_recent": null
    },
@@ -4378,7 +4378,7 @@
     "followers": 63,
     "views": null,
     "posts_count": null,
-    "views_recent": 11334
+    "views_recent": 11397
    },
    "AI/youtube": {
     "followers": 7,
@@ -4392,7 +4392,7 @@
     "followers": 32,
     "views": 10629,
     "posts_count": 16,
-    "views_recent": 10751,
+    "views_recent": 10752,
     "likes_recent": 277,
     "comments_recent": 4
    }
