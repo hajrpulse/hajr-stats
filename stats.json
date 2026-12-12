@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T13:27:23+03:00",
+ "generated_at": "2026-12-12T14:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 15552,
       "posts_count": 28,
-      "views_recent": 15482,
+      "views_recent": 15484,
       "likes_recent": 112,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "العقاب ١٢١٢: المعركة التي قلبت ميزان الأندلس #Shorts",
        "url": "https://youtube.com/shorts/DxXzsZVgOi4",
        "published": "2026-12-11T16:00:31Z",
-       "views": 1116,
+       "views": 1118,
        "likes": 5,
        "comments": 0
       },
@@ -863,7 +863,7 @@
       "followers": 32,
       "views": 4119,
       "posts_count": 24,
-      "views_recent": 3680,
+      "views_recent": 3683,
       "likes_recent": 324,
       "comments_recent": 2
      },
@@ -873,7 +873,7 @@
        "title": "Make Dua Between the Adhan and Iqamah | Sunan Abi Dawud #Shorts",
        "url": "https://youtube.com/shorts/73_xrvT6F-E",
        "published": "2026-12-12T07:00:17Z",
-       "views": 84,
+       "views": 87,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 63,
       "views": null,
       "posts_count": null,
-      "views_recent": 11292
+      "views_recent": 11293
      },
      "posts": [
       {
@@ -1095,7 +1095,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 33,
+       "views": 34,
        "likes": 2,
        "comments": null
       },
@@ -1394,7 +1394,7 @@
       "followers": 32,
       "views": 10629,
       "posts_count": 16,
-      "views_recent": 10747,
+      "views_recent": 10751,
       "likes_recent": 277,
       "comments_recent": 4
      },
@@ -1404,7 +1404,7 @@
        "title": "جملة واحدة بعد الأكل تغفر الذنوب | سنن الترمذي",
        "url": "https://youtube.com/shorts/LhNI4gUPYI4",
        "published": "2026-12-11T14:30:21Z",
-       "views": 180,
+       "views": 181,
        "likes": 4,
        "comments": 1
       },
@@ -1413,7 +1413,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 161,
+       "views": 162,
        "likes": 4,
        "comments": 1
       },
@@ -1485,7 +1485,7 @@
        "title": "فضل ماء زمزم: ماذا يعني طعام طُعم؟",
        "url": "https://youtube.com/shorts/NJZ0wAKbX4s",
        "published": "2026-11-27T04:29:06Z",
-       "views": 1311,
+       "views": 1313,
        "likes": 77,
        "comments": 0
       },
@@ -4340,7 +4340,7 @@
     "followers": 8,
     "views": 15552,
     "posts_count": 28,
-    "views_recent": 15482,
+    "views_recent": 15484,
     "likes_recent": 112,
     "comments_recent": 2
    },
@@ -4370,7 +4370,7 @@
     "followers": 32,
     "views": 4119,
     "posts_count": 24,
-    "views_recent": 3680,
+    "views_recent": 3683,
     "likes_recent": 324,
     "comments_recent": 2
    },
@@ -4378,7 +4378,7 @@
     "followers": 63,
     "views": null,
     "posts_count": null,
-    "views_recent": 11292
+    "views_recent": 11293
    },
    "AI/youtube": {
     "followers": 7,
@@ -4392,7 +4392,7 @@
     "followers": 32,
     "views": 10629,
     "posts_count": 16,
-    "views_recent": 10747,
+    "views_recent": 10751,
     "likes_recent": 277,
     "comments_recent": 4
    }
