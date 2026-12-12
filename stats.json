@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T21:27:23+03:00",
+ "generated_at": "2026-12-12T22:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 15813,
       "posts_count": 29,
-      "views_recent": 16533,
+      "views_recent": 16534,
       "likes_recent": 118,
       "comments_recent": 2
      },
@@ -117,7 +117,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33Z",
-       "views": 1281,
+       "views": 1282,
        "likes": 10,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11436
+      "views_recent": 11449
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1324,
+       "views": 1337,
        "likes": 22,
        "comments": null
       },
@@ -1394,8 +1394,8 @@
       "followers": 40,
       "views": 10647,
       "posts_count": 17,
-      "views_recent": 11650,
-      "likes_recent": 328,
+      "views_recent": 11988,
+      "likes_recent": 331,
       "comments_recent": 6
      },
      "posts": [
@@ -1404,8 +1404,8 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 877,
-       "likes": 50,
+       "views": 1209,
+       "likes": 52,
        "comments": 2
       },
       {
@@ -1413,8 +1413,8 @@
        "title": "جملة واحدة بعد الأكل تغفر الذنوب | سنن الترمذي",
        "url": "https://youtube.com/shorts/LhNI4gUPYI4",
        "published": "2026-12-11T14:30:21Z",
-       "views": 186,
-       "likes": 5,
+       "views": 192,
+       "likes": 6,
        "comments": 1
       },
       {
@@ -4340,7 +4340,7 @@
     "followers": 8,
     "views": 15813,
     "posts_count": 29,
-    "views_recent": 16533,
+    "views_recent": 16534,
     "likes_recent": 118,
     "comments_recent": 2
    },
@@ -4378,7 +4378,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11436
+    "views_recent": 11449
    },
    "AI/youtube": {
     "followers": 7,
@@ -4392,8 +4392,8 @@
     "followers": 40,
     "views": 10647,
     "posts_count": 17,
-    "views_recent": 11650,
-    "likes_recent": 328,
+    "views_recent": 11988,
+    "likes_recent": 331,
     "comments_recent": 6
    }
   }
