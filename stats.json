@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T05:27:27+03:00",
+ "generated_at": "2026-12-12T06:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -863,7 +863,7 @@
       "followers": 32,
       "views": 4109,
       "posts_count": 23,
-      "views_recent": 3593,
+      "views_recent": 3595,
       "likes_recent": 324,
       "comments_recent": 2
      },
@@ -873,7 +873,7 @@
        "title": "Better Than the Entire World: 2 Rak'ahs Before Fajr | Sahih Muslim #Shorts",
        "url": "https://youtube.com/shorts/OuP1QLPKIt0",
        "published": "2026-12-11T07:00:14Z",
-       "views": 50,
+       "views": 52,
        "likes": 6,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 62,
       "views": null,
       "posts_count": null,
-      "views_recent": 11274
+      "views_recent": 11276
      },
      "posts": [
       {
@@ -1086,7 +1086,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 22,
+       "views": 23,
        "likes": 2,
        "comments": null
       },
@@ -1095,7 +1095,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 32,
+       "views": 33,
        "likes": 2,
        "comments": null
       },
@@ -4370,7 +4370,7 @@
     "followers": 32,
     "views": 4109,
     "posts_count": 23,
-    "views_recent": 3593,
+    "views_recent": 3595,
     "likes_recent": 324,
     "comments_recent": 2
    },
@@ -4378,7 +4378,7 @@
     "followers": 62,
     "views": null,
     "posts_count": null,
-    "views_recent": 11274
+    "views_recent": 11276
    },
    "AI/youtube": {
     "followers": 7,
