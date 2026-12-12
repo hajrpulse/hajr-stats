@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T14:27:24+03:00",
+ "generated_at": "2026-12-12T15:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 15552,
       "posts_count": 28,
-      "views_recent": 15484,
+      "views_recent": 15735,
       "likes_recent": 112,
       "comments_recent": 2
      },
@@ -36,7 +36,7 @@
        "title": "أنقرة ١٤٠٢: يوم وقع السلطان بايزيد في الأسر #Shorts",
        "url": "https://youtube.com/shorts/lEv5qbgaEaY",
        "published": "2026-12-10T10:32:08Z",
-       "views": 968,
+       "views": 1219,
        "likes": 5,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 872,
       "posts_count": 34,
-      "views_recent": 393,
+      "views_recent": 395,
       "likes_recent": 6,
       "comments_recent": 0
      },
@@ -249,7 +249,7 @@
        "title": "سورة البقرة (90) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/DZAY555lykA",
        "published": "2026-12-10T21:00:44Z",
-       "views": 28,
+       "views": 29,
        "likes": 0,
        "comments": 0
       },
@@ -285,7 +285,7 @@
        "title": "سورة البقرة (86-87) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/S7zf66xB0aI",
        "published": "2026-12-10T10:21:02Z",
-       "views": 17,
+       "views": 18,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 63,
       "views": null,
       "posts_count": null,
-      "views_recent": 11293
+      "views_recent": 11334
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1184,
+       "views": 1225,
        "likes": 22,
        "comments": null
       },
@@ -4340,7 +4340,7 @@
     "followers": 8,
     "views": 15552,
     "posts_count": 28,
-    "views_recent": 15484,
+    "views_recent": 15735,
     "likes_recent": 112,
     "comments_recent": 2
    },
@@ -4348,7 +4348,7 @@
     "followers": 1,
     "views": 872,
     "posts_count": 34,
-    "views_recent": 393,
+    "views_recent": 395,
     "likes_recent": 6,
     "comments_recent": 0
    },
@@ -4378,7 +4378,7 @@
     "followers": 63,
     "views": null,
     "posts_count": null,
-    "views_recent": 11293
+    "views_recent": 11334
    },
    "AI/youtube": {
     "followers": 7,
