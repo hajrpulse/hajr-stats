@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T20:27:33+03:00",
+ "generated_at": "2026-12-12T21:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 8,
       "views": 15813,
       "posts_count": 29,
-      "views_recent": 16108,
-      "likes_recent": 114,
+      "views_recent": 16533,
+      "likes_recent": 118,
       "comments_recent": 2
      },
      "posts": [
@@ -27,8 +27,8 @@
        "title": "جالديران ١٥١٤: يوم رجحت كفة المدافع على الخيّالة #Shorts",
        "url": "https://youtube.com/shorts/WGiuR0I8Sck",
        "published": "2026-12-12T16:00:50Z",
-       "views": 387,
-       "likes": 3,
+       "views": 816,
+       "likes": 7,
        "comments": 0
       },
       {
@@ -36,7 +36,7 @@
        "title": "العقاب ١٢١٢: المعركة التي قلبت ميزان الأندلس #Shorts",
        "url": "https://youtube.com/shorts/DxXzsZVgOi4",
        "published": "2026-12-11T16:00:31Z",
-       "views": 1122,
+       "views": 1121,
        "likes": 5,
        "comments": 0
       },
@@ -45,7 +45,7 @@
        "title": "أنقرة ١٤٠٢: يوم وقع السلطان بايزيد في الأسر #Shorts",
        "url": "https://youtube.com/shorts/lEv5qbgaEaY",
        "published": "2026-12-10T10:32:08Z",
-       "views": 1219,
+       "views": 1216,
        "likes": 5,
        "comments": 0
       },
@@ -219,7 +219,7 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 872,
+      "views": 889,
       "posts_count": 35,
       "views_recent": 334,
       "likes_recent": 6,
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11423
+      "views_recent": 11436
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1311,
+       "views": 1324,
        "likes": 22,
        "comments": null
       },
@@ -1394,8 +1394,8 @@
       "followers": 40,
       "views": 10647,
       "posts_count": 17,
-      "views_recent": 11585,
-      "likes_recent": 327,
+      "views_recent": 11650,
+      "likes_recent": 328,
       "comments_recent": 6
      },
      "posts": [
@@ -1404,7 +1404,7 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 819,
+       "views": 877,
        "likes": 50,
        "comments": 2
       },
@@ -1414,7 +1414,7 @@
        "url": "https://youtube.com/shorts/LhNI4gUPYI4",
        "published": "2026-12-11T14:30:21Z",
        "views": 186,
-       "likes": 4,
+       "likes": 5,
        "comments": 1
       },
       {
@@ -1431,7 +1431,7 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1469,
+       "views": 1476,
        "likes": 34,
        "comments": 1
       },
@@ -4340,13 +4340,13 @@
     "followers": 8,
     "views": 15813,
     "posts_count": 29,
-    "views_recent": 16108,
-    "likes_recent": 114,
+    "views_recent": 16533,
+    "likes_recent": 118,
     "comments_recent": 2
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 872,
+    "views": 889,
     "posts_count": 35,
     "views_recent": 334,
     "likes_recent": 6,
@@ -4378,7 +4378,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11423
+    "views_recent": 11436
    },
    "AI/youtube": {
     "followers": 7,
@@ -4392,8 +4392,8 @@
     "followers": 40,
     "views": 10647,
     "posts_count": 17,
-    "views_recent": 11585,
-    "likes_recent": 327,
+    "views_recent": 11650,
+    "likes_recent": 328,
     "comments_recent": 6
    }
   }
