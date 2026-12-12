@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T06:27:24+03:00",
+ "generated_at": "2026-12-12T07:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 850,
       "posts_count": 34,
-      "views_recent": 381,
+      "views_recent": 384,
       "likes_recent": 6,
       "comments_recent": 0
      },
@@ -276,7 +276,7 @@
        "title": "سورة البقرة (88) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/DxA5TrUcxWU",
        "published": "2026-12-10T10:24:38Z",
-       "views": 18,
+       "views": 20,
        "likes": 0,
        "comments": 0
       },
@@ -366,7 +366,7 @@
        "title": "سورة البقرة (68-69) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/oALXmQPFTh4",
        "published": "2026-12-04T15:02:04Z",
-       "views": 35,
+       "views": 36,
        "likes": 1,
        "comments": 0
       },
@@ -4348,7 +4348,7 @@
     "followers": 1,
     "views": 850,
     "posts_count": 34,
-    "views_recent": 381,
+    "views_recent": 384,
     "likes_recent": 6,
     "comments_recent": 0
    },
