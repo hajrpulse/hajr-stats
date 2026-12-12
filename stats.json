@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T07:27:25+03:00",
+ "generated_at": "2026-12-12T08:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,8 @@
       "followers": 8,
       "views": 14438,
       "posts_count": 28,
-      "views_recent": 15476,
+      "rss_error": "rss feed unavailable",
+      "views_recent": 15477,
       "likes_recent": 111,
       "comments_recent": 2
      },
@@ -27,7 +28,7 @@
        "title": "العقاب ١٢١٢: المعركة التي قلبت ميزان الأندلس #Shorts",
        "url": "https://youtube.com/shorts/DxXzsZVgOi4",
        "published": "2026-12-11T16:00:31Z",
-       "views": 1115,
+       "views": 1116,
        "likes": 5,
        "comments": 0
       },
@@ -221,7 +222,8 @@
       "followers": 1,
       "views": 850,
       "posts_count": 34,
-      "views_recent": 384,
+      "rss_error": "rss feed unavailable",
+      "views_recent": 387,
       "likes_recent": 6,
       "comments_recent": 0
      },
@@ -240,7 +242,7 @@
        "title": "سورة البقرة (91-92) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/9w3iLdEF23s",
        "published": "2026-12-11T15:00:35Z",
-       "views": 8,
+       "views": 11,
        "likes": 0,
        "comments": 0
       },
@@ -863,6 +865,7 @@
       "followers": 32,
       "views": 4109,
       "posts_count": 23,
+      "rss_error": "rss feed unavailable",
       "views_recent": 3595,
       "likes_recent": 324,
       "comments_recent": 2
@@ -1069,109 +1072,10 @@
       "followers": 62,
       "views": null,
       "posts_count": null,
-      "views_recent": 11276
+      "rss_error": "rss feed unavailable",
+      "views_recent": 0
      },
-     "posts": [
-      {
-       "id": "M9-rI68Zg3o",
-       "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
-       "url": "https://youtube.com/shorts/M9-rI68Zg3o",
-       "published": "2026-12-11T14:00:22+00:00",
-       "views": 1169,
-       "likes": 22,
-       "comments": null
-      },
-      {
-       "id": "WwIEUPZXdn4",
-       "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
-       "url": "https://youtube.com/shorts/WwIEUPZXdn4",
-       "published": "2026-12-10T07:32:45+00:00",
-       "views": 23,
-       "likes": 2,
-       "comments": null
-      },
-      {
-       "id": "UCh492BTsVw",
-       "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
-       "url": "https://youtube.com/shorts/UCh492BTsVw",
-       "published": "2026-12-10T00:07:13+00:00",
-       "views": 33,
-       "likes": 2,
-       "comments": null
-      },
-      {
-       "id": "DwqPvrWsM4Y",
-       "title": "أبو واصف وخصم الـ100% | بيت أبو حمزة — شورت 03",
-       "url": "https://youtube.com/shorts/DwqPvrWsM4Y",
-       "published": "2026-11-09T19:12:06+00:00",
-       "views": 114,
-       "likes": 7,
-       "comments": null
-      },
-      {
-       "id": "WhlqA0Uxb9M",
-       "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
-       "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
-       "published": "2026-11-08T13:00:11+00:00",
-       "views": 6909,
-       "likes": 127,
-       "comments": null
-      },
-      {
-       "id": "LWBsHc5WW1E",
-       "title": "الريموت اختفى! مين المتهم؟ | بيت أبو حمزة — الحلقة 4",
-       "url": "https://youtube.com/shorts/LWBsHc5WW1E",
-       "published": "2026-11-08T11:53:31+00:00",
-       "views": 84,
-       "likes": 8,
-       "comments": null
-      },
-      {
-       "id": "uLKPXVYHdoE",
-       "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
-       "url": "https://youtube.com/shorts/uLKPXVYHdoE",
-       "published": "2026-11-02T11:45:06+00:00",
-       "views": 2316,
-       "likes": 30,
-       "comments": null
-      },
-      {
-       "id": "WVQYQ2I0Xv4",
-       "title": "سيدي وستي وصلوا فجأة! البيت انقلب | بيت أبو حمزة — الحلقة 3",
-       "url": "https://youtube.com/shorts/WVQYQ2I0Xv4",
-       "published": "2026-11-01T04:22:24+00:00",
-       "views": 111,
-       "likes": 11,
-       "comments": null
-      },
-      {
-       "id": "GbzvvFq84Fs",
-       "title": "رهف رسمت على الحيط الجديد! شو صار بعدين؟ | بيت أبو حمزة — الحلقة 2",
-       "url": "https://youtube.com/shorts/GbzvvFq84Fs",
-       "published": "2026-10-31T20:37:16+00:00",
-       "views": 91,
-       "likes": 10,
-       "comments": null
-      },
-      {
-       "id": "HBW_BB901X0",
-       "title": "انقطع النت في بيت أبو حمزة! | بيت أبو حمزة — الحلقة 1",
-       "url": "https://youtube.com/shorts/HBW_BB901X0",
-       "published": "2026-10-24T23:06:13+00:00",
-       "views": 186,
-       "likes": 18,
-       "comments": null
-      },
-      {
-       "id": "IrN8NAUu0GM",
-       "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
-       "url": "https://youtube.com/shorts/IrN8NAUu0GM",
-       "published": "2026-10-24T20:28:27+00:00",
-       "views": 240,
-       "likes": 13,
-       "comments": null
-      }
-     ]
+     "posts": []
     }
    ]
   },
@@ -1394,6 +1298,7 @@
       "followers": 32,
       "views": 10413,
       "posts_count": 16,
+      "rss_error": "rss feed unavailable",
       "views_recent": 10741,
       "likes_recent": 277,
       "comments_recent": 4
@@ -4340,7 +4245,8 @@
     "followers": 8,
     "views": 14438,
     "posts_count": 28,
-    "views_recent": 15476,
+    "rss_error": "rss feed unavailable",
+    "views_recent": 15477,
     "likes_recent": 111,
     "comments_recent": 2
    },
@@ -4348,7 +4254,8 @@
     "followers": 1,
     "views": 850,
     "posts_count": 34,
-    "views_recent": 384,
+    "rss_error": "rss feed unavailable",
+    "views_recent": 387,
     "likes_recent": 6,
     "comments_recent": 0
    },
@@ -4370,6 +4277,7 @@
     "followers": 32,
     "views": 4109,
     "posts_count": 23,
+    "rss_error": "rss feed unavailable",
     "views_recent": 3595,
     "likes_recent": 324,
     "comments_recent": 2
@@ -4378,7 +4286,8 @@
     "followers": 62,
     "views": null,
     "posts_count": null,
-    "views_recent": 11276
+    "rss_error": "rss feed unavailable",
+    "views_recent": 0
    },
    "AI/youtube": {
     "followers": 7,
@@ -4392,6 +4301,7 @@
     "followers": 32,
     "views": 10413,
     "posts_count": 16,
+    "rss_error": "rss feed unavailable",
     "views_recent": 10741,
     "likes_recent": 277,
     "comments_recent": 4
