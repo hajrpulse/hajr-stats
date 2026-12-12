@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T03:27:24+03:00",
+ "generated_at": "2026-12-12T04:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 14438,
       "posts_count": 28,
-      "views_recent": 15472,
+      "views_recent": 15476,
       "likes_recent": 111,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "العقاب ١٢١٢: المعركة التي قلبت ميزان الأندلس #Shorts",
        "url": "https://youtube.com/shorts/DxXzsZVgOi4",
        "published": "2026-12-11T16:00:31Z",
-       "views": 1111,
+       "views": 1115,
        "likes": 5,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 62,
       "views": null,
       "posts_count": null,
-      "views_recent": 11262
+      "views_recent": 11261
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1157,
+       "views": 1156,
        "likes": 22,
        "comments": null
       },
@@ -4340,7 +4340,7 @@
     "followers": 8,
     "views": 14438,
     "posts_count": 28,
-    "views_recent": 15472,
+    "views_recent": 15476,
     "likes_recent": 111,
     "comments_recent": 2
    },
@@ -4378,7 +4378,7 @@
     "followers": 62,
     "views": null,
     "posts_count": null,
-    "views_recent": 11262
+    "views_recent": 11261
    },
    "AI/youtube": {
     "followers": 7,
