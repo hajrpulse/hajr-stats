@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T02:27:25+03:00",
+ "generated_at": "2026-12-12T03:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 14438,
       "posts_count": 28,
-      "views_recent": 15471,
+      "views_recent": 15472,
       "likes_recent": 111,
       "comments_recent": 2
      },
@@ -36,7 +36,7 @@
        "title": "أنقرة ١٤٠٢: يوم وقع السلطان بايزيد في الأسر #Shorts",
        "url": "https://youtube.com/shorts/lEv5qbgaEaY",
        "published": "2026-12-10T10:32:08Z",
-       "views": 962,
+       "views": 963,
        "likes": 4,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 850,
       "posts_count": 34,
-      "views_recent": 380,
+      "views_recent": 381,
       "likes_recent": 6,
       "comments_recent": 0
      },
@@ -240,7 +240,7 @@
        "title": "سورة البقرة (91-92) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/9w3iLdEF23s",
        "published": "2026-12-11T15:00:35Z",
-       "views": 7,
+       "views": 8,
        "likes": 0,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 62,
       "following": 0,
       "posts_count": 52,
-      "likes_recent": 1358,
+      "likes_recent": 1359,
       "comments_recent": 4,
       "views_recent": null
      },
@@ -440,7 +440,7 @@
        "url": "https://www.instagram.com/reel/Dg0f2mCpAuk/",
        "published": "2026-12-11T19:38:56+0000",
        "type": "VIDEO",
-       "likes": 49,
+       "likes": 50,
        "comments": 0,
        "views": null
       },
@@ -863,7 +863,7 @@
       "followers": 32,
       "views": 4109,
       "posts_count": 23,
-      "views_recent": 3591,
+      "views_recent": 3593,
       "likes_recent": 324,
       "comments_recent": 2
      },
@@ -873,7 +873,7 @@
        "title": "Better Than the Entire World: 2 Rak'ahs Before Fajr | Sahih Muslim #Shorts",
        "url": "https://youtube.com/shorts/OuP1QLPKIt0",
        "published": "2026-12-11T07:00:14Z",
-       "views": 48,
+       "views": 50,
        "likes": 6,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 62,
       "views": null,
       "posts_count": null,
-      "views_recent": 11261
+      "views_recent": 11262
      },
      "posts": [
       {
@@ -1113,7 +1113,7 @@
        "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
        "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
        "published": "2026-11-08T13:00:11+00:00",
-       "views": 6908,
+       "views": 6909,
        "likes": 127,
        "comments": null
       },
@@ -4340,7 +4340,7 @@
     "followers": 8,
     "views": 14438,
     "posts_count": 28,
-    "views_recent": 15471,
+    "views_recent": 15472,
     "likes_recent": 111,
     "comments_recent": 2
    },
@@ -4348,7 +4348,7 @@
     "followers": 1,
     "views": 850,
     "posts_count": 34,
-    "views_recent": 380,
+    "views_recent": 381,
     "likes_recent": 6,
     "comments_recent": 0
    },
@@ -4356,7 +4356,7 @@
     "followers": 62,
     "following": 0,
     "posts_count": 52,
-    "likes_recent": 1358,
+    "likes_recent": 1359,
     "comments_recent": 4,
     "views_recent": null
    },
@@ -4370,7 +4370,7 @@
     "followers": 32,
     "views": 4109,
     "posts_count": 23,
-    "views_recent": 3591,
+    "views_recent": 3593,
     "likes_recent": 324,
     "comments_recent": 2
    },
@@ -4378,7 +4378,7 @@
     "followers": 62,
     "views": null,
     "posts_count": null,
-    "views_recent": 11261
+    "views_recent": 11262
    },
    "AI/youtube": {
     "followers": 7,
