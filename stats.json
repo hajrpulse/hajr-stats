@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T04:27:21+03:00",
+ "generated_at": "2026-12-12T05:27:27+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1069,7 +1069,7 @@
       "followers": 62,
       "views": null,
       "posts_count": null,
-      "views_recent": 11261
+      "views_recent": 11274
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1156,
+       "views": 1169,
        "likes": 22,
        "comments": null
       },
@@ -1394,7 +1394,7 @@
       "followers": 32,
       "views": 10413,
       "posts_count": 16,
-      "views_recent": 10730,
+      "views_recent": 10741,
       "likes_recent": 277,
       "comments_recent": 4
      },
@@ -1404,7 +1404,7 @@
        "title": "جملة واحدة بعد الأكل تغفر الذنوب | سنن الترمذي",
        "url": "https://youtube.com/shorts/LhNI4gUPYI4",
        "published": "2026-12-11T14:30:21Z",
-       "views": 179,
+       "views": 180,
        "likes": 4,
        "comments": 1
       },
@@ -1413,7 +1413,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 158,
+       "views": 159,
        "likes": 4,
        "comments": 1
       },
@@ -1422,7 +1422,7 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1450,
+       "views": 1457,
        "likes": 34,
        "comments": 1
       },
@@ -1503,7 +1503,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 654,
+       "views": 656,
        "likes": 6,
        "comments": 0
       },
@@ -4378,7 +4378,7 @@
     "followers": 62,
     "views": null,
     "posts_count": null,
-    "views_recent": 11261
+    "views_recent": 11274
    },
    "AI/youtube": {
     "followers": 7,
@@ -4392,7 +4392,7 @@
     "followers": 32,
     "views": 10413,
     "posts_count": 16,
-    "views_recent": 10730,
+    "views_recent": 10741,
     "likes_recent": 277,
     "comments_recent": 4
    }
