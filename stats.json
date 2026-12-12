@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T08:27:25+03:00",
+ "generated_at": "2026-12-12T09:27:19+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -863,7 +863,7 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 32,
-      "views": 4109,
+      "views": 4119,
       "posts_count": 23,
       "rss_error": "rss feed unavailable",
       "views_recent": 3595,
@@ -1092,8 +1092,9 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 7,
-      "views": 1921,
+      "views": 1922,
       "posts_count": 22,
+      "rss_error": "rss feed unavailable",
       "views_recent": 1834,
       "likes_recent": 23,
       "comments_recent": 0
@@ -1296,10 +1297,9 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 32,
-      "views": 10413,
+      "views": 10629,
       "posts_count": 16,
-      "rss_error": "rss feed unavailable",
-      "views_recent": 10741,
+      "views_recent": 10743,
       "likes_recent": 277,
       "comments_recent": 4
      },
@@ -1327,7 +1327,7 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1457,
+       "views": 1459,
        "likes": 34,
        "comments": 1
       },
@@ -4275,7 +4275,7 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 32,
-    "views": 4109,
+    "views": 4119,
     "posts_count": 23,
     "rss_error": "rss feed unavailable",
     "views_recent": 3595,
@@ -4291,18 +4291,18 @@
    },
    "AI/youtube": {
     "followers": 7,
-    "views": 1921,
+    "views": 1922,
     "posts_count": 22,
+    "rss_error": "rss feed unavailable",
     "views_recent": 1834,
     "likes_recent": 23,
     "comments_recent": 0
    },
    "Shifa/youtube": {
     "followers": 32,
-    "views": 10413,
+    "views": 10629,
     "posts_count": 16,
-    "rss_error": "rss feed unavailable",
-    "views_recent": 10741,
+    "views_recent": 10743,
     "likes_recent": 277,
     "comments_recent": 4
    }
