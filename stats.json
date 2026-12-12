@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T09:27:19+03:00",
+ "generated_at": "2026-12-12T10:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,11 +15,11 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 8,
-      "views": 14438,
+      "views": 15552,
       "posts_count": 28,
       "rss_error": "rss feed unavailable",
       "views_recent": 15477,
-      "likes_recent": 111,
+      "likes_recent": 112,
       "comments_recent": 2
      },
      "posts": [
@@ -38,7 +38,7 @@
        "url": "https://youtube.com/shorts/lEv5qbgaEaY",
        "published": "2026-12-10T10:32:08Z",
        "views": 963,
-       "likes": 4,
+       "likes": 5,
        "comments": 0
       },
       {
@@ -223,7 +223,7 @@
       "views": 850,
       "posts_count": 34,
       "rss_error": "rss feed unavailable",
-      "views_recent": 387,
+      "views_recent": 389,
       "likes_recent": 6,
       "comments_recent": 0
      },
@@ -242,7 +242,7 @@
        "title": "سورة البقرة (91-92) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/9w3iLdEF23s",
        "published": "2026-12-11T15:00:35Z",
-       "views": 11,
+       "views": 12,
        "likes": 0,
        "comments": 0
       },
@@ -278,7 +278,7 @@
        "title": "سورة البقرة (88) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/DxA5TrUcxWU",
        "published": "2026-12-10T10:24:38Z",
-       "views": 20,
+       "views": 21,
        "likes": 0,
        "comments": 0
       },
@@ -421,7 +421,7 @@
       "followers": 62,
       "following": 0,
       "posts_count": 52,
-      "likes_recent": 1359,
+      "likes_recent": 1362,
       "comments_recent": 4,
       "views_recent": null
      },
@@ -432,7 +432,7 @@
        "url": "https://www.instagram.com/reel/Dg0pVKzuAdp/",
        "published": "2026-12-11T21:01:45+0000",
        "type": "VIDEO",
-       "likes": 42,
+       "likes": 43,
        "comments": 0,
        "views": null
       },
@@ -442,7 +442,7 @@
        "url": "https://www.instagram.com/reel/Dg0f2mCpAuk/",
        "published": "2026-12-11T19:38:56+0000",
        "type": "VIDEO",
-       "likes": 50,
+       "likes": 51,
        "comments": 0,
        "views": null
       },
@@ -452,7 +452,7 @@
        "url": "https://www.instagram.com/reel/Dg0fnM9MU17/",
        "published": "2026-12-11T19:36:28+0000",
        "type": "VIDEO",
-       "likes": 33,
+       "likes": 34,
        "comments": 1,
        "views": null
       },
@@ -864,19 +864,28 @@
      "totals": {
       "followers": 32,
       "views": 4119,
-      "posts_count": 23,
+      "posts_count": 24,
       "rss_error": "rss feed unavailable",
-      "views_recent": 3595,
+      "views_recent": 3676,
       "likes_recent": 324,
       "comments_recent": 2
      },
      "posts": [
       {
+       "id": "73_xrvT6F-E",
+       "title": "Make Dua Between the Adhan and Iqamah | Sunan Abi Dawud #Shorts",
+       "url": "https://youtube.com/shorts/73_xrvT6F-E",
+       "published": "2026-12-12T07:00:17Z",
+       "views": 80,
+       "likes": 0,
+       "comments": 0
+      },
+      {
        "id": "OuP1QLPKIt0",
        "title": "Better Than the Entire World: 2 Rak'ahs Before Fajr | Sahih Muslim #Shorts",
        "url": "https://youtube.com/shorts/OuP1QLPKIt0",
        "published": "2026-12-11T07:00:14Z",
-       "views": 52,
+       "views": 53,
        "likes": 6,
        "comments": 0
       },
@@ -906,15 +915,6 @@
        "views": 218,
        "likes": 11,
        "comments": 1
-      },
-      {
-       "id": "73_xrvT6F-E",
-       "title": "Make Dua Between the Adhan and Iqamah | Sunan Abi Dawud #Shorts",
-       "url": "https://youtube.com/shorts/73_xrvT6F-E",
-       "published": "2026-12-07T19:32:23Z",
-       "views": 0,
-       "likes": 0,
-       "comments": 0
       },
       {
        "id": "OmwE2b3yGqI",
@@ -1299,6 +1299,7 @@
       "followers": 32,
       "views": 10629,
       "posts_count": 16,
+      "rss_error": "rss feed unavailable",
       "views_recent": 10743,
       "likes_recent": 277,
       "comments_recent": 4
@@ -4243,11 +4244,11 @@
   "2026-12-12": {
    "Pulse/youtube": {
     "followers": 8,
-    "views": 14438,
+    "views": 15552,
     "posts_count": 28,
     "rss_error": "rss feed unavailable",
     "views_recent": 15477,
-    "likes_recent": 111,
+    "likes_recent": 112,
     "comments_recent": 2
    },
    "Quran/youtube": {
@@ -4255,7 +4256,7 @@
     "views": 850,
     "posts_count": 34,
     "rss_error": "rss feed unavailable",
-    "views_recent": 387,
+    "views_recent": 389,
     "likes_recent": 6,
     "comments_recent": 0
    },
@@ -4263,7 +4264,7 @@
     "followers": 62,
     "following": 0,
     "posts_count": 52,
-    "likes_recent": 1359,
+    "likes_recent": 1362,
     "comments_recent": 4,
     "views_recent": null
    },
@@ -4276,9 +4277,9 @@
    "Sunnah/youtube": {
     "followers": 32,
     "views": 4119,
-    "posts_count": 23,
+    "posts_count": 24,
     "rss_error": "rss feed unavailable",
-    "views_recent": 3595,
+    "views_recent": 3676,
     "likes_recent": 324,
     "comments_recent": 2
    },
@@ -4302,6 +4303,7 @@
     "followers": 32,
     "views": 10629,
     "posts_count": 16,
+    "rss_error": "rss feed unavailable",
     "views_recent": 10743,
     "likes_recent": 277,
     "comments_recent": 4
