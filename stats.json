@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T03:27:26+03:00",
+ "generated_at": "2026-12-13T04:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11468
+      "views_recent": 11469
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1356,
+       "views": 1357,
        "likes": 22,
        "comments": null
       },
@@ -1394,8 +1394,8 @@
       "followers": 38,
       "views": 10647,
       "posts_count": 17,
-      "views_recent": 12211,
-      "likes_recent": 339,
+      "views_recent": 12247,
+      "likes_recent": 340,
       "comments_recent": 6
      },
      "posts": [
@@ -1404,7 +1404,7 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1411,
+       "views": 1445,
        "likes": 60,
        "comments": 2
       },
@@ -1431,8 +1431,8 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1483,
-       "likes": 34,
+       "views": 1485,
+       "likes": 35,
        "comments": 1
       },
       {
@@ -4440,7 +4440,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11468
+    "views_recent": 11469
    },
    "AI/youtube": {
     "followers": 7,
@@ -4454,8 +4454,8 @@
     "followers": 38,
     "views": 10647,
     "posts_count": 17,
-    "views_recent": 12211,
-    "likes_recent": 339,
+    "views_recent": 12247,
+    "likes_recent": 340,
     "comments_recent": 6
    }
   }
