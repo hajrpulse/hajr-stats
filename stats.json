@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T23:27:26+03:00",
+ "generated_at": "2026-12-14T00:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -220,12 +220,21 @@
      "totals": {
       "followers": 1,
       "views": 920,
-      "posts_count": 37,
-      "views_recent": 320,
-      "likes_recent": 6,
+      "posts_count": 38,
+      "views_recent": 316,
+      "likes_recent": 5,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "FhS0BITxbFU",
+       "title": "سورة البقرة (101) بصوت محمود خليل الحصري #Shorts",
+       "url": "https://youtube.com/shorts/FhS0BITxbFU",
+       "published": "2026-12-13T21:00:41Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "YWEvaZs0Ls0",
        "title": "سورة البقرة (99-100) بصوت أحمد بن علي العجمي #Shorts",
@@ -294,7 +303,7 @@
        "title": "سورة البقرة (89) بصوت محمد صديق المنشاوي #Shorts",
        "url": "https://youtube.com/shorts/k4kLzwF5fcE",
        "published": "2026-12-10T15:00:47Z",
-       "views": 3,
+       "views": 4,
        "likes": 0,
        "comments": 0
       },
@@ -348,7 +357,7 @@
        "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/88k3gK7Jgro",
        "published": "2026-12-07T15:02:10Z",
-       "views": 62,
+       "views": 63,
        "likes": 2,
        "comments": 0
       },
@@ -396,15 +405,6 @@
        "views": 36,
        "likes": 1,
        "comments": 0
-      },
-      {
-       "id": "SRn1ZDqcJMA",
-       "title": "سورة البقرة (66-67) بصوت عبد الباسط عبد الصمد #Shorts",
-       "url": "https://youtube.com/shorts/SRn1ZDqcJMA",
-       "published": "2026-12-03T21:00:33Z",
-       "views": 6,
-       "likes": 1,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 63,
       "following": 0,
-      "posts_count": 55,
-      "likes_recent": 917,
-      "comments_recent": 4,
+      "posts_count": 56,
+      "likes_recent": 748,
+      "comments_recent": 2,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18481143310187151",
+       "title": "سورة البقرة (101) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 101\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-u",
+       "url": "https://www.instagram.com/reel/Dg5y6QvMIER/",
+       "published": "2026-12-13T21:01:37+0000",
+       "type": "VIDEO",
+       "likes": 21,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18121213325016441",
        "title": "سورة البقرة (99-100) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 99-100\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف ",
@@ -613,16 +623,6 @@
        "likes": 16,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18130333978896459",
-       "title": "سورة البقرة (62-65) بصوت سعود الشريم\n\nسورة البقرة — الآيات 62-65\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
-       "url": "https://www.instagram.com/reel/DgQmK4FRw6C/",
-       "published": "2026-11-27T21:01:36+0000",
-       "type": "VIDEO",
-       "likes": 190,
-       "comments": 2,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18134219233923668",
+       "title": "سورة البقرة (101) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 101\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-u",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dg5zDTqhaLI",
+       "published": "2026-12-13T21:02:33+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18032979971866139",
        "title": "سورة البقرة (99-100) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 99-100\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف ",
@@ -824,16 +834,6 @@
        "title": "سورة البقرة (66-67) بصوت عبد الباسط عبد الصمد\n\nسورة البقرة — الآيات 66-67\nالقارئ: عبد الباسط عبد الصمد\n\nالمصدر: نص المصح",
        "url": "https://www.threads.com/@hajrquran.official/post/DggM3k5hjtA",
        "published": "2026-12-03T22:27:54+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "18133419508870855",
-       "title": "سورة البقرة (62-65) بصوت سعود الشريم\n\nسورة البقرة — الآيات 62-65\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
-       "url": "https://www.threads.com/@hajrquran.official/post/DgQmXGRxSAZ",
-       "published": "2026-11-27T21:02:46+0000",
        "type": "VIDEO",
        "views": null,
        "likes": null,
@@ -1394,8 +1394,8 @@
       "followers": 39,
       "views": 12293,
       "posts_count": 17,
-      "views_recent": 12448,
-      "likes_recent": 346,
+      "views_recent": 12464,
+      "likes_recent": 347,
       "comments_recent": 6
      },
      "posts": [
@@ -1404,8 +1404,8 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1620,
-       "likes": 63,
+       "views": 1629,
+       "likes": 64,
        "comments": 2
       },
       {
@@ -1413,7 +1413,7 @@
        "title": "جملة واحدة بعد الأكل تغفر الذنوب | سنن الترمذي",
        "url": "https://youtube.com/shorts/LhNI4gUPYI4",
        "published": "2026-12-11T14:30:21Z",
-       "views": 212,
+       "views": 213,
        "likes": 8,
        "comments": 1
       },
@@ -1422,7 +1422,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 164,
+       "views": 165,
        "likes": 4,
        "comments": 1
       },
@@ -1440,7 +1440,7 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 967,
+       "views": 969,
        "likes": 30,
        "comments": 1
       },
@@ -1503,7 +1503,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 657,
+       "views": 660,
        "likes": 6,
        "comments": 0
       },
@@ -4456,6 +4456,68 @@
     "posts_count": 17,
     "views_recent": 12448,
     "likes_recent": 346,
+    "comments_recent": 6
+   }
+  },
+  "2026-12-14": {
+   "Pulse/youtube": {
+    "followers": 8,
+    "views": 16924,
+    "posts_count": 30,
+    "views_recent": 18059,
+    "likes_recent": 121,
+    "comments_recent": 2
+   },
+   "Quran/youtube": {
+    "followers": 1,
+    "views": 920,
+    "posts_count": 38,
+    "views_recent": 316,
+    "likes_recent": 5,
+    "comments_recent": 0
+   },
+   "Quran/instagram": {
+    "followers": 63,
+    "following": 0,
+    "posts_count": 56,
+    "likes_recent": 748,
+    "comments_recent": 2,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 32,
+    "views": 4205,
+    "posts_count": 24,
+    "views_recent": 3679,
+    "likes_recent": 324,
+    "comments_recent": 2
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 64,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 11480
+   },
+   "AI/youtube": {
+    "followers": 7,
+    "views": 1922,
+    "posts_count": 22,
+    "views_recent": 1835,
+    "likes_recent": 23,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 39,
+    "views": 12293,
+    "posts_count": 17,
+    "views_recent": 12464,
+    "likes_recent": 347,
     "comments_recent": 6
    }
   }
