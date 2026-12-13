@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T17:27:23+03:00",
+ "generated_at": "2026-12-13T18:27:28+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -220,12 +220,21 @@
      "totals": {
       "followers": 1,
       "views": 906,
-      "posts_count": 36,
-      "views_recent": 337,
+      "posts_count": 37,
+      "views_recent": 318,
       "likes_recent": 6,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "YWEvaZs0Ls0",
+       "title": "سورة البقرة (99-100) بصوت أحمد بن علي العجمي #Shorts",
+       "url": "https://youtube.com/shorts/YWEvaZs0Ls0",
+       "published": "2026-12-13T15:00:45Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "0rfDuIlp-Is",
        "title": "سورة البقرة (97-98) بصوت مشاري راشد العفاسي #Shorts",
@@ -396,15 +405,6 @@
        "views": 6,
        "likes": 1,
        "comments": 0
-      },
-      {
-       "id": "6k_YMY1c1lE",
-       "title": "سورة البقرة (62-65) بصوت سعود الشريم #Shorts",
-       "url": "https://youtube.com/shorts/6k_YMY1c1lE",
-       "published": "2026-11-27T21:00:52Z",
-       "views": 19,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 62,
       "following": 0,
-      "posts_count": 54,
-      "likes_recent": 1048,
+      "posts_count": 55,
+      "likes_recent": 917,
       "comments_recent": 4,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18121213325016441",
+       "title": "سورة البقرة (99-100) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 99-100\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف ",
+       "url": "https://www.instagram.com/reel/Dg5JtD5SNx-/",
+       "published": "2026-12-13T15:01:34+0000",
+       "type": "VIDEO",
+       "likes": 1,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18173830156469223",
        "title": "سورة البقرة (97-98) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 97-98\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصحف (q",
@@ -613,16 +623,6 @@
        "likes": 190,
        "comments": 2,
        "views": null
-      },
-      {
-       "id": "18106627088427967",
-       "title": "سورة البقرة (61) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 61\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف (quran-uth",
-       "url": "https://www.instagram.com/reel/DgO06REAcq8/",
-       "published": "2026-11-27T04:31:32+0000",
-       "type": "VIDEO",
-       "likes": 132,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18032979971866139",
+       "title": "سورة البقرة (99-100) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 99-100\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف ",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dg5J1h1u5ON",
+       "published": "2026-12-13T15:02:25+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18141595915648201",
        "title": "سورة البقرة (97-98) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 97-98\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصحف (q",
@@ -824,16 +834,6 @@
        "title": "سورة البقرة (62-65) بصوت سعود الشريم\n\nسورة البقرة — الآيات 62-65\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
        "url": "https://www.threads.com/@hajrquran.official/post/DgQmXGRxSAZ",
        "published": "2026-11-27T21:02:46+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "18142592491726874",
-       "title": "سورة البقرة (61) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 61\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف (quran-uth",
-       "url": "https://www.threads.com/@hajrquran.official/post/DgO0_2RJs6F",
-       "published": "2026-11-27T04:32:36+0000",
        "type": "VIDEO",
        "views": null,
        "likes": null,
@@ -1394,8 +1394,8 @@
       "followers": 39,
       "views": 12087,
       "posts_count": 17,
-      "views_recent": 12419,
-      "likes_recent": 344,
+      "views_recent": 12425,
+      "likes_recent": 345,
       "comments_recent": 6
      },
      "posts": [
@@ -1404,7 +1404,7 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1594,
+       "views": 1598,
        "likes": 62,
        "comments": 2
       },
@@ -1413,8 +1413,8 @@
        "title": "جملة واحدة بعد الأكل تغفر الذنوب | سنن الترمذي",
        "url": "https://youtube.com/shorts/LhNI4gUPYI4",
        "published": "2026-12-11T14:30:21Z",
-       "views": 210,
-       "likes": 7,
+       "views": 211,
+       "likes": 8,
        "comments": 1
       },
       {
@@ -1431,7 +1431,7 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1498,
+       "views": 1499,
        "likes": 36,
        "comments": 1
       },
@@ -4409,16 +4409,16 @@
    "Quran/youtube": {
     "followers": 1,
     "views": 906,
-    "posts_count": 36,
-    "views_recent": 337,
+    "posts_count": 37,
+    "views_recent": 318,
     "likes_recent": 6,
     "comments_recent": 0
    },
    "Quran/instagram": {
     "followers": 62,
     "following": 0,
-    "posts_count": 54,
-    "likes_recent": 1048,
+    "posts_count": 55,
+    "likes_recent": 917,
     "comments_recent": 4,
     "views_recent": null
    },
@@ -4454,8 +4454,8 @@
     "followers": 39,
     "views": 12087,
     "posts_count": 17,
-    "views_recent": 12419,
-    "likes_recent": 344,
+    "views_recent": 12425,
+    "likes_recent": 345,
     "comments_recent": 6
    }
   }
