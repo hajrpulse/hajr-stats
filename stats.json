@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T02:27:30+03:00",
+ "generated_at": "2026-12-13T03:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 15813,
       "posts_count": 29,
-      "views_recent": 16738,
+      "views_recent": 16749,
       "likes_recent": 117,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "جالديران ١٥١٤: يوم رجحت كفة المدافع على الخيّالة #Shorts",
        "url": "https://youtube.com/shorts/WGiuR0I8Sck",
        "published": "2026-12-12T16:00:50Z",
-       "views": 1019,
+       "views": 1030,
        "likes": 6,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 889,
       "posts_count": 36,
-      "views_recent": 321,
+      "views_recent": 322,
       "likes_recent": 6,
       "comments_recent": 0
      },
@@ -303,7 +303,7 @@
        "title": "سورة البقرة (86-87) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/S7zf66xB0aI",
        "published": "2026-12-10T10:21:02Z",
-       "views": 18,
+       "views": 19,
        "likes": 0,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 62,
       "following": 0,
       "posts_count": 54,
-      "likes_recent": 1044,
+      "likes_recent": 1045,
       "comments_recent": 4,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/Dg3OHWrNkOx/",
        "published": "2026-12-12T21:01:19+0000",
        "type": "VIDEO",
-       "likes": 36,
+       "likes": 37,
        "comments": 0,
        "views": null
       },
@@ -1394,7 +1394,7 @@
       "followers": 38,
       "views": 10647,
       "posts_count": 17,
-      "views_recent": 12171,
+      "views_recent": 12211,
       "likes_recent": 339,
       "comments_recent": 6
      },
@@ -1404,7 +1404,7 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1374,
+       "views": 1411,
        "likes": 60,
        "comments": 2
       },
@@ -1431,7 +1431,7 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1480,
+       "views": 1483,
        "likes": 34,
        "comments": 1
       },
@@ -4402,7 +4402,7 @@
     "followers": 8,
     "views": 15813,
     "posts_count": 29,
-    "views_recent": 16738,
+    "views_recent": 16749,
     "likes_recent": 117,
     "comments_recent": 2
    },
@@ -4410,7 +4410,7 @@
     "followers": 1,
     "views": 889,
     "posts_count": 36,
-    "views_recent": 321,
+    "views_recent": 322,
     "likes_recent": 6,
     "comments_recent": 0
    },
@@ -4418,7 +4418,7 @@
     "followers": 62,
     "following": 0,
     "posts_count": 54,
-    "likes_recent": 1044,
+    "likes_recent": 1045,
     "comments_recent": 4,
     "views_recent": null
    },
@@ -4454,7 +4454,7 @@
     "followers": 38,
     "views": 10647,
     "posts_count": 17,
-    "views_recent": 12171,
+    "views_recent": 12211,
     "likes_recent": 339,
     "comments_recent": 6
    }
