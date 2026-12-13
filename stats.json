@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T13:27:28+03:00",
+ "generated_at": "2026-12-13T15:27:33+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 906,
       "posts_count": 36,
-      "views_recent": 331,
+      "views_recent": 335,
       "likes_recent": 6,
       "comments_recent": 0
      },
@@ -249,7 +249,7 @@
        "title": "سورة البقرة (93-95) بصوت سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/xHBKd9LpMKw",
        "published": "2026-12-11T21:00:35Z",
-       "views": 2,
+       "views": 3,
        "likes": 0,
        "comments": 0
       },
@@ -258,7 +258,7 @@
        "title": "سورة البقرة (91-92) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/9w3iLdEF23s",
        "published": "2026-12-11T15:00:35Z",
-       "views": 34,
+       "views": 37,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11472
+      "views_recent": 11477
      },
      "posts": [
       {
@@ -1095,7 +1095,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 37,
+       "views": 40,
        "likes": 2,
        "comments": null
       },
@@ -1149,7 +1149,7 @@
        "title": "رهف رسمت على الحيط الجديد! شو صار بعدين؟ | بيت أبو حمزة — الحلقة 2",
        "url": "https://youtube.com/shorts/GbzvvFq84Fs",
        "published": "2026-10-31T20:37:16+00:00",
-       "views": 91,
+       "views": 92,
        "likes": 10,
        "comments": null
       },
@@ -1167,7 +1167,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 241,
+       "views": 242,
        "likes": 13,
        "comments": null
       }
@@ -1394,7 +1394,7 @@
       "followers": 39,
       "views": 12087,
       "posts_count": 17,
-      "views_recent": 12371,
+      "views_recent": 12377,
       "likes_recent": 344,
       "comments_recent": 6
      },
@@ -1413,7 +1413,7 @@
        "title": "جملة واحدة بعد الأكل تغفر الذنوب | سنن الترمذي",
        "url": "https://youtube.com/shorts/LhNI4gUPYI4",
        "published": "2026-12-11T14:30:21Z",
-       "views": 207,
+       "views": 210,
        "likes": 7,
        "comments": 1
       },
@@ -1431,7 +1431,7 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1496,
+       "views": 1498,
        "likes": 36,
        "comments": 1
       },
@@ -1440,7 +1440,7 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 966,
+       "views": 967,
        "likes": 30,
        "comments": 1
       },
@@ -4410,7 +4410,7 @@
     "followers": 1,
     "views": 906,
     "posts_count": 36,
-    "views_recent": 331,
+    "views_recent": 335,
     "likes_recent": 6,
     "comments_recent": 0
    },
@@ -4440,7 +4440,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11472
+    "views_recent": 11477
    },
    "AI/youtube": {
     "followers": 7,
@@ -4454,7 +4454,7 @@
     "followers": 39,
     "views": 12087,
     "posts_count": 17,
-    "views_recent": 12371,
+    "views_recent": 12377,
     "likes_recent": 344,
     "comments_recent": 6
    }
