@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T04:27:24+03:00",
+ "generated_at": "2026-12-13T06:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,7 +15,7 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 8,
-      "views": 15813,
+      "views": 16844,
       "posts_count": 29,
       "views_recent": 16749,
       "likes_recent": 117,
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 889,
       "posts_count": 36,
-      "views_recent": 322,
+      "views_recent": 325,
       "likes_recent": 6,
       "comments_recent": 0
      },
@@ -258,7 +258,7 @@
        "title": "سورة البقرة (91-92) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/9w3iLdEF23s",
        "published": "2026-12-11T15:00:35Z",
-       "views": 29,
+       "views": 32,
        "likes": 0,
        "comments": 0
       },
@@ -861,9 +861,9 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 32,
-      "views": 4210,
+      "views": 4202,
       "posts_count": 24,
-      "views_recent": 3675,
+      "views_recent": 3676,
       "likes_recent": 324,
       "comments_recent": 2
      },
@@ -873,7 +873,7 @@
        "title": "Make Dua Between the Adhan and Iqamah | Sunan Abi Dawud #Shorts",
        "url": "https://youtube.com/shorts/73_xrvT6F-E",
        "published": "2026-12-12T07:00:17Z",
-       "views": 76,
+       "views": 77,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11469
+      "views_recent": 11471
      },
      "posts": [
       {
@@ -1131,7 +1131,7 @@
        "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
        "url": "https://youtube.com/shorts/uLKPXVYHdoE",
        "published": "2026-11-02T11:45:06+00:00",
-       "views": 2316,
+       "views": 2318,
        "likes": 30,
        "comments": null
       },
@@ -1394,8 +1394,8 @@
       "followers": 38,
       "views": 10647,
       "posts_count": 17,
-      "views_recent": 12247,
-      "likes_recent": 340,
+      "views_recent": 12264,
+      "likes_recent": 341,
       "comments_recent": 6
      },
      "posts": [
@@ -1404,8 +1404,8 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1445,
-       "likes": 60,
+       "views": 1456,
+       "likes": 61,
        "comments": 2
       },
       {
@@ -1431,7 +1431,7 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1485,
+       "views": 1491,
        "likes": 35,
        "comments": 1
       },
@@ -4400,7 +4400,7 @@
   "2026-12-13": {
    "Pulse/youtube": {
     "followers": 8,
-    "views": 15813,
+    "views": 16844,
     "posts_count": 29,
     "views_recent": 16749,
     "likes_recent": 117,
@@ -4410,7 +4410,7 @@
     "followers": 1,
     "views": 889,
     "posts_count": 36,
-    "views_recent": 322,
+    "views_recent": 325,
     "likes_recent": 6,
     "comments_recent": 0
    },
@@ -4430,9 +4430,9 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 32,
-    "views": 4210,
+    "views": 4202,
     "posts_count": 24,
-    "views_recent": 3675,
+    "views_recent": 3676,
     "likes_recent": 324,
     "comments_recent": 2
    },
@@ -4440,7 +4440,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11469
+    "views_recent": 11471
    },
    "AI/youtube": {
     "followers": 7,
@@ -4454,8 +4454,8 @@
     "followers": 38,
     "views": 10647,
     "posts_count": 17,
-    "views_recent": 12247,
-    "likes_recent": 340,
+    "views_recent": 12264,
+    "likes_recent": 341,
     "comments_recent": 6
    }
   }
