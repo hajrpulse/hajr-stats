@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T00:27:21+03:00",
+ "generated_at": "2026-12-14T01:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 16924,
       "posts_count": 30,
-      "views_recent": 18059,
+      "views_recent": 18054,
       "likes_recent": 121,
       "comments_recent": 2
      },
@@ -36,7 +36,7 @@
        "title": "جالديران ١٥١٤: يوم رجحت كفة المدافع على الخيّالة #Shorts",
        "url": "https://youtube.com/shorts/WGiuR0I8Sck",
        "published": "2026-12-12T16:00:50Z",
-       "views": 1030,
+       "views": 1026,
        "likes": 6,
        "comments": 0
       },
@@ -45,7 +45,7 @@
        "title": "العقاب ١٢١٢: المعركة التي قلبت ميزان الأندلس #Shorts",
        "url": "https://youtube.com/shorts/DxXzsZVgOi4",
        "published": "2026-12-11T16:00:31Z",
-       "views": 1201,
+       "views": 1200,
        "likes": 7,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 63,
       "following": 0,
       "posts_count": 56,
-      "likes_recent": 748,
+      "likes_recent": 760,
       "comments_recent": 2,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/Dg5y6QvMIER/",
        "published": "2026-12-13T21:01:37+0000",
        "type": "VIDEO",
-       "likes": 21,
+       "likes": 33,
        "comments": 0,
        "views": null
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11480
+      "views_recent": 11482
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1359,
+       "views": 1361,
        "likes": 22,
        "comments": null
       },
@@ -4464,7 +4464,7 @@
     "followers": 8,
     "views": 16924,
     "posts_count": 30,
-    "views_recent": 18059,
+    "views_recent": 18054,
     "likes_recent": 121,
     "comments_recent": 2
    },
@@ -4480,7 +4480,7 @@
     "followers": 63,
     "following": 0,
     "posts_count": 56,
-    "likes_recent": 748,
+    "likes_recent": 760,
     "comments_recent": 2,
     "views_recent": null
    },
@@ -4502,7 +4502,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11480
+    "views_recent": 11482
    },
    "AI/youtube": {
     "followers": 7,
