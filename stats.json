@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T22:27:27+03:00",
+ "generated_at": "2026-12-13T23:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 16924,
       "posts_count": 30,
-      "views_recent": 17998,
+      "views_recent": 18059,
       "likes_recent": 121,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "مالطا ١٥٦٥: جزيرة صغيرة صمدت أمام أسطول ضخم #Shorts",
        "url": "https://youtube.com/shorts/dVjRV8zqpr0",
        "published": "2026-12-13T16:01:23Z",
-       "views": 1190,
+       "views": 1251,
        "likes": 4,
        "comments": 0
       },
@@ -416,7 +416,7 @@
      ],
      "handle": "@hajrquran.official",
      "totals": {
-      "followers": 62,
+      "followers": 63,
       "following": 0,
       "posts_count": 55,
       "likes_recent": 917,
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11478
+      "views_recent": 11480
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1357,
+       "views": 1359,
        "likes": 22,
        "comments": null
       },
@@ -1394,7 +1394,7 @@
       "followers": 39,
       "views": 12293,
       "posts_count": 17,
-      "views_recent": 12450,
+      "views_recent": 12448,
       "likes_recent": 346,
       "comments_recent": 6
      },
@@ -1404,7 +1404,7 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1622,
+       "views": 1620,
        "likes": 63,
        "comments": 2
       },
@@ -4402,7 +4402,7 @@
     "followers": 8,
     "views": 16924,
     "posts_count": 30,
-    "views_recent": 17998,
+    "views_recent": 18059,
     "likes_recent": 121,
     "comments_recent": 2
    },
@@ -4415,7 +4415,7 @@
     "comments_recent": 0
    },
    "Quran/instagram": {
-    "followers": 62,
+    "followers": 63,
     "following": 0,
     "posts_count": 55,
     "likes_recent": 917,
@@ -4440,7 +4440,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11478
+    "views_recent": 11480
    },
    "AI/youtube": {
     "followers": 7,
@@ -4454,7 +4454,7 @@
     "followers": 39,
     "views": 12293,
     "posts_count": 17,
-    "views_recent": 12450,
+    "views_recent": 12448,
     "likes_recent": 346,
     "comments_recent": 6
    }
