@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T06:27:26+03:00",
+ "generated_at": "2026-12-13T07:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -219,7 +219,7 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 889,
+      "views": 906,
       "posts_count": 36,
       "views_recent": 325,
       "likes_recent": 6,
@@ -863,7 +863,7 @@
       "followers": 32,
       "views": 4202,
       "posts_count": 24,
-      "views_recent": 3676,
+      "views_recent": 3678,
       "likes_recent": 324,
       "comments_recent": 2
      },
@@ -882,7 +882,7 @@
        "title": "Better Than the Entire World: 2 Rak'ahs Before Fajr | Sahih Muslim #Shorts",
        "url": "https://youtube.com/shorts/OuP1QLPKIt0",
        "published": "2026-12-11T07:00:14Z",
-       "views": 54,
+       "views": 56,
        "likes": 6,
        "comments": 0
       },
@@ -1391,11 +1391,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 38,
-      "views": 10647,
+      "followers": 39,
+      "views": 12087,
       "posts_count": 17,
-      "views_recent": 12264,
-      "likes_recent": 341,
+      "views_recent": 12294,
+      "likes_recent": 343,
       "comments_recent": 6
      },
      "posts": [
@@ -1404,8 +1404,8 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1456,
-       "likes": 61,
+       "views": 1486,
+       "likes": 62,
        "comments": 2
       },
       {
@@ -1414,7 +1414,7 @@
        "url": "https://youtube.com/shorts/LhNI4gUPYI4",
        "published": "2026-12-11T14:30:21Z",
        "views": 205,
-       "likes": 6,
+       "likes": 7,
        "comments": 1
       },
       {
@@ -4408,7 +4408,7 @@
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 889,
+    "views": 906,
     "posts_count": 36,
     "views_recent": 325,
     "likes_recent": 6,
@@ -4432,7 +4432,7 @@
     "followers": 32,
     "views": 4202,
     "posts_count": 24,
-    "views_recent": 3676,
+    "views_recent": 3678,
     "likes_recent": 324,
     "comments_recent": 2
    },
@@ -4451,11 +4451,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 38,
-    "views": 10647,
+    "followers": 39,
+    "views": 12087,
     "posts_count": 17,
-    "views_recent": 12264,
-    "likes_recent": 341,
+    "views_recent": 12294,
+    "likes_recent": 343,
     "comments_recent": 6
    }
   }
