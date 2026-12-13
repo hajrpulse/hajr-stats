@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T11:27:24+03:00",
+ "generated_at": "2026-12-13T12:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 906,
       "posts_count": 36,
-      "views_recent": 328,
+      "views_recent": 329,
       "likes_recent": 6,
       "comments_recent": 0
      },
@@ -258,7 +258,7 @@
        "title": "سورة البقرة (91-92) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/9w3iLdEF23s",
        "published": "2026-12-11T15:00:35Z",
-       "views": 33,
+       "views": 34,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11471
+      "views_recent": 11472
      },
      "posts": [
       {
@@ -1131,7 +1131,7 @@
        "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
        "url": "https://youtube.com/shorts/uLKPXVYHdoE",
        "published": "2026-11-02T11:45:06+00:00",
-       "views": 2318,
+       "views": 2319,
        "likes": 30,
        "comments": null
       },
@@ -4410,7 +4410,7 @@
     "followers": 1,
     "views": 906,
     "posts_count": 36,
-    "views_recent": 328,
+    "views_recent": 329,
     "likes_recent": 6,
     "comments_recent": 0
    },
@@ -4440,7 +4440,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11471
+    "views_recent": 11472
    },
    "AI/youtube": {
     "followers": 7,
