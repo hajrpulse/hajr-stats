@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T11:27:25+03:00",
+ "generated_at": "2026-12-14T12:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 8,
       "views": 18177,
       "posts_count": 30,
-      "views_recent": 18063,
-      "likes_recent": 122,
+      "views_recent": 18065,
+      "likes_recent": 123,
       "comments_recent": 2
      },
      "posts": [
@@ -36,8 +36,8 @@
        "title": "جالديران ١٥١٤: يوم رجحت كفة المدافع على الخيّالة #Shorts",
        "url": "https://youtube.com/shorts/WGiuR0I8Sck",
        "published": "2026-12-12T16:00:50Z",
-       "views": 1026,
-       "likes": 7,
+       "views": 1028,
+       "likes": 8,
        "comments": 0
       },
       {
@@ -416,7 +416,7 @@
      ],
      "handle": "@hajrquran.official",
      "totals": {
-      "followers": 62,
+      "followers": 63,
       "following": 0,
       "posts_count": 56,
       "likes_recent": 762,
@@ -4464,8 +4464,8 @@
     "followers": 8,
     "views": 18177,
     "posts_count": 30,
-    "views_recent": 18063,
-    "likes_recent": 122,
+    "views_recent": 18065,
+    "likes_recent": 123,
     "comments_recent": 2
    },
    "Quran/youtube": {
@@ -4477,7 +4477,7 @@
     "comments_recent": 0
    },
    "Quran/instagram": {
-    "followers": 62,
+    "followers": 63,
     "following": 0,
     "posts_count": 56,
     "likes_recent": 762,
