@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:27:26+03:00",
+ "generated_at": "2026-12-14T18:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 18177,
       "posts_count": 30,
-      "views_recent": 18281,
+      "views_recent": 18284,
       "likes_recent": 121,
       "comments_recent": 2
      },
@@ -36,7 +36,7 @@
        "title": "جالديران ١٥١٤: يوم رجحت كفة المدافع على الخيّالة #Shorts",
        "url": "https://youtube.com/shorts/WGiuR0I8Sck",
        "published": "2026-12-12T16:00:50Z",
-       "views": 1237,
+       "views": 1238,
        "likes": 6,
        "comments": 0
       },
@@ -54,7 +54,7 @@
        "title": "أنقرة ١٤٠٢: يوم وقع السلطان بايزيد في الأسر #Shorts",
        "url": "https://youtube.com/shorts/lEv5qbgaEaY",
        "published": "2026-12-10T10:32:08Z",
-       "views": 1216,
+       "views": 1217,
        "likes": 5,
        "comments": 0
       },
@@ -99,7 +99,7 @@
        "title": "المنصورة ١٢٥٠: من معركة المنصورة إلى أسر لويس التاسع #Shorts",
        "url": "https://youtube.com/shorts/1vxaeD5fIJk",
        "published": "2026-11-27T16:00:33Z",
-       "views": 146,
+       "views": 147,
        "likes": 3,
        "comments": 0
       },
@@ -220,12 +220,21 @@
      "totals": {
       "followers": 1,
       "views": 931,
-      "posts_count": 38,
-      "views_recent": 334,
-      "likes_recent": 5,
+      "posts_count": 39,
+      "views_recent": 298,
+      "likes_recent": 4,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "JUe453G0eII",
+       "title": "سورة البقرة (103-104) بصوت محمد صديق المنشاوي #Shorts",
+       "url": "https://youtube.com/shorts/JUe453G0eII",
+       "published": "2026-12-14T15:00:51Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "FhS0BITxbFU",
        "title": "سورة البقرة (101) بصوت محمود خليل الحصري #Shorts",
@@ -396,15 +405,6 @@
        "views": 35,
        "likes": 2,
        "comments": 0
-      },
-      {
-       "id": "oALXmQPFTh4",
-       "title": "سورة البقرة (68-69) بصوت مشاري راشد العفاسي #Shorts",
-       "url": "https://youtube.com/shorts/oALXmQPFTh4",
-       "published": "2026-12-04T15:02:04Z",
-       "views": 36,
-       "likes": 1,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 63,
       "following": 0,
-      "posts_count": 56,
-      "likes_recent": 762,
+      "posts_count": 57,
+      "likes_recent": 746,
       "comments_recent": 2,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18118265669026918",
+       "title": "سورة البقرة (103-104) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 103-104\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصح",
+       "url": "https://www.instagram.com/reel/Dg7umdLhTRP/",
+       "published": "2026-12-14T15:02:12+0000",
+       "type": "VIDEO",
+       "likes": 0,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18481143310187151",
        "title": "سورة البقرة (101) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 101\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-u",
@@ -613,16 +623,6 @@
        "likes": 40,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18361177081172077",
-       "title": "سورة البقرة (66-67) بصوت عبد الباسط عبد الصمد\n\nسورة البقرة — الآيات 66-67\nالقارئ: عبد الباسط عبد الصمد\n\nالمصدر: نص المصح",
-       "url": "https://www.instagram.com/reel/DggMtyQvetk/",
-       "published": "2026-12-03T22:26:57+0000",
-       "type": "VIDEO",
-       "likes": 16,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18107097857422625",
+       "title": "سورة البقرة (103-104) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 103-104\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصح",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dg7uxutM-oQ",
+       "published": "2026-12-14T15:03:46+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18134219233923668",
        "title": "سورة البقرة (101) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 101\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-u",
@@ -828,16 +838,6 @@
        "views": null,
        "likes": null,
        "comments": null
-      },
-      {
-       "id": "18138326707761259",
-       "title": "سورة البقرة (66-67) بصوت عبد الباسط عبد الصمد\n\nسورة البقرة — الآيات 66-67\nالقارئ: عبد الباسط عبد الصمد\n\nالمصدر: نص المصح",
-       "url": "https://www.threads.com/@hajrquran.official/post/DggM3k5hjtA",
-       "published": "2026-12-03T22:27:54+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
       }
      ]
     },
@@ -863,7 +863,7 @@
       "followers": 32,
       "views": 4206,
       "posts_count": 24,
-      "views_recent": 3682,
+      "views_recent": 3684,
       "likes_recent": 324,
       "comments_recent": 2
      },
@@ -891,7 +891,7 @@
        "title": "A Morning Dua After Fajr | Sunan Ibn Majah #Shorts",
        "url": "https://youtube.com/shorts/RP7UF5ABFwo",
        "published": "2026-12-10T07:00:30Z",
-       "views": 112,
+       "views": 114,
        "likes": 14,
        "comments": 0
       },
@@ -1392,7 +1392,7 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 39,
-      "views": 12371,
+      "views": 12382,
       "posts_count": 17,
       "views_recent": 12490,
       "likes_recent": 348,
@@ -4464,23 +4464,23 @@
     "followers": 8,
     "views": 18177,
     "posts_count": 30,
-    "views_recent": 18281,
+    "views_recent": 18284,
     "likes_recent": 121,
     "comments_recent": 2
    },
    "Quran/youtube": {
     "followers": 1,
     "views": 931,
-    "posts_count": 38,
-    "views_recent": 334,
-    "likes_recent": 5,
+    "posts_count": 39,
+    "views_recent": 298,
+    "likes_recent": 4,
     "comments_recent": 0
    },
    "Quran/instagram": {
     "followers": 63,
     "following": 0,
-    "posts_count": 56,
-    "likes_recent": 762,
+    "posts_count": 57,
+    "likes_recent": 746,
     "comments_recent": 2,
     "views_recent": null
    },
@@ -4494,7 +4494,7 @@
     "followers": 32,
     "views": 4206,
     "posts_count": 24,
-    "views_recent": 3682,
+    "views_recent": 3684,
     "likes_recent": 324,
     "comments_recent": 2
    },
@@ -4514,7 +4514,7 @@
    },
    "Shifa/youtube": {
     "followers": 39,
-    "views": 12371,
+    "views": 12382,
     "posts_count": 17,
     "views_recent": 12490,
     "likes_recent": 348,
