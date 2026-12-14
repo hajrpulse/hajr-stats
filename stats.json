@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T00:27:26+03:00",
+ "generated_at": "2026-12-15T01:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -419,7 +419,7 @@
       "followers": 63,
       "following": 0,
       "posts_count": 58,
-      "likes_recent": 751,
+      "likes_recent": 763,
       "comments_recent": 2,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/Dg8XsERhim8/",
        "published": "2026-12-14T21:01:12+0000",
        "type": "VIDEO",
-       "likes": 19,
+       "likes": 31,
        "comments": 0,
        "views": null
       },
@@ -863,7 +863,7 @@
       "followers": 32,
       "views": 4207,
       "posts_count": 24,
-      "views_recent": 3685,
+      "views_recent": 3684,
       "likes_recent": 324,
       "comments_recent": 2
      },
@@ -873,7 +873,7 @@
        "title": "Make Dua Between the Adhan and Iqamah | Sunan Abi Dawud #Shorts",
        "url": "https://youtube.com/shorts/73_xrvT6F-E",
        "published": "2026-12-12T07:00:17Z",
-       "views": 81,
+       "views": 80,
        "likes": 0,
        "comments": 0
       },
@@ -4542,7 +4542,7 @@
     "followers": 63,
     "following": 0,
     "posts_count": 58,
-    "likes_recent": 751,
+    "likes_recent": 763,
     "comments_recent": 2,
     "views_recent": null
    },
@@ -4556,7 +4556,7 @@
     "followers": 32,
     "views": 4207,
     "posts_count": 24,
-    "views_recent": 3685,
+    "views_recent": 3684,
     "likes_recent": 324,
     "comments_recent": 2
    },
