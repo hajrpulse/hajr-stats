@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T22:27:39+03:00",
+ "generated_at": "2026-12-14T23:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 10,
       "views": 18397,
       "posts_count": 31,
-      "views_recent": 18110,
+      "views_recent": 18387,
       "likes_recent": 121,
       "comments_recent": 4
      },
@@ -27,7 +27,7 @@
        "title": "ليبانتو ١٥٧١: أسطول تحطّم وأُعيد بناؤه بسرعة #Shorts",
        "url": "https://youtube.com/shorts/ohd-jghehwo",
        "published": "2026-12-14T16:00:34Z",
-       "views": 798,
+       "views": 1073,
        "likes": 7,
        "comments": 2
       },
@@ -45,7 +45,7 @@
        "title": "جالديران ١٥١٤: يوم رجحت كفة المدافع على الخيّالة #Shorts",
        "url": "https://youtube.com/shorts/WGiuR0I8Sck",
        "published": "2026-12-12T16:00:50Z",
-       "views": 1238,
+       "views": 1240,
        "likes": 6,
        "comments": 0
       },
@@ -4464,7 +4464,7 @@
     "followers": 10,
     "views": 18397,
     "posts_count": 31,
-    "views_recent": 18110,
+    "views_recent": 18387,
     "likes_recent": 121,
     "comments_recent": 4
    },
