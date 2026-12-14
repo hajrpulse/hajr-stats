@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T04:27:26+03:00",
+ "generated_at": "2026-12-14T05:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 920,
       "posts_count": 38,
-      "views_recent": 322,
+      "views_recent": 323,
       "likes_recent": 5,
       "comments_recent": 0
      },
@@ -312,7 +312,7 @@
        "title": "سورة البقرة (88) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/DxA5TrUcxWU",
        "published": "2026-12-10T10:24:38Z",
-       "views": 23,
+       "views": 24,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11483
+      "views_recent": 11487
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1361,
+       "views": 1365,
        "likes": 22,
        "comments": null
       },
@@ -1394,7 +1394,7 @@
       "followers": 39,
       "views": 12293,
       "posts_count": 17,
-      "views_recent": 12478,
+      "views_recent": 12479,
       "likes_recent": 348,
       "comments_recent": 6
      },
@@ -1503,7 +1503,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 660,
+       "views": 661,
        "likes": 6,
        "comments": 0
       },
@@ -4472,7 +4472,7 @@
     "followers": 1,
     "views": 920,
     "posts_count": 38,
-    "views_recent": 322,
+    "views_recent": 323,
     "likes_recent": 5,
     "comments_recent": 0
    },
@@ -4502,7 +4502,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11483
+    "views_recent": 11487
    },
    "AI/youtube": {
     "followers": 7,
@@ -4516,7 +4516,7 @@
     "followers": 39,
     "views": 12293,
     "posts_count": 17,
-    "views_recent": 12478,
+    "views_recent": 12479,
     "likes_recent": 348,
     "comments_recent": 6
    }
