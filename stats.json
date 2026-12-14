@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T03:27:21+03:00",
+ "generated_at": "2026-12-14T04:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 920,
       "posts_count": 38,
-      "views_recent": 317,
+      "views_recent": 322,
       "likes_recent": 5,
       "comments_recent": 0
      },
@@ -321,7 +321,7 @@
        "title": "سورة البقرة (86-87) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/S7zf66xB0aI",
        "published": "2026-12-10T10:21:02Z",
-       "views": 20,
+       "views": 25,
        "likes": 0,
        "comments": 0
       },
@@ -1394,8 +1394,8 @@
       "followers": 39,
       "views": 12293,
       "posts_count": 17,
-      "views_recent": 12464,
-      "likes_recent": 347,
+      "views_recent": 12478,
+      "likes_recent": 348,
       "comments_recent": 6
      },
      "posts": [
@@ -1404,8 +1404,8 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1629,
-       "likes": 64,
+       "views": 1640,
+       "likes": 65,
        "comments": 2
       },
       {
@@ -1440,7 +1440,7 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 969,
+       "views": 972,
        "likes": 30,
        "comments": 1
       },
@@ -4472,7 +4472,7 @@
     "followers": 1,
     "views": 920,
     "posts_count": 38,
-    "views_recent": 317,
+    "views_recent": 322,
     "likes_recent": 5,
     "comments_recent": 0
    },
@@ -4516,8 +4516,8 @@
     "followers": 39,
     "views": 12293,
     "posts_count": 17,
-    "views_recent": 12464,
-    "likes_recent": 347,
+    "views_recent": 12478,
+    "likes_recent": 348,
     "comments_recent": 6
    }
   }
