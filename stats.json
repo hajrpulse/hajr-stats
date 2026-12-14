@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T05:27:21+03:00",
+ "generated_at": "2026-12-14T07:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -27,7 +27,7 @@
        "title": "مالطا ١٥٦٥: جزيرة صغيرة صمدت أمام أسطول ضخم #Shorts",
        "url": "https://youtube.com/shorts/dVjRV8zqpr0",
        "published": "2026-12-13T16:01:23Z",
-       "views": 1258,
+       "views": 1259,
        "likes": 4,
        "comments": 0
       },
@@ -54,7 +54,7 @@
        "title": "أنقرة ١٤٠٢: يوم وقع السلطان بايزيد في الأسر #Shorts",
        "url": "https://youtube.com/shorts/lEv5qbgaEaY",
        "published": "2026-12-10T10:32:08Z",
-       "views": 1216,
+       "views": 1215,
        "likes": 5,
        "comments": 0
       },
@@ -219,7 +219,7 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 920,
+      "views": 931,
       "posts_count": 38,
       "views_recent": 323,
       "likes_recent": 5,
@@ -861,7 +861,7 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 32,
-      "views": 4205,
+      "views": 4206,
       "posts_count": 24,
       "views_recent": 3679,
       "likes_recent": 324,
@@ -1188,7 +1188,7 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 7,
-      "views": 1922,
+      "views": 1923,
       "posts_count": 22,
       "views_recent": 1835,
       "likes_recent": 23,
@@ -1392,9 +1392,9 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 39,
-      "views": 12293,
+      "views": 12371,
       "posts_count": 17,
-      "views_recent": 12479,
+      "views_recent": 12481,
       "likes_recent": 348,
       "comments_recent": 6
      },
@@ -1413,7 +1413,7 @@
        "title": "جملة واحدة بعد الأكل تغفر الذنوب | سنن الترمذي",
        "url": "https://youtube.com/shorts/LhNI4gUPYI4",
        "published": "2026-12-11T14:30:21Z",
-       "views": 213,
+       "views": 214,
        "likes": 8,
        "comments": 1
       },
@@ -1422,7 +1422,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 165,
+       "views": 166,
        "likes": 4,
        "comments": 1
       },
@@ -4470,7 +4470,7 @@
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 920,
+    "views": 931,
     "posts_count": 38,
     "views_recent": 323,
     "likes_recent": 5,
@@ -4492,7 +4492,7 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 32,
-    "views": 4205,
+    "views": 4206,
     "posts_count": 24,
     "views_recent": 3679,
     "likes_recent": 324,
@@ -4506,7 +4506,7 @@
    },
    "AI/youtube": {
     "followers": 7,
-    "views": 1922,
+    "views": 1923,
     "posts_count": 22,
     "views_recent": 1835,
     "likes_recent": 23,
@@ -4514,9 +4514,9 @@
    },
    "Shifa/youtube": {
     "followers": 39,
-    "views": 12293,
+    "views": 12371,
     "posts_count": 17,
-    "views_recent": 12479,
+    "views_recent": 12481,
     "likes_recent": 348,
     "comments_recent": 6
    }
