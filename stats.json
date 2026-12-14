@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T18:27:24+03:00",
+ "generated_at": "2026-12-14T21:27:36+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -14,20 +14,29 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
-      "followers": 8,
-      "views": 18177,
-      "posts_count": 30,
-      "views_recent": 18284,
+      "followers": 10,
+      "views": 18397,
+      "posts_count": 31,
+      "views_recent": 18088,
       "likes_recent": 121,
-      "comments_recent": 2
+      "comments_recent": 4
      },
      "posts": [
+      {
+       "id": "ohd-jghehwo",
+       "title": "ليبانتو ١٥٧١: أسطول تحطّم وأُعيد بناؤه بسرعة #Shorts",
+       "url": "https://youtube.com/shorts/ohd-jghehwo",
+       "published": "2026-12-14T16:00:34Z",
+       "views": 776,
+       "likes": 7,
+       "comments": 2
+      },
       {
        "id": "dVjRV8zqpr0",
        "title": "مالطا ١٥٦٥: جزيرة صغيرة صمدت أمام أسطول ضخم #Shorts",
        "url": "https://youtube.com/shorts/dVjRV8zqpr0",
        "published": "2026-12-13T16:01:23Z",
-       "views": 1265,
+       "views": 1262,
        "likes": 4,
        "comments": 0
       },
@@ -126,7 +135,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33Z",
-       "views": 1282,
+       "views": 1283,
        "likes": 10,
        "comments": 0
       },
@@ -192,15 +201,6 @@
        "views": 1167,
        "likes": 9,
        "comments": 1
-      },
-      {
-       "id": "ClPbArAYBwg",
-       "title": "هل تعلم؟ جيشٌ سقط من العطش | حطين ١١٨٧ #Shorts",
-       "url": "https://youtube.com/shorts/ClPbArAYBwg",
-       "published": "2026-11-15T16:35:29Z",
-       "views": 970,
-       "likes": 7,
-       "comments": 0
       }
      ]
     }
@@ -219,7 +219,7 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 931,
+      "views": 942,
       "posts_count": 39,
       "views_recent": 298,
       "likes_recent": 4,
@@ -419,7 +419,7 @@
       "followers": 63,
       "following": 0,
       "posts_count": 57,
-      "likes_recent": 746,
+      "likes_recent": 772,
       "comments_recent": 2,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/Dg7umdLhTRP/",
        "published": "2026-12-14T15:02:12+0000",
        "type": "VIDEO",
-       "likes": 0,
+       "likes": 26,
        "comments": 0,
        "views": null
       },
@@ -861,9 +861,9 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 32,
-      "views": 4206,
+      "views": 4207,
       "posts_count": 24,
-      "views_recent": 3684,
+      "views_recent": 3685,
       "likes_recent": 324,
       "comments_recent": 2
      },
@@ -900,7 +900,7 @@
        "title": "The Heaviest Thing on Your Scale | Sunan al-Tirmidhi #Shorts",
        "url": "https://youtube.com/shorts/qr9ZtOgV_Gk",
        "published": "2026-12-09T07:00:25Z",
-       "views": 63,
+       "views": 64,
        "likes": 7,
        "comments": 1
       },
@@ -1188,9 +1188,9 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 7,
-      "views": 1923,
+      "views": 1925,
       "posts_count": 22,
-      "views_recent": 1837,
+      "views_recent": 1839,
       "likes_recent": 23,
       "comments_recent": 0
      },
@@ -1218,7 +1218,7 @@
        "title": "مولمو 3: ذكاء اصطناعي يرى العالم بأبعاد ثلاثية",
        "url": "https://youtube.com/shorts/S-Yv6mM_yio",
        "published": "2026-12-05T10:31:17Z",
-       "views": 1,
+       "views": 3,
        "likes": 1,
        "comments": 0
       },
@@ -1394,7 +1394,7 @@
       "followers": 39,
       "views": 12382,
       "posts_count": 17,
-      "views_recent": 12490,
+      "views_recent": 12493,
       "likes_recent": 348,
       "comments_recent": 6
      },
@@ -1404,7 +1404,7 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1646,
+       "views": 1648,
        "likes": 65,
        "comments": 2
       },
@@ -1512,7 +1512,7 @@
        "title": "الحمى تُبرَّد بالماء: هل هذا حديث صحيح؟ | Cooling a fever with water: is it Sahih?",
        "url": "https://youtube.com/shorts/bx09EdWjnwo",
        "published": "2026-11-24T04:34:45Z",
-       "views": 41,
+       "views": 42,
        "likes": 1,
        "comments": 0
       },
@@ -4461,16 +4461,16 @@
   },
   "2026-12-14": {
    "Pulse/youtube": {
-    "followers": 8,
-    "views": 18177,
-    "posts_count": 30,
-    "views_recent": 18284,
+    "followers": 10,
+    "views": 18397,
+    "posts_count": 31,
+    "views_recent": 18088,
     "likes_recent": 121,
-    "comments_recent": 2
+    "comments_recent": 4
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 931,
+    "views": 942,
     "posts_count": 39,
     "views_recent": 298,
     "likes_recent": 4,
@@ -4480,7 +4480,7 @@
     "followers": 63,
     "following": 0,
     "posts_count": 57,
-    "likes_recent": 746,
+    "likes_recent": 772,
     "comments_recent": 2,
     "views_recent": null
    },
@@ -4492,9 +4492,9 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 32,
-    "views": 4206,
+    "views": 4207,
     "posts_count": 24,
-    "views_recent": 3684,
+    "views_recent": 3685,
     "likes_recent": 324,
     "comments_recent": 2
    },
@@ -4506,9 +4506,9 @@
    },
    "AI/youtube": {
     "followers": 7,
-    "views": 1923,
+    "views": 1925,
     "posts_count": 22,
-    "views_recent": 1837,
+    "views_recent": 1839,
     "likes_recent": 23,
     "comments_recent": 0
    },
@@ -4516,7 +4516,7 @@
     "followers": 39,
     "views": 12382,
     "posts_count": 17,
-    "views_recent": 12490,
+    "views_recent": 12493,
     "likes_recent": 348,
     "comments_recent": 6
    }
