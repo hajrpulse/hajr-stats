@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T12:27:25+03:00",
+ "generated_at": "2026-12-14T13:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 8,
       "views": 18177,
       "posts_count": 30,
-      "views_recent": 18065,
-      "likes_recent": 123,
+      "views_recent": 18149,
+      "likes_recent": 121,
       "comments_recent": 2
      },
      "posts": [
@@ -36,8 +36,8 @@
        "title": "جالديران ١٥١٤: يوم رجحت كفة المدافع على الخيّالة #Shorts",
        "url": "https://youtube.com/shorts/WGiuR0I8Sck",
        "published": "2026-12-12T16:00:50Z",
-       "views": 1028,
-       "likes": 8,
+       "views": 1112,
+       "likes": 6,
        "comments": 0
       },
       {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 931,
       "posts_count": 38,
-      "views_recent": 324,
+      "views_recent": 329,
       "likes_recent": 5,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (101) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/FhS0BITxbFU",
        "published": "2026-12-13T21:00:41Z",
-       "views": 0,
+       "views": 1,
        "likes": 0,
        "comments": 0
       },
@@ -276,7 +276,7 @@
        "title": "سورة البقرة (91-92) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/9w3iLdEF23s",
        "published": "2026-12-11T15:00:35Z",
-       "views": 37,
+       "views": 39,
        "likes": 0,
        "comments": 0
       },
@@ -312,7 +312,7 @@
        "title": "سورة البقرة (88) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/DxA5TrUcxWU",
        "published": "2026-12-10T10:24:38Z",
-       "views": 24,
+       "views": 25,
        "likes": 0,
        "comments": 0
       },
@@ -375,7 +375,7 @@
        "title": "سورة البقرة (74) بصوت محمد صديق المنشاوي #Shorts",
        "url": "https://youtube.com/shorts/HSMa-WtIdks",
        "published": "2026-12-06T15:00:45Z",
-       "views": 6,
+       "views": 7,
        "likes": 0,
        "comments": 0
       },
@@ -4464,15 +4464,15 @@
     "followers": 8,
     "views": 18177,
     "posts_count": 30,
-    "views_recent": 18065,
-    "likes_recent": 123,
+    "views_recent": 18149,
+    "likes_recent": 121,
     "comments_recent": 2
    },
    "Quran/youtube": {
     "followers": 1,
     "views": 931,
     "posts_count": 38,
-    "views_recent": 324,
+    "views_recent": 329,
     "likes_recent": 5,
     "comments_recent": 0
    },
