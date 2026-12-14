@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T16:27:31+03:00",
+ "generated_at": "2026-12-14T17:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 18177,
       "posts_count": 30,
-      "views_recent": 18284,
+      "views_recent": 18281,
       "likes_recent": 121,
       "comments_recent": 2
      },
@@ -54,7 +54,7 @@
        "title": "أنقرة ١٤٠٢: يوم وقع السلطان بايزيد في الأسر #Shorts",
        "url": "https://youtube.com/shorts/lEv5qbgaEaY",
        "published": "2026-12-10T10:32:08Z",
-       "views": 1217,
+       "views": 1216,
        "likes": 5,
        "comments": 0
       },
@@ -99,7 +99,7 @@
        "title": "المنصورة ١٢٥٠: من معركة المنصورة إلى أسر لويس التاسع #Shorts",
        "url": "https://youtube.com/shorts/1vxaeD5fIJk",
        "published": "2026-11-27T16:00:33Z",
-       "views": 147,
+       "views": 146,
        "likes": 3,
        "comments": 0
       },
@@ -126,7 +126,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33Z",
-       "views": 1283,
+       "views": 1282,
        "likes": 10,
        "comments": 0
       },
@@ -863,7 +863,7 @@
       "followers": 32,
       "views": 4206,
       "posts_count": 24,
-      "views_recent": 3680,
+      "views_recent": 3682,
       "likes_recent": 324,
       "comments_recent": 2
      },
@@ -873,7 +873,7 @@
        "title": "Make Dua Between the Adhan and Iqamah | Sunan Abi Dawud #Shorts",
        "url": "https://youtube.com/shorts/73_xrvT6F-E",
        "published": "2026-12-12T07:00:17Z",
-       "views": 79,
+       "views": 81,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11518
+      "views_recent": 11520
      },
      "posts": [
       {
@@ -1086,7 +1086,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 23,
+       "views": 25,
        "likes": 2,
        "comments": null
       },
@@ -1394,7 +1394,7 @@
       "followers": 39,
       "views": 12371,
       "posts_count": 17,
-      "views_recent": 12486,
+      "views_recent": 12490,
       "likes_recent": 348,
       "comments_recent": 6
      },
@@ -1404,7 +1404,7 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1642,
+       "views": 1646,
        "likes": 65,
        "comments": 2
       },
@@ -4464,7 +4464,7 @@
     "followers": 8,
     "views": 18177,
     "posts_count": 30,
-    "views_recent": 18284,
+    "views_recent": 18281,
     "likes_recent": 121,
     "comments_recent": 2
    },
@@ -4494,7 +4494,7 @@
     "followers": 32,
     "views": 4206,
     "posts_count": 24,
-    "views_recent": 3680,
+    "views_recent": 3682,
     "likes_recent": 324,
     "comments_recent": 2
    },
@@ -4502,7 +4502,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11518
+    "views_recent": 11520
    },
    "AI/youtube": {
     "followers": 7,
@@ -4516,7 +4516,7 @@
     "followers": 39,
     "views": 12371,
     "posts_count": 17,
-    "views_recent": 12486,
+    "views_recent": 12490,
     "likes_recent": 348,
     "comments_recent": 6
    }
