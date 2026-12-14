@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T07:27:22+03:00",
+ "generated_at": "2026-12-14T08:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,7 +15,7 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 8,
-      "views": 16924,
+      "views": 18177,
       "posts_count": 30,
       "views_recent": 18061,
       "likes_recent": 121,
@@ -221,6 +221,7 @@
       "followers": 1,
       "views": 931,
       "posts_count": 38,
+      "rss_error": "rss feed unavailable",
       "views_recent": 323,
       "likes_recent": 5,
       "comments_recent": 0
@@ -863,6 +864,7 @@
       "followers": 32,
       "views": 4206,
       "posts_count": 24,
+      "rss_error": "rss feed unavailable",
       "views_recent": 3679,
       "likes_recent": 324,
       "comments_recent": 2
@@ -1190,6 +1192,7 @@
       "followers": 7,
       "views": 1923,
       "posts_count": 22,
+      "rss_error": "rss feed unavailable",
       "views_recent": 1835,
       "likes_recent": 23,
       "comments_recent": 0
@@ -1394,7 +1397,8 @@
       "followers": 39,
       "views": 12371,
       "posts_count": 17,
-      "views_recent": 12481,
+      "rss_error": "rss feed unavailable",
+      "views_recent": 12483,
       "likes_recent": 348,
       "comments_recent": 6
      },
@@ -1404,7 +1408,7 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1640,
+       "views": 1642,
        "likes": 65,
        "comments": 2
       },
@@ -4462,7 +4466,7 @@
   "2026-12-14": {
    "Pulse/youtube": {
     "followers": 8,
-    "views": 16924,
+    "views": 18177,
     "posts_count": 30,
     "views_recent": 18061,
     "likes_recent": 121,
@@ -4472,6 +4476,7 @@
     "followers": 1,
     "views": 931,
     "posts_count": 38,
+    "rss_error": "rss feed unavailable",
     "views_recent": 323,
     "likes_recent": 5,
     "comments_recent": 0
@@ -4494,6 +4499,7 @@
     "followers": 32,
     "views": 4206,
     "posts_count": 24,
+    "rss_error": "rss feed unavailable",
     "views_recent": 3679,
     "likes_recent": 324,
     "comments_recent": 2
@@ -4508,6 +4514,7 @@
     "followers": 7,
     "views": 1923,
     "posts_count": 22,
+    "rss_error": "rss feed unavailable",
     "views_recent": 1835,
     "likes_recent": 23,
     "comments_recent": 0
@@ -4516,7 +4523,8 @@
     "followers": 39,
     "views": 12371,
     "posts_count": 17,
-    "views_recent": 12481,
+    "rss_error": "rss feed unavailable",
+    "views_recent": 12483,
     "likes_recent": 348,
     "comments_recent": 6
    }
