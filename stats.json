@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T21:27:36+03:00",
+ "generated_at": "2026-12-14T22:27:39+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 10,
       "views": 18397,
       "posts_count": 31,
-      "views_recent": 18088,
+      "views_recent": 18110,
       "likes_recent": 121,
       "comments_recent": 4
      },
@@ -27,7 +27,7 @@
        "title": "ليبانتو ١٥٧١: أسطول تحطّم وأُعيد بناؤه بسرعة #Shorts",
        "url": "https://youtube.com/shorts/ohd-jghehwo",
        "published": "2026-12-14T16:00:34Z",
-       "views": 776,
+       "views": 798,
        "likes": 7,
        "comments": 2
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11520
+      "views_recent": 11552
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1392,
+       "views": 1421,
        "likes": 22,
        "comments": null
       },
@@ -1095,7 +1095,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 43,
+       "views": 46,
        "likes": 2,
        "comments": null
       },
@@ -4464,7 +4464,7 @@
     "followers": 10,
     "views": 18397,
     "posts_count": 31,
-    "views_recent": 18088,
+    "views_recent": 18110,
     "likes_recent": 121,
     "comments_recent": 4
    },
@@ -4502,7 +4502,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11520
+    "views_recent": 11552
    },
    "AI/youtube": {
     "followers": 7,
