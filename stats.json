@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T02:27:21+03:00",
+ "generated_at": "2026-12-14T03:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 8,
       "views": 16924,
       "posts_count": 30,
-      "views_recent": 18054,
+      "views_recent": 18061,
       "likes_recent": 121,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "مالطا ١٥٦٥: جزيرة صغيرة صمدت أمام أسطول ضخم #Shorts",
        "url": "https://youtube.com/shorts/dVjRV8zqpr0",
        "published": "2026-12-13T16:01:23Z",
-       "views": 1251,
+       "views": 1258,
        "likes": 4,
        "comments": 0
       },
@@ -240,7 +240,7 @@
        "title": "سورة البقرة (99-100) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/YWEvaZs0Ls0",
        "published": "2026-12-13T15:00:45Z",
-       "views": 0,
+       "views": 1,
        "likes": 0,
        "comments": 0
       },
@@ -312,7 +312,7 @@
        "title": "سورة البقرة (88) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/DxA5TrUcxWU",
        "published": "2026-12-10T10:24:38Z",
-       "views": 24,
+       "views": 23,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11482
+      "views_recent": 11483
      },
      "posts": [
       {
@@ -1158,7 +1158,7 @@
        "title": "انقطع النت في بيت أبو حمزة! | بيت أبو حمزة — الحلقة 1",
        "url": "https://youtube.com/shorts/HBW_BB901X0",
        "published": "2026-10-24T23:06:13+00:00",
-       "views": 186,
+       "views": 187,
        "likes": 18,
        "comments": null
       },
@@ -4464,7 +4464,7 @@
     "followers": 8,
     "views": 16924,
     "posts_count": 30,
-    "views_recent": 18054,
+    "views_recent": 18061,
     "likes_recent": 121,
     "comments_recent": 2
    },
@@ -4502,7 +4502,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11482
+    "views_recent": 11483
    },
    "AI/youtube": {
     "followers": 7,
