@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:27:24+03:00",
+ "generated_at": "2026-12-15T23:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 11,
       "views": 19506,
       "posts_count": 32,
-      "views_recent": 18111,
-      "likes_recent": 119,
+      "views_recent": 18444,
+      "likes_recent": 118,
       "comments_recent": 3
      },
      "posts": [
@@ -27,8 +27,8 @@
        "title": "عكا ١٧٩٩: حيث توقفت حملة نابليون #Shorts",
        "url": "https://youtube.com/shorts/hA1oUh4iFig",
        "published": "2026-12-15T16:00:33Z",
-       "views": 854,
-       "likes": 7,
+       "views": 1187,
+       "likes": 6,
        "comments": 0
       },
       {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 955,
       "posts_count": 41,
-      "views_recent": 270,
+      "views_recent": 274,
       "likes_recent": 2,
       "comments_recent": 0
      },
@@ -249,7 +249,7 @@
        "title": "سورة البقرة (103-104) بصوت محمد صديق المنشاوي #Shorts",
        "url": "https://youtube.com/shorts/JUe453G0eII",
        "published": "2026-12-14T15:00:51Z",
-       "views": 0,
+       "views": 2,
        "likes": 0,
        "comments": 0
       },
@@ -285,7 +285,7 @@
        "title": "سورة البقرة (96) بصوت عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/mxEH5zu1qUo",
        "published": "2026-12-12T15:00:51Z",
-       "views": 5,
+       "views": 7,
        "likes": 0,
        "comments": 0
       },
@@ -4526,15 +4526,15 @@
     "followers": 11,
     "views": 19506,
     "posts_count": 32,
-    "views_recent": 18111,
-    "likes_recent": 119,
+    "views_recent": 18444,
+    "likes_recent": 118,
     "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 1,
     "views": 955,
     "posts_count": 41,
-    "views_recent": 270,
+    "views_recent": 274,
     "likes_recent": 2,
     "comments_recent": 0
    },
