@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T21:27:32+03:00",
+ "generated_at": "2026-12-15T22:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 11,
       "views": 19506,
       "posts_count": 32,
-      "views_recent": 18048,
+      "views_recent": 18111,
       "likes_recent": 119,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "عكا ١٧٩٩: حيث توقفت حملة نابليون #Shorts",
        "url": "https://youtube.com/shorts/hA1oUh4iFig",
        "published": "2026-12-15T16:00:33Z",
-       "views": 793,
+       "views": 854,
        "likes": 7,
        "comments": 0
       },
@@ -45,7 +45,7 @@
        "title": "مالطا ١٥٦٥: جزيرة صغيرة صمدت أمام أسطول ضخم #Shorts",
        "url": "https://youtube.com/shorts/dVjRV8zqpr0",
        "published": "2026-12-13T16:01:23Z",
-       "views": 1263,
+       "views": 1265,
        "likes": 4,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 955,
       "posts_count": 41,
-      "views_recent": 263,
+      "views_recent": 270,
       "likes_recent": 2,
       "comments_recent": 0
      },
@@ -258,7 +258,7 @@
        "title": "سورة البقرة (101) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/FhS0BITxbFU",
        "published": "2026-12-13T21:00:41Z",
-       "views": 2,
+       "views": 6,
        "likes": 0,
        "comments": 0
       },
@@ -276,7 +276,7 @@
        "title": "سورة البقرة (97-98) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/0rfDuIlp-Is",
        "published": "2026-12-12T21:00:43Z",
-       "views": 5,
+       "views": 7,
        "likes": 0,
        "comments": 0
       },
@@ -294,7 +294,7 @@
        "title": "سورة البقرة (93-95) بصوت سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/xHBKd9LpMKw",
        "published": "2026-12-11T21:00:35Z",
-       "views": 5,
+       "views": 6,
        "likes": 0,
        "comments": 0
       },
@@ -861,7 +861,7 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 32,
-      "views": 4211,
+      "views": 4213,
       "posts_count": 24,
       "views_recent": 3689,
       "likes_recent": 324,
@@ -4526,7 +4526,7 @@
     "followers": 11,
     "views": 19506,
     "posts_count": 32,
-    "views_recent": 18048,
+    "views_recent": 18111,
     "likes_recent": 119,
     "comments_recent": 3
    },
@@ -4534,7 +4534,7 @@
     "followers": 1,
     "views": 955,
     "posts_count": 41,
-    "views_recent": 263,
+    "views_recent": 270,
     "likes_recent": 2,
     "comments_recent": 0
    },
@@ -4554,7 +4554,7 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 32,
-    "views": 4211,
+    "views": 4213,
     "posts_count": 24,
     "views_recent": 3689,
     "likes_recent": 324,
