@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T17:27:26+03:00",
+ "generated_at": "2026-12-15T18:27:51+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -220,18 +220,27 @@
      "totals": {
       "followers": 1,
       "views": 944,
-      "posts_count": 40,
-      "views_recent": 275,
+      "posts_count": 41,
+      "views_recent": 254,
       "likes_recent": 2,
       "comments_recent": 0
      },
      "posts": [
       {
+       "id": "elToZLfu2Uc",
+       "title": "سورة البقرة (108-109) بصوت عبد الرحمن السديس #Shorts",
+       "url": "https://youtube.com/shorts/elToZLfu2Uc",
+       "published": "2026-12-15T15:00:43Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
+      {
        "id": "0suhEleio8Q",
        "title": "سورة البقرة (105-107) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/0suhEleio8Q",
        "published": "2026-12-14T21:00:51Z",
-       "views": 7,
+       "views": 6,
        "likes": 0,
        "comments": 0
       },
@@ -396,15 +405,6 @@
        "views": 8,
        "likes": 0,
        "comments": 0
-      },
-      {
-       "id": "hbzho1MJYCY",
-       "title": "سورة البقرة (73) بصوت محمود خليل الحصري #Shorts",
-       "url": "https://youtube.com/shorts/hbzho1MJYCY",
-       "published": "2026-12-05T15:00:41Z",
-       "views": 20,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 63,
       "following": 0,
-      "posts_count": 58,
-      "likes_recent": 764,
+      "posts_count": 59,
+      "likes_recent": 740,
       "comments_recent": 2,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18133613881848958",
+       "title": "سورة البقرة (108-109) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 108-109\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف ",
+       "url": "https://www.instagram.com/reel/Dg-TVnOsvtu/",
+       "published": "2026-12-15T15:02:00+0000",
+       "type": "VIDEO",
+       "likes": 7,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18148582621608949",
        "title": "سورة البقرة (105-107) بصوت ماهر المعيقلي\n\nسورة البقرة — الآيات 105-107\nالقارئ: ماهر المعيقلي\n\nالمصدر: نص المصحف (quran-u",
@@ -450,7 +460,7 @@
        "url": "https://www.instagram.com/reel/Dg5y6QvMIER/",
        "published": "2026-12-13T21:01:37+0000",
        "type": "VIDEO",
-       "likes": 35,
+       "likes": 36,
        "comments": 0,
        "views": null
       },
@@ -460,7 +470,7 @@
        "url": "https://www.instagram.com/reel/Dg5JtD5SNx-/",
        "published": "2026-12-13T15:01:34+0000",
        "type": "VIDEO",
-       "likes": 1,
+       "likes": 2,
        "comments": 0,
        "views": null
       },
@@ -613,16 +623,6 @@
        "likes": 33,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18007976304035158",
-       "title": "سورة البقرة (70-72) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 70-72\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف (q",
-       "url": "https://www.instagram.com/reel/DgjCzv4As3K/",
-       "published": "2026-12-05T00:57:59+0000",
-       "type": "VIDEO",
-       "likes": 33,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18118106366121514",
+       "title": "سورة البقرة (108-109) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 108-109\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف ",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dg-Tp1oSEB5",
+       "published": "2026-12-15T15:04:44+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18098910434163919",
        "title": "سورة البقرة (105-107) بصوت ماهر المعيقلي\n\nسورة البقرة — الآيات 105-107\nالقارئ: ماهر المعيقلي\n\nالمصدر: نص المصحف (quran-u",
@@ -824,16 +834,6 @@
        "title": "سورة البقرة (73) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 73\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-uth",
        "url": "https://www.threads.com/@hajrquran.official/post/DgkjZ7gJRLm",
        "published": "2026-12-05T15:01:46+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "18474105898186385",
-       "title": "سورة البقرة (70-72) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 70-72\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف (q",
-       "url": "https://www.threads.com/@hajrquran.official/post/DgjC8ICBLPK",
-       "published": "2026-12-05T00:59:08+0000",
        "type": "VIDEO",
        "views": null,
        "likes": null,
@@ -1395,7 +1395,7 @@
       "views": 12400,
       "posts_count": 17,
       "views_recent": 12521,
-      "likes_recent": 348,
+      "likes_recent": 349,
       "comments_recent": 6
      },
      "posts": [
@@ -1405,7 +1405,7 @@
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
        "views": 1671,
-       "likes": 65,
+       "likes": 66,
        "comments": 2
       },
       {
@@ -4533,16 +4533,16 @@
    "Quran/youtube": {
     "followers": 1,
     "views": 944,
-    "posts_count": 40,
-    "views_recent": 275,
+    "posts_count": 41,
+    "views_recent": 254,
     "likes_recent": 2,
     "comments_recent": 0
    },
    "Quran/instagram": {
     "followers": 63,
     "following": 0,
-    "posts_count": 58,
-    "likes_recent": 764,
+    "posts_count": 59,
+    "likes_recent": 740,
     "comments_recent": 2,
     "views_recent": null
    },
@@ -4579,7 +4579,7 @@
     "views": 12400,
     "posts_count": 17,
     "views_recent": 12521,
-    "likes_recent": 348,
+    "likes_recent": 349,
     "comments_recent": 6
    }
   }
