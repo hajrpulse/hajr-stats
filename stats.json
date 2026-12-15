@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T04:27:32+03:00",
+ "generated_at": "2026-12-15T05:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11565
+      "views_recent": 11570
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1433,
+       "views": 1437,
        "likes": 22,
        "comments": null
       },
@@ -1086,7 +1086,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 25,
+       "views": 26,
        "likes": 2,
        "comments": null
       },
@@ -1394,7 +1394,7 @@
       "followers": 39,
       "views": 12382,
       "posts_count": 17,
-      "views_recent": 12506,
+      "views_recent": 12508,
       "likes_recent": 348,
       "comments_recent": 6
      },
@@ -1422,7 +1422,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 166,
+       "views": 168,
        "likes": 4,
        "comments": 1
       },
@@ -4564,7 +4564,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11565
+    "views_recent": 11570
    },
    "AI/youtube": {
     "followers": 7,
@@ -4578,7 +4578,7 @@
     "followers": 39,
     "views": 12382,
     "posts_count": 17,
-    "views_recent": 12506,
+    "views_recent": 12508,
     "likes_recent": 348,
     "comments_recent": 6
    }
