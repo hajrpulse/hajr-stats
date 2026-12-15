@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T11:27:20+03:00",
+ "generated_at": "2026-12-15T12:27:20+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 944,
       "posts_count": 40,
-      "views_recent": 270,
+      "views_recent": 273,
       "likes_recent": 2,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (105-107) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/0suhEleio8Q",
        "published": "2026-12-14T21:00:51Z",
-       "views": 3,
+       "views": 5,
        "likes": 0,
        "comments": 0
       },
@@ -240,7 +240,7 @@
        "title": "سورة البقرة (103-104) بصوت محمد صديق المنشاوي #Shorts",
        "url": "https://youtube.com/shorts/JUe453G0eII",
        "published": "2026-12-14T15:00:51Z",
-       "views": 0,
+       "views": 1,
        "likes": 0,
        "comments": 0
       },
@@ -1392,7 +1392,7 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 39,
-      "views": 12382,
+      "views": 12400,
       "posts_count": 17,
       "views_recent": 12511,
       "likes_recent": 348,
@@ -4534,7 +4534,7 @@
     "followers": 1,
     "views": 944,
     "posts_count": 40,
-    "views_recent": 270,
+    "views_recent": 273,
     "likes_recent": 2,
     "comments_recent": 0
    },
@@ -4576,7 +4576,7 @@
    },
    "Shifa/youtube": {
     "followers": 39,
-    "views": 12382,
+    "views": 12400,
     "posts_count": 17,
     "views_recent": 12511,
     "likes_recent": 348,
