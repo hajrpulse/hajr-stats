@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T02:27:37+03:00",
+ "generated_at": "2026-12-15T03:27:31+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 10,
       "views": 18397,
       "posts_count": 31,
-      "views_recent": 18411,
+      "views_recent": 18412,
       "likes_recent": 121,
       "comments_recent": 4
      },
@@ -63,7 +63,7 @@
        "title": "أنقرة ١٤٠٢: يوم وقع السلطان بايزيد في الأسر #Shorts",
        "url": "https://youtube.com/shorts/lEv5qbgaEaY",
        "published": "2026-12-10T10:32:08Z",
-       "views": 1216,
+       "views": 1217,
        "likes": 5,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 942,
       "posts_count": 40,
-      "views_recent": 263,
+      "views_recent": 265,
       "likes_recent": 2,
       "comments_recent": 0
      },
@@ -276,7 +276,7 @@
        "title": "سورة البقرة (96) بصوت عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/mxEH5zu1qUo",
        "published": "2026-12-12T15:00:51Z",
-       "views": 3,
+       "views": 5,
        "likes": 0,
        "comments": 0
       },
@@ -1394,7 +1394,7 @@
       "followers": 39,
       "views": 12382,
       "posts_count": 17,
-      "views_recent": 12499,
+      "views_recent": 12506,
       "likes_recent": 348,
       "comments_recent": 6
      },
@@ -1404,7 +1404,7 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1653,
+       "views": 1661,
        "likes": 65,
        "comments": 2
       },
@@ -1431,7 +1431,7 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1499,
+       "views": 1498,
        "likes": 36,
        "comments": 1
       },
@@ -4526,7 +4526,7 @@
     "followers": 10,
     "views": 18397,
     "posts_count": 31,
-    "views_recent": 18411,
+    "views_recent": 18412,
     "likes_recent": 121,
     "comments_recent": 4
    },
@@ -4534,7 +4534,7 @@
     "followers": 1,
     "views": 942,
     "posts_count": 40,
-    "views_recent": 263,
+    "views_recent": 265,
     "likes_recent": 2,
     "comments_recent": 0
    },
@@ -4578,7 +4578,7 @@
     "followers": 39,
     "views": 12382,
     "posts_count": 17,
-    "views_recent": 12499,
+    "views_recent": 12506,
     "likes_recent": 348,
     "comments_recent": 6
    }
