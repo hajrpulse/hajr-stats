@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T19:27:26+03:00",
+ "generated_at": "2026-12-15T20:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,10 +15,10 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 10,
-      "views": 19497,
+      "views": 19506,
       "posts_count": 32,
-      "views_recent": 17377,
-      "likes_recent": 114,
+      "views_recent": 17575,
+      "likes_recent": 115,
       "comments_recent": 3
      },
      "posts": [
@@ -27,8 +27,8 @@
        "title": "عكا ١٧٩٩: حيث توقفت حملة نابليون #Shorts",
        "url": "https://youtube.com/shorts/hA1oUh4iFig",
        "published": "2026-12-15T16:00:33Z",
-       "views": 124,
-       "likes": 2,
+       "views": 321,
+       "likes": 3,
        "comments": 0
       },
       {
@@ -144,7 +144,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33Z",
-       "views": 1284,
+       "views": 1285,
        "likes": 10,
        "comments": 0
       },
@@ -219,9 +219,9 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 944,
+      "views": 955,
       "posts_count": 41,
-      "views_recent": 254,
+      "views_recent": 257,
       "likes_recent": 2,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (108-109) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/elToZLfu2Uc",
        "published": "2026-12-15T15:00:43Z",
-       "views": 0,
+       "views": 1,
        "likes": 0,
        "comments": 0
       },
@@ -276,7 +276,7 @@
        "title": "سورة البقرة (97-98) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/0rfDuIlp-Is",
        "published": "2026-12-12T21:00:43Z",
-       "views": 2,
+       "views": 4,
        "likes": 0,
        "comments": 0
       },
@@ -863,7 +863,7 @@
       "followers": 32,
       "views": 4211,
       "posts_count": 24,
-      "views_recent": 3687,
+      "views_recent": 3689,
       "likes_recent": 324,
       "comments_recent": 2
      },
@@ -900,7 +900,7 @@
        "title": "The Heaviest Thing on Your Scale | Sunan al-Tirmidhi #Shorts",
        "url": "https://youtube.com/shorts/qr9ZtOgV_Gk",
        "published": "2026-12-09T07:00:25Z",
-       "views": 65,
+       "views": 67,
        "likes": 7,
        "comments": 1
       },
@@ -1394,7 +1394,7 @@
       "followers": 39,
       "views": 12400,
       "posts_count": 17,
-      "views_recent": 12523,
+      "views_recent": 12524,
       "likes_recent": 349,
       "comments_recent": 6
      },
@@ -1485,7 +1485,7 @@
        "title": "فضل ماء زمزم: ماذا يعني طعام طُعم؟",
        "url": "https://youtube.com/shorts/NJZ0wAKbX4s",
        "published": "2026-11-27T04:29:06Z",
-       "views": 1314,
+       "views": 1315,
        "likes": 77,
        "comments": 0
       },
@@ -4524,17 +4524,17 @@
   "2026-12-15": {
    "Pulse/youtube": {
     "followers": 10,
-    "views": 19497,
+    "views": 19506,
     "posts_count": 32,
-    "views_recent": 17377,
-    "likes_recent": 114,
+    "views_recent": 17575,
+    "likes_recent": 115,
     "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 944,
+    "views": 955,
     "posts_count": 41,
-    "views_recent": 254,
+    "views_recent": 257,
     "likes_recent": 2,
     "comments_recent": 0
    },
@@ -4556,7 +4556,7 @@
     "followers": 32,
     "views": 4211,
     "posts_count": 24,
-    "views_recent": 3687,
+    "views_recent": 3689,
     "likes_recent": 324,
     "comments_recent": 2
    },
@@ -4578,7 +4578,7 @@
     "followers": 39,
     "views": 12400,
     "posts_count": 17,
-    "views_recent": 12523,
+    "views_recent": 12524,
     "likes_recent": 349,
     "comments_recent": 6
    }
