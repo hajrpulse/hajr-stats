@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T23:27:25+03:00",
+ "generated_at": "2026-12-16T00:27:19+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -14,11 +14,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
-      "followers": 11,
+      "followers": 10,
       "views": 19506,
       "posts_count": 32,
-      "views_recent": 18444,
-      "likes_recent": 118,
+      "views_recent": 18477,
+      "likes_recent": 117,
       "comments_recent": 3
      },
      "posts": [
@@ -27,8 +27,8 @@
        "title": "عكا ١٧٩٩: حيث توقفت حملة نابليون #Shorts",
        "url": "https://youtube.com/shorts/hA1oUh4iFig",
        "published": "2026-12-15T16:00:33Z",
-       "views": 1187,
-       "likes": 6,
+       "views": 1217,
+       "likes": 5,
        "comments": 0
       },
       {
@@ -36,7 +36,7 @@
        "title": "ليبانتو ١٥٧١: أسطول تحطّم وأُعيد بناؤه بسرعة #Shorts",
        "url": "https://youtube.com/shorts/ohd-jghehwo",
        "published": "2026-12-14T16:00:34Z",
-       "views": 1104,
+       "views": 1106,
        "likes": 7,
        "comments": 2
       },
@@ -45,7 +45,7 @@
        "title": "مالطا ١٥٦٥: جزيرة صغيرة صمدت أمام أسطول ضخم #Shorts",
        "url": "https://youtube.com/shorts/dVjRV8zqpr0",
        "published": "2026-12-13T16:01:23Z",
-       "views": 1265,
+       "views": 1266,
        "likes": 4,
        "comments": 0
       },
@@ -220,18 +220,27 @@
      "totals": {
       "followers": 1,
       "views": 955,
-      "posts_count": 41,
-      "views_recent": 274,
+      "posts_count": 42,
+      "views_recent": 268,
       "likes_recent": 2,
       "comments_recent": 0
      },
      "posts": [
       {
+       "id": "sumyAl-aVn8",
+       "title": "سورة البقرة (110-112) بصوت سعود الشريم #Shorts",
+       "url": "https://youtube.com/shorts/sumyAl-aVn8",
+       "published": "2026-12-15T21:00:34Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
+      {
        "id": "elToZLfu2Uc",
        "title": "سورة البقرة (108-109) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/elToZLfu2Uc",
        "published": "2026-12-15T15:00:43Z",
-       "views": 1,
+       "views": 2,
        "likes": 0,
        "comments": 0
       },
@@ -267,7 +276,7 @@
        "title": "سورة البقرة (99-100) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/YWEvaZs0Ls0",
        "published": "2026-12-13T15:00:45Z",
-       "views": 7,
+       "views": 8,
        "likes": 0,
        "comments": 0
       },
@@ -396,15 +405,6 @@
        "views": 5,
        "likes": 0,
        "comments": 0
-      },
-      {
-       "id": "HSMa-WtIdks",
-       "title": "سورة البقرة (74) بصوت محمد صديق المنشاوي #Shorts",
-       "url": "https://youtube.com/shorts/HSMa-WtIdks",
-       "published": "2026-12-06T15:00:45Z",
-       "views": 8,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 63,
       "following": 0,
-      "posts_count": 59,
-      "likes_recent": 762,
+      "posts_count": 60,
+      "likes_recent": 736,
       "comments_recent": 2,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18224944762344407",
+       "title": "سورة البقرة (110-112) بصوت سعود الشريم\n\nسورة البقرة — الآيات 110-112\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthma",
+       "url": "https://www.instagram.com/reel/Dg-8wj0Pjab/",
+       "published": "2026-12-15T21:03:31+0000",
+       "type": "VIDEO",
+       "likes": 7,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18133613881848958",
        "title": "سورة البقرة (108-109) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 108-109\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف ",
@@ -613,16 +623,6 @@
        "likes": 12,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18350880208280462",
-       "title": "سورة البقرة (73) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 73\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-uth",
-       "url": "https://www.instagram.com/reel/DgkjuM5RHgu/",
-       "published": "2026-12-05T15:04:50+0000",
-       "type": "VIDEO",
-       "likes": 33,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "17924698668464704",
+       "title": "سورة البقرة (110-112) بصوت سعود الشريم\n\nسورة البقرة — الآيات 110-112\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthma",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dg-84Frhc9m",
+       "published": "2026-12-15T21:04:37+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18118106366121514",
        "title": "سورة البقرة (108-109) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 108-109\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف ",
@@ -824,16 +834,6 @@
        "title": "سورة البقرة (74) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 74\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصحف (quran-u",
        "url": "https://www.threads.com/@hajrquran.official/post/DgnITv3okZ2",
        "published": "2026-12-06T15:02:43+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "18114004880620769",
-       "title": "سورة البقرة (73) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 73\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-uth",
-       "url": "https://www.threads.com/@hajrquran.official/post/DgkjZ7gJRLm",
-       "published": "2026-12-05T15:01:46+0000",
        "type": "VIDEO",
        "views": null,
        "likes": null,
@@ -1190,7 +1190,7 @@
       "followers": 7,
       "views": 1927,
       "posts_count": 22,
-      "views_recent": 1839,
+      "views_recent": 1841,
       "likes_recent": 23,
       "comments_recent": 0
      },
@@ -1200,7 +1200,7 @@
        "title": "لماذا تفشل نماذج الذكاء الاصطناعي؟ أداة AutoFA تكشف الأسباب",
        "url": "https://youtube.com/shorts/iDHTI57wiFY",
        "published": "2026-12-07T10:31:40Z",
-       "views": 80,
+       "views": 82,
        "likes": 1,
        "comments": 0
       },
@@ -1394,8 +1394,8 @@
       "followers": 39,
       "views": 12417,
       "posts_count": 17,
-      "views_recent": 12526,
-      "likes_recent": 350,
+      "views_recent": 12537,
+      "likes_recent": 351,
       "comments_recent": 6
      },
      "posts": [
@@ -1404,8 +1404,8 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1675,
-       "likes": 67,
+       "views": 1684,
+       "likes": 68,
        "comments": 2
       },
       {
@@ -1422,7 +1422,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 171,
+       "views": 173,
        "likes": 4,
        "comments": 1
       },
@@ -4580,6 +4580,68 @@
     "posts_count": 17,
     "views_recent": 12526,
     "likes_recent": 350,
+    "comments_recent": 6
+   }
+  },
+  "2026-12-16": {
+   "Pulse/youtube": {
+    "followers": 10,
+    "views": 19506,
+    "posts_count": 32,
+    "views_recent": 18477,
+    "likes_recent": 117,
+    "comments_recent": 3
+   },
+   "Quran/youtube": {
+    "followers": 1,
+    "views": 955,
+    "posts_count": 42,
+    "views_recent": 268,
+    "likes_recent": 2,
+    "comments_recent": 0
+   },
+   "Quran/instagram": {
+    "followers": 63,
+    "following": 0,
+    "posts_count": 60,
+    "likes_recent": 736,
+    "comments_recent": 2,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 32,
+    "views": 4213,
+    "posts_count": 24,
+    "views_recent": 3689,
+    "likes_recent": 324,
+    "comments_recent": 2
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 64,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 11576
+   },
+   "AI/youtube": {
+    "followers": 7,
+    "views": 1927,
+    "posts_count": 22,
+    "views_recent": 1841,
+    "likes_recent": 23,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 39,
+    "views": 12417,
+    "posts_count": 17,
+    "views_recent": 12537,
+    "likes_recent": 351,
     "comments_recent": 6
    }
   }
