@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T18:27:51+03:00",
+ "generated_at": "2026-12-15T19:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -16,12 +16,21 @@
      "totals": {
       "followers": 10,
       "views": 19497,
-      "posts_count": 31,
-      "views_recent": 18420,
-      "likes_recent": 121,
-      "comments_recent": 4
+      "posts_count": 32,
+      "views_recent": 17377,
+      "likes_recent": 114,
+      "comments_recent": 3
      },
      "posts": [
+      {
+       "id": "hA1oUh4iFig",
+       "title": "عكا ١٧٩٩: حيث توقفت حملة نابليون #Shorts",
+       "url": "https://youtube.com/shorts/hA1oUh4iFig",
+       "published": "2026-12-15T16:00:33Z",
+       "views": 124,
+       "likes": 2,
+       "comments": 0
+      },
       {
        "id": "ohd-jghehwo",
        "title": "ليبانتو ١٥٧١: أسطول تحطّم وأُعيد بناؤه بسرعة #Shorts",
@@ -192,15 +201,6 @@
        "views": 1285,
        "likes": 11,
        "comments": 0
-      },
-      {
-       "id": "rN47PHJIXTQ",
-       "title": "هل تعلم؟ أول هزيمة كبرى للمغول | عين جالوت ١٢٦٠ #Shorts",
-       "url": "https://youtube.com/shorts/rN47PHJIXTQ",
-       "published": "2026-11-16T16:00:32Z",
-       "views": 1167,
-       "likes": 9,
-       "comments": 1
       }
      ]
     }
@@ -419,7 +419,7 @@
       "followers": 63,
       "following": 0,
       "posts_count": 59,
-      "likes_recent": 740,
+      "likes_recent": 762,
       "comments_recent": 2,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/Dg-TVnOsvtu/",
        "published": "2026-12-15T15:02:00+0000",
        "type": "VIDEO",
-       "likes": 7,
+       "likes": 29,
        "comments": 0,
        "views": null
       },
@@ -863,7 +863,7 @@
       "followers": 32,
       "views": 4211,
       "posts_count": 24,
-      "views_recent": 3686,
+      "views_recent": 3687,
       "likes_recent": 324,
       "comments_recent": 2
      },
@@ -900,7 +900,7 @@
        "title": "The Heaviest Thing on Your Scale | Sunan al-Tirmidhi #Shorts",
        "url": "https://youtube.com/shorts/qr9ZtOgV_Gk",
        "published": "2026-12-09T07:00:25Z",
-       "views": 64,
+       "views": 65,
        "likes": 7,
        "comments": 1
       },
@@ -1394,7 +1394,7 @@
       "followers": 39,
       "views": 12400,
       "posts_count": 17,
-      "views_recent": 12521,
+      "views_recent": 12523,
       "likes_recent": 349,
       "comments_recent": 6
      },
@@ -1404,7 +1404,7 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1671,
+       "views": 1673,
        "likes": 66,
        "comments": 2
       },
@@ -4525,10 +4525,10 @@
    "Pulse/youtube": {
     "followers": 10,
     "views": 19497,
-    "posts_count": 31,
-    "views_recent": 18420,
-    "likes_recent": 121,
-    "comments_recent": 4
+    "posts_count": 32,
+    "views_recent": 17377,
+    "likes_recent": 114,
+    "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 1,
@@ -4542,7 +4542,7 @@
     "followers": 63,
     "following": 0,
     "posts_count": 59,
-    "likes_recent": 740,
+    "likes_recent": 762,
     "comments_recent": 2,
     "views_recent": null
    },
@@ -4556,7 +4556,7 @@
     "followers": 32,
     "views": 4211,
     "posts_count": 24,
-    "views_recent": 3686,
+    "views_recent": 3687,
     "likes_recent": 324,
     "comments_recent": 2
    },
@@ -4578,7 +4578,7 @@
     "followers": 39,
     "views": 12400,
     "posts_count": 17,
-    "views_recent": 12521,
+    "views_recent": 12523,
     "likes_recent": 349,
     "comments_recent": 6
    }
