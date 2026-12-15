@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T09:27:24+03:00",
+ "generated_at": "2026-12-15T10:27:38+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -220,10 +220,10 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 942,
+      "views": 944,
       "posts_count": 40,
       "rss_error": "rss feed unavailable",
-      "views_recent": 269,
+      "views_recent": 270,
       "likes_recent": 2,
       "comments_recent": 0
      },
@@ -251,7 +251,7 @@
        "title": "سورة البقرة (101) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/FhS0BITxbFU",
        "published": "2026-12-13T21:00:41Z",
-       "views": 1,
+       "views": 2,
        "likes": 0,
        "comments": 0
       },
@@ -1092,7 +1092,7 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 7,
-      "views": 1925,
+      "views": 1927,
       "posts_count": 22,
       "rss_error": "rss feed unavailable",
       "views_recent": 1839,
@@ -4439,10 +4439,10 @@
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 942,
+    "views": 944,
     "posts_count": 40,
     "rss_error": "rss feed unavailable",
-    "views_recent": 269,
+    "views_recent": 270,
     "likes_recent": 2,
     "comments_recent": 0
    },
@@ -4478,7 +4478,7 @@
    },
    "AI/youtube": {
     "followers": 7,
-    "views": 1925,
+    "views": 1927,
     "posts_count": 22,
     "rss_error": "rss feed unavailable",
     "views_recent": 1839,
