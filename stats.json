@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:27:23+03:00",
+ "generated_at": "2026-12-16T10:27:27+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -19,7 +19,7 @@
       "posts_count": 32,
       "rss_error": "rss feed unavailable",
       "views_recent": 18480,
-      "likes_recent": 117,
+      "likes_recent": 120,
       "comments_recent": 3
      },
      "posts": [
@@ -29,7 +29,7 @@
        "url": "https://youtube.com/shorts/hA1oUh4iFig",
        "published": "2026-12-15T16:00:33Z",
        "views": 1218,
-       "likes": 5,
+       "likes": 6,
        "comments": 0
       },
       {
@@ -38,7 +38,7 @@
        "url": "https://youtube.com/shorts/ohd-jghehwo",
        "published": "2026-12-14T16:00:34Z",
        "views": 1107,
-       "likes": 7,
+       "likes": 9,
        "comments": 2
       },
       {
@@ -4496,7 +4496,7 @@
     "posts_count": 32,
     "rss_error": "rss feed unavailable",
     "views_recent": 18480,
-    "likes_recent": 117,
+    "likes_recent": 120,
     "comments_recent": 3
    },
    "Quran/youtube": {
