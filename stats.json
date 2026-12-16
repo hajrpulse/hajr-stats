@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:27:22+03:00",
+ "generated_at": "2026-12-17T01:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 12,
       "views": 20933,
       "posts_count": 33,
-      "views_recent": 18545,
+      "views_recent": 18547,
       "likes_recent": 111,
       "comments_recent": 3
      },
@@ -72,7 +72,7 @@
        "title": "العقاب ١٢١٢: المعركة التي قلبت ميزان الأندلس #Shorts",
        "url": "https://youtube.com/shorts/DxXzsZVgOi4",
        "published": "2026-12-11T16:00:31Z",
-       "views": 1203,
+       "views": 1205,
        "likes": 7,
        "comments": 0
       },
@@ -416,10 +416,10 @@
      ],
      "handle": "@hajrquran.official",
      "totals": {
-      "followers": 63,
+      "followers": 64,
       "following": 0,
       "posts_count": 62,
-      "likes_recent": 751,
+      "likes_recent": 786,
       "comments_recent": 2,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhBhiP4hTt3/",
        "published": "2026-12-16T21:03:27+0000",
        "type": "VIDEO",
-       "likes": 2,
+       "likes": 37,
        "comments": 0,
        "views": null
       },
@@ -1190,7 +1190,7 @@
       "followers": 7,
       "views": 1929,
       "posts_count": 22,
-      "views_recent": 1841,
+      "views_recent": 1842,
       "likes_recent": 23,
       "comments_recent": 0
      },
@@ -1308,7 +1308,7 @@
        "title": "تحليل وتلخيص 50 ملف PDF في دقائق عبر NotebookLM | هجر AI #Shorts",
        "url": "https://youtube.com/shorts/B6qZ0gXGEuw",
        "published": "2026-11-19T10:34:11Z",
-       "views": 198,
+       "views": 199,
        "likes": 1,
        "comments": 0
       },
@@ -1394,7 +1394,7 @@
       "followers": 40,
       "views": 12448,
       "posts_count": 17,
-      "views_recent": 12569,
+      "views_recent": 12570,
       "likes_recent": 355,
       "comments_recent": 6
      },
@@ -1404,7 +1404,7 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1706,
+       "views": 1707,
        "likes": 70,
        "comments": 2
       },
@@ -4650,7 +4650,7 @@
     "followers": 12,
     "views": 20933,
     "posts_count": 33,
-    "views_recent": 18545,
+    "views_recent": 18547,
     "likes_recent": 111,
     "comments_recent": 3
    },
@@ -4663,10 +4663,10 @@
     "comments_recent": 0
    },
    "Quran/instagram": {
-    "followers": 63,
+    "followers": 64,
     "following": 0,
     "posts_count": 62,
-    "likes_recent": 751,
+    "likes_recent": 786,
     "comments_recent": 2,
     "views_recent": null
    },
@@ -4694,7 +4694,7 @@
     "followers": 7,
     "views": 1929,
     "posts_count": 22,
-    "views_recent": 1841,
+    "views_recent": 1842,
     "likes_recent": 23,
     "comments_recent": 0
    },
@@ -4702,7 +4702,7 @@
     "followers": 40,
     "views": 12448,
     "posts_count": 17,
-    "views_recent": 12569,
+    "views_recent": 12570,
     "likes_recent": 355,
     "comments_recent": 6
    }
