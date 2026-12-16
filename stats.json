@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T21:27:22+03:00",
+ "generated_at": "2026-12-16T23:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 12,
       "views": 20933,
       "posts_count": 33,
-      "views_recent": 18226,
-      "likes_recent": 113,
+      "views_recent": 18543,
+      "likes_recent": 111,
       "comments_recent": 3
      },
      "posts": [
@@ -27,8 +27,8 @@
        "title": "ديو ١٥٠٩: معركة رجحت كفة البرتغال في المحيط الهندي #Shorts",
        "url": "https://youtube.com/shorts/FeR1gb50Gs8",
        "published": "2026-12-16T16:00:56Z",
-       "views": 825,
-       "likes": 4,
+       "views": 1142,
+       "likes": 2,
        "comments": 0
       },
       {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 992,
       "posts_count": 43,
-      "views_recent": 291,
+      "views_recent": 296,
       "likes_recent": 2,
       "comments_recent": 0
      },
@@ -240,7 +240,7 @@
        "title": "سورة البقرة (110-112) بصوت سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/sumyAl-aVn8",
        "published": "2026-12-15T21:00:34Z",
-       "views": 17,
+       "views": 19,
        "likes": 0,
        "comments": 0
       },
@@ -249,7 +249,7 @@
        "title": "سورة البقرة (108-109) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/elToZLfu2Uc",
        "published": "2026-12-15T15:00:43Z",
-       "views": 6,
+       "views": 7,
        "likes": 0,
        "comments": 0
       },
@@ -258,7 +258,7 @@
        "title": "سورة البقرة (105-107) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/0suhEleio8Q",
        "published": "2026-12-14T21:00:51Z",
-       "views": 13,
+       "views": 15,
        "likes": 0,
        "comments": 0
       },
@@ -4588,15 +4588,15 @@
     "followers": 12,
     "views": 20933,
     "posts_count": 33,
-    "views_recent": 18226,
-    "likes_recent": 113,
+    "views_recent": 18543,
+    "likes_recent": 111,
     "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 1,
     "views": 992,
     "posts_count": 43,
-    "views_recent": 291,
+    "views_recent": 296,
     "likes_recent": 2,
     "comments_recent": 0
    },
