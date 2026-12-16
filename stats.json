@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T07:27:20+03:00",
+ "generated_at": "2026-12-16T08:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 10,
       "views": 20731,
       "posts_count": 32,
-      "views_recent": 18479,
+      "views_recent": 18480,
       "likes_recent": 117,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "عكا ١٧٩٩: حيث توقفت حملة نابليون #Shorts",
        "url": "https://youtube.com/shorts/hA1oUh4iFig",
        "published": "2026-12-15T16:00:33Z",
-       "views": 1217,
+       "views": 1218,
        "likes": 5,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 981,
       "posts_count": 42,
-      "views_recent": 273,
+      "views_recent": 274,
       "likes_recent": 2,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (110-112) بصوت سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/sumyAl-aVn8",
        "published": "2026-12-15T21:00:34Z",
-       "views": 2,
+       "views": 3,
        "likes": 0,
        "comments": 0
       },
@@ -863,7 +863,6 @@
       "followers": 32,
       "views": 4217,
       "posts_count": 24,
-      "rss_error": "rss feed unavailable",
       "views_recent": 3690,
       "likes_recent": 324,
       "comments_recent": 2
@@ -1191,7 +1190,6 @@
       "followers": 7,
       "views": 1929,
       "posts_count": 22,
-      "rss_error": "rss feed unavailable",
       "views_recent": 1841,
       "likes_recent": 23,
       "comments_recent": 0
@@ -1396,8 +1394,7 @@
       "followers": 39,
       "views": 12438,
       "posts_count": 17,
-      "rss_error": "rss feed unavailable",
-      "views_recent": 12549,
+      "views_recent": 12550,
       "likes_recent": 352,
       "comments_recent": 6
      },
@@ -1407,7 +1404,7 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1693,
+       "views": 1694,
        "likes": 69,
        "comments": 2
       },
@@ -4591,7 +4588,7 @@
     "followers": 10,
     "views": 20731,
     "posts_count": 32,
-    "views_recent": 18479,
+    "views_recent": 18480,
     "likes_recent": 117,
     "comments_recent": 3
    },
@@ -4599,7 +4596,7 @@
     "followers": 1,
     "views": 981,
     "posts_count": 42,
-    "views_recent": 273,
+    "views_recent": 274,
     "likes_recent": 2,
     "comments_recent": 0
    },
@@ -4621,7 +4618,6 @@
     "followers": 32,
     "views": 4217,
     "posts_count": 24,
-    "rss_error": "rss feed unavailable",
     "views_recent": 3690,
     "likes_recent": 324,
     "comments_recent": 2
@@ -4636,7 +4632,6 @@
     "followers": 7,
     "views": 1929,
     "posts_count": 22,
-    "rss_error": "rss feed unavailable",
     "views_recent": 1841,
     "likes_recent": 23,
     "comments_recent": 0
@@ -4645,8 +4640,7 @@
     "followers": 39,
     "views": 12438,
     "posts_count": 17,
-    "rss_error": "rss feed unavailable",
-    "views_recent": 12549,
+    "views_recent": 12550,
     "likes_recent": 352,
     "comments_recent": 6
    }
