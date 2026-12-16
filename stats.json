@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:27:24+03:00",
+ "generated_at": "2026-12-16T21:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 12,
       "views": 20933,
       "posts_count": 33,
-      "views_recent": 17971,
-      "likes_recent": 111,
+      "views_recent": 18226,
+      "likes_recent": 113,
       "comments_recent": 3
      },
      "posts": [
@@ -27,8 +27,8 @@
        "title": "ديو ١٥٠٩: معركة رجحت كفة البرتغال في المحيط الهندي #Shorts",
        "url": "https://youtube.com/shorts/FeR1gb50Gs8",
        "published": "2026-12-16T16:00:56Z",
-       "views": 572,
-       "likes": 2,
+       "views": 825,
+       "likes": 4,
        "comments": 0
       },
       {
@@ -63,7 +63,7 @@
        "title": "جالديران ١٥١٤: يوم رجحت كفة المدافع على الخيّالة #Shorts",
        "url": "https://youtube.com/shorts/WGiuR0I8Sck",
        "published": "2026-12-12T16:00:50Z",
-       "views": 1241,
+       "views": 1243,
        "likes": 6,
        "comments": 0
       },
@@ -4588,8 +4588,8 @@
     "followers": 12,
     "views": 20933,
     "posts_count": 33,
-    "views_recent": 17971,
-    "likes_recent": 111,
+    "views_recent": 18226,
+    "likes_recent": 113,
     "comments_recent": 3
    },
    "Quran/youtube": {
