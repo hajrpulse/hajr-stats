@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:27:23+03:00",
+ "generated_at": "2026-12-16T04:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -14,10 +14,10 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
-      "followers": 10,
+      "followers": 11,
       "views": 19506,
       "posts_count": 32,
-      "views_recent": 18477,
+      "views_recent": 18478,
       "likes_recent": 117,
       "comments_recent": 3
      },
@@ -63,7 +63,7 @@
        "title": "العقاب ١٢١٢: المعركة التي قلبت ميزان الأندلس #Shorts",
        "url": "https://youtube.com/shorts/DxXzsZVgOi4",
        "published": "2026-12-11T16:00:31Z",
-       "views": 1202,
+       "views": 1203,
        "likes": 7,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 955,
       "posts_count": 42,
-      "views_recent": 270,
+      "views_recent": 271,
       "likes_recent": 2,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (110-112) بصوت سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/sumyAl-aVn8",
        "published": "2026-12-15T21:00:34Z",
-       "views": 0,
+       "views": 1,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11577
+      "views_recent": 11578
      },
      "posts": [
       {
@@ -1095,7 +1095,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 48,
+       "views": 49,
        "likes": 2,
        "comments": null
       },
@@ -1394,7 +1394,7 @@
       "followers": 39,
       "views": 12417,
       "posts_count": 17,
-      "views_recent": 12539,
+      "views_recent": 12540,
       "likes_recent": 352,
       "comments_recent": 6
      },
@@ -1503,7 +1503,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 665,
+       "views": 666,
        "likes": 6,
        "comments": 0
       },
@@ -4585,10 +4585,10 @@
   },
   "2026-12-16": {
    "Pulse/youtube": {
-    "followers": 10,
+    "followers": 11,
     "views": 19506,
     "posts_count": 32,
-    "views_recent": 18477,
+    "views_recent": 18478,
     "likes_recent": 117,
     "comments_recent": 3
    },
@@ -4596,7 +4596,7 @@
     "followers": 1,
     "views": 955,
     "posts_count": 42,
-    "views_recent": 270,
+    "views_recent": 271,
     "likes_recent": 2,
     "comments_recent": 0
    },
@@ -4626,7 +4626,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11577
+    "views_recent": 11578
    },
    "AI/youtube": {
     "followers": 7,
@@ -4640,7 +4640,7 @@
     "followers": 39,
     "views": 12417,
     "posts_count": 17,
-    "views_recent": 12539,
+    "views_recent": 12540,
     "likes_recent": 352,
     "comments_recent": 6
    }
