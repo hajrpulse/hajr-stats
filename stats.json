@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:27:22+03:00",
+ "generated_at": "2026-12-17T02:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 992,
       "posts_count": 44,
-      "views_recent": 233,
+      "views_recent": 234,
       "likes_recent": 0,
       "comments_recent": 0
      },
@@ -267,7 +267,7 @@
        "title": "سورة البقرة (105-107) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/0suhEleio8Q",
        "published": "2026-12-14T21:00:51Z",
-       "views": 15,
+       "views": 16,
        "likes": 0,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 64,
       "following": 0,
       "posts_count": 62,
-      "likes_recent": 786,
+      "likes_recent": 789,
       "comments_recent": 2,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhBhiP4hTt3/",
        "published": "2026-12-16T21:03:27+0000",
        "type": "VIDEO",
-       "likes": 37,
+       "likes": 39,
        "comments": 0,
        "views": null
       },
@@ -440,7 +440,7 @@
        "url": "https://www.instagram.com/reel/DhA4JeFhoKj/",
        "published": "2026-12-16T15:02:07+0000",
        "type": "VIDEO",
-       "likes": 24,
+       "likes": 25,
        "comments": 0,
        "views": null
       },
@@ -1190,7 +1190,7 @@
       "followers": 7,
       "views": 1929,
       "posts_count": 22,
-      "views_recent": 1842,
+      "views_recent": 1841,
       "likes_recent": 23,
       "comments_recent": 0
      },
@@ -1308,7 +1308,7 @@
        "title": "تحليل وتلخيص 50 ملف PDF في دقائق عبر NotebookLM | هجر AI #Shorts",
        "url": "https://youtube.com/shorts/B6qZ0gXGEuw",
        "published": "2026-11-19T10:34:11Z",
-       "views": 199,
+       "views": 198,
        "likes": 1,
        "comments": 0
       },
@@ -4658,7 +4658,7 @@
     "followers": 1,
     "views": 992,
     "posts_count": 44,
-    "views_recent": 233,
+    "views_recent": 234,
     "likes_recent": 0,
     "comments_recent": 0
    },
@@ -4666,7 +4666,7 @@
     "followers": 64,
     "following": 0,
     "posts_count": 62,
-    "likes_recent": 786,
+    "likes_recent": 789,
     "comments_recent": 2,
     "views_recent": null
    },
@@ -4694,7 +4694,7 @@
     "followers": 7,
     "views": 1929,
     "posts_count": 22,
-    "views_recent": 1842,
+    "views_recent": 1841,
     "likes_recent": 23,
     "comments_recent": 0
    },
