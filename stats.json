@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:27:23+03:00",
+ "generated_at": "2026-12-16T18:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 10,
       "views": 20731,
       "posts_count": 32,
-      "views_recent": 18681,
+      "views_recent": 18684,
       "likes_recent": 120,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "عكا ١٧٩٩: حيث توقفت حملة نابليون #Shorts",
        "url": "https://youtube.com/shorts/hA1oUh4iFig",
        "published": "2026-12-15T16:00:33Z",
-       "views": 1222,
+       "views": 1224,
        "likes": 6,
        "comments": 0
       },
@@ -36,7 +36,7 @@
        "title": "ليبانتو ١٥٧١: أسطول تحطّم وأُعيد بناؤه بسرعة #Shorts",
        "url": "https://youtube.com/shorts/ohd-jghehwo",
        "published": "2026-12-14T16:00:34Z",
-       "views": 1304,
+       "views": 1305,
        "likes": 9,
        "comments": 2
       },
@@ -220,12 +220,21 @@
      "totals": {
       "followers": 1,
       "views": 981,
-      "posts_count": 42,
-      "views_recent": 286,
+      "posts_count": 43,
+      "views_recent": 281,
       "likes_recent": 2,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "B2hsZLoJbZA",
+       "title": "سورة البقرة (113) بصوت عبد الباسط عبد الصمد #Shorts",
+       "url": "https://youtube.com/shorts/B2hsZLoJbZA",
+       "published": "2026-12-16T15:00:41Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "sumyAl-aVn8",
        "title": "سورة البقرة (110-112) بصوت سعود الشريم #Shorts",
@@ -396,15 +405,6 @@
        "views": 63,
        "likes": 2,
        "comments": 0
-      },
-      {
-       "id": "PxMR6NElol8",
-       "title": "سورة البقرة (75-77) بصوت ماهر المعيقلي #Shorts",
-       "url": "https://youtube.com/shorts/PxMR6NElol8",
-       "published": "2026-12-06T21:00:55Z",
-       "views": 5,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 63,
       "following": 0,
-      "posts_count": 60,
-      "likes_recent": 777,
+      "posts_count": 61,
+      "likes_recent": 768,
       "comments_recent": 2,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18137400716309111",
+       "title": "سورة البقرة (113) بصوت عبد الباسط عبد الصمد\n\nسورة البقرة — الآيات 113\nالقارئ: عبد الباسط عبد الصمد\n\nالمصدر: نص المصحف (q",
+       "url": "https://www.instagram.com/reel/DhA4JeFhoKj/",
+       "published": "2026-12-16T15:02:07+0000",
+       "type": "VIDEO",
+       "likes": 3,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18224944762344407",
        "title": "سورة البقرة (110-112) بصوت سعود الشريم\n\nسورة البقرة — الآيات 110-112\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthma",
@@ -613,16 +623,6 @@
        "likes": 40,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18121034165117279",
-       "title": "سورة البقرة (74) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 74\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصحف (quran-u",
-       "url": "https://www.instagram.com/reel/DgnIKB7K00z/",
-       "published": "2026-12-06T15:01:42+0000",
-       "type": "VIDEO",
-       "likes": 12,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18670350397055726",
+       "title": "سورة البقرة (113) بصوت عبد الباسط عبد الصمد\n\nسورة البقرة — الآيات 113\nالقارئ: عبد الباسط عبد الصمد\n\nالمصدر: نص المصحف (q",
+       "url": "https://www.threads.com/@hajrquran.official/post/DhA4VIqhFK4",
+       "published": "2026-12-16T15:03:39+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "17924698668464704",
        "title": "سورة البقرة (110-112) بصوت سعود الشريم\n\nسورة البقرة — الآيات 110-112\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthma",
@@ -824,16 +834,6 @@
        "title": "سورة البقرة (75-77) بصوت ماهر المعيقلي\n\nسورة البقرة — الآيات 75-77\nالقارئ: ماهر المعيقلي\n\nالمصدر: نص المصحف (quran-uthma",
        "url": "https://www.threads.com/@hajrquran.official/post/Dgnxf2xSkXA",
        "published": "2026-12-06T21:03:00+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "18040729790900494",
-       "title": "سورة البقرة (74) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 74\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصحف (quran-u",
-       "url": "https://www.threads.com/@hajrquran.official/post/DgnITv3okZ2",
-       "published": "2026-12-06T15:02:43+0000",
        "type": "VIDEO",
        "views": null,
        "likes": null,
@@ -1394,7 +1394,7 @@
       "followers": 40,
       "views": 12438,
       "posts_count": 17,
-      "views_recent": 12563,
+      "views_recent": 12561,
       "likes_recent": 354,
       "comments_recent": 6
      },
@@ -1404,7 +1404,7 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1703,
+       "views": 1701,
        "likes": 70,
        "comments": 2
       },
@@ -4588,23 +4588,23 @@
     "followers": 10,
     "views": 20731,
     "posts_count": 32,
-    "views_recent": 18681,
+    "views_recent": 18684,
     "likes_recent": 120,
     "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 1,
     "views": 981,
-    "posts_count": 42,
-    "views_recent": 286,
+    "posts_count": 43,
+    "views_recent": 281,
     "likes_recent": 2,
     "comments_recent": 0
    },
    "Quran/instagram": {
     "followers": 63,
     "following": 0,
-    "posts_count": 60,
-    "likes_recent": 777,
+    "posts_count": 61,
+    "likes_recent": 768,
     "comments_recent": 2,
     "views_recent": null
    },
@@ -4640,7 +4640,7 @@
     "followers": 40,
     "views": 12438,
     "posts_count": 17,
-    "views_recent": 12563,
+    "views_recent": 12561,
     "likes_recent": 354,
     "comments_recent": 6
    }
