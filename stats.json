@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T04:27:25+03:00",
+ "generated_at": "2026-12-16T07:27:20+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -14,10 +14,10 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
-      "followers": 11,
-      "views": 19506,
+      "followers": 10,
+      "views": 20731,
       "posts_count": 32,
-      "views_recent": 18478,
+      "views_recent": 18479,
       "likes_recent": 117,
       "comments_recent": 3
      },
@@ -36,7 +36,7 @@
        "title": "ليبانتو ١٥٧١: أسطول تحطّم وأُعيد بناؤه بسرعة #Shorts",
        "url": "https://youtube.com/shorts/ohd-jghehwo",
        "published": "2026-12-14T16:00:34Z",
-       "views": 1106,
+       "views": 1107,
        "likes": 7,
        "comments": 2
       },
@@ -219,9 +219,9 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 955,
+      "views": 981,
       "posts_count": 42,
-      "views_recent": 271,
+      "views_recent": 273,
       "likes_recent": 2,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (110-112) بصوت سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/sumyAl-aVn8",
        "published": "2026-12-15T21:00:34Z",
-       "views": 1,
+       "views": 2,
        "likes": 0,
        "comments": 0
       },
@@ -240,7 +240,7 @@
        "title": "سورة البقرة (108-109) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/elToZLfu2Uc",
        "published": "2026-12-15T15:00:43Z",
-       "views": 2,
+       "views": 3,
        "likes": 0,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 63,
       "following": 0,
       "posts_count": 60,
-      "likes_recent": 773,
+      "likes_recent": 772,
       "comments_recent": 2,
       "views_recent": null
      },
@@ -510,7 +510,7 @@
        "url": "https://www.instagram.com/reel/Dg0pVKzuAdp/",
        "published": "2026-12-11T21:01:45+0000",
        "type": "VIDEO",
-       "likes": 44,
+       "likes": 43,
        "comments": 0,
        "views": null
       },
@@ -861,8 +861,9 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 32,
-      "views": 4213,
+      "views": 4217,
       "posts_count": 24,
+      "rss_error": "rss feed unavailable",
       "views_recent": 3690,
       "likes_recent": 324,
       "comments_recent": 2
@@ -1069,7 +1070,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11578
+      "views_recent": 11579
      },
      "posts": [
       {
@@ -1095,7 +1096,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 49,
+       "views": 50,
        "likes": 2,
        "comments": null
       },
@@ -1188,8 +1189,9 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 7,
-      "views": 1927,
+      "views": 1929,
       "posts_count": 22,
+      "rss_error": "rss feed unavailable",
       "views_recent": 1841,
       "likes_recent": 23,
       "comments_recent": 0
@@ -1392,9 +1394,10 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 39,
-      "views": 12417,
+      "views": 12438,
       "posts_count": 17,
-      "views_recent": 12540,
+      "rss_error": "rss feed unavailable",
+      "views_recent": 12549,
       "likes_recent": 352,
       "comments_recent": 6
      },
@@ -1404,7 +1407,7 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1686,
+       "views": 1693,
        "likes": 69,
        "comments": 2
       },
@@ -1422,7 +1425,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 173,
+       "views": 174,
        "likes": 4,
        "comments": 1
       },
@@ -1440,7 +1443,7 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 973,
+       "views": 974,
        "likes": 30,
        "comments": 1
       },
@@ -4585,18 +4588,18 @@
   },
   "2026-12-16": {
    "Pulse/youtube": {
-    "followers": 11,
-    "views": 19506,
+    "followers": 10,
+    "views": 20731,
     "posts_count": 32,
-    "views_recent": 18478,
+    "views_recent": 18479,
     "likes_recent": 117,
     "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 955,
+    "views": 981,
     "posts_count": 42,
-    "views_recent": 271,
+    "views_recent": 273,
     "likes_recent": 2,
     "comments_recent": 0
    },
@@ -4604,7 +4607,7 @@
     "followers": 63,
     "following": 0,
     "posts_count": 60,
-    "likes_recent": 773,
+    "likes_recent": 772,
     "comments_recent": 2,
     "views_recent": null
    },
@@ -4616,8 +4619,9 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 32,
-    "views": 4213,
+    "views": 4217,
     "posts_count": 24,
+    "rss_error": "rss feed unavailable",
     "views_recent": 3690,
     "likes_recent": 324,
     "comments_recent": 2
@@ -4626,21 +4630,23 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11578
+    "views_recent": 11579
    },
    "AI/youtube": {
     "followers": 7,
-    "views": 1927,
+    "views": 1929,
     "posts_count": 22,
+    "rss_error": "rss feed unavailable",
     "views_recent": 1841,
     "likes_recent": 23,
     "comments_recent": 0
    },
    "Shifa/youtube": {
     "followers": 39,
-    "views": 12417,
+    "views": 12438,
     "posts_count": 17,
-    "views_recent": 12540,
+    "rss_error": "rss feed unavailable",
+    "views_recent": 12549,
     "likes_recent": 352,
     "comments_recent": 6
    }
