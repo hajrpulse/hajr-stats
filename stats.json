@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:27:23+03:00",
+ "generated_at": "2026-12-16T20:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -14,14 +14,23 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
-      "followers": 10,
-      "views": 20731,
-      "posts_count": 32,
-      "views_recent": 18684,
-      "likes_recent": 120,
+      "followers": 12,
+      "views": 20933,
+      "posts_count": 33,
+      "views_recent": 17971,
+      "likes_recent": 111,
       "comments_recent": 3
      },
      "posts": [
+      {
+       "id": "FeR1gb50Gs8",
+       "title": "ديو ١٥٠٩: معركة رجحت كفة البرتغال في المحيط الهندي #Shorts",
+       "url": "https://youtube.com/shorts/FeR1gb50Gs8",
+       "published": "2026-12-16T16:00:56Z",
+       "views": 572,
+       "likes": 2,
+       "comments": 0
+      },
       {
        "id": "hA1oUh4iFig",
        "title": "عكا ١٧٩٩: حيث توقفت حملة نابليون #Shorts",
@@ -192,15 +201,6 @@
        "views": 1202,
        "likes": 12,
        "comments": 0
-      },
-      {
-       "id": "B6rNgWWoEqw",
-       "title": "سقوط غرناطة ١٤٩٢: نهاية الأندلس #Shorts",
-       "url": "https://youtube.com/shorts/B6rNgWWoEqw",
-       "published": "2026-11-19T16:00:31Z",
-       "views": 1285,
-       "likes": 11,
-       "comments": 0
       }
      ]
     }
@@ -219,9 +219,9 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 981,
+      "views": 992,
       "posts_count": 43,
-      "views_recent": 281,
+      "views_recent": 291,
       "likes_recent": 2,
       "comments_recent": 0
      },
@@ -240,7 +240,7 @@
        "title": "سورة البقرة (110-112) بصوت سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/sumyAl-aVn8",
        "published": "2026-12-15T21:00:34Z",
-       "views": 10,
+       "views": 17,
        "likes": 0,
        "comments": 0
       },
@@ -249,7 +249,7 @@
        "title": "سورة البقرة (108-109) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/elToZLfu2Uc",
        "published": "2026-12-15T15:00:43Z",
-       "views": 4,
+       "views": 6,
        "likes": 0,
        "comments": 0
       },
@@ -258,7 +258,7 @@
        "title": "سورة البقرة (105-107) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/0suhEleio8Q",
        "published": "2026-12-14T21:00:51Z",
-       "views": 12,
+       "views": 13,
        "likes": 0,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 63,
       "following": 0,
       "posts_count": 61,
-      "likes_recent": 768,
+      "likes_recent": 789,
       "comments_recent": 2,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhA4JeFhoKj/",
        "published": "2026-12-16T15:02:07+0000",
        "type": "VIDEO",
-       "likes": 3,
+       "likes": 24,
        "comments": 0,
        "views": null
       },
@@ -861,7 +861,7 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 32,
-      "views": 4217,
+      "views": 4220,
       "posts_count": 24,
       "views_recent": 3693,
       "likes_recent": 324,
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11584
+      "views_recent": 11585
      },
      "posts": [
       {
@@ -1131,7 +1131,7 @@
        "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
        "url": "https://youtube.com/shorts/uLKPXVYHdoE",
        "published": "2026-11-02T11:45:06+00:00",
-       "views": 2320,
+       "views": 2321,
        "likes": 30,
        "comments": null
       },
@@ -1392,10 +1392,10 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 40,
-      "views": 12438,
+      "views": 12448,
       "posts_count": 17,
-      "views_recent": 12561,
-      "likes_recent": 354,
+      "views_recent": 12567,
+      "likes_recent": 355,
       "comments_recent": 6
      },
      "posts": [
@@ -1404,7 +1404,7 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1701,
+       "views": 1706,
        "likes": 70,
        "comments": 2
       },
@@ -1503,7 +1503,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 666,
+       "views": 667,
        "likes": 6,
        "comments": 0
       },
@@ -1531,7 +1531,7 @@
        "url": "https://youtube.com/shorts/yVyxd58khtQ",
        "published": "2026-11-20T18:00:03Z",
        "views": 113,
-       "likes": 3,
+       "likes": 4,
        "comments": 0
       },
       {
@@ -4585,18 +4585,18 @@
   },
   "2026-12-16": {
    "Pulse/youtube": {
-    "followers": 10,
-    "views": 20731,
-    "posts_count": 32,
-    "views_recent": 18684,
-    "likes_recent": 120,
+    "followers": 12,
+    "views": 20933,
+    "posts_count": 33,
+    "views_recent": 17971,
+    "likes_recent": 111,
     "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 981,
+    "views": 992,
     "posts_count": 43,
-    "views_recent": 281,
+    "views_recent": 291,
     "likes_recent": 2,
     "comments_recent": 0
    },
@@ -4604,7 +4604,7 @@
     "followers": 63,
     "following": 0,
     "posts_count": 61,
-    "likes_recent": 768,
+    "likes_recent": 789,
     "comments_recent": 2,
     "views_recent": null
    },
@@ -4616,7 +4616,7 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 32,
-    "views": 4217,
+    "views": 4220,
     "posts_count": 24,
     "views_recent": 3693,
     "likes_recent": 324,
@@ -4626,7 +4626,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11584
+    "views_recent": 11585
    },
    "AI/youtube": {
     "followers": 7,
@@ -4638,10 +4638,10 @@
    },
    "Shifa/youtube": {
     "followers": 40,
-    "views": 12438,
+    "views": 12448,
     "posts_count": 17,
-    "views_recent": 12561,
-    "likes_recent": 354,
+    "views_recent": 12567,
+    "likes_recent": 355,
     "comments_recent": 6
    }
   }
