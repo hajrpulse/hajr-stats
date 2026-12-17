@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T04:27:22+03:00",
+ "generated_at": "2026-12-17T05:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 12,
       "views": 20933,
       "posts_count": 33,
-      "views_recent": 18553,
+      "views_recent": 18556,
       "likes_recent": 111,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "ديو ١٥٠٩: معركة رجحت كفة البرتغال في المحيط الهندي #Shorts",
        "url": "https://youtube.com/shorts/FeR1gb50Gs8",
        "published": "2026-12-16T16:00:56Z",
-       "views": 1150,
+       "views": 1153,
        "likes": 2,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 992,
       "posts_count": 44,
-      "views_recent": 243,
+      "views_recent": 244,
       "likes_recent": 0,
       "comments_recent": 0
      },
@@ -249,7 +249,7 @@
        "title": "سورة البقرة (110-112) بصوت سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/sumyAl-aVn8",
        "published": "2026-12-15T21:00:34Z",
-       "views": 24,
+       "views": 25,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11591
+      "views_recent": 11592
      },
      "posts": [
       {
@@ -1086,7 +1086,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 28,
+       "views": 29,
        "likes": 2,
        "comments": null
       },
@@ -1190,7 +1190,7 @@
       "followers": 7,
       "views": 1929,
       "posts_count": 22,
-      "views_recent": 1842,
+      "views_recent": 1843,
       "likes_recent": 23,
       "comments_recent": 0
      },
@@ -1209,7 +1209,7 @@
        "title": "كيف يعمل الذكاء الاصطناعي على جهازك بدون إنترنت؟",
        "url": "https://youtube.com/shorts/NdY4bdaUaKA",
        "published": "2026-12-06T10:31:35Z",
-       "views": 2,
+       "views": 3,
        "likes": 1,
        "comments": 0
       },
@@ -1394,7 +1394,7 @@
       "followers": 40,
       "views": 12448,
       "posts_count": 17,
-      "views_recent": 12573,
+      "views_recent": 12570,
       "likes_recent": 356,
       "comments_recent": 6
      },
@@ -1422,7 +1422,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 180,
+       "views": 177,
        "likes": 5,
        "comments": 1
       },
@@ -4650,7 +4650,7 @@
     "followers": 12,
     "views": 20933,
     "posts_count": 33,
-    "views_recent": 18553,
+    "views_recent": 18556,
     "likes_recent": 111,
     "comments_recent": 3
    },
@@ -4658,7 +4658,7 @@
     "followers": 1,
     "views": 992,
     "posts_count": 44,
-    "views_recent": 243,
+    "views_recent": 244,
     "likes_recent": 0,
     "comments_recent": 0
    },
@@ -4688,13 +4688,13 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11591
+    "views_recent": 11592
    },
    "AI/youtube": {
     "followers": 7,
     "views": 1929,
     "posts_count": 22,
-    "views_recent": 1842,
+    "views_recent": 1843,
     "likes_recent": 23,
     "comments_recent": 0
    },
@@ -4702,7 +4702,7 @@
     "followers": 40,
     "views": 12448,
     "posts_count": 17,
-    "views_recent": 12573,
+    "views_recent": 12570,
     "likes_recent": 356,
     "comments_recent": 6
    }
