@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:27:24+03:00",
+ "generated_at": "2026-12-17T23:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 12,
       "views": 22099,
       "posts_count": 34,
-      "views_recent": 18309,
+      "views_recent": 18344,
       "likes_recent": 106,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "وادي المخازن ١٥٧٨: يوم هلك فيه ثلاثة ملوك #Shorts",
        "url": "https://youtube.com/shorts/92PK0MuhZzo",
        "published": "2026-12-17T16:00:38Z",
-       "views": 951,
+       "views": 985,
        "likes": 7,
        "comments": 0
       },
@@ -72,7 +72,7 @@
        "title": "جالديران ١٥١٤: يوم رجحت كفة المدافع على الخيّالة #Shorts",
        "url": "https://youtube.com/shorts/WGiuR0I8Sck",
        "published": "2026-12-12T16:00:50Z",
-       "views": 1243,
+       "views": 1244,
        "likes": 6,
        "comments": 0
       },
@@ -1403,7 +1403,7 @@
       "followers": 40,
       "views": 12471,
       "posts_count": 17,
-      "views_recent": 12576,
+      "views_recent": 12577,
       "likes_recent": 356,
       "comments_recent": 6
      },
@@ -1431,7 +1431,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 181,
+       "views": 182,
        "likes": 5,
        "comments": 1
       },
@@ -4659,7 +4659,7 @@
     "followers": 12,
     "views": 22099,
     "posts_count": 34,
-    "views_recent": 18309,
+    "views_recent": 18344,
     "likes_recent": 106,
     "comments_recent": 3
    },
@@ -4711,7 +4711,7 @@
     "followers": 40,
     "views": 12471,
     "posts_count": 17,
-    "views_recent": 12576,
+    "views_recent": 12577,
     "likes_recent": 356,
     "comments_recent": 6
    }
