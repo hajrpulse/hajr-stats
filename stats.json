@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:27:22+03:00",
+ "generated_at": "2026-12-17T12:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 12,
       "views": 22091,
       "posts_count": 33,
-      "views_recent": 18557,
+      "views_recent": 18561,
       "likes_recent": 111,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "ديو ١٥٠٩: معركة رجحت كفة البرتغال في المحيط الهندي #Shorts",
        "url": "https://youtube.com/shorts/FeR1gb50Gs8",
        "published": "2026-12-16T16:00:56Z",
-       "views": 1153,
+       "views": 1157,
        "likes": 2,
        "comments": 0
       },
@@ -4650,7 +4650,7 @@
     "followers": 12,
     "views": 22091,
     "posts_count": 33,
-    "views_recent": 18557,
+    "views_recent": 18561,
     "likes_recent": 111,
     "comments_recent": 3
    },
