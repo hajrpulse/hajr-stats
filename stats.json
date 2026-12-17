@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:27:22+03:00",
+ "generated_at": "2026-12-17T18:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -219,13 +219,22 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 1021,
-      "posts_count": 44,
-      "views_recent": 250,
+      "views": 1027,
+      "posts_count": 45,
+      "views_recent": 241,
       "likes_recent": 0,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "UQBOr70ODyA",
+       "title": "سورة البقرة (116-117) بصوت أحمد بن علي العجمي #Shorts",
+       "url": "https://youtube.com/shorts/UQBOr70ODyA",
+       "published": "2026-12-17T15:00:30Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "SSqUaULt5QE",
        "title": "سورة البقرة (114-115) بصوت مشاري راشد العفاسي #Shorts",
@@ -294,7 +303,7 @@
        "title": "سورة البقرة (99-100) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/YWEvaZs0Ls0",
        "published": "2026-12-13T15:00:45Z",
-       "views": 9,
+       "views": 8,
        "likes": 0,
        "comments": 0
       },
@@ -396,15 +405,6 @@
        "views": 20,
        "likes": 0,
        "comments": 0
-      },
-      {
-       "id": "4jucsJByjug",
-       "title": "سورة البقرة (81-83) بصوت سعود الشريم #Shorts",
-       "url": "https://youtube.com/shorts/4jucsJByjug",
-       "published": "2026-12-07T21:00:38Z",
-       "views": 8,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 64,
       "following": 0,
-      "posts_count": 62,
-      "likes_recent": 790,
-      "comments_recent": 2,
+      "posts_count": 63,
+      "likes_recent": 573,
+      "comments_recent": 1,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18237264679331361",
+       "title": "سورة البقرة (116-117) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 116-117\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصح",
+       "url": "https://www.instagram.com/reel/DhDdA7QTnDw/",
+       "published": "2026-12-17T15:02:45+0000",
+       "type": "VIDEO",
+       "likes": 0,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18120615806011372",
        "title": "سورة البقرة (114-115) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 114-115\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصح",
@@ -613,16 +623,6 @@
        "likes": 4,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18185319211437011",
-       "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 78-80\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف (qur",
-       "url": "https://www.instagram.com/reel/DgqRFpFBw95/",
-       "published": "2026-12-07T20:17:26+0000",
-       "type": "VIDEO",
-       "likes": 217,
-       "comments": 1,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18151195348603322",
+       "title": "سورة البقرة (116-117) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 116-117\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصح",
+       "url": "https://www.threads.com/@hajrquran.official/post/DhDdKzhBHpU",
+       "published": "2026-12-17T15:03:45+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18195179689411867",
        "title": "سورة البقرة (114-115) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 114-115\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصح",
@@ -824,16 +834,6 @@
        "title": "سورة البقرة (81-83) بصوت سعود الشريم\n\nسورة البقرة — الآيات 81-83\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
        "url": "https://www.threads.com/@hajrquran.official/post/DgqWPlmi7Z4",
        "published": "2026-12-07T21:02:20+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "18050680907835626",
-       "title": "سورة البقرة (78-80) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 78-80\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف (qur",
-       "url": "https://www.threads.com/@hajrquran.official/post/DgqRPQahAna",
-       "published": "2026-12-07T20:18:31+0000",
        "type": "VIDEO",
        "views": null,
        "likes": null,
@@ -1392,7 +1392,7 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 40,
-      "views": 12466,
+      "views": 12471,
       "posts_count": 17,
       "views_recent": 12575,
       "likes_recent": 356,
@@ -4656,18 +4656,18 @@
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 1021,
-    "posts_count": 44,
-    "views_recent": 250,
+    "views": 1027,
+    "posts_count": 45,
+    "views_recent": 241,
     "likes_recent": 0,
     "comments_recent": 0
    },
    "Quran/instagram": {
     "followers": 64,
     "following": 0,
-    "posts_count": 62,
-    "likes_recent": 790,
-    "comments_recent": 2,
+    "posts_count": 63,
+    "likes_recent": 573,
+    "comments_recent": 1,
     "views_recent": null
    },
    "Quran/threads": {
@@ -4700,7 +4700,7 @@
    },
    "Shifa/youtube": {
     "followers": 40,
-    "views": 12466,
+    "views": 12471,
     "posts_count": 17,
     "views_recent": 12575,
     "likes_recent": 356,
