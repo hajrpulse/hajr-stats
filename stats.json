@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T02:27:22+03:00",
+ "generated_at": "2026-12-17T03:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 12,
       "views": 20933,
       "posts_count": 33,
-      "views_recent": 18547,
+      "views_recent": 18553,
       "likes_recent": 111,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "ديو ١٥٠٩: معركة رجحت كفة البرتغال في المحيط الهندي #Shorts",
        "url": "https://youtube.com/shorts/FeR1gb50Gs8",
        "published": "2026-12-16T16:00:56Z",
-       "views": 1144,
+       "views": 1150,
        "likes": 2,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 992,
       "posts_count": 44,
-      "views_recent": 234,
+      "views_recent": 243,
       "likes_recent": 0,
       "comments_recent": 0
      },
@@ -249,7 +249,7 @@
        "title": "سورة البقرة (110-112) بصوت سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/sumyAl-aVn8",
        "published": "2026-12-15T21:00:34Z",
-       "views": 19,
+       "views": 24,
        "likes": 0,
        "comments": 0
       },
@@ -357,7 +357,7 @@
        "title": "سورة البقرة (89) بصوت محمد صديق المنشاوي #Shorts",
        "url": "https://youtube.com/shorts/k4kLzwF5fcE",
        "published": "2026-12-10T15:00:47Z",
-       "views": 4,
+       "views": 8,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11588
+      "views_recent": 11590
      },
      "posts": [
       {
@@ -1095,7 +1095,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 52,
+       "views": 54,
        "likes": 2,
        "comments": null
       },
@@ -1190,7 +1190,7 @@
       "followers": 7,
       "views": 1929,
       "posts_count": 22,
-      "views_recent": 1841,
+      "views_recent": 1842,
       "likes_recent": 23,
       "comments_recent": 0
      },
@@ -1308,7 +1308,7 @@
        "title": "تحليل وتلخيص 50 ملف PDF في دقائق عبر NotebookLM | هجر AI #Shorts",
        "url": "https://youtube.com/shorts/B6qZ0gXGEuw",
        "published": "2026-11-19T10:34:11Z",
-       "views": 198,
+       "views": 199,
        "likes": 1,
        "comments": 0
       },
@@ -1395,7 +1395,7 @@
       "views": 12448,
       "posts_count": 17,
       "views_recent": 12570,
-      "likes_recent": 355,
+      "likes_recent": 356,
       "comments_recent": 6
      },
      "posts": [
@@ -1423,7 +1423,7 @@
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
        "views": 177,
-       "likes": 4,
+       "likes": 5,
        "comments": 1
       },
       {
@@ -4650,7 +4650,7 @@
     "followers": 12,
     "views": 20933,
     "posts_count": 33,
-    "views_recent": 18547,
+    "views_recent": 18553,
     "likes_recent": 111,
     "comments_recent": 3
    },
@@ -4658,7 +4658,7 @@
     "followers": 1,
     "views": 992,
     "posts_count": 44,
-    "views_recent": 234,
+    "views_recent": 243,
     "likes_recent": 0,
     "comments_recent": 0
    },
@@ -4688,13 +4688,13 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11588
+    "views_recent": 11590
    },
    "AI/youtube": {
     "followers": 7,
     "views": 1929,
     "posts_count": 22,
-    "views_recent": 1841,
+    "views_recent": 1842,
     "likes_recent": 23,
     "comments_recent": 0
    },
@@ -4703,7 +4703,7 @@
     "views": 12448,
     "posts_count": 17,
     "views_recent": 12570,
-    "likes_recent": 355,
+    "likes_recent": 356,
     "comments_recent": 6
    }
   }
