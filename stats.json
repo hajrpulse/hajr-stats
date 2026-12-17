@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:27:26+03:00",
+ "generated_at": "2026-12-17T22:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 12,
       "views": 22099,
       "posts_count": 34,
-      "views_recent": 18079,
-      "likes_recent": 104,
+      "views_recent": 18309,
+      "likes_recent": 106,
       "comments_recent": 3
      },
      "posts": [
@@ -27,8 +27,8 @@
        "title": "وادي المخازن ١٥٧٨: يوم هلك فيه ثلاثة ملوك #Shorts",
        "url": "https://youtube.com/shorts/92PK0MuhZzo",
        "published": "2026-12-17T16:00:38Z",
-       "views": 721,
-       "likes": 5,
+       "views": 951,
+       "likes": 7,
        "comments": 0
       },
       {
@@ -419,7 +419,7 @@
       "followers": 65,
       "following": 0,
       "posts_count": 63,
-      "likes_recent": 609,
+      "likes_recent": 610,
       "comments_recent": 1,
       "views_recent": null
      },
@@ -540,7 +540,7 @@
        "url": "https://www.instagram.com/reel/Dg0pVKzuAdp/",
        "published": "2026-12-11T21:01:45+0000",
        "type": "VIDEO",
-       "likes": 43,
+       "likes": 44,
        "comments": 0,
        "views": null
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11600
+      "views_recent": 11605
      },
      "posts": [
       {
@@ -1077,8 +1077,8 @@
        "title": "ريجيم أبو حمزة! 🍰😂 | بيت أبو حمزة — شورت 06",
        "url": "https://youtube.com/shorts/2mB4xrhTu3s",
        "published": "2026-12-17T15:46:15+00:00",
-       "views": 3,
-       "likes": 1,
+       "views": 4,
+       "likes": 0,
        "comments": null
       },
       {
@@ -1086,7 +1086,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1445,
+       "views": 1447,
        "likes": 22,
        "comments": null
       },
@@ -1095,7 +1095,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 31,
+       "views": 33,
        "likes": 2,
        "comments": null
       },
@@ -1403,7 +1403,7 @@
       "followers": 40,
       "views": 12471,
       "posts_count": 17,
-      "views_recent": 12575,
+      "views_recent": 12576,
       "likes_recent": 356,
       "comments_recent": 6
      },
@@ -1494,7 +1494,7 @@
        "title": "فضل ماء زمزم: ماذا يعني طعام طُعم؟",
        "url": "https://youtube.com/shorts/NJZ0wAKbX4s",
        "published": "2026-11-27T04:29:06Z",
-       "views": 1315,
+       "views": 1316,
        "likes": 77,
        "comments": 0
       },
@@ -4659,8 +4659,8 @@
     "followers": 12,
     "views": 22099,
     "posts_count": 34,
-    "views_recent": 18079,
-    "likes_recent": 104,
+    "views_recent": 18309,
+    "likes_recent": 106,
     "comments_recent": 3
    },
    "Quran/youtube": {
@@ -4675,7 +4675,7 @@
     "followers": 65,
     "following": 0,
     "posts_count": 63,
-    "likes_recent": 609,
+    "likes_recent": 610,
     "comments_recent": 1,
     "views_recent": null
    },
@@ -4697,7 +4697,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11600
+    "views_recent": 11605
    },
    "AI/youtube": {
     "followers": 7,
@@ -4711,7 +4711,7 @@
     "followers": 40,
     "views": 12471,
     "posts_count": 17,
-    "views_recent": 12575,
+    "views_recent": 12576,
     "likes_recent": 356,
     "comments_recent": 6
    }
