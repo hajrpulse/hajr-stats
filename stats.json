@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:27:21+03:00",
+ "generated_at": "2026-12-17T16:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11594
+      "views_recent": 11595
      },
      "posts": [
       {
@@ -1140,7 +1140,7 @@
        "title": "سيدي وستي وصلوا فجأة! البيت انقلب | بيت أبو حمزة — الحلقة 3",
        "url": "https://youtube.com/shorts/WVQYQ2I0Xv4",
        "published": "2026-11-01T04:22:24+00:00",
-       "views": 112,
+       "views": 113,
        "likes": 11,
        "comments": null
       },
@@ -4688,7 +4688,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11594
+    "views_recent": 11595
    },
    "AI/youtube": {
     "followers": 7,
