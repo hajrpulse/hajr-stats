@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:27:38+03:00",
+ "generated_at": "2026-12-17T11:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,6 @@
       "followers": 1,
       "views": 1021,
       "posts_count": 44,
-      "rss_error": "rss feed unavailable",
       "views_recent": 246,
       "likes_recent": 0,
       "comments_recent": 0
@@ -864,7 +863,6 @@
       "followers": 32,
       "views": 4220,
       "posts_count": 24,
-      "rss_error": "rss feed unavailable",
       "views_recent": 3693,
       "likes_recent": 324,
       "comments_recent": 2
@@ -4660,7 +4658,6 @@
     "followers": 1,
     "views": 1021,
     "posts_count": 44,
-    "rss_error": "rss feed unavailable",
     "views_recent": 246,
     "likes_recent": 0,
     "comments_recent": 0
@@ -4683,7 +4680,6 @@
     "followers": 32,
     "views": 4220,
     "posts_count": 24,
-    "rss_error": "rss feed unavailable",
     "views_recent": 3693,
     "likes_recent": 324,
     "comments_recent": 2
