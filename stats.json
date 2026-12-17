@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:27:24+03:00",
+ "generated_at": "2026-12-17T06:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -219,9 +219,9 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 992,
+      "views": 1021,
       "posts_count": 44,
-      "views_recent": 244,
+      "views_recent": 246,
       "likes_recent": 0,
       "comments_recent": 0
      },
@@ -357,7 +357,7 @@
        "title": "سورة البقرة (89) بصوت محمد صديق المنشاوي #Shorts",
        "url": "https://youtube.com/shorts/k4kLzwF5fcE",
        "published": "2026-12-10T15:00:47Z",
-       "views": 8,
+       "views": 10,
        "likes": 0,
        "comments": 0
       },
@@ -1188,7 +1188,7 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 7,
-      "views": 1929,
+      "views": 1931,
       "posts_count": 22,
       "views_recent": 1843,
       "likes_recent": 23,
@@ -1394,7 +1394,7 @@
       "followers": 40,
       "views": 12448,
       "posts_count": 17,
-      "views_recent": 12570,
+      "views_recent": 12573,
       "likes_recent": 356,
       "comments_recent": 6
      },
@@ -1422,7 +1422,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 177,
+       "views": 180,
        "likes": 5,
        "comments": 1
       },
@@ -4656,9 +4656,9 @@
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 992,
+    "views": 1021,
     "posts_count": 44,
-    "views_recent": 244,
+    "views_recent": 246,
     "likes_recent": 0,
     "comments_recent": 0
    },
@@ -4692,7 +4692,7 @@
    },
    "AI/youtube": {
     "followers": 7,
-    "views": 1929,
+    "views": 1931,
     "posts_count": 22,
     "views_recent": 1843,
     "likes_recent": 23,
@@ -4702,7 +4702,7 @@
     "followers": 40,
     "views": 12448,
     "posts_count": 17,
-    "views_recent": 12570,
+    "views_recent": 12573,
     "likes_recent": 356,
     "comments_recent": 6
    }
