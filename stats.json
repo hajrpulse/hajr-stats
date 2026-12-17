@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:27:23+03:00",
+ "generated_at": "2026-12-17T20:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,19 +15,28 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 12,
-      "views": 22091,
-      "posts_count": 33,
-      "views_recent": 18561,
-      "likes_recent": 111,
+      "views": 22099,
+      "posts_count": 34,
+      "views_recent": 18079,
+      "likes_recent": 104,
       "comments_recent": 3
      },
      "posts": [
+      {
+       "id": "92PK0MuhZzo",
+       "title": "وادي المخازن ١٥٧٨: يوم هلك فيه ثلاثة ملوك #Shorts",
+       "url": "https://youtube.com/shorts/92PK0MuhZzo",
+       "published": "2026-12-17T16:00:38Z",
+       "views": 721,
+       "likes": 5,
+       "comments": 0
+      },
       {
        "id": "FeR1gb50Gs8",
        "title": "ديو ١٥٠٩: معركة رجحت كفة البرتغال في المحيط الهندي #Shorts",
        "url": "https://youtube.com/shorts/FeR1gb50Gs8",
        "published": "2026-12-16T16:00:56Z",
-       "views": 1157,
+       "views": 1156,
        "likes": 2,
        "comments": 0
       },
@@ -192,15 +201,6 @@
        "views": 191,
        "likes": 0,
        "comments": 0
-      },
-      {
-       "id": "LLt0wVTrbek",
-       "title": "اليرموك ٦٣٦: يومٌ غيّر الشام #Shorts",
-       "url": "https://youtube.com/shorts/LLt0wVTrbek",
-       "published": "2026-11-20T16:00:29Z",
-       "views": 1202,
-       "likes": 12,
-       "comments": 0
       }
      ]
     }
@@ -221,8 +221,8 @@
       "followers": 1,
       "views": 1027,
       "posts_count": 45,
-      "views_recent": 241,
-      "likes_recent": 0,
+      "views_recent": 244,
+      "likes_recent": 1,
       "comments_recent": 0
      },
      "posts": [
@@ -231,8 +231,8 @@
        "title": "سورة البقرة (116-117) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/UQBOr70ODyA",
        "published": "2026-12-17T15:00:30Z",
-       "views": 0,
-       "likes": 0,
+       "views": 4,
+       "likes": 1,
        "comments": 0
       },
       {
@@ -276,7 +276,7 @@
        "title": "سورة البقرة (105-107) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/0suhEleio8Q",
        "published": "2026-12-14T21:00:51Z",
-       "views": 18,
+       "views": 16,
        "likes": 0,
        "comments": 0
       },
@@ -303,7 +303,7 @@
        "title": "سورة البقرة (99-100) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/YWEvaZs0Ls0",
        "published": "2026-12-13T15:00:45Z",
-       "views": 8,
+       "views": 9,
        "likes": 0,
        "comments": 0
       },
@@ -416,10 +416,10 @@
      ],
      "handle": "@hajrquran.official",
      "totals": {
-      "followers": 64,
+      "followers": 65,
       "following": 0,
       "posts_count": 63,
-      "likes_recent": 573,
+      "likes_recent": 609,
       "comments_recent": 1,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhDdA7QTnDw/",
        "published": "2026-12-17T15:02:45+0000",
        "type": "VIDEO",
-       "likes": 0,
+       "likes": 33,
        "comments": 0,
        "views": null
       },
@@ -450,7 +450,7 @@
        "url": "https://www.instagram.com/reel/DhA4JeFhoKj/",
        "published": "2026-12-16T15:02:07+0000",
        "type": "VIDEO",
-       "likes": 25,
+       "likes": 26,
        "comments": 0,
        "views": null
       },
@@ -460,7 +460,7 @@
        "url": "https://www.instagram.com/reel/Dg-8wj0Pjab/",
        "published": "2026-12-15T21:03:31+0000",
        "type": "VIDEO",
-       "likes": 45,
+       "likes": 46,
        "comments": 0,
        "views": null
       },
@@ -470,7 +470,7 @@
        "url": "https://www.instagram.com/reel/Dg-TVnOsvtu/",
        "published": "2026-12-15T15:02:00+0000",
        "type": "VIDEO",
-       "likes": 30,
+       "likes": 31,
        "comments": 0,
        "views": null
       },
@@ -861,7 +861,7 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 32,
-      "views": 4220,
+      "views": 4221,
       "posts_count": 24,
       "views_recent": 3695,
       "likes_recent": 324,
@@ -1069,9 +1069,18 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11595
+      "views_recent": 11600
      },
      "posts": [
+      {
+       "id": "2mB4xrhTu3s",
+       "title": "ريجيم أبو حمزة! 🍰😂 | بيت أبو حمزة — شورت 06",
+       "url": "https://youtube.com/shorts/2mB4xrhTu3s",
+       "published": "2026-12-17T15:46:15+00:00",
+       "views": 3,
+       "likes": 1,
+       "comments": null
+      },
       {
        "id": "M9-rI68Zg3o",
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
@@ -1086,7 +1095,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 29,
+       "views": 31,
        "likes": 2,
        "comments": null
       },
@@ -4648,25 +4657,25 @@
   "2026-12-17": {
    "Pulse/youtube": {
     "followers": 12,
-    "views": 22091,
-    "posts_count": 33,
-    "views_recent": 18561,
-    "likes_recent": 111,
+    "views": 22099,
+    "posts_count": 34,
+    "views_recent": 18079,
+    "likes_recent": 104,
     "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 1,
     "views": 1027,
     "posts_count": 45,
-    "views_recent": 241,
-    "likes_recent": 0,
+    "views_recent": 244,
+    "likes_recent": 1,
     "comments_recent": 0
    },
    "Quran/instagram": {
-    "followers": 64,
+    "followers": 65,
     "following": 0,
     "posts_count": 63,
-    "likes_recent": 573,
+    "likes_recent": 609,
     "comments_recent": 1,
     "views_recent": null
    },
@@ -4678,7 +4687,7 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 32,
-    "views": 4220,
+    "views": 4221,
     "posts_count": 24,
     "views_recent": 3695,
     "likes_recent": 324,
@@ -4688,7 +4697,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11595
+    "views_recent": 11600
    },
    "AI/youtube": {
     "followers": 7,
