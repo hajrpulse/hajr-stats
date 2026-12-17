@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T23:27:22+03:00",
+ "generated_at": "2026-12-18T00:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -220,12 +220,21 @@
      "totals": {
       "followers": 1,
       "views": 1027,
-      "posts_count": 45,
-      "views_recent": 244,
+      "posts_count": 46,
+      "views_recent": 224,
       "likes_recent": 1,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "ZS2HZ5GRYuA",
+       "title": "سورة البقرة (118) بصوت محمود خليل الحصري #Shorts",
+       "url": "https://youtube.com/shorts/ZS2HZ5GRYuA",
+       "published": "2026-12-17T21:00:46Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "UQBOr70ODyA",
        "title": "سورة البقرة (116-117) بصوت أحمد بن علي العجمي #Shorts",
@@ -396,15 +405,6 @@
        "views": 0,
        "likes": 0,
        "comments": 0
-      },
-      {
-       "id": "7eAtMJuxnzc",
-       "title": "سورة البقرة (84) بصوت عبد الباسط عبد الصمد #Shorts",
-       "url": "https://youtube.com/shorts/7eAtMJuxnzc",
-       "published": "2026-12-08T15:00:44Z",
-       "views": 20,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 65,
       "following": 0,
-      "posts_count": 63,
-      "likes_recent": 610,
+      "posts_count": 64,
+      "likes_recent": 624,
       "comments_recent": 1,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18194597848420680",
+       "title": "سورة البقرة (118) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 118\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-u",
+       "url": "https://www.instagram.com/reel/DhEGGiYv1er/",
+       "published": "2026-12-17T21:01:26+0000",
+       "type": "VIDEO",
+       "likes": 18,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18237264679331361",
        "title": "سورة البقرة (116-117) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 116-117\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصح",
@@ -613,16 +623,6 @@
        "likes": 25,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18136351555769352",
-       "title": "سورة البقرة (81-83) بصوت سعود الشريم\n\nسورة البقرة — الآيات 81-83\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
-       "url": "https://www.instagram.com/reel/DgqWHwZyWlX/",
-       "published": "2026-12-07T21:01:26+0000",
-       "type": "VIDEO",
-       "likes": 4,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "17949731790161910",
+       "title": "سورة البقرة (118) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 118\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-u",
+       "url": "https://www.threads.com/@hajrquran.official/post/DhEGNH2twoX",
+       "published": "2026-12-17T21:02:19+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18151195348603322",
        "title": "سورة البقرة (116-117) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 116-117\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصح",
@@ -824,16 +834,6 @@
        "title": "سورة البقرة (85) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 85\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصحف (quran-u",
        "url": "https://www.threads.com/@hajrquran.official/post/Dgw6j6pB5oG",
        "published": "2026-12-10T10:15:19+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "18197940655406200",
-       "title": "سورة البقرة (81-83) بصوت سعود الشريم\n\nسورة البقرة — الآيات 81-83\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
-       "url": "https://www.threads.com/@hajrquran.official/post/DgqWPlmi7Z4",
-       "published": "2026-12-07T21:02:20+0000",
        "type": "VIDEO",
        "views": null,
        "likes": null,
@@ -1403,7 +1403,7 @@
       "followers": 40,
       "views": 12471,
       "posts_count": 17,
-      "views_recent": 12577,
+      "views_recent": 12576,
       "likes_recent": 356,
       "comments_recent": 6
      },
@@ -1431,7 +1431,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 182,
+       "views": 181,
        "likes": 5,
        "comments": 1
       },
@@ -4712,6 +4712,68 @@
     "views": 12471,
     "posts_count": 17,
     "views_recent": 12577,
+    "likes_recent": 356,
+    "comments_recent": 6
+   }
+  },
+  "2026-12-18": {
+   "Pulse/youtube": {
+    "followers": 12,
+    "views": 22099,
+    "posts_count": 34,
+    "views_recent": 18344,
+    "likes_recent": 106,
+    "comments_recent": 3
+   },
+   "Quran/youtube": {
+    "followers": 1,
+    "views": 1027,
+    "posts_count": 46,
+    "views_recent": 224,
+    "likes_recent": 1,
+    "comments_recent": 0
+   },
+   "Quran/instagram": {
+    "followers": 65,
+    "following": 0,
+    "posts_count": 64,
+    "likes_recent": 624,
+    "comments_recent": 1,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 32,
+    "views": 4221,
+    "posts_count": 24,
+    "views_recent": 3695,
+    "likes_recent": 324,
+    "comments_recent": 2
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 64,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 11605
+   },
+   "AI/youtube": {
+    "followers": 7,
+    "views": 1931,
+    "posts_count": 22,
+    "views_recent": 1843,
+    "likes_recent": 23,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 40,
+    "views": 12471,
+    "posts_count": 17,
+    "views_recent": 12576,
     "likes_recent": 356,
     "comments_recent": 6
    }
