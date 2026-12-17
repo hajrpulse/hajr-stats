@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T06:27:21+03:00",
+ "generated_at": "2026-12-17T07:27:30+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,7 +15,7 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 12,
-      "views": 20933,
+      "views": 22091,
       "posts_count": 33,
       "views_recent": 18556,
       "likes_recent": 111,
@@ -1392,9 +1392,9 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 40,
-      "views": 12448,
+      "views": 12466,
       "posts_count": 17,
-      "views_recent": 12573,
+      "views_recent": 12574,
       "likes_recent": 356,
       "comments_recent": 6
      },
@@ -1494,7 +1494,7 @@
        "title": "الكمأة من المنّ: كيف تنفع العين؟ | Desert truffles in the Hadith — for the eyes?",
        "url": "https://youtube.com/shorts/u31BJSTwhvU",
        "published": "2026-11-26T04:34:52Z",
-       "views": 48,
+       "views": 49,
        "likes": 1,
        "comments": 0
       },
@@ -4648,7 +4648,7 @@
   "2026-12-17": {
    "Pulse/youtube": {
     "followers": 12,
-    "views": 20933,
+    "views": 22091,
     "posts_count": 33,
     "views_recent": 18556,
     "likes_recent": 111,
@@ -4700,9 +4700,9 @@
    },
    "Shifa/youtube": {
     "followers": 40,
-    "views": 12448,
+    "views": 12466,
     "posts_count": 17,
-    "views_recent": 12573,
+    "views_recent": 12574,
     "likes_recent": 356,
     "comments_recent": 6
    }
