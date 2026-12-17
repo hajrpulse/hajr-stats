@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:27:21+03:00",
+ "generated_at": "2026-12-17T13:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -863,7 +863,7 @@
       "followers": 32,
       "views": 4220,
       "posts_count": 24,
-      "views_recent": 3693,
+      "views_recent": 3694,
       "likes_recent": 324,
       "comments_recent": 2
      },
@@ -891,7 +891,7 @@
        "title": "A Morning Dua After Fajr | Sunan Ibn Majah #Shorts",
        "url": "https://youtube.com/shorts/RP7UF5ABFwo",
        "published": "2026-12-10T07:00:30Z",
-       "views": 115,
+       "views": 116,
        "likes": 14,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11592
+      "views_recent": 11594
      },
      "posts": [
       {
@@ -1095,7 +1095,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 54,
+       "views": 56,
        "likes": 2,
        "comments": null
       },
@@ -4680,7 +4680,7 @@
     "followers": 32,
     "views": 4220,
     "posts_count": 24,
-    "views_recent": 3693,
+    "views_recent": 3694,
     "likes_recent": 324,
     "comments_recent": 2
    },
@@ -4688,7 +4688,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11592
+    "views_recent": 11594
    },
    "AI/youtube": {
     "followers": 7,
