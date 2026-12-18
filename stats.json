@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:27:55+03:00",
+ "generated_at": "2026-12-18T21:27:41+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -16,12 +16,21 @@
      "totals": {
       "followers": 12,
       "views": 23222,
-      "posts_count": 34,
-      "views_recent": 18485,
+      "posts_count": 35,
+      "views_recent": 18498,
       "likes_recent": 106,
       "comments_recent": 3
      },
      "posts": [
+      {
+       "id": "E0iVsAaTVPw",
+       "title": "القسطنطينية ١٢٠٤: يوم اقتحم الصليبيون عاصمة بيزنطة | نبض هجر #Shorts",
+       "url": "https://youtube.com/shorts/E0iVsAaTVPw",
+       "published": "2026-12-18T17:34:46Z",
+       "views": 204,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "92PK0MuhZzo",
        "title": "وادي المخازن ١٥٧٨: يوم هلك فيه ثلاثة ملوك #Shorts",
@@ -191,15 +200,6 @@
        "published": "2026-11-22T16:00:34Z",
        "views": 1205,
        "likes": 9,
-       "comments": 0
-      },
-      {
-       "id": "xjDp1T_NBWA",
-       "title": "ملاذكرد ١٠٧١: يوم اهتزّت فيه بيزنطة #Shorts",
-       "url": "https://youtube.com/shorts/xjDp1T_NBWA",
-       "published": "2026-11-21T16:00:27Z",
-       "views": 191,
-       "likes": 0,
        "comments": 0
       }
      ]
@@ -419,7 +419,7 @@
       "followers": 65,
       "following": 0,
       "posts_count": 65,
-      "likes_recent": 634,
+      "likes_recent": 635,
       "comments_recent": 1,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhGBs-0RX15/",
        "published": "2026-12-18T15:01:48+0000",
        "type": "VIDEO",
-       "likes": 20,
+       "likes": 21,
        "comments": 0,
        "views": null
       },
@@ -861,7 +861,7 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 32,
-      "views": 4223,
+      "views": 4224,
       "posts_count": 24,
       "views_recent": 3697,
       "likes_recent": 324,
@@ -1402,18 +1402,27 @@
      "totals": {
       "followers": 45,
       "views": 12489,
-      "posts_count": 19,
-      "views_recent": 12911,
-      "likes_recent": 391,
+      "posts_count": 20,
+      "views_recent": 12770,
+      "likes_recent": 390,
       "comments_recent": 6
      },
      "posts": [
+      {
+       "id": "2BoTlXx_WW0",
+       "title": "أحبّ أمواله إليه… أبو طلحة الأنصاري وبستان بيرحاء | صحيح البخاري ومسلم #shorts",
+       "url": "https://youtube.com/shorts/2BoTlXx_WW0",
+       "published": "2026-12-18T17:34:33Z",
+       "views": 40,
+       "likes": 3,
+       "comments": 0
+      },
       {
        "id": "BvfxUNyqO_k",
        "title": "سُنّة صغيرة في كل شربة ماء: التنفس ثلاثاً خارج الإناء | صحيح مسلم والبخاري #shorts",
        "url": "https://youtube.com/shorts/BvfxUNyqO_k",
        "published": "2026-12-18T13:03:03Z",
-       "views": 137,
+       "views": 138,
        "likes": 12,
        "comments": 0
       },
@@ -1422,7 +1431,7 @@
        "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/CpLOXMWDLco",
        "published": "2026-12-18T09:45:07Z",
-       "views": 271,
+       "views": 243,
        "likes": 27,
        "comments": 0
       },
@@ -1577,15 +1586,6 @@
        "published": "2026-11-15T05:54:21Z",
        "views": 11,
        "likes": 1,
-       "comments": 0
-      },
-      {
-       "id": "z38xIYfs4z4",
-       "title": "تَمرُ العَجوَةِ وَالتَّمرُ النَّبَوِيّ بين السنة الصحيحة وأبحاث PubMed | هجر شِفاء #Shorts",
-       "url": "https://youtube.com/shorts/z38xIYfs4z4",
-       "published": "2026-11-08T04:32:16Z",
-       "views": 154,
-       "likes": 4,
        "comments": 0
       }
      ]
@@ -4720,8 +4720,8 @@
    "Pulse/youtube": {
     "followers": 12,
     "views": 23222,
-    "posts_count": 34,
-    "views_recent": 18485,
+    "posts_count": 35,
+    "views_recent": 18498,
     "likes_recent": 106,
     "comments_recent": 3
    },
@@ -4737,7 +4737,7 @@
     "followers": 65,
     "following": 0,
     "posts_count": 65,
-    "likes_recent": 634,
+    "likes_recent": 635,
     "comments_recent": 1,
     "views_recent": null
    },
@@ -4749,7 +4749,7 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 32,
-    "views": 4223,
+    "views": 4224,
     "posts_count": 24,
     "views_recent": 3697,
     "likes_recent": 324,
@@ -4772,9 +4772,9 @@
    "Shifa/youtube": {
     "followers": 45,
     "views": 12489,
-    "posts_count": 19,
-    "views_recent": 12911,
-    "likes_recent": 391,
+    "posts_count": 20,
+    "views_recent": 12770,
+    "likes_recent": 390,
     "comments_recent": 6
    }
   }
