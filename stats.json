@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:27:23+03:00",
+ "generated_at": "2026-12-19T00:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 12,
       "views": 23222,
       "posts_count": 35,
-      "views_recent": 19071,
+      "views_recent": 19336,
       "likes_recent": 109,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "القسطنطينية ١٢٠٤: يوم اقتحم الصليبيون عاصمة بيزنطة | نبض هجر #Shorts",
        "url": "https://youtube.com/shorts/E0iVsAaTVPw",
        "published": "2026-12-18T17:34:46Z",
-       "views": 779,
+       "views": 1043,
        "likes": 3,
        "comments": 0
       },
@@ -54,7 +54,7 @@
        "title": "عكا ١٧٩٩: حيث توقفت حملة نابليون #Shorts",
        "url": "https://youtube.com/shorts/hA1oUh4iFig",
        "published": "2026-12-15T16:00:33Z",
-       "views": 1225,
+       "views": 1226,
        "likes": 6,
        "comments": 0
       },
@@ -220,12 +220,21 @@
      "totals": {
       "followers": 1,
       "views": 1054,
-      "posts_count": 47,
-      "views_recent": 257,
+      "posts_count": 48,
+      "views_recent": 232,
       "likes_recent": 1,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "kzDfUUVDdyI",
+       "title": "«بسم الله الرحمن الرحيم الحمد لله» | سورة الكهف (1-6) بصوت ماهر المعيقلي #Shorts",
+       "url": "https://youtube.com/shorts/kzDfUUVDdyI",
+       "published": "2026-12-18T21:00:39Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "VunK31Rq3eI",
        "title": "تلاوة خاشعة «إنا أرسلنك بالحق بشيرا ونذيرا ولا» | محمد صديق المنشاوي | سورة البقرة (119-120) #Shorts",
@@ -396,15 +405,6 @@
        "views": 28,
        "likes": 0,
        "comments": 0
-      },
-      {
-       "id": "S7zf66xB0aI",
-       "title": "سورة البقرة (86-87) بصوت أحمد بن علي العجمي #Shorts",
-       "url": "https://youtube.com/shorts/S7zf66xB0aI",
-       "published": "2026-12-10T10:21:02Z",
-       "views": 25,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 65,
       "following": 0,
-      "posts_count": 65,
-      "likes_recent": 636,
+      "posts_count": 66,
+      "likes_recent": 611,
       "comments_recent": 1,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "17873729751661776",
+       "title": "«بسم الله الرحمن الرحيم الحمد لله» | سورة الكهف (1-6) بصوت ماهر المعيقلي\n\nسورة الكهف — الآيات 1-6 | القارئ: ماهر المعيقل",
+       "url": "https://www.instagram.com/reel/DhGq4qyhOlh/",
+       "published": "2026-12-18T21:01:37+0000",
+       "type": "VIDEO",
+       "likes": 0,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "17876308335648680",
        "title": "تلاوة خاشعة «إنا أرسلنك بالحق بشيرا ونذيرا ولا» | محمد صديق المنشاوي | سورة البقرة (119-120)\n\nسورة البقرة — الآيات 119-1",
@@ -611,16 +621,6 @@
        "published": "2026-12-10T10:21:53+0000",
        "type": "VIDEO",
        "likes": 28,
-       "comments": 0,
-       "views": null
-      },
-      {
-       "id": "18134007871872429",
-       "title": "سورة البقرة (84) بصوت عبد الباسط عبد الصمد\n\nسورة البقرة — الآيات 84\nالقارئ: عبد الباسط عبد الصمد\n\nالمصدر: نص المصحف (qur",
-       "url": "https://www.instagram.com/reel/Dgw6tvrxP9W/",
-       "published": "2026-12-10T10:16:22+0000",
-       "type": "VIDEO",
-       "likes": 25,
        "comments": 0,
        "views": null
       }
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11645
+      "views_recent": 11649
      },
      "posts": [
       {
@@ -1095,7 +1095,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 35,
+       "views": 37,
        "likes": 2,
        "comments": null
       },
@@ -1131,7 +1131,7 @@
        "title": "الريموت اختفى! مين المتهم؟ | بيت أبو حمزة — الحلقة 4",
        "url": "https://youtube.com/shorts/LWBsHc5WW1E",
        "published": "2026-11-08T11:53:31+00:00",
-       "views": 88,
+       "views": 90,
        "likes": 8,
        "comments": null
       },
@@ -1403,8 +1403,8 @@
       "followers": 45,
       "views": 12489,
       "posts_count": 20,
-      "views_recent": 12850,
-      "likes_recent": 393,
+      "views_recent": 12870,
+      "likes_recent": 394,
       "comments_recent": 6
      },
      "posts": [
@@ -1413,8 +1413,8 @@
        "title": "أحبّ أمواله إليه… أبو طلحة الأنصاري وبستان بيرحاء | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/2BoTlXx_WW0",
        "published": "2026-12-18T17:34:33Z",
-       "views": 91,
-       "likes": 6,
+       "views": 107,
+       "likes": 7,
        "comments": 0
       },
       {
@@ -1431,7 +1431,7 @@
        "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/CpLOXMWDLco",
        "published": "2026-12-18T09:45:07Z",
-       "views": 271,
+       "views": 275,
        "likes": 27,
        "comments": 0
       },
@@ -4775,6 +4775,68 @@
     "posts_count": 20,
     "views_recent": 12850,
     "likes_recent": 393,
+    "comments_recent": 6
+   }
+  },
+  "2026-12-19": {
+   "Pulse/youtube": {
+    "followers": 12,
+    "views": 23222,
+    "posts_count": 35,
+    "views_recent": 19336,
+    "likes_recent": 109,
+    "comments_recent": 3
+   },
+   "Quran/youtube": {
+    "followers": 1,
+    "views": 1054,
+    "posts_count": 48,
+    "views_recent": 232,
+    "likes_recent": 1,
+    "comments_recent": 0
+   },
+   "Quran/instagram": {
+    "followers": 65,
+    "following": 0,
+    "posts_count": 66,
+    "likes_recent": 611,
+    "comments_recent": 1,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 32,
+    "views": 4224,
+    "posts_count": 24,
+    "views_recent": 3697,
+    "likes_recent": 324,
+    "comments_recent": 2
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 64,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 11649
+   },
+   "AI/youtube": {
+    "followers": 7,
+    "views": 1931,
+    "posts_count": 22,
+    "views_recent": 1843,
+    "likes_recent": 23,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 45,
+    "views": 12489,
+    "posts_count": 20,
+    "views_recent": 12870,
+    "likes_recent": 394,
     "comments_recent": 6
    }
   }
