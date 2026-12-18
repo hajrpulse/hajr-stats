@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T05:27:23+03:00",
+ "generated_at": "2026-12-18T07:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,9 +15,9 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 12,
-      "views": 22099,
+      "views": 23090,
       "posts_count": 34,
-      "views_recent": 18351,
+      "views_recent": 18354,
       "likes_recent": 106,
       "comments_recent": 3
      },
@@ -162,7 +162,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33Z",
-       "views": 1286,
+       "views": 1289,
        "likes": 10,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 1037,
       "posts_count": 46,
-      "views_recent": 234,
+      "views_recent": 238,
       "likes_recent": 1,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (118) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/ZS2HZ5GRYuA",
        "published": "2026-12-17T21:00:46Z",
-       "views": 3,
+       "views": 7,
        "likes": 0,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 65,
       "following": 0,
       "posts_count": 64,
-      "likes_recent": 632,
+      "likes_recent": 633,
       "comments_recent": 1,
       "views_recent": null
      },
@@ -450,7 +450,7 @@
        "url": "https://www.instagram.com/reel/DhBhiP4hTt3/",
        "published": "2026-12-16T21:03:27+0000",
        "type": "VIDEO",
-       "likes": 40,
+       "likes": 41,
        "comments": 0,
        "views": null
       },
@@ -861,7 +861,7 @@
      "channel_id": "UCxJf4LcZR_MG6Qn4zhyASsQ",
      "totals": {
       "followers": 32,
-      "views": 4221,
+      "views": 4223,
       "posts_count": 24,
       "views_recent": 3696,
       "likes_recent": 324,
@@ -1401,7 +1401,7 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 40,
-      "views": 12471,
+      "views": 12481,
       "posts_count": 17,
       "views_recent": 12587,
       "likes_recent": 356,
@@ -4719,9 +4719,9 @@
   "2026-12-18": {
    "Pulse/youtube": {
     "followers": 12,
-    "views": 22099,
+    "views": 23090,
     "posts_count": 34,
-    "views_recent": 18351,
+    "views_recent": 18354,
     "likes_recent": 106,
     "comments_recent": 3
    },
@@ -4729,7 +4729,7 @@
     "followers": 1,
     "views": 1037,
     "posts_count": 46,
-    "views_recent": 234,
+    "views_recent": 238,
     "likes_recent": 1,
     "comments_recent": 0
    },
@@ -4737,7 +4737,7 @@
     "followers": 65,
     "following": 0,
     "posts_count": 64,
-    "likes_recent": 632,
+    "likes_recent": 633,
     "comments_recent": 1,
     "views_recent": null
    },
@@ -4749,7 +4749,7 @@
    "Quran/tiktok": {},
    "Sunnah/youtube": {
     "followers": 32,
-    "views": 4221,
+    "views": 4223,
     "posts_count": 24,
     "views_recent": 3696,
     "likes_recent": 324,
@@ -4771,7 +4771,7 @@
    },
    "Shifa/youtube": {
     "followers": 40,
-    "views": 12471,
+    "views": 12481,
     "posts_count": 17,
     "views_recent": 12587,
     "likes_recent": 356,
