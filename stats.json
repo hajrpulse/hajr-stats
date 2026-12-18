@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:27:23+03:00",
+ "generated_at": "2026-12-18T18:27:31+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,9 +15,9 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 12,
-      "views": 23090,
+      "views": 23222,
       "posts_count": 34,
-      "views_recent": 18483,
+      "views_recent": 18485,
       "likes_recent": 106,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "وادي المخازن ١٥٧٨: يوم هلك فيه ثلاثة ملوك #Shorts",
        "url": "https://youtube.com/shorts/92PK0MuhZzo",
        "published": "2026-12-17T16:00:38Z",
-       "views": 996,
+       "views": 997,
        "likes": 7,
        "comments": 0
       },
@@ -45,7 +45,7 @@
        "title": "عكا ١٧٩٩: حيث توقفت حملة نابليون #Shorts",
        "url": "https://youtube.com/shorts/hA1oUh4iFig",
        "published": "2026-12-15T16:00:33Z",
-       "views": 1224,
+       "views": 1225,
        "likes": 6,
        "comments": 0
       },
@@ -219,13 +219,22 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 1037,
-      "posts_count": 46,
-      "views_recent": 249,
+      "views": 1054,
+      "posts_count": 47,
+      "views_recent": 251,
       "likes_recent": 1,
       "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "VunK31Rq3eI",
+       "title": "تلاوة خاشعة «إنا أرسلنك بالحق بشيرا ونذيرا ولا» | محمد صديق المنشاوي | سورة البقرة (119-120) #Shorts",
+       "url": "https://youtube.com/shorts/VunK31Rq3eI",
+       "published": "2026-12-18T15:00:38Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "ZS2HZ5GRYuA",
        "title": "سورة البقرة (118) بصوت محمود خليل الحصري #Shorts",
@@ -348,7 +357,7 @@
        "title": "سورة البقرة (91-92) بصوت عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/9w3iLdEF23s",
        "published": "2026-12-11T15:00:35Z",
-       "views": 40,
+       "views": 42,
        "likes": 0,
        "comments": 0
       },
@@ -396,15 +405,6 @@
        "views": 25,
        "likes": 0,
        "comments": 0
-      },
-      {
-       "id": "O-Y-n6F23TE",
-       "title": "سورة البقرة (85) بصوت مشاري راشد العفاسي #Shorts",
-       "url": "https://youtube.com/shorts/O-Y-n6F23TE",
-       "published": "2026-12-10T09:57:58Z",
-       "views": 0,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 65,
       "following": 0,
-      "posts_count": 64,
-      "likes_recent": 639,
+      "posts_count": 65,
+      "likes_recent": 614,
       "comments_recent": 1,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "17876308335648680",
+       "title": "تلاوة خاشعة «إنا أرسلنك بالحق بشيرا ونذيرا ولا» | محمد صديق المنشاوي | سورة البقرة (119-120)\n\nسورة البقرة — الآيات 119-1",
+       "url": "https://www.instagram.com/reel/DhGBs-0RX15/",
+       "published": "2026-12-18T15:01:48+0000",
+       "type": "VIDEO",
+       "likes": 0,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18194597848420680",
        "title": "سورة البقرة (118) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 118\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-u",
@@ -609,16 +619,6 @@
        "title": "سورة البقرة (84) بصوت عبد الباسط عبد الصمد\n\nسورة البقرة — الآيات 84\nالقارئ: عبد الباسط عبد الصمد\n\nالمصدر: نص المصحف (qur",
        "url": "https://www.instagram.com/reel/Dgw6tvrxP9W/",
        "published": "2026-12-10T10:16:22+0000",
-       "type": "VIDEO",
-       "likes": 25,
-       "comments": 0,
-       "views": null
-      },
-      {
-       "id": "18074752892788442",
-       "title": "سورة البقرة (85) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 85\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصحف (quran-u",
-       "url": "https://www.instagram.com/reel/Dgw6a1Zthfh/",
-       "published": "2026-12-10T10:14:07+0000",
        "type": "VIDEO",
        "likes": 25,
        "comments": 0,
@@ -1403,8 +1403,8 @@
       "followers": 43,
       "views": 12489,
       "posts_count": 19,
-      "views_recent": 12750,
-      "likes_recent": 380,
+      "views_recent": 12795,
+      "likes_recent": 386,
       "comments_recent": 6
      },
      "posts": [
@@ -1413,8 +1413,8 @@
        "title": "سُنّة صغيرة في كل شربة ماء: التنفس ثلاثاً خارج الإناء | صحيح مسلم والبخاري #shorts",
        "url": "https://youtube.com/shorts/BvfxUNyqO_k",
        "published": "2026-12-18T13:03:03Z",
-       "views": 32,
-       "likes": 3,
+       "views": 52,
+       "likes": 7,
        "comments": 0
       },
       {
@@ -1422,8 +1422,8 @@
        "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/CpLOXMWDLco",
        "published": "2026-12-18T09:45:07Z",
-       "views": 218,
-       "likes": 25,
+       "views": 243,
+       "likes": 27,
        "comments": 0
       },
       {
@@ -4719,25 +4719,25 @@
   "2026-12-18": {
    "Pulse/youtube": {
     "followers": 12,
-    "views": 23090,
+    "views": 23222,
     "posts_count": 34,
-    "views_recent": 18483,
+    "views_recent": 18485,
     "likes_recent": 106,
     "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 1037,
-    "posts_count": 46,
-    "views_recent": 249,
+    "views": 1054,
+    "posts_count": 47,
+    "views_recent": 251,
     "likes_recent": 1,
     "comments_recent": 0
    },
    "Quran/instagram": {
     "followers": 65,
     "following": 0,
-    "posts_count": 64,
-    "likes_recent": 639,
+    "posts_count": 65,
+    "likes_recent": 614,
     "comments_recent": 1,
     "views_recent": null
    },
@@ -4773,8 +4773,8 @@
     "followers": 43,
     "views": 12489,
     "posts_count": 19,
-    "views_recent": 12750,
-    "likes_recent": 380,
+    "views_recent": 12795,
+    "likes_recent": 386,
     "comments_recent": 6
    }
   }
