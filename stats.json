@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:27:27+03:00",
+ "generated_at": "2026-12-18T13:27:59+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 12,
       "views": 23090,
       "posts_count": 34,
-      "views_recent": 18474,
+      "views_recent": 18475,
       "likes_recent": 106,
       "comments_recent": 3
      },
@@ -36,7 +36,7 @@
        "title": "ديو ١٥٠٩: معركة رجحت كفة البرتغال في المحيط الهندي #Shorts",
        "url": "https://youtube.com/shorts/FeR1gb50Gs8",
        "published": "2026-12-16T16:00:56Z",
-       "views": 1276,
+       "views": 1277,
        "likes": 2,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 1037,
       "posts_count": 46,
-      "views_recent": 241,
+      "views_recent": 244,
       "likes_recent": 1,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "سورة البقرة (118) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/ZS2HZ5GRYuA",
        "published": "2026-12-17T21:00:46Z",
-       "views": 9,
+       "views": 12,
        "likes": 0,
        "comments": 0
       },
@@ -863,7 +863,7 @@
       "followers": 32,
       "views": 4223,
       "posts_count": 24,
-      "views_recent": 3696,
+      "views_recent": 3697,
       "likes_recent": 324,
       "comments_recent": 2
      },
@@ -873,7 +873,7 @@
        "title": "Make Dua Between the Adhan and Iqamah | Sunan Abi Dawud #Shorts",
        "url": "https://youtube.com/shorts/73_xrvT6F-E",
        "published": "2026-12-12T07:00:17Z",
-       "views": 82,
+       "views": 83,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11619
+      "views_recent": 11612
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ريجيم أبو حمزة! 🍰😂 | بيت أبو حمزة — شورت 06",
        "url": "https://youtube.com/shorts/2mB4xrhTu3s",
        "published": "2026-12-17T15:46:15+00:00",
-       "views": 12,
+       "views": 6,
        "likes": 0,
        "comments": null
       },
@@ -1086,7 +1086,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1449,
+       "views": 1448,
        "likes": 22,
        "comments": null
       },
@@ -1402,12 +1402,21 @@
      "totals": {
       "followers": 40,
       "views": 12481,
-      "posts_count": 17,
-      "views_recent": 12591,
-      "likes_recent": 356,
+      "posts_count": 18,
+      "views_recent": 12604,
+      "likes_recent": 358,
       "comments_recent": 6
      },
      "posts": [
+      {
+       "id": "CpLOXMWDLco",
+       "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
+       "url": "https://youtube.com/shorts/CpLOXMWDLco",
+       "published": "2026-12-18T09:45:07Z",
+       "views": 17,
+       "likes": 2,
+       "comments": 0
+      },
       {
        "id": "zINCRcw-Tfc",
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
@@ -1577,15 +1586,6 @@
        "published": "2026-11-07T04:32:07Z",
        "views": 89,
        "likes": 4,
-       "comments": 0
-      },
-      {
-       "id": "SeHATu32YOQ",
-       "title": "Blessed Olive Oil (Olea europaea): Prophetic Wisdom & PubMed Science | HAJR Shifa #Shorts",
-       "url": "https://youtube.com/shorts/SeHATu32YOQ",
-       "published": "2026-11-05T04:32:23Z",
-       "views": 4,
-       "likes": 0,
        "comments": 0
       }
      ]
@@ -4721,7 +4721,7 @@
     "followers": 12,
     "views": 23090,
     "posts_count": 34,
-    "views_recent": 18474,
+    "views_recent": 18475,
     "likes_recent": 106,
     "comments_recent": 3
    },
@@ -4729,7 +4729,7 @@
     "followers": 1,
     "views": 1037,
     "posts_count": 46,
-    "views_recent": 241,
+    "views_recent": 244,
     "likes_recent": 1,
     "comments_recent": 0
    },
@@ -4751,7 +4751,7 @@
     "followers": 32,
     "views": 4223,
     "posts_count": 24,
-    "views_recent": 3696,
+    "views_recent": 3697,
     "likes_recent": 324,
     "comments_recent": 2
    },
@@ -4759,7 +4759,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11619
+    "views_recent": 11612
    },
    "AI/youtube": {
     "followers": 7,
@@ -4772,9 +4772,9 @@
    "Shifa/youtube": {
     "followers": 40,
     "views": 12481,
-    "posts_count": 17,
-    "views_recent": 12591,
-    "likes_recent": 356,
+    "posts_count": 18,
+    "views_recent": 12604,
+    "likes_recent": 358,
     "comments_recent": 6
    }
   }
