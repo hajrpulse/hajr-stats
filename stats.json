@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T03:27:22+03:00",
+ "generated_at": "2026-12-18T04:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11609
+      "views_recent": 11611
      },
      "posts": [
       {
@@ -1104,7 +1104,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 56,
+       "views": 57,
        "likes": 2,
        "comments": null
       },
@@ -1158,7 +1158,7 @@
        "title": "رهف رسمت على الحيط الجديد! شو صار بعدين؟ | بيت أبو حمزة — الحلقة 2",
        "url": "https://youtube.com/shorts/GbzvvFq84Fs",
        "published": "2026-10-31T20:37:16+00:00",
-       "views": 92,
+       "views": 93,
        "likes": 10,
        "comments": null
       },
@@ -4759,7 +4759,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11609
+    "views_recent": 11611
    },
    "AI/youtube": {
     "followers": 7,
