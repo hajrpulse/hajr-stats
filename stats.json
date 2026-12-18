@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T14:27:26+03:00",
+ "generated_at": "2026-12-18T15:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 12,
       "views": 23090,
       "posts_count": 34,
-      "views_recent": 18476,
+      "views_recent": 18483,
       "likes_recent": 106,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "وادي المخازن ١٥٧٨: يوم هلك فيه ثلاثة ملوك #Shorts",
        "url": "https://youtube.com/shorts/92PK0MuhZzo",
        "published": "2026-12-17T16:00:38Z",
-       "views": 989,
+       "views": 996,
        "likes": 7,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 65,
       "following": 0,
       "posts_count": 64,
-      "likes_recent": 638,
+      "likes_recent": 639,
       "comments_recent": 1,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhEGGiYv1er/",
        "published": "2026-12-17T21:01:26+0000",
        "type": "VIDEO",
-       "likes": 27,
+       "likes": 28,
        "comments": 0,
        "views": null
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11622
+      "views_recent": 11641
      },
      "posts": [
       {
@@ -1086,7 +1086,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1448,
+       "views": 1457,
        "likes": 22,
        "comments": null
       },
@@ -1104,7 +1104,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 57,
+       "views": 64,
        "likes": 2,
        "comments": null
       },
@@ -1113,7 +1113,7 @@
        "title": "أبو واصف وخصم الـ100% | بيت أبو حمزة — شورت 03",
        "url": "https://youtube.com/shorts/DwqPvrWsM4Y",
        "published": "2026-11-09T19:12:06+00:00",
-       "views": 114,
+       "views": 117,
        "likes": 7,
        "comments": null
       },
@@ -1400,11 +1400,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 41,
+      "followers": 42,
       "views": 12481,
       "posts_count": 18,
-      "views_recent": 12699,
-      "likes_recent": 366,
+      "views_recent": 12770,
+      "likes_recent": 376,
       "comments_recent": 6
      },
      "posts": [
@@ -1413,8 +1413,8 @@
        "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/CpLOXMWDLco",
        "published": "2026-12-18T09:45:07Z",
-       "views": 112,
-       "likes": 10,
+       "views": 183,
+       "likes": 20,
        "comments": 0
       },
       {
@@ -4721,7 +4721,7 @@
     "followers": 12,
     "views": 23090,
     "posts_count": 34,
-    "views_recent": 18476,
+    "views_recent": 18483,
     "likes_recent": 106,
     "comments_recent": 3
    },
@@ -4737,7 +4737,7 @@
     "followers": 65,
     "following": 0,
     "posts_count": 64,
-    "likes_recent": 638,
+    "likes_recent": 639,
     "comments_recent": 1,
     "views_recent": null
    },
@@ -4759,7 +4759,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11622
+    "views_recent": 11641
    },
    "AI/youtube": {
     "followers": 7,
@@ -4770,11 +4770,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 41,
+    "followers": 42,
     "views": 12481,
     "posts_count": 18,
-    "views_recent": 12699,
-    "likes_recent": 366,
+    "views_recent": 12770,
+    "likes_recent": 376,
     "comments_recent": 6
    }
   }
