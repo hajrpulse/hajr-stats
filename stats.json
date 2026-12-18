@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T01:27:26+03:00",
+ "generated_at": "2026-12-19T02:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -419,7 +419,7 @@
       "followers": 65,
       "following": 0,
       "posts_count": 66,
-      "likes_recent": 611,
+      "likes_recent": 612,
       "comments_recent": 1,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhGq4qyhOlh/",
        "published": "2026-12-18T21:01:37+0000",
        "type": "VIDEO",
-       "likes": 0,
+       "likes": 1,
        "comments": 0,
        "views": null
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11652
+      "views_recent": 11657
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ريجيم أبو حمزة! 🍰😂 | بيت أبو حمزة — شورت 06",
        "url": "https://youtube.com/shorts/2mB4xrhTu3s",
        "published": "2026-12-17T15:46:15+00:00",
-       "views": 14,
+       "views": 16,
        "likes": 0,
        "comments": null
       },
@@ -1104,7 +1104,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 66,
+       "views": 69,
        "likes": 2,
        "comments": null
       },
@@ -1403,7 +1403,7 @@
       "followers": 45,
       "views": 12489,
       "posts_count": 20,
-      "views_recent": 12904,
+      "views_recent": 12907,
       "likes_recent": 394,
       "comments_recent": 6
      },
@@ -1422,7 +1422,7 @@
        "title": "سُنّة صغيرة في كل شربة ماء: التنفس ثلاثاً خارج الإناء | صحيح مسلم والبخاري #shorts",
        "url": "https://youtube.com/shorts/BvfxUNyqO_k",
        "published": "2026-12-18T13:03:03Z",
-       "views": 170,
+       "views": 172,
        "likes": 12,
        "comments": 0
       },
@@ -1458,7 +1458,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 189,
+       "views": 190,
        "likes": 5,
        "comments": 1
       },
@@ -4799,7 +4799,7 @@
     "followers": 65,
     "following": 0,
     "posts_count": 66,
-    "likes_recent": 611,
+    "likes_recent": 612,
     "comments_recent": 1,
     "views_recent": null
    },
@@ -4821,7 +4821,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11652
+    "views_recent": 11657
    },
    "AI/youtube": {
     "followers": 7,
@@ -4835,7 +4835,7 @@
     "followers": 45,
     "views": 12489,
     "posts_count": 20,
-    "views_recent": 12904,
+    "views_recent": 12907,
     "likes_recent": 394,
     "comments_recent": 6
    }
