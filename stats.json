@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:27:24+03:00",
+ "generated_at": "2026-12-18T12:27:27+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 12,
       "views": 23090,
       "posts_count": 34,
-      "views_recent": 18354,
+      "views_recent": 18474,
       "likes_recent": 106,
       "comments_recent": 3
      },
@@ -36,7 +36,7 @@
        "title": "ديو ١٥٠٩: معركة رجحت كفة البرتغال في المحيط الهندي #Shorts",
        "url": "https://youtube.com/shorts/FeR1gb50Gs8",
        "published": "2026-12-16T16:00:56Z",
-       "views": 1156,
+       "views": 1276,
        "likes": 2,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11612
+      "views_recent": 11619
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ريجيم أبو حمزة! 🍰😂 | بيت أبو حمزة — شورت 06",
        "url": "https://youtube.com/shorts/2mB4xrhTu3s",
        "published": "2026-12-17T15:46:15+00:00",
-       "views": 6,
+       "views": 12,
        "likes": 0,
        "comments": null
       },
@@ -1086,7 +1086,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1448,
+       "views": 1449,
        "likes": 22,
        "comments": null
       },
@@ -4721,7 +4721,7 @@
     "followers": 12,
     "views": 23090,
     "posts_count": 34,
-    "views_recent": 18354,
+    "views_recent": 18474,
     "likes_recent": 106,
     "comments_recent": 3
    },
@@ -4759,7 +4759,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11612
+    "views_recent": 11619
    },
    "AI/youtube": {
     "followers": 7,
