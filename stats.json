@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T18:27:31+03:00",
+ "generated_at": "2026-12-18T20:27:55+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 1054,
       "posts_count": 47,
-      "views_recent": 251,
+      "views_recent": 257,
       "likes_recent": 1,
       "comments_recent": 0
      },
@@ -240,7 +240,7 @@
        "title": "سورة البقرة (118) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/ZS2HZ5GRYuA",
        "published": "2026-12-17T21:00:46Z",
-       "views": 14,
+       "views": 17,
        "likes": 0,
        "comments": 0
       },
@@ -249,7 +249,7 @@
        "title": "سورة البقرة (116-117) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/UQBOr70ODyA",
        "published": "2026-12-17T15:00:30Z",
-       "views": 11,
+       "views": 13,
        "likes": 1,
        "comments": 0
       },
@@ -321,7 +321,7 @@
        "title": "سورة البقرة (99-100) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/YWEvaZs0Ls0",
        "published": "2026-12-13T15:00:45Z",
-       "views": 9,
+       "views": 10,
        "likes": 0,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 65,
       "following": 0,
       "posts_count": 65,
-      "likes_recent": 614,
+      "likes_recent": 634,
       "comments_recent": 1,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhGBs-0RX15/",
        "published": "2026-12-18T15:01:48+0000",
        "type": "VIDEO",
-       "likes": 0,
+       "likes": 20,
        "comments": 0,
        "views": null
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11644
+      "views_recent": 11645
      },
      "posts": [
       {
@@ -1086,7 +1086,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1457,
+       "views": 1458,
        "likes": 22,
        "comments": null
       },
@@ -1400,11 +1400,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 43,
+      "followers": 45,
       "views": 12489,
       "posts_count": 19,
-      "views_recent": 12795,
-      "likes_recent": 386,
+      "views_recent": 12911,
+      "likes_recent": 391,
       "comments_recent": 6
      },
      "posts": [
@@ -1413,8 +1413,8 @@
        "title": "سُنّة صغيرة في كل شربة ماء: التنفس ثلاثاً خارج الإناء | صحيح مسلم والبخاري #shorts",
        "url": "https://youtube.com/shorts/BvfxUNyqO_k",
        "published": "2026-12-18T13:03:03Z",
-       "views": 52,
-       "likes": 7,
+       "views": 137,
+       "likes": 12,
        "comments": 0
       },
       {
@@ -1422,7 +1422,7 @@
        "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/CpLOXMWDLco",
        "published": "2026-12-18T09:45:07Z",
-       "views": 243,
+       "views": 271,
        "likes": 27,
        "comments": 0
       },
@@ -1449,7 +1449,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 187,
+       "views": 189,
        "likes": 5,
        "comments": 1
       },
@@ -1530,7 +1530,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 675,
+       "views": 676,
        "likes": 6,
        "comments": 0
       },
@@ -4729,7 +4729,7 @@
     "followers": 1,
     "views": 1054,
     "posts_count": 47,
-    "views_recent": 251,
+    "views_recent": 257,
     "likes_recent": 1,
     "comments_recent": 0
    },
@@ -4737,7 +4737,7 @@
     "followers": 65,
     "following": 0,
     "posts_count": 65,
-    "likes_recent": 614,
+    "likes_recent": 634,
     "comments_recent": 1,
     "views_recent": null
    },
@@ -4759,7 +4759,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11644
+    "views_recent": 11645
    },
    "AI/youtube": {
     "followers": 7,
@@ -4770,11 +4770,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 43,
+    "followers": 45,
     "views": 12489,
     "posts_count": 19,
-    "views_recent": 12795,
-    "likes_recent": 386,
+    "views_recent": 12911,
+    "likes_recent": 391,
     "comments_recent": 6
    }
   }
