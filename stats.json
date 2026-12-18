@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:27:59+03:00",
+ "generated_at": "2026-12-18T14:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 12,
       "views": 23090,
       "posts_count": 34,
-      "views_recent": 18475,
+      "views_recent": 18476,
       "likes_recent": 106,
       "comments_recent": 3
      },
@@ -162,7 +162,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33Z",
-       "views": 1289,
+       "views": 1290,
        "likes": 10,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 1037,
       "posts_count": 46,
-      "views_recent": 244,
+      "views_recent": 246,
       "likes_recent": 1,
       "comments_recent": 0
      },
@@ -249,7 +249,7 @@
        "title": "سورة البقرة (114-115) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/SSqUaULt5QE",
        "published": "2026-12-16T21:00:39Z",
-       "views": 0,
+       "views": 2,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11612
+      "views_recent": 11622
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ريجيم أبو حمزة! 🍰😂 | بيت أبو حمزة — شورت 06",
        "url": "https://youtube.com/shorts/2mB4xrhTu3s",
        "published": "2026-12-17T15:46:15+00:00",
-       "views": 6,
+       "views": 14,
        "likes": 0,
        "comments": null
       },
@@ -1095,7 +1095,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 34,
+       "views": 35,
        "likes": 2,
        "comments": null
       },
@@ -1122,7 +1122,7 @@
        "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
        "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
        "published": "2026-11-08T13:00:11+00:00",
-       "views": 6911,
+       "views": 6912,
        "likes": 127,
        "comments": null
       },
@@ -1400,11 +1400,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 40,
+      "followers": 41,
       "views": 12481,
       "posts_count": 18,
-      "views_recent": 12604,
-      "likes_recent": 358,
+      "views_recent": 12699,
+      "likes_recent": 366,
       "comments_recent": 6
      },
      "posts": [
@@ -1413,8 +1413,8 @@
        "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/CpLOXMWDLco",
        "published": "2026-12-18T09:45:07Z",
-       "views": 17,
-       "likes": 2,
+       "views": 112,
+       "likes": 10,
        "comments": 0
       },
       {
@@ -4721,7 +4721,7 @@
     "followers": 12,
     "views": 23090,
     "posts_count": 34,
-    "views_recent": 18475,
+    "views_recent": 18476,
     "likes_recent": 106,
     "comments_recent": 3
    },
@@ -4729,7 +4729,7 @@
     "followers": 1,
     "views": 1037,
     "posts_count": 46,
-    "views_recent": 244,
+    "views_recent": 246,
     "likes_recent": 1,
     "comments_recent": 0
    },
@@ -4759,7 +4759,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11612
+    "views_recent": 11622
    },
    "AI/youtube": {
     "followers": 7,
@@ -4770,11 +4770,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 40,
+    "followers": 41,
     "views": 12481,
     "posts_count": 18,
-    "views_recent": 12604,
-    "likes_recent": 358,
+    "views_recent": 12699,
+    "likes_recent": 366,
     "comments_recent": 6
    }
   }
