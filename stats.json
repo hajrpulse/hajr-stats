@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:27:28+03:00",
+ "generated_at": "2026-12-18T17:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11641
+      "views_recent": 11644
      },
      "posts": [
       {
@@ -1131,7 +1131,7 @@
        "title": "الريموت اختفى! مين المتهم؟ | بيت أبو حمزة — الحلقة 4",
        "url": "https://youtube.com/shorts/LWBsHc5WW1E",
        "published": "2026-11-08T11:53:31+00:00",
-       "views": 85,
+       "views": 88,
        "likes": 8,
        "comments": null
       },
@@ -1400,11 +1400,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 42,
-      "views": 12481,
+      "followers": 43,
+      "views": 12489,
       "posts_count": 19,
-      "views_recent": 12711,
-      "likes_recent": 377,
+      "views_recent": 12750,
+      "likes_recent": 380,
       "comments_recent": 6
      },
      "posts": [
@@ -1413,8 +1413,8 @@
        "title": "سُنّة صغيرة في كل شربة ماء: التنفس ثلاثاً خارج الإناء | صحيح مسلم والبخاري #shorts",
        "url": "https://youtube.com/shorts/BvfxUNyqO_k",
        "published": "2026-12-18T13:03:03Z",
-       "views": 12,
-       "likes": 2,
+       "views": 32,
+       "likes": 3,
        "comments": 0
       },
       {
@@ -1422,8 +1422,8 @@
        "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/CpLOXMWDLco",
        "published": "2026-12-18T09:45:07Z",
-       "views": 199,
-       "likes": 23,
+       "views": 218,
+       "likes": 25,
        "comments": 0
       },
       {
@@ -4759,7 +4759,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11641
+    "views_recent": 11644
    },
    "AI/youtube": {
     "followers": 7,
@@ -4770,11 +4770,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 42,
-    "views": 12481,
+    "followers": 43,
+    "views": 12489,
     "posts_count": 19,
-    "views_recent": 12711,
-    "likes_recent": 377,
+    "views_recent": 12750,
+    "likes_recent": 380,
     "comments_recent": 6
    }
   }
