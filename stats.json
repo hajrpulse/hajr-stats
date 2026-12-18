@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T07:27:22+03:00",
+ "generated_at": "2026-12-18T08:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 12,
       "views": 23090,
       "posts_count": 34,
-      "views_recent": 18354,
+      "views_recent": 18351,
       "likes_recent": 106,
       "comments_recent": 3
      },
@@ -162,7 +162,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33Z",
-       "views": 1289,
+       "views": 1286,
        "likes": 10,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 65,
       "following": 0,
       "posts_count": 64,
-      "likes_recent": 633,
+      "likes_recent": 634,
       "comments_recent": 1,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhEGGiYv1er/",
        "published": "2026-12-17T21:01:26+0000",
        "type": "VIDEO",
-       "likes": 26,
+       "likes": 27,
        "comments": 0,
        "views": null
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11611
+      "views_recent": 11612
      },
      "posts": [
       {
@@ -1095,7 +1095,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 33,
+       "views": 34,
        "likes": 2,
        "comments": null
       },
@@ -1403,7 +1403,7 @@
       "followers": 40,
       "views": 12481,
       "posts_count": 17,
-      "views_recent": 12587,
+      "views_recent": 12588,
       "likes_recent": 356,
       "comments_recent": 6
      },
@@ -1494,7 +1494,7 @@
        "title": "فضل ماء زمزم: ماذا يعني طعام طُعم؟",
        "url": "https://youtube.com/shorts/NJZ0wAKbX4s",
        "published": "2026-11-27T04:29:06Z",
-       "views": 1317,
+       "views": 1318,
        "likes": 77,
        "comments": 0
       },
@@ -4721,7 +4721,7 @@
     "followers": 12,
     "views": 23090,
     "posts_count": 34,
-    "views_recent": 18354,
+    "views_recent": 18351,
     "likes_recent": 106,
     "comments_recent": 3
    },
@@ -4737,7 +4737,7 @@
     "followers": 65,
     "following": 0,
     "posts_count": 64,
-    "likes_recent": 633,
+    "likes_recent": 634,
     "comments_recent": 1,
     "views_recent": null
    },
@@ -4759,7 +4759,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11611
+    "views_recent": 11612
    },
    "AI/youtube": {
     "followers": 7,
@@ -4773,7 +4773,7 @@
     "followers": 40,
     "views": 12481,
     "posts_count": 17,
-    "views_recent": 12587,
+    "views_recent": 12588,
     "likes_recent": 356,
     "comments_recent": 6
    }
