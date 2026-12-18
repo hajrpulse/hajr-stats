@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:27:26+03:00",
+ "generated_at": "2026-12-18T23:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 12,
       "views": 23222,
       "posts_count": 35,
-      "views_recent": 18930,
-      "likes_recent": 108,
+      "views_recent": 19071,
+      "likes_recent": 109,
       "comments_recent": 3
      },
      "posts": [
@@ -27,8 +27,8 @@
        "title": "القسطنطينية ١٢٠٤: يوم اقتحم الصليبيون عاصمة بيزنطة | نبض هجر #Shorts",
        "url": "https://youtube.com/shorts/E0iVsAaTVPw",
        "published": "2026-12-18T17:34:46Z",
-       "views": 636,
-       "likes": 2,
+       "views": 779,
+       "likes": 3,
        "comments": 0
       },
       {
@@ -36,7 +36,7 @@
        "title": "وادي المخازن ١٥٧٨: يوم هلك فيه ثلاثة ملوك #Shorts",
        "url": "https://youtube.com/shorts/92PK0MuhZzo",
        "published": "2026-12-17T16:00:38Z",
-       "views": 997,
+       "views": 995,
        "likes": 7,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 1054,
       "posts_count": 47,
-      "views_recent": 256,
+      "views_recent": 257,
       "likes_recent": 1,
       "comments_recent": 0
      },
@@ -249,7 +249,7 @@
        "title": "سورة البقرة (116-117) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/UQBOr70ODyA",
        "published": "2026-12-17T15:00:30Z",
-       "views": 13,
+       "views": 14,
        "likes": 1,
        "comments": 0
       },
@@ -1403,8 +1403,8 @@
       "followers": 45,
       "views": 12489,
       "posts_count": 20,
-      "views_recent": 12827,
-      "likes_recent": 394,
+      "views_recent": 12850,
+      "likes_recent": 393,
       "comments_recent": 6
      },
      "posts": [
@@ -1413,8 +1413,8 @@
        "title": "أحبّ أمواله إليه… أبو طلحة الأنصاري وبستان بيرحاء | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/2BoTlXx_WW0",
        "published": "2026-12-18T17:34:33Z",
-       "views": 69,
-       "likes": 7,
+       "views": 91,
+       "likes": 6,
        "comments": 0
       },
       {
@@ -1539,7 +1539,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 676,
+       "views": 677,
        "likes": 6,
        "comments": 0
       },
@@ -4721,15 +4721,15 @@
     "followers": 12,
     "views": 23222,
     "posts_count": 35,
-    "views_recent": 18930,
-    "likes_recent": 108,
+    "views_recent": 19071,
+    "likes_recent": 109,
     "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 1,
     "views": 1054,
     "posts_count": 47,
-    "views_recent": 256,
+    "views_recent": 257,
     "likes_recent": 1,
     "comments_recent": 0
    },
@@ -4773,8 +4773,8 @@
     "followers": 45,
     "views": 12489,
     "posts_count": 20,
-    "views_recent": 12827,
-    "likes_recent": 394,
+    "views_recent": 12850,
+    "likes_recent": 393,
     "comments_recent": 6
    }
   }
