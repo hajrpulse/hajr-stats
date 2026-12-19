@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T16:27:24+03:00",
+ "generated_at": "2026-12-19T17:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1069,
       "posts_count": 48,
-      "views_recent": 248,
+      "views_recent": 250,
       "likes_recent": 1,
       "comments_recent": 0
      },
@@ -249,7 +249,7 @@
        "title": "سورة البقرة (118) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/ZS2HZ5GRYuA",
        "published": "2026-12-17T21:00:46Z",
-       "views": 22,
+       "views": 24,
        "likes": 0,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 65,
       "following": 0,
       "posts_count": 66,
-      "likes_recent": 612,
+      "likes_recent": 613,
       "comments_recent": 1,
       "views_recent": null
      },
@@ -470,7 +470,7 @@
        "url": "https://www.instagram.com/reel/DhBhiP4hTt3/",
        "published": "2026-12-16T21:03:27+0000",
        "type": "VIDEO",
-       "likes": 41,
+       "likes": 42,
        "comments": 0,
        "views": null
       },
@@ -1400,11 +1400,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 45,
+      "followers": 46,
       "views": 12955,
       "posts_count": 21,
-      "views_recent": 12985,
-      "likes_recent": 398,
+      "views_recent": 13078,
+      "likes_recent": 408,
       "comments_recent": 6
      },
      "posts": [
@@ -1413,8 +1413,8 @@
        "title": "ماذا نقول عند نزول المطر؟ دعاء نبوي قصير",
        "url": "https://youtube.com/shorts/un7z5aJAkgc",
        "published": "2026-12-19T13:01:57Z",
-       "views": 42,
-       "likes": 1,
+       "views": 134,
+       "likes": 11,
        "comments": 0
       },
       {
@@ -1485,7 +1485,7 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 974,
+       "views": 975,
        "likes": 30,
        "comments": 1
       },
@@ -4791,7 +4791,7 @@
     "followers": 2,
     "views": 1069,
     "posts_count": 48,
-    "views_recent": 248,
+    "views_recent": 250,
     "likes_recent": 1,
     "comments_recent": 0
    },
@@ -4799,7 +4799,7 @@
     "followers": 65,
     "following": 0,
     "posts_count": 66,
-    "likes_recent": 612,
+    "likes_recent": 613,
     "comments_recent": 1,
     "views_recent": null
    },
@@ -4832,11 +4832,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 45,
+    "followers": 46,
     "views": 12955,
     "posts_count": 21,
-    "views_recent": 12985,
-    "likes_recent": 398,
+    "views_recent": 13078,
+    "likes_recent": 408,
     "comments_recent": 6
    }
   }
