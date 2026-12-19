@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T00:27:24+03:00",
+ "generated_at": "2026-12-20T01:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 13,
       "views": 24577,
       "posts_count": 36,
-      "views_recent": 19517,
+      "views_recent": 19587,
       "likes_recent": 104,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "السفن فوق اليابسة: حيلة فتحت القسطنطينية!",
        "url": "https://youtube.com/shorts/uITLgJ09kuw",
        "published": "2026-12-19T16:00:38Z",
-       "views": 1079,
+       "views": 1147,
        "likes": 3,
        "comments": 0
       },
@@ -54,7 +54,7 @@
        "title": "ديو ١٥٠٩: معركة رجحت كفة البرتغال في المحيط الهندي #Shorts",
        "url": "https://youtube.com/shorts/FeR1gb50Gs8",
        "published": "2026-12-16T16:00:56Z",
-       "views": 1278,
+       "views": 1279,
        "likes": 2,
        "comments": 0
       },
@@ -63,7 +63,7 @@
        "title": "عكا ١٧٩٩: حيث توقفت حملة نابليون #Shorts",
        "url": "https://youtube.com/shorts/hA1oUh4iFig",
        "published": "2026-12-15T16:00:33Z",
-       "views": 1227,
+       "views": 1228,
        "likes": 6,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 65,
       "following": 0,
       "posts_count": 67,
-      "likes_recent": 593,
+      "likes_recent": 613,
       "comments_recent": 1,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhJPrMgKHZH/",
        "published": "2026-12-19T21:01:25+0000",
        "type": "VIDEO",
-       "likes": 8,
+       "likes": 28,
        "comments": 0,
        "views": null
       },
@@ -1400,11 +1400,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 53,
+      "followers": 52,
       "views": 13100,
       "posts_count": 22,
-      "views_recent": 13458,
-      "likes_recent": 485,
+      "views_recent": 13565,
+      "likes_recent": 488,
       "comments_recent": 7
      },
      "posts": [
@@ -1414,7 +1414,7 @@
        "url": "https://youtube.com/shorts/BbvnQFTGQr8",
        "published": "2026-12-19T17:02:11Z",
        "views": 701,
-       "likes": 60,
+       "likes": 61,
        "comments": 0
       },
       {
@@ -1422,8 +1422,8 @@
        "title": "ماذا نقول عند نزول المطر؟ دعاء نبوي قصير",
        "url": "https://youtube.com/shorts/un7z5aJAkgc",
        "published": "2026-12-19T13:01:57Z",
-       "views": 389,
-       "likes": 28,
+       "views": 489,
+       "likes": 29,
        "comments": 0
       },
       {
@@ -1440,8 +1440,8 @@
        "title": "سُنّة صغيرة في كل شربة ماء: التنفس ثلاثاً خارج الإناء | صحيح مسلم والبخاري #shorts",
        "url": "https://youtube.com/shorts/BvfxUNyqO_k",
        "published": "2026-12-18T13:03:03Z",
-       "views": 183,
-       "likes": 15,
+       "views": 190,
+       "likes": 16,
        "comments": 0
       },
       {
@@ -4845,7 +4845,7 @@
     "followers": 13,
     "views": 24577,
     "posts_count": 36,
-    "views_recent": 19517,
+    "views_recent": 19587,
     "likes_recent": 104,
     "comments_recent": 3
    },
@@ -4861,7 +4861,7 @@
     "followers": 65,
     "following": 0,
     "posts_count": 67,
-    "likes_recent": 593,
+    "likes_recent": 613,
     "comments_recent": 1,
     "views_recent": null
    },
@@ -4894,11 +4894,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 53,
+    "followers": 52,
     "views": 13100,
     "posts_count": 22,
-    "views_recent": 13458,
-    "likes_recent": 485,
+    "views_recent": 13565,
+    "likes_recent": 488,
     "comments_recent": 7
    }
   }
