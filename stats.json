@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T02:27:23+03:00",
+ "generated_at": "2026-12-19T03:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1403,8 +1403,8 @@
       "followers": 45,
       "views": 12489,
       "posts_count": 20,
-      "views_recent": 12907,
-      "likes_recent": 394,
+      "views_recent": 12913,
+      "likes_recent": 395,
       "comments_recent": 6
      },
      "posts": [
@@ -1423,7 +1423,7 @@
        "url": "https://youtube.com/shorts/BvfxUNyqO_k",
        "published": "2026-12-18T13:03:03Z",
        "views": 172,
-       "likes": 12,
+       "likes": 13,
        "comments": 0
       },
       {
@@ -1431,7 +1431,7 @@
        "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/CpLOXMWDLco",
        "published": "2026-12-18T09:45:07Z",
-       "views": 275,
+       "views": 280,
        "likes": 27,
        "comments": 0
       },
@@ -1530,7 +1530,7 @@
        "title": "الكمأة من المنّ: كيف تنفع العين؟ | Desert truffles in the Hadith — for the eyes?",
        "url": "https://youtube.com/shorts/u31BJSTwhvU",
        "published": "2026-11-26T04:34:52Z",
-       "views": 49,
+       "views": 50,
        "likes": 1,
        "comments": 0
       },
@@ -4835,8 +4835,8 @@
     "followers": 45,
     "views": 12489,
     "posts_count": 20,
-    "views_recent": 12907,
-    "likes_recent": 394,
+    "views_recent": 12913,
+    "likes_recent": 395,
     "comments_recent": 6
    }
   }
