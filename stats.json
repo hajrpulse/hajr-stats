@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:27:21+03:00",
+ "generated_at": "2026-12-19T15:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 12,
       "views": 23224,
       "posts_count": 35,
-      "views_recent": 19641,
+      "views_recent": 19646,
       "likes_recent": 110,
       "comments_recent": 3
      },
@@ -36,7 +36,7 @@
        "title": "وادي المخازن ١٥٧٨: يوم هلك فيه ثلاثة ملوك #Shorts",
        "url": "https://youtube.com/shorts/92PK0MuhZzo",
        "published": "2026-12-17T16:00:38Z",
-       "views": 1254,
+       "views": 1258,
        "likes": 8,
        "comments": 0
       },
@@ -45,7 +45,7 @@
        "title": "ديو ١٥٠٩: معركة رجحت كفة البرتغال في المحيط الهندي #Shorts",
        "url": "https://youtube.com/shorts/FeR1gb50Gs8",
        "published": "2026-12-16T16:00:56Z",
-       "views": 1277,
+       "views": 1278,
        "likes": 2,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1069,
       "posts_count": 48,
-      "views_recent": 245,
+      "views_recent": 248,
       "likes_recent": 1,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "«بسم الله الرحمن الرحيم الحمد لله» | سورة الكهف (1-6) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/kzDfUUVDdyI",
        "published": "2026-12-18T21:00:39Z",
-       "views": 4,
+       "views": 7,
        "likes": 0,
        "comments": 0
       },
@@ -1403,8 +1403,8 @@
       "followers": 45,
       "views": 12955,
       "posts_count": 20,
-      "views_recent": 12952,
-      "likes_recent": 395,
+      "views_recent": 12954,
+      "likes_recent": 398,
       "comments_recent": 6
      },
      "posts": [
@@ -1422,8 +1422,8 @@
        "title": "سُنّة صغيرة في كل شربة ماء: التنفس ثلاثاً خارج الإناء | صحيح مسلم والبخاري #shorts",
        "url": "https://youtube.com/shorts/BvfxUNyqO_k",
        "published": "2026-12-18T13:03:03Z",
-       "views": 173,
-       "likes": 13,
+       "views": 174,
+       "likes": 14,
        "comments": 0
       },
       {
@@ -1431,8 +1431,8 @@
        "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/CpLOXMWDLco",
        "published": "2026-12-18T09:45:07Z",
-       "views": 284,
-       "likes": 27,
+       "views": 285,
+       "likes": 29,
        "comments": 0
       },
       {
@@ -4783,7 +4783,7 @@
     "followers": 12,
     "views": 23224,
     "posts_count": 35,
-    "views_recent": 19641,
+    "views_recent": 19646,
     "likes_recent": 110,
     "comments_recent": 3
    },
@@ -4791,7 +4791,7 @@
     "followers": 2,
     "views": 1069,
     "posts_count": 48,
-    "views_recent": 245,
+    "views_recent": 248,
     "likes_recent": 1,
     "comments_recent": 0
    },
@@ -4835,8 +4835,8 @@
     "followers": 45,
     "views": 12955,
     "posts_count": 20,
-    "views_recent": 12952,
-    "likes_recent": 395,
+    "views_recent": 12954,
+    "likes_recent": 398,
     "comments_recent": 6
    }
   }
