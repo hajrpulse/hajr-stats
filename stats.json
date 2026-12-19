@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T08:27:22+03:00",
+ "generated_at": "2026-12-19T09:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,11 +15,11 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 12,
-      "views": 23222,
+      "views": 23224,
       "posts_count": 35,
       "rss_error": "rss feed unavailable",
       "views_recent": 19375,
-      "likes_recent": 109,
+      "likes_recent": 110,
       "comments_recent": 3
      },
      "posts": [
@@ -38,7 +38,7 @@
        "url": "https://youtube.com/shorts/92PK0MuhZzo",
        "published": "2026-12-17T16:00:38Z",
        "views": 996,
-       "likes": 7,
+       "likes": 8,
        "comments": 0
       },
       {
@@ -220,7 +220,7 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 1,
-      "views": 1054,
+      "views": 1069,
       "posts_count": 48,
       "rss_error": "rss feed unavailable",
       "views_recent": 239,
@@ -1300,7 +1300,7 @@
       "views": 12489,
       "posts_count": 20,
       "rss_error": "rss feed unavailable",
-      "views_recent": 12949,
+      "views_recent": 12950,
       "likes_recent": 395,
       "comments_recent": 6
      },
@@ -1328,7 +1328,7 @@
        "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/CpLOXMWDLco",
        "published": "2026-12-18T09:45:07Z",
-       "views": 282,
+       "views": 283,
        "likes": 27,
        "comments": 0
       },
@@ -4678,16 +4678,16 @@
   "2026-12-19": {
    "Pulse/youtube": {
     "followers": 12,
-    "views": 23222,
+    "views": 23224,
     "posts_count": 35,
     "rss_error": "rss feed unavailable",
     "views_recent": 19375,
-    "likes_recent": 109,
+    "likes_recent": 110,
     "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 1,
-    "views": 1054,
+    "views": 1069,
     "posts_count": 48,
     "rss_error": "rss feed unavailable",
     "views_recent": 239,
@@ -4738,7 +4738,7 @@
     "views": 12489,
     "posts_count": 20,
     "rss_error": "rss feed unavailable",
-    "views_recent": 12949,
+    "views_recent": 12950,
     "likes_recent": 395,
     "comments_recent": 6
    }
