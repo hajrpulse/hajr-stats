@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T03:27:23+03:00",
+ "generated_at": "2026-12-19T04:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 12,
       "views": 23222,
       "posts_count": 35,
-      "views_recent": 19367,
+      "views_recent": 19373,
       "likes_recent": 109,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "القسطنطينية ١٢٠٤: يوم اقتحم الصليبيون عاصمة بيزنطة | نبض هجر #Shorts",
        "url": "https://youtube.com/shorts/E0iVsAaTVPw",
        "published": "2026-12-18T17:34:46Z",
-       "views": 1074,
+       "views": 1080,
        "likes": 3,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 1,
       "views": 1054,
       "posts_count": 48,
-      "views_recent": 238,
+      "views_recent": 239,
       "likes_recent": 1,
       "comments_recent": 0
      },
@@ -249,7 +249,7 @@
        "title": "سورة البقرة (118) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/ZS2HZ5GRYuA",
        "published": "2026-12-17T21:00:46Z",
-       "views": 19,
+       "views": 20,
        "likes": 0,
        "comments": 0
       },
@@ -1403,7 +1403,7 @@
       "followers": 45,
       "views": 12489,
       "posts_count": 20,
-      "views_recent": 12913,
+      "views_recent": 12937,
       "likes_recent": 395,
       "comments_recent": 6
      },
@@ -1413,7 +1413,7 @@
        "title": "أحبّ أمواله إليه… أبو طلحة الأنصاري وبستان بيرحاء | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/2BoTlXx_WW0",
        "published": "2026-12-18T17:34:33Z",
-       "views": 108,
+       "views": 132,
        "likes": 7,
        "comments": 0
       },
@@ -4783,7 +4783,7 @@
     "followers": 12,
     "views": 23222,
     "posts_count": 35,
-    "views_recent": 19367,
+    "views_recent": 19373,
     "likes_recent": 109,
     "comments_recent": 3
    },
@@ -4791,7 +4791,7 @@
     "followers": 1,
     "views": 1054,
     "posts_count": 48,
-    "views_recent": 238,
+    "views_recent": 239,
     "likes_recent": 1,
     "comments_recent": 0
    },
@@ -4835,7 +4835,7 @@
     "followers": 45,
     "views": 12489,
     "posts_count": 20,
-    "views_recent": 12913,
+    "views_recent": 12937,
     "likes_recent": 395,
     "comments_recent": 6
    }
