@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:27:24+03:00",
+ "generated_at": "2026-12-19T16:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1402,12 +1402,21 @@
      "totals": {
       "followers": 45,
       "views": 12955,
-      "posts_count": 20,
-      "views_recent": 12954,
+      "posts_count": 21,
+      "views_recent": 12985,
       "likes_recent": 398,
       "comments_recent": 6
      },
      "posts": [
+      {
+       "id": "un7z5aJAkgc",
+       "title": "ماذا نقول عند نزول المطر؟ دعاء نبوي قصير",
+       "url": "https://youtube.com/shorts/un7z5aJAkgc",
+       "published": "2026-12-19T13:01:57Z",
+       "views": 42,
+       "likes": 1,
+       "comments": 0
+      },
       {
        "id": "2BoTlXx_WW0",
        "title": "أحبّ أمواله إليه… أبو طلحة الأنصاري وبستان بيرحاء | صحيح البخاري ومسلم #shorts",
@@ -1577,15 +1586,6 @@
        "published": "2026-11-16T04:34:15Z",
        "views": 619,
        "likes": 8,
-       "comments": 0
-      },
-      {
-       "id": "1iC_Zm_Q_nw",
-       "title": "Ajwa & Medina Dates (Phoenix dactylifera): Prophetic Wisdom & PubMed Science | HAJR Shifa #Shorts",
-       "url": "https://youtube.com/shorts/1iC_Zm_Q_nw",
-       "published": "2026-11-15T05:54:21Z",
-       "views": 11,
-       "likes": 1,
        "comments": 0
       }
      ]
@@ -4834,8 +4834,8 @@
    "Shifa/youtube": {
     "followers": 45,
     "views": 12955,
-    "posts_count": 20,
-    "views_recent": 12954,
+    "posts_count": 21,
+    "views_recent": 12985,
     "likes_recent": 398,
     "comments_recent": 6
    }
