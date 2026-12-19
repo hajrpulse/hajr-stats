@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:27:23+03:00",
+ "generated_at": "2026-12-19T19:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,19 +15,28 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 12,
-      "views": 23224,
-      "posts_count": 35,
-      "views_recent": 19646,
-      "likes_recent": 110,
+      "views": 24577,
+      "posts_count": 36,
+      "views_recent": 18681,
+      "likes_recent": 102,
       "comments_recent": 3
      },
      "posts": [
+      {
+       "id": "uITLgJ09kuw",
+       "title": "السفن فوق اليابسة: حيلة فتحت القسطنطينية!",
+       "url": "https://youtube.com/shorts/uITLgJ09kuw",
+       "published": "2026-12-19T16:00:38Z",
+       "views": 240,
+       "likes": 1,
+       "comments": 0
+      },
       {
        "id": "E0iVsAaTVPw",
        "title": "القسطنطينية ١٢٠٤: يوم اقتحم الصليبيون عاصمة بيزنطة | نبض هجر #Shorts",
        "url": "https://youtube.com/shorts/E0iVsAaTVPw",
        "published": "2026-12-18T17:34:46Z",
-       "views": 1088,
+       "views": 1089,
        "likes": 3,
        "comments": 0
       },
@@ -36,7 +45,7 @@
        "title": "وادي المخازن ١٥٧٨: يوم هلك فيه ثلاثة ملوك #Shorts",
        "url": "https://youtube.com/shorts/92PK0MuhZzo",
        "published": "2026-12-17T16:00:38Z",
-       "views": 1258,
+       "views": 1254,
        "likes": 8,
        "comments": 0
       },
@@ -54,7 +63,7 @@
        "title": "عكا ١٧٩٩: حيث توقفت حملة نابليون #Shorts",
        "url": "https://youtube.com/shorts/hA1oUh4iFig",
        "published": "2026-12-15T16:00:33Z",
-       "views": 1226,
+       "views": 1227,
        "likes": 6,
        "comments": 0
       },
@@ -81,7 +90,7 @@
        "title": "جالديران ١٥١٤: يوم رجحت كفة المدافع على الخيّالة #Shorts",
        "url": "https://youtube.com/shorts/WGiuR0I8Sck",
        "published": "2026-12-12T16:00:50Z",
-       "views": 1247,
+       "views": 1249,
        "likes": 6,
        "comments": 0
       },
@@ -192,15 +201,6 @@
        "views": 1263,
        "likes": 7,
        "comments": 0
-      },
-      {
-       "id": "ix0HEYurw-M",
-       "title": "سقوط بغداد ١٢٥٨: يوم سقوط دار السلام #Shorts",
-       "url": "https://youtube.com/shorts/ix0HEYurw-M",
-       "published": "2026-11-22T16:00:34Z",
-       "views": 1205,
-       "likes": 9,
-       "comments": 0
       }
      ]
     }
@@ -219,9 +219,9 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 2,
-      "views": 1069,
+      "views": 1091,
       "posts_count": 48,
-      "views_recent": 250,
+      "views_recent": 259,
       "likes_recent": 1,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "«بسم الله الرحمن الرحيم الحمد لله» | سورة الكهف (1-6) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/kzDfUUVDdyI",
        "published": "2026-12-18T21:00:39Z",
-       "views": 7,
+       "views": 11,
        "likes": 0,
        "comments": 0
       },
@@ -258,7 +258,7 @@
        "title": "سورة البقرة (116-117) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/UQBOr70ODyA",
        "published": "2026-12-17T15:00:30Z",
-       "views": 16,
+       "views": 21,
        "likes": 1,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11657
+      "views_recent": 11658
      },
      "posts": [
       {
@@ -1095,7 +1095,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 37,
+       "views": 38,
        "likes": 2,
        "comments": null
       },
@@ -1400,11 +1400,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 46,
-      "views": 12955,
+      "followers": 48,
+      "views": 13100,
       "posts_count": 21,
-      "views_recent": 13078,
-      "likes_recent": 408,
+      "views_recent": 13321,
+      "likes_recent": 428,
       "comments_recent": 6
      },
      "posts": [
@@ -1413,8 +1413,8 @@
        "title": "ماذا نقول عند نزول المطر؟ دعاء نبوي قصير",
        "url": "https://youtube.com/shorts/un7z5aJAkgc",
        "published": "2026-12-19T13:01:57Z",
-       "views": 134,
-       "likes": 11,
+       "views": 356,
+       "likes": 26,
        "comments": 0
       },
       {
@@ -1422,8 +1422,8 @@
        "title": "أحبّ أمواله إليه… أبو طلحة الأنصاري وبستان بيرحاء | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/2BoTlXx_WW0",
        "published": "2026-12-18T17:34:33Z",
-       "views": 132,
-       "likes": 7,
+       "views": 138,
+       "likes": 9,
        "comments": 0
       },
       {
@@ -1431,8 +1431,8 @@
        "title": "سُنّة صغيرة في كل شربة ماء: التنفس ثلاثاً خارج الإناء | صحيح مسلم والبخاري #shorts",
        "url": "https://youtube.com/shorts/BvfxUNyqO_k",
        "published": "2026-12-18T13:03:03Z",
-       "views": 174,
-       "likes": 14,
+       "views": 175,
+       "likes": 15,
        "comments": 0
       },
       {
@@ -1440,8 +1440,8 @@
        "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/CpLOXMWDLco",
        "published": "2026-12-18T09:45:07Z",
-       "views": 285,
-       "likes": 29,
+       "views": 296,
+       "likes": 31,
        "comments": 0
       },
       {
@@ -1467,7 +1467,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 200,
+       "views": 201,
        "likes": 5,
        "comments": 1
       },
@@ -1530,7 +1530,7 @@
        "title": "فضل ماء زمزم: ماذا يعني طعام طُعم؟",
        "url": "https://youtube.com/shorts/NJZ0wAKbX4s",
        "published": "2026-11-27T04:29:06Z",
-       "views": 1318,
+       "views": 1320,
        "likes": 77,
        "comments": 0
       },
@@ -4781,17 +4781,17 @@
   "2026-12-19": {
    "Pulse/youtube": {
     "followers": 12,
-    "views": 23224,
-    "posts_count": 35,
-    "views_recent": 19646,
-    "likes_recent": 110,
+    "views": 24577,
+    "posts_count": 36,
+    "views_recent": 18681,
+    "likes_recent": 102,
     "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 2,
-    "views": 1069,
+    "views": 1091,
     "posts_count": 48,
-    "views_recent": 250,
+    "views_recent": 259,
     "likes_recent": 1,
     "comments_recent": 0
    },
@@ -4821,7 +4821,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11657
+    "views_recent": 11658
    },
    "AI/youtube": {
     "followers": 7,
@@ -4832,11 +4832,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 46,
-    "views": 12955,
+    "followers": 48,
+    "views": 13100,
     "posts_count": 21,
-    "views_recent": 13078,
-    "likes_recent": 408,
+    "views_recent": 13321,
+    "likes_recent": 428,
     "comments_recent": 6
    }
   }
