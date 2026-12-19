@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:27:25+03:00",
+ "generated_at": "2026-12-19T12:27:30+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 12,
       "views": 23224,
       "posts_count": 35,
-      "views_recent": 19629,
+      "views_recent": 19636,
       "likes_recent": 110,
       "comments_recent": 3
      },
@@ -36,7 +36,7 @@
        "title": "وادي المخازن ١٥٧٨: يوم هلك فيه ثلاثة ملوك #Shorts",
        "url": "https://youtube.com/shorts/92PK0MuhZzo",
        "published": "2026-12-17T16:00:38Z",
-       "views": 1247,
+       "views": 1254,
        "likes": 8,
        "comments": 0
       },
@@ -218,10 +218,10 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
-      "followers": 1,
+      "followers": 2,
       "views": 1069,
       "posts_count": 48,
-      "views_recent": 241,
+      "views_recent": 243,
       "likes_recent": 1,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "«بسم الله الرحمن الرحيم الحمد لله» | سورة الكهف (1-6) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/kzDfUUVDdyI",
        "published": "2026-12-18T21:00:39Z",
-       "views": 2,
+       "views": 4,
        "likes": 0,
        "comments": 0
       },
@@ -1403,7 +1403,7 @@
       "followers": 45,
       "views": 12955,
       "posts_count": 20,
-      "views_recent": 12952,
+      "views_recent": 12951,
       "likes_recent": 395,
       "comments_recent": 6
      },
@@ -1431,7 +1431,7 @@
        "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/CpLOXMWDLco",
        "published": "2026-12-18T09:45:07Z",
-       "views": 284,
+       "views": 283,
        "likes": 27,
        "comments": 0
       },
@@ -4783,15 +4783,15 @@
     "followers": 12,
     "views": 23224,
     "posts_count": 35,
-    "views_recent": 19629,
+    "views_recent": 19636,
     "likes_recent": 110,
     "comments_recent": 3
    },
    "Quran/youtube": {
-    "followers": 1,
+    "followers": 2,
     "views": 1069,
     "posts_count": 48,
-    "views_recent": 241,
+    "views_recent": 243,
     "likes_recent": 1,
     "comments_recent": 0
    },
@@ -4835,7 +4835,7 @@
     "followers": 45,
     "views": 12955,
     "posts_count": 20,
-    "views_recent": 12952,
+    "views_recent": 12951,
     "likes_recent": 395,
     "comments_recent": 6
    }
