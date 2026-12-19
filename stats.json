@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T09:27:24+03:00",
+ "generated_at": "2026-12-19T10:27:39+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -222,7 +222,6 @@
       "followers": 1,
       "views": 1069,
       "posts_count": 48,
-      "rss_error": "rss feed unavailable",
       "views_recent": 239,
       "likes_recent": 1,
       "comments_recent": 0
@@ -1094,7 +1093,6 @@
       "followers": 7,
       "views": 1931,
       "posts_count": 22,
-      "rss_error": "rss feed unavailable",
       "views_recent": 1844,
       "likes_recent": 23,
       "comments_recent": 0
@@ -1297,10 +1295,9 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 45,
-      "views": 12489,
+      "views": 12955,
       "posts_count": 20,
-      "rss_error": "rss feed unavailable",
-      "views_recent": 12950,
+      "views_recent": 12951,
       "likes_recent": 395,
       "comments_recent": 6
      },
@@ -1355,7 +1352,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 199,
+       "views": 200,
        "likes": 5,
        "comments": 1
       },
@@ -4689,7 +4686,6 @@
     "followers": 1,
     "views": 1069,
     "posts_count": 48,
-    "rss_error": "rss feed unavailable",
     "views_recent": 239,
     "likes_recent": 1,
     "comments_recent": 0
@@ -4728,17 +4724,15 @@
     "followers": 7,
     "views": 1931,
     "posts_count": 22,
-    "rss_error": "rss feed unavailable",
     "views_recent": 1844,
     "likes_recent": 23,
     "comments_recent": 0
    },
    "Shifa/youtube": {
     "followers": 45,
-    "views": 12489,
+    "views": 12955,
     "posts_count": 20,
-    "rss_error": "rss feed unavailable",
-    "views_recent": 12950,
+    "views_recent": 12951,
     "likes_recent": 395,
     "comments_recent": 6
    }
