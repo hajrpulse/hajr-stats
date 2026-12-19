@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:27:22+03:00",
+ "generated_at": "2026-12-19T22:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 13,
       "views": 24577,
       "posts_count": 36,
-      "views_recent": 19253,
+      "views_recent": 19326,
       "likes_recent": 104,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "السفن فوق اليابسة: حيلة فتحت القسطنطينية!",
        "url": "https://youtube.com/shorts/uITLgJ09kuw",
        "published": "2026-12-19T16:00:38Z",
-       "views": 816,
+       "views": 889,
        "likes": 3,
        "comments": 0
       },
@@ -1403,8 +1403,8 @@
       "followers": 48,
       "views": 13100,
       "posts_count": 22,
-      "views_recent": 12906,
-      "likes_recent": 431,
+      "views_recent": 13025,
+      "likes_recent": 443,
       "comments_recent": 7
      },
      "posts": [
@@ -1413,8 +1413,8 @@
        "title": "سعد بن معاذ: الصحابي الذي اهتز لموته عرش الرحمن",
        "url": "https://youtube.com/shorts/BbvnQFTGQr8",
        "published": "2026-12-19T17:02:11Z",
-       "views": 158,
-       "likes": 9,
+       "views": 277,
+       "likes": 21,
        "comments": 0
       },
       {
@@ -4783,7 +4783,7 @@
     "followers": 13,
     "views": 24577,
     "posts_count": 36,
-    "views_recent": 19253,
+    "views_recent": 19326,
     "likes_recent": 104,
     "comments_recent": 3
    },
@@ -4835,8 +4835,8 @@
     "followers": 48,
     "views": 13100,
     "posts_count": 22,
-    "views_recent": 12906,
-    "likes_recent": 431,
+    "views_recent": 13025,
+    "likes_recent": 443,
     "comments_recent": 7
    }
   }
