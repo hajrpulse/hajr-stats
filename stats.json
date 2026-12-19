@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:27:21+03:00",
+ "generated_at": "2026-12-20T02:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 13,
       "views": 24577,
       "posts_count": 36,
-      "views_recent": 19587,
+      "views_recent": 19589,
       "likes_recent": 104,
       "comments_recent": 3
      },
@@ -81,7 +81,7 @@
        "title": "مالطا ١٥٦٥: جزيرة صغيرة صمدت أمام أسطول ضخم #Shorts",
        "url": "https://youtube.com/shorts/dVjRV8zqpr0",
        "published": "2026-12-13T16:01:23Z",
-       "views": 1266,
+       "views": 1267,
        "likes": 4,
        "comments": 0
       },
@@ -90,7 +90,7 @@
        "title": "جالديران ١٥١٤: يوم رجحت كفة المدافع على الخيّالة #Shorts",
        "url": "https://youtube.com/shorts/WGiuR0I8Sck",
        "published": "2026-12-12T16:00:50Z",
-       "views": 1249,
+       "views": 1250,
        "likes": 6,
        "comments": 0
       },
@@ -1404,7 +1404,7 @@
       "views": 13100,
       "posts_count": 22,
       "views_recent": 13565,
-      "likes_recent": 488,
+      "likes_recent": 487,
       "comments_recent": 7
      },
      "posts": [
@@ -1414,7 +1414,7 @@
        "url": "https://youtube.com/shorts/BbvnQFTGQr8",
        "published": "2026-12-19T17:02:11Z",
        "views": 701,
-       "likes": 61,
+       "likes": 60,
        "comments": 0
       },
       {
@@ -4845,7 +4845,7 @@
     "followers": 13,
     "views": 24577,
     "posts_count": 36,
-    "views_recent": 19587,
+    "views_recent": 19589,
     "likes_recent": 104,
     "comments_recent": 3
    },
@@ -4898,7 +4898,7 @@
     "views": 13100,
     "posts_count": 22,
     "views_recent": 13565,
-    "likes_recent": 488,
+    "likes_recent": 487,
     "comments_recent": 7
    }
   }
