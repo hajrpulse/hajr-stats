@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:27:28+03:00",
+ "generated_at": "2026-12-20T17:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -863,7 +863,7 @@
       "followers": 32,
       "views": 4224,
       "posts_count": 24,
-      "views_recent": 3697,
+      "views_recent": 3698,
       "likes_recent": 323,
       "comments_recent": 2
      },
@@ -963,7 +963,7 @@
        "title": "Brotherhood & Purifying the Heart | Sahih Bukhari & Muslim • Prophet Muhammad ﷺ #Shorts",
        "url": "https://youtube.com/shorts/WXxXY3kv3mQ",
        "published": "2026-11-28T02:30:32Z",
-       "views": 63,
+       "views": 64,
        "likes": 17,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11673
+      "views_recent": 11675
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ريجيم أبو حمزة! 🍰😂 | بيت أبو حمزة — شورت 06",
        "url": "https://youtube.com/shorts/2mB4xrhTu3s",
        "published": "2026-12-17T15:46:15+00:00",
-       "views": 20,
+       "views": 22,
        "likes": 0,
        "comments": null
       },
@@ -1400,11 +1400,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 52,
+      "followers": 53,
       "views": 14360,
       "posts_count": 23,
-      "views_recent": 14073,
-      "likes_recent": 496,
+      "views_recent": 14078,
+      "likes_recent": 504,
       "comments_recent": 7
      },
      "posts": [
@@ -1423,7 +1423,7 @@
        "url": "https://youtube.com/shorts/2c17ayQ51bw",
        "published": "2026-12-20T09:01:28Z",
        "views": 405,
-       "likes": 25,
+       "likes": 32,
        "comments": 0
       },
       {
@@ -1440,8 +1440,8 @@
        "title": "ماذا نقول عند نزول المطر؟ دعاء نبوي قصير",
        "url": "https://youtube.com/shorts/un7z5aJAkgc",
        "published": "2026-12-19T13:01:57Z",
-       "views": 521,
-       "likes": 33,
+       "views": 524,
+       "likes": 34,
        "comments": 0
       },
       {
@@ -1449,7 +1449,7 @@
        "title": "أحبّ أمواله إليه… أبو طلحة الأنصاري وبستان بيرحاء | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/2BoTlXx_WW0",
        "published": "2026-12-18T17:34:33Z",
-       "views": 150,
+       "views": 151,
        "likes": 11,
        "comments": 0
       },
@@ -1458,7 +1458,7 @@
        "title": "سُنّة صغيرة في كل شربة ماء: التنفس ثلاثاً خارج الإناء | صحيح مسلم والبخاري #shorts",
        "url": "https://youtube.com/shorts/BvfxUNyqO_k",
        "published": "2026-12-18T13:03:03Z",
-       "views": 210,
+       "views": 211,
        "likes": 17,
        "comments": 0
       },
@@ -4875,7 +4875,7 @@
     "followers": 32,
     "views": 4224,
     "posts_count": 24,
-    "views_recent": 3697,
+    "views_recent": 3698,
     "likes_recent": 323,
     "comments_recent": 2
    },
@@ -4883,7 +4883,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11673
+    "views_recent": 11675
    },
    "AI/youtube": {
     "followers": 7,
@@ -4894,11 +4894,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 52,
+    "followers": 53,
     "views": 14360,
     "posts_count": 23,
-    "views_recent": 14073,
-    "likes_recent": 496,
+    "views_recent": 14078,
+    "likes_recent": 504,
     "comments_recent": 7
    }
   }
