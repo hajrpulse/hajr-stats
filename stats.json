@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T04:27:21+03:00",
+ "generated_at": "2026-12-20T05:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 13,
       "views": 24577,
       "posts_count": 36,
-      "views_recent": 19591,
+      "views_recent": 19592,
       "likes_recent": 104,
       "comments_recent": 3
      },
@@ -99,7 +99,7 @@
        "title": "العقاب ١٢١٢: المعركة التي قلبت ميزان الأندلس #Shorts",
        "url": "https://youtube.com/shorts/DxXzsZVgOi4",
        "published": "2026-12-11T16:00:31Z",
-       "views": 1207,
+       "views": 1208,
        "likes": 7,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1091,
       "posts_count": 49,
-      "views_recent": 249,
+      "views_recent": 250,
       "likes_recent": 2,
       "comments_recent": 2
      },
@@ -276,7 +276,7 @@
        "title": "سورة البقرة (114-115) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/SSqUaULt5QE",
        "published": "2026-12-16T21:00:39Z",
-       "views": 7,
+       "views": 8,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11668
+      "views_recent": 11669
      },
      "posts": [
       {
@@ -1086,7 +1086,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1464,
+       "views": 1465,
        "likes": 22,
        "comments": null
       },
@@ -1403,7 +1403,7 @@
       "followers": 51,
       "views": 13100,
       "posts_count": 22,
-      "views_recent": 13868,
+      "views_recent": 14025,
       "likes_recent": 485,
       "comments_recent": 7
      },
@@ -1413,7 +1413,7 @@
        "title": "سعد بن معاذ: الصحابي الذي اهتز لموته عرش الرحمن",
        "url": "https://youtube.com/shorts/BbvnQFTGQr8",
        "published": "2026-12-19T17:02:11Z",
-       "views": 986,
+       "views": 1124,
        "likes": 59,
        "comments": 0
       },
@@ -1449,7 +1449,7 @@
        "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/CpLOXMWDLco",
        "published": "2026-12-18T09:45:07Z",
-       "views": 305,
+       "views": 317,
        "likes": 33,
        "comments": 1
       },
@@ -1476,7 +1476,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 202,
+       "views": 209,
        "likes": 5,
        "comments": 1
       },
@@ -4845,7 +4845,7 @@
     "followers": 13,
     "views": 24577,
     "posts_count": 36,
-    "views_recent": 19591,
+    "views_recent": 19592,
     "likes_recent": 104,
     "comments_recent": 3
    },
@@ -4853,7 +4853,7 @@
     "followers": 2,
     "views": 1091,
     "posts_count": 49,
-    "views_recent": 249,
+    "views_recent": 250,
     "likes_recent": 2,
     "comments_recent": 2
    },
@@ -4883,7 +4883,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11668
+    "views_recent": 11669
    },
    "AI/youtube": {
     "followers": 7,
@@ -4897,7 +4897,7 @@
     "followers": 51,
     "views": 13100,
     "posts_count": 22,
-    "views_recent": 13868,
+    "views_recent": 14025,
     "likes_recent": 485,
     "comments_recent": 7
    }
