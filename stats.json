@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T02:27:25+03:00",
+ "generated_at": "2026-12-20T03:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 13,
       "views": 24577,
       "posts_count": 36,
-      "views_recent": 19589,
+      "views_recent": 19591,
       "likes_recent": 104,
       "comments_recent": 3
      },
@@ -99,7 +99,7 @@
        "title": "العقاب ١٢١٢: المعركة التي قلبت ميزان الأندلس #Shorts",
        "url": "https://youtube.com/shorts/DxXzsZVgOi4",
        "published": "2026-12-11T16:00:31Z",
-       "views": 1205,
+       "views": 1207,
        "likes": 7,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1091,
       "posts_count": 49,
-      "views_recent": 242,
+      "views_recent": 249,
       "likes_recent": 2,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم يس» | سورة يس (1-8) - عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/NDveHG21f3s",
        "published": "2026-12-19T21:00:44Z",
-       "views": 1,
+       "views": 3,
        "likes": 0,
        "comments": 0
       },
@@ -276,7 +276,7 @@
        "title": "سورة البقرة (114-115) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/SSqUaULt5QE",
        "published": "2026-12-16T21:00:39Z",
-       "views": 2,
+       "views": 7,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11668
+      "views_recent": 11669
      },
      "posts": [
       {
@@ -1086,7 +1086,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1464,
+       "views": 1465,
        "likes": 22,
        "comments": null
       },
@@ -1400,11 +1400,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 52,
+      "followers": 51,
       "views": 13100,
       "posts_count": 22,
-      "views_recent": 13565,
-      "likes_recent": 487,
+      "views_recent": 13570,
+      "likes_recent": 485,
       "comments_recent": 7
      },
      "posts": [
@@ -1414,7 +1414,7 @@
        "url": "https://youtube.com/shorts/BbvnQFTGQr8",
        "published": "2026-12-19T17:02:11Z",
        "views": 701,
-       "likes": 60,
+       "likes": 59,
        "comments": 0
       },
       {
@@ -1431,7 +1431,7 @@
        "title": "أحبّ أمواله إليه… أبو طلحة الأنصاري وبستان بيرحاء | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/2BoTlXx_WW0",
        "published": "2026-12-18T17:34:33Z",
-       "views": 143,
+       "views": 144,
        "likes": 10,
        "comments": 0
       },
@@ -1440,8 +1440,8 @@
        "title": "سُنّة صغيرة في كل شربة ماء: التنفس ثلاثاً خارج الإناء | صحيح مسلم والبخاري #shorts",
        "url": "https://youtube.com/shorts/BvfxUNyqO_k",
        "published": "2026-12-18T13:03:03Z",
-       "views": 190,
-       "likes": 16,
+       "views": 193,
+       "likes": 15,
        "comments": 0
       },
       {
@@ -1449,7 +1449,7 @@
        "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/CpLOXMWDLco",
        "published": "2026-12-18T09:45:07Z",
-       "views": 304,
+       "views": 305,
        "likes": 33,
        "comments": 1
       },
@@ -4845,7 +4845,7 @@
     "followers": 13,
     "views": 24577,
     "posts_count": 36,
-    "views_recent": 19589,
+    "views_recent": 19591,
     "likes_recent": 104,
     "comments_recent": 3
    },
@@ -4853,7 +4853,7 @@
     "followers": 2,
     "views": 1091,
     "posts_count": 49,
-    "views_recent": 242,
+    "views_recent": 249,
     "likes_recent": 2,
     "comments_recent": 2
    },
@@ -4883,7 +4883,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11668
+    "views_recent": 11669
    },
    "AI/youtube": {
     "followers": 7,
@@ -4894,11 +4894,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 52,
+    "followers": 51,
     "views": 13100,
     "posts_count": 22,
-    "views_recent": 13565,
-    "likes_recent": 487,
+    "views_recent": 13570,
+    "likes_recent": 485,
     "comments_recent": 7
    }
   }
