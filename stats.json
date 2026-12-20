@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T21:27:26+03:00",
+ "generated_at": "2026-12-20T22:27:27+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1123,
       "posts_count": 50,
-      "views_recent": 253,
+      "views_recent": 255,
       "likes_recent": 2,
       "comments_recent": 2
      },
@@ -249,7 +249,7 @@
        "title": "«بسم الله الرحمن الرحيم الحمد لله» | سورة الكهف (1-6) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/kzDfUUVDdyI",
        "published": "2026-12-18T21:00:39Z",
-       "views": 21,
+       "views": 23,
        "likes": 1,
        "comments": 2
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11677
+      "views_recent": 11679
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ريجيم أبو حمزة! 🍰😂 | بيت أبو حمزة — شورت 06",
        "url": "https://youtube.com/shorts/2mB4xrhTu3s",
        "published": "2026-12-17T15:46:15+00:00",
-       "views": 24,
+       "views": 25,
        "likes": 0,
        "comments": null
       },
@@ -1176,7 +1176,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 246,
+       "views": 247,
        "likes": 13,
        "comments": null
       }
@@ -1403,8 +1403,8 @@
       "followers": 56,
       "views": 14900,
       "posts_count": 24,
-      "views_recent": 14598,
-      "likes_recent": 525,
+      "views_recent": 14789,
+      "likes_recent": 530,
       "comments_recent": 9
      },
      "posts": [
@@ -1413,8 +1413,8 @@
        "title": "قال له النبي ﷺ: أنت من أهل الجنة | ثابت بن قيس",
        "url": "https://youtube.com/shorts/FnHjiSwzDaY",
        "published": "2026-12-20T17:09:28Z",
-       "views": 184,
-       "likes": 9,
+       "views": 291,
+       "likes": 15,
        "comments": 2
       },
       {
@@ -1431,8 +1431,8 @@
        "title": "3 سنن يوم الجمعة يغفل عنها كثيرون",
        "url": "https://youtube.com/shorts/2c17ayQ51bw",
        "published": "2026-12-20T09:01:28Z",
-       "views": 730,
-       "likes": 44,
+       "views": 796,
+       "likes": 43,
        "comments": 0
       },
       {
@@ -1449,7 +1449,7 @@
        "title": "ماذا نقول عند نزول المطر؟ دعاء نبوي قصير",
        "url": "https://youtube.com/shorts/un7z5aJAkgc",
        "published": "2026-12-19T13:01:57Z",
-       "views": 530,
+       "views": 548,
        "likes": 34,
        "comments": 0
       },
@@ -4853,7 +4853,7 @@
     "followers": 2,
     "views": 1123,
     "posts_count": 50,
-    "views_recent": 253,
+    "views_recent": 255,
     "likes_recent": 2,
     "comments_recent": 2
    },
@@ -4883,7 +4883,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11677
+    "views_recent": 11679
    },
    "AI/youtube": {
     "followers": 7,
@@ -4897,8 +4897,8 @@
     "followers": 56,
     "views": 14900,
     "posts_count": 24,
-    "views_recent": 14598,
-    "likes_recent": 525,
+    "views_recent": 14789,
+    "likes_recent": 530,
     "comments_recent": 9
    }
   }
