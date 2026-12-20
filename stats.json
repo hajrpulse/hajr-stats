@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T00:27:25+03:00",
+ "generated_at": "2026-12-21T01:27:34+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 13,
       "views": 25873,
       "posts_count": 37,
-      "views_recent": 19262,
+      "views_recent": 19261,
       "likes_recent": 102,
       "comments_recent": 3
      },
@@ -54,7 +54,7 @@
        "title": "وادي المخازن ١٥٧٨: يوم هلك فيه ثلاثة ملوك #Shorts",
        "url": "https://youtube.com/shorts/92PK0MuhZzo",
        "published": "2026-12-17T16:00:38Z",
-       "views": 1254,
+       "views": 1253,
        "likes": 8,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1123,
       "posts_count": 51,
-      "views_recent": 258,
+      "views_recent": 259,
       "likes_recent": 2,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "تلاوة خاشعة «بسم الله الرحمن الرحيم تبرك الذى» | عبد الباسط عبد الصمد | سورة الملك (1-3) #Shorts",
        "url": "https://youtube.com/shorts/PbP6XdIii6w",
        "published": "2026-12-20T21:00:37Z",
-       "views": 0,
+       "views": 1,
        "likes": 0,
        "comments": 0
       },
@@ -416,10 +416,10 @@
      ],
      "handle": "@hajrquran.official",
      "totals": {
-      "followers": 65,
+      "followers": 67,
       "following": 0,
       "posts_count": 69,
-      "likes_recent": 607,
+      "likes_recent": 624,
       "comments_recent": 1,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhL0eRIhXzO/",
        "published": "2026-12-20T21:01:36+0000",
        "type": "VIDEO",
-       "likes": 16,
+       "likes": 33,
        "comments": 0,
        "views": null
       },
@@ -1400,11 +1400,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 60,
+      "followers": 59,
       "views": 14900,
       "posts_count": 24,
-      "views_recent": 15389,
-      "likes_recent": 569,
+      "views_recent": 15665,
+      "likes_recent": 573,
       "comments_recent": 9
      },
      "posts": [
@@ -1413,7 +1413,7 @@
        "title": "قال له النبي ﷺ: أنت من أهل الجنة | ثابت بن قيس",
        "url": "https://youtube.com/shorts/FnHjiSwzDaY",
        "published": "2026-12-20T17:09:28Z",
-       "views": 844,
+       "views": 1097,
        "likes": 50,
        "comments": 2
       },
@@ -1431,8 +1431,8 @@
        "title": "3 سنن يوم الجمعة يغفل عنها كثيرون",
        "url": "https://youtube.com/shorts/2c17ayQ51bw",
        "published": "2026-12-20T09:01:28Z",
-       "views": 826,
-       "likes": 44,
+       "views": 832,
+       "likes": 46,
        "comments": 0
       },
       {
@@ -1440,8 +1440,8 @@
        "title": "سعد بن معاذ: الصحابي الذي اهتز لموته عرش الرحمن",
        "url": "https://youtube.com/shorts/BbvnQFTGQr8",
        "published": "2026-12-19T17:02:11Z",
-       "views": 1174,
-       "likes": 61,
+       "views": 1178,
+       "likes": 62,
        "comments": 0
       },
       {
@@ -1449,8 +1449,8 @@
        "title": "ماذا نقول عند نزول المطر؟ دعاء نبوي قصير",
        "url": "https://youtube.com/shorts/un7z5aJAkgc",
        "published": "2026-12-19T13:01:57Z",
-       "views": 554,
-       "likes": 37,
+       "views": 567,
+       "likes": 38,
        "comments": 0
       },
       {
@@ -4907,7 +4907,7 @@
     "followers": 13,
     "views": 25873,
     "posts_count": 37,
-    "views_recent": 19262,
+    "views_recent": 19261,
     "likes_recent": 102,
     "comments_recent": 3
    },
@@ -4915,15 +4915,15 @@
     "followers": 2,
     "views": 1123,
     "posts_count": 51,
-    "views_recent": 258,
+    "views_recent": 259,
     "likes_recent": 2,
     "comments_recent": 2
    },
    "Quran/instagram": {
-    "followers": 65,
+    "followers": 67,
     "following": 0,
     "posts_count": 69,
-    "likes_recent": 607,
+    "likes_recent": 624,
     "comments_recent": 1,
     "views_recent": null
    },
@@ -4956,11 +4956,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 60,
+    "followers": 59,
     "views": 14900,
     "posts_count": 24,
-    "views_recent": 15389,
-    "likes_recent": 569,
+    "views_recent": 15665,
+    "likes_recent": 573,
     "comments_recent": 9
    }
   }
