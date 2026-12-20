@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:27:25+03:00",
+ "generated_at": "2026-12-20T21:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 13,
       "views": 25873,
       "posts_count": 37,
-      "views_recent": 19224,
+      "views_recent": 19262,
       "likes_recent": 102,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "مؤتة: الخدعة التي أنقذت جيش المسلمين",
        "url": "https://youtube.com/shorts/4k2evqdnLiM",
        "published": "2026-12-20T16:00:47Z",
-       "views": 748,
+       "views": 796,
        "likes": 5,
        "comments": 0
       },
@@ -36,7 +36,7 @@
        "title": "السفن فوق اليابسة: حيلة فتحت القسطنطينية!",
        "url": "https://youtube.com/shorts/uITLgJ09kuw",
        "published": "2026-12-19T16:00:38Z",
-       "views": 1147,
+       "views": 1137,
        "likes": 3,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1123,
       "posts_count": 50,
-      "views_recent": 250,
+      "views_recent": 253,
       "likes_recent": 2,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم الرحمن» | سورة الرحمن (1-10) - سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/gCn5g1RKkMU",
        "published": "2026-12-20T15:00:30Z",
-       "views": 4,
+       "views": 7,
        "likes": 0,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 65,
       "following": 0,
       "posts_count": 68,
-      "likes_recent": 614,
+      "likes_recent": 615,
       "comments_recent": 1,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhLLVi3Mzx4/",
        "published": "2026-12-20T15:01:53+0000",
        "type": "VIDEO",
-       "likes": 36,
+       "likes": 37,
        "comments": 0,
        "views": null
       },
@@ -1400,12 +1400,12 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 55,
+      "followers": 56,
       "views": 14900,
       "posts_count": 24,
-      "views_recent": 14390,
-      "likes_recent": 517,
-      "comments_recent": 7
+      "views_recent": 14598,
+      "likes_recent": 525,
+      "comments_recent": 9
      },
      "posts": [
       {
@@ -1413,9 +1413,9 @@
        "title": "قال له النبي ﷺ: أنت من أهل الجنة | ثابت بن قيس",
        "url": "https://youtube.com/shorts/FnHjiSwzDaY",
        "published": "2026-12-20T17:09:28Z",
-       "views": 101,
-       "likes": 5,
-       "comments": 0
+       "views": 184,
+       "likes": 9,
+       "comments": 2
       },
       {
        "id": "AHybf-MdmvU",
@@ -1431,8 +1431,8 @@
        "title": "3 سنن يوم الجمعة يغفل عنها كثيرون",
        "url": "https://youtube.com/shorts/2c17ayQ51bw",
        "published": "2026-12-20T09:01:28Z",
-       "views": 605,
-       "likes": 40,
+       "views": 730,
+       "likes": 44,
        "comments": 0
       },
       {
@@ -4845,7 +4845,7 @@
     "followers": 13,
     "views": 25873,
     "posts_count": 37,
-    "views_recent": 19224,
+    "views_recent": 19262,
     "likes_recent": 102,
     "comments_recent": 3
    },
@@ -4853,7 +4853,7 @@
     "followers": 2,
     "views": 1123,
     "posts_count": 50,
-    "views_recent": 250,
+    "views_recent": 253,
     "likes_recent": 2,
     "comments_recent": 2
    },
@@ -4861,7 +4861,7 @@
     "followers": 65,
     "following": 0,
     "posts_count": 68,
-    "likes_recent": 614,
+    "likes_recent": 615,
     "comments_recent": 1,
     "views_recent": null
    },
@@ -4894,12 +4894,12 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 55,
+    "followers": 56,
     "views": 14900,
     "posts_count": 24,
-    "views_recent": 14390,
-    "likes_recent": 517,
-    "comments_recent": 7
+    "views_recent": 14598,
+    "likes_recent": 525,
+    "comments_recent": 9
    }
   }
  }
