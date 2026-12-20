@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:27:24+03:00",
+ "generated_at": "2026-12-20T20:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,13 +15,22 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 13,
-      "views": 25728,
-      "posts_count": 36,
-      "views_recent": 19739,
-      "likes_recent": 104,
+      "views": 25873,
+      "posts_count": 37,
+      "views_recent": 19224,
+      "likes_recent": 102,
       "comments_recent": 3
      },
      "posts": [
+      {
+       "id": "4k2evqdnLiM",
+       "title": "مؤتة: الخدعة التي أنقذت جيش المسلمين",
+       "url": "https://youtube.com/shorts/4k2evqdnLiM",
+       "published": "2026-12-20T16:00:47Z",
+       "views": 748,
+       "likes": 5,
+       "comments": 0
+      },
       {
        "id": "uITLgJ09kuw",
        "title": "السفن فوق اليابسة: حيلة فتحت القسطنطينية!",
@@ -192,15 +201,6 @@
        "views": 1215,
        "likes": 10,
        "comments": 0
-      },
-      {
-       "id": "ax4zeBtRu6k",
-       "title": "فتح الأندلس ٧١١: عبور طارق #Shorts",
-       "url": "https://youtube.com/shorts/ax4zeBtRu6k",
-       "published": "2026-11-23T16:00:24Z",
-       "views": 1263,
-       "likes": 7,
-       "comments": 0
       }
      ]
     }
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1123,
       "posts_count": 50,
-      "views_recent": 247,
+      "views_recent": 250,
       "likes_recent": 2,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم الرحمن» | سورة الرحمن (1-10) - سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/gCn5g1RKkMU",
        "published": "2026-12-20T15:00:30Z",
-       "views": 1,
+       "views": 4,
        "likes": 0,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 65,
       "following": 0,
       "posts_count": 68,
-      "likes_recent": 592,
+      "likes_recent": 614,
       "comments_recent": 1,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhLLVi3Mzx4/",
        "published": "2026-12-20T15:01:53+0000",
        "type": "VIDEO",
-       "likes": 14,
+       "likes": 36,
        "comments": 0,
        "views": null
       },
@@ -640,6 +640,16 @@
      },
      "posts": [
       {
+       "id": "18031694729928115",
+       "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم الرحمن» | سورة الرحمن (1-10) - سعود الشريم\n\nسورة الرحمن — الآيات 1-10 | ا",
+       "url": "https://www.threads.com/@hajrquran.official/post/DhLPac3hsEi",
+       "published": "2026-12-20T15:37:29+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
+      {
        "id": "17926075476531168",
        "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم يس» | سورة يس (1-8)\n\nسورة يس — الآيات 1-8 | القارئ: عبد الرحمن السديس\nتلاوة مرتّلة",
        "url": "https://www.threads.com/@hajrquran.official/post/DhKkud0BLoC",
@@ -824,16 +834,6 @@
        "title": "سورة البقرة (89) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 89\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصحف (quran-u",
        "url": "https://www.threads.com/@hajrquran.official/post/Dgxbfjjhk0I",
        "published": "2026-12-10T15:02:46+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "17879361495638642",
-       "title": "سورة البقرة (88) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 88\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-uth",
-       "url": "https://www.threads.com/@hajrquran.official/post/Dgw70dwJJRH",
-       "published": "2026-12-10T10:26:01+0000",
        "type": "VIDEO",
        "views": null,
        "likes": null,
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11673
+      "views_recent": 11677
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ريجيم أبو حمزة! 🍰😂 | بيت أبو حمزة — شورت 06",
        "url": "https://youtube.com/shorts/2mB4xrhTu3s",
        "published": "2026-12-17T15:46:15+00:00",
-       "views": 20,
+       "views": 24,
        "likes": 0,
        "comments": null
       },
@@ -1400,14 +1400,23 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 54,
-      "views": 14360,
-      "posts_count": 23,
-      "views_recent": 14097,
-      "likes_recent": 510,
+      "followers": 55,
+      "views": 14900,
+      "posts_count": 24,
+      "views_recent": 14390,
+      "likes_recent": 517,
       "comments_recent": 7
      },
      "posts": [
+      {
+       "id": "FnHjiSwzDaY",
+       "title": "قال له النبي ﷺ: أنت من أهل الجنة | ثابت بن قيس",
+       "url": "https://youtube.com/shorts/FnHjiSwzDaY",
+       "published": "2026-12-20T17:09:28Z",
+       "views": 101,
+       "likes": 5,
+       "comments": 0
+      },
       {
        "id": "AHybf-MdmvU",
        "title": "ماذا تقول إذا اشتكيت وجعًا في جسدك؟ رقية نبوية من سبع مرات",
@@ -1422,8 +1431,8 @@
        "title": "3 سنن يوم الجمعة يغفل عنها كثيرون",
        "url": "https://youtube.com/shorts/2c17ayQ51bw",
        "published": "2026-12-20T09:01:28Z",
-       "views": 414,
-       "likes": 37,
+       "views": 605,
+       "likes": 40,
        "comments": 0
       },
       {
@@ -1431,8 +1440,8 @@
        "title": "سعد بن معاذ: الصحابي الذي اهتز لموته عرش الرحمن",
        "url": "https://youtube.com/shorts/BbvnQFTGQr8",
        "published": "2026-12-19T17:02:11Z",
-       "views": 1167,
-       "likes": 60,
+       "views": 1168,
+       "likes": 61,
        "comments": 0
       },
       {
@@ -1440,8 +1449,8 @@
        "title": "ماذا نقول عند نزول المطر؟ دعاء نبوي قصير",
        "url": "https://youtube.com/shorts/un7z5aJAkgc",
        "published": "2026-12-19T13:01:57Z",
-       "views": 529,
-       "likes": 35,
+       "views": 530,
+       "likes": 34,
        "comments": 0
       },
       {
@@ -1449,7 +1458,7 @@
        "title": "أحبّ أمواله إليه… أبو طلحة الأنصاري وبستان بيرحاء | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/2BoTlXx_WW0",
        "published": "2026-12-18T17:34:33Z",
-       "views": 151,
+       "views": 160,
        "likes": 11,
        "comments": 0
       },
@@ -1458,7 +1467,7 @@
        "title": "سُنّة صغيرة في كل شربة ماء: التنفس ثلاثاً خارج الإناء | صحيح مسلم والبخاري #shorts",
        "url": "https://youtube.com/shorts/BvfxUNyqO_k",
        "published": "2026-12-18T13:03:03Z",
-       "views": 211,
+       "views": 226,
        "likes": 17,
        "comments": 0
       },
@@ -1467,7 +1476,7 @@
        "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/CpLOXMWDLco",
        "published": "2026-12-18T09:45:07Z",
-       "views": 329,
+       "views": 332,
        "likes": 34,
        "comments": 1
       },
@@ -1476,7 +1485,7 @@
        "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
        "url": "https://youtube.com/shorts/zINCRcw-Tfc",
        "published": "2026-12-12T14:30:27Z",
-       "views": 1707,
+       "views": 1708,
        "likes": 70,
        "comments": 2
       },
@@ -1485,7 +1494,7 @@
        "title": "جملة واحدة بعد الأكل تغفر الذنوب | سنن الترمذي",
        "url": "https://youtube.com/shorts/LhNI4gUPYI4",
        "published": "2026-12-11T14:30:21Z",
-       "views": 213,
+       "views": 214,
        "likes": 8,
        "comments": 1
       },
@@ -1494,7 +1503,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 213,
+       "views": 214,
        "likes": 5,
        "comments": 1
       },
@@ -1503,7 +1512,7 @@
        "title": "3 سنن نبوية عند شرب الماء قد لا تنتبه لها | صحيح مسلم",
        "url": "https://youtube.com/shorts/3c1txVdK1Vk",
        "published": "2026-12-09T14:30:09Z",
-       "views": 1499,
+       "views": 1504,
        "likes": 37,
        "comments": 1
       },
@@ -1512,7 +1521,7 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 975,
+       "views": 978,
        "likes": 30,
        "comments": 1
       },
@@ -1521,7 +1530,7 @@
        "title": "ما فضل البدء باليمين في العناية الشخصية؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XvdysYkDJNE",
        "published": "2026-12-07T13:45:24Z",
-       "views": 563,
+       "views": 565,
        "likes": 16,
        "comments": 0
       },
@@ -1530,7 +1539,7 @@
        "title": "إذا لم يعجبك الطعام، ماذا تفعل؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/x8nYAnmL-L0",
        "published": "2026-12-03T04:30:58Z",
-       "views": 1110,
+       "views": 1111,
        "likes": 22,
        "comments": 0
       },
@@ -1577,15 +1586,6 @@
        "published": "2026-11-25T04:34:36Z",
        "views": 680,
        "likes": 6,
-       "comments": 0
-      },
-      {
-       "id": "bx09EdWjnwo",
-       "title": "الحمى تُبرَّد بالماء: هل هذا حديث صحيح؟ | Cooling a fever with water: is it Sahih?",
-       "url": "https://youtube.com/shorts/bx09EdWjnwo",
-       "published": "2026-11-24T04:34:45Z",
-       "views": 42,
-       "likes": 1,
        "comments": 0
       }
      ]
@@ -4843,17 +4843,17 @@
   "2026-12-20": {
    "Pulse/youtube": {
     "followers": 13,
-    "views": 25728,
-    "posts_count": 36,
-    "views_recent": 19739,
-    "likes_recent": 104,
+    "views": 25873,
+    "posts_count": 37,
+    "views_recent": 19224,
+    "likes_recent": 102,
     "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 2,
     "views": 1123,
     "posts_count": 50,
-    "views_recent": 247,
+    "views_recent": 250,
     "likes_recent": 2,
     "comments_recent": 2
    },
@@ -4861,7 +4861,7 @@
     "followers": 65,
     "following": 0,
     "posts_count": 68,
-    "likes_recent": 592,
+    "likes_recent": 614,
     "comments_recent": 1,
     "views_recent": null
    },
@@ -4883,7 +4883,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11673
+    "views_recent": 11677
    },
    "AI/youtube": {
     "followers": 7,
@@ -4894,11 +4894,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 54,
-    "views": 14360,
-    "posts_count": 23,
-    "views_recent": 14097,
-    "likes_recent": 510,
+    "followers": 55,
+    "views": 14900,
+    "posts_count": 24,
+    "views_recent": 14390,
+    "likes_recent": 517,
     "comments_recent": 7
    }
   }
