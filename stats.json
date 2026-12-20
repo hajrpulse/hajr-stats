@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T08:27:22+03:00",
+ "generated_at": "2026-12-20T09:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 13,
       "views": 25728,
       "posts_count": 36,
-      "views_recent": 19592,
+      "views_recent": 19593,
       "likes_recent": 104,
       "comments_recent": 3
      },
@@ -54,7 +54,7 @@
        "title": "ديو ١٥٠٩: معركة رجحت كفة البرتغال في المحيط الهندي #Shorts",
        "url": "https://youtube.com/shorts/FeR1gb50Gs8",
        "published": "2026-12-16T16:00:56Z",
-       "views": 1279,
+       "views": 1280,
        "likes": 2,
        "comments": 0
       },
@@ -1403,7 +1403,7 @@
       "followers": 51,
       "views": 14360,
       "posts_count": 22,
-      "views_recent": 14055,
+      "views_recent": 14079,
       "likes_recent": 486,
       "comments_recent": 7
      },
@@ -1413,7 +1413,7 @@
        "title": "سعد بن معاذ: الصحابي الذي اهتز لموته عرش الرحمن",
        "url": "https://youtube.com/shorts/BbvnQFTGQr8",
        "published": "2026-12-19T17:02:11Z",
-       "views": 1124,
+       "views": 1144,
        "likes": 59,
        "comments": 0
       },
@@ -1476,7 +1476,7 @@
        "title": "العسل في السنة النبوية: ما القصة التي رواها البخاري؟",
        "url": "https://youtube.com/shorts/Lg9S2qg0b48",
        "published": "2026-12-10T14:30:01Z",
-       "views": 209,
+       "views": 213,
        "likes": 5,
        "comments": 1
       },
@@ -4845,7 +4845,7 @@
     "followers": 13,
     "views": 25728,
     "posts_count": 36,
-    "views_recent": 19592,
+    "views_recent": 19593,
     "likes_recent": 104,
     "comments_recent": 3
    },
@@ -4897,7 +4897,7 @@
     "followers": 51,
     "views": 14360,
     "posts_count": 22,
-    "views_recent": 14055,
+    "views_recent": 14079,
     "likes_recent": 486,
     "comments_recent": 7
    }
