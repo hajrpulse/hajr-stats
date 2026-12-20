@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:27:23+03:00",
+ "generated_at": "2026-12-20T08:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,7 +15,7 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 13,
-      "views": 24577,
+      "views": 25728,
       "posts_count": 36,
       "views_recent": 19592,
       "likes_recent": 104,
@@ -219,9 +219,9 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 2,
-      "views": 1091,
+      "views": 1114,
       "posts_count": 49,
-      "views_recent": 250,
+      "views_recent": 251,
       "likes_recent": 2,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم يس» | سورة يس (1-8) - عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/NDveHG21f3s",
        "published": "2026-12-19T21:00:44Z",
-       "views": 3,
+       "views": 4,
        "likes": 0,
        "comments": 0
       },
@@ -1401,10 +1401,10 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 51,
-      "views": 13100,
+      "views": 14360,
       "posts_count": 22,
-      "views_recent": 14051,
-      "likes_recent": 485,
+      "views_recent": 14055,
+      "likes_recent": 486,
       "comments_recent": 7
      },
      "posts": [
@@ -1423,7 +1423,7 @@
        "url": "https://youtube.com/shorts/un7z5aJAkgc",
        "published": "2026-12-19T13:01:57Z",
        "views": 512,
-       "likes": 29,
+       "likes": 30,
        "comments": 0
       },
       {
@@ -1449,7 +1449,7 @@
        "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/CpLOXMWDLco",
        "published": "2026-12-18T09:45:07Z",
-       "views": 317,
+       "views": 320,
        "likes": 33,
        "comments": 1
       },
@@ -1557,7 +1557,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 677,
+       "views": 678,
        "likes": 6,
        "comments": 0
       },
@@ -4843,7 +4843,7 @@
   "2026-12-20": {
    "Pulse/youtube": {
     "followers": 13,
-    "views": 24577,
+    "views": 25728,
     "posts_count": 36,
     "views_recent": 19592,
     "likes_recent": 104,
@@ -4851,9 +4851,9 @@
    },
    "Quran/youtube": {
     "followers": 2,
-    "views": 1091,
+    "views": 1114,
     "posts_count": 49,
-    "views_recent": 250,
+    "views_recent": 251,
     "likes_recent": 2,
     "comments_recent": 2
    },
@@ -4895,10 +4895,10 @@
    },
    "Shifa/youtube": {
     "followers": 51,
-    "views": 13100,
+    "views": 14360,
     "posts_count": 22,
-    "views_recent": 14051,
-    "likes_recent": 485,
+    "views_recent": 14055,
+    "likes_recent": 486,
     "comments_recent": 7
    }
   }
