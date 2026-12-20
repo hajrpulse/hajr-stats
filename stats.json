@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T03:27:22+03:00",
+ "generated_at": "2026-12-20T04:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11669
+      "views_recent": 11668
      },
      "posts": [
       {
@@ -1086,7 +1086,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1465,
+       "views": 1464,
        "likes": 22,
        "comments": null
       },
@@ -1403,7 +1403,7 @@
       "followers": 51,
       "views": 13100,
       "posts_count": 22,
-      "views_recent": 13570,
+      "views_recent": 13868,
       "likes_recent": 485,
       "comments_recent": 7
      },
@@ -1413,7 +1413,7 @@
        "title": "سعد بن معاذ: الصحابي الذي اهتز لموته عرش الرحمن",
        "url": "https://youtube.com/shorts/BbvnQFTGQr8",
        "published": "2026-12-19T17:02:11Z",
-       "views": 701,
+       "views": 986,
        "likes": 59,
        "comments": 0
       },
@@ -1422,7 +1422,7 @@
        "title": "ماذا نقول عند نزول المطر؟ دعاء نبوي قصير",
        "url": "https://youtube.com/shorts/un7z5aJAkgc",
        "published": "2026-12-19T13:01:57Z",
-       "views": 489,
+       "views": 502,
        "likes": 29,
        "comments": 0
       },
@@ -4883,7 +4883,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11669
+    "views_recent": 11668
    },
    "AI/youtube": {
     "followers": 7,
@@ -4897,7 +4897,7 @@
     "followers": 51,
     "views": 13100,
     "posts_count": 22,
-    "views_recent": 13570,
+    "views_recent": 13868,
     "likes_recent": 485,
     "comments_recent": 7
    }
