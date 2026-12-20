@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:27:24+03:00",
+ "generated_at": "2026-12-20T18:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 13,
       "views": 25728,
       "posts_count": 36,
-      "views_recent": 19737,
+      "views_recent": 19739,
       "likes_recent": 104,
       "comments_recent": 3
      },
@@ -36,7 +36,7 @@
        "title": "القسطنطينية ١٢٠٤: يوم اقتحم الصليبيون عاصمة بيزنطة | نبض هجر #Shorts",
        "url": "https://youtube.com/shorts/E0iVsAaTVPw",
        "published": "2026-12-18T17:34:46Z",
-       "views": 1228,
+       "views": 1229,
        "likes": 3,
        "comments": 0
       },
@@ -171,7 +171,7 @@
        "title": "فتح مصر العثماني ١٥١٧ #Shorts",
        "url": "https://youtube.com/shorts/0ToFh7hlVHE",
        "published": "2026-11-26T16:00:43Z",
-       "views": 662,
+       "views": 663,
        "likes": 4,
        "comments": 0
       },
@@ -219,19 +219,28 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 2,
-      "views": 1114,
-      "posts_count": 49,
-      "views_recent": 255,
+      "views": 1123,
+      "posts_count": 50,
+      "views_recent": 247,
       "likes_recent": 2,
       "comments_recent": 2
      },
      "posts": [
       {
+       "id": "gCn5g1RKkMU",
+       "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم الرحمن» | سورة الرحمن (1-10) - سعود الشريم #Shorts",
+       "url": "https://youtube.com/shorts/gCn5g1RKkMU",
+       "published": "2026-12-20T15:00:30Z",
+       "views": 1,
+       "likes": 0,
+       "comments": 0
+      },
+      {
        "id": "NDveHG21f3s",
        "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم يس» | سورة يس (1-8) - عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/NDveHG21f3s",
        "published": "2026-12-19T21:00:44Z",
-       "views": 4,
+       "views": 5,
        "likes": 0,
        "comments": 0
       },
@@ -396,15 +405,6 @@
        "views": 0,
        "likes": 0,
        "comments": 0
-      },
-      {
-       "id": "k4kLzwF5fcE",
-       "title": "سورة البقرة (89) بصوت محمد صديق المنشاوي #Shorts",
-       "url": "https://youtube.com/shorts/k4kLzwF5fcE",
-       "published": "2026-12-10T15:00:47Z",
-       "views": 10,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 65,
       "following": 0,
-      "posts_count": 67,
-      "likes_recent": 616,
+      "posts_count": 68,
+      "likes_recent": 592,
       "comments_recent": 1,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18109066538564649",
+       "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم الرحمن» | سورة الرحمن (1-10) - سعود الشريم\n\nسورة الرحمن — الآيات 1-10 | ا",
+       "url": "https://www.instagram.com/reel/DhLLVi3Mzx4/",
+       "published": "2026-12-20T15:01:53+0000",
+       "type": "VIDEO",
+       "likes": 14,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18007920120010879",
        "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم يس» | سورة يس (1-8) - عبد الرحمن السديس\n\nسورة يس — الآيات 1-8 | القارئ: عبد الرحمن",
@@ -611,16 +621,6 @@
        "published": "2026-12-10T15:01:39+0000",
        "type": "VIDEO",
        "likes": 24,
-       "comments": 0,
-       "views": null
-      },
-      {
-       "id": "17907637149672984",
-       "title": "سورة البقرة (88) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 88\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-uth",
-       "url": "https://www.instagram.com/reel/Dgw7uOhMnhO/",
-       "published": "2026-12-10T10:25:10+0000",
-       "type": "VIDEO",
-       "likes": 38,
        "comments": 0,
        "views": null
       }
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11675
+      "views_recent": 11673
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ريجيم أبو حمزة! 🍰😂 | بيت أبو حمزة — شورت 06",
        "url": "https://youtube.com/shorts/2mB4xrhTu3s",
        "published": "2026-12-17T15:46:15+00:00",
-       "views": 22,
+       "views": 20,
        "likes": 0,
        "comments": null
       },
@@ -1400,11 +1400,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 53,
+      "followers": 54,
       "views": 14360,
       "posts_count": 23,
-      "views_recent": 14078,
-      "likes_recent": 504,
+      "views_recent": 14097,
+      "likes_recent": 510,
       "comments_recent": 7
      },
      "posts": [
@@ -1422,8 +1422,8 @@
        "title": "3 سنن يوم الجمعة يغفل عنها كثيرون",
        "url": "https://youtube.com/shorts/2c17ayQ51bw",
        "published": "2026-12-20T09:01:28Z",
-       "views": 405,
-       "likes": 32,
+       "views": 414,
+       "likes": 37,
        "comments": 0
       },
       {
@@ -1431,7 +1431,7 @@
        "title": "سعد بن معاذ: الصحابي الذي اهتز لموته عرش الرحمن",
        "url": "https://youtube.com/shorts/BbvnQFTGQr8",
        "published": "2026-12-19T17:02:11Z",
-       "views": 1162,
+       "views": 1167,
        "likes": 60,
        "comments": 0
       },
@@ -1440,8 +1440,8 @@
        "title": "ماذا نقول عند نزول المطر؟ دعاء نبوي قصير",
        "url": "https://youtube.com/shorts/un7z5aJAkgc",
        "published": "2026-12-19T13:01:57Z",
-       "views": 524,
-       "likes": 34,
+       "views": 529,
+       "likes": 35,
        "comments": 0
       },
       {
@@ -4845,23 +4845,23 @@
     "followers": 13,
     "views": 25728,
     "posts_count": 36,
-    "views_recent": 19737,
+    "views_recent": 19739,
     "likes_recent": 104,
     "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 2,
-    "views": 1114,
-    "posts_count": 49,
-    "views_recent": 255,
+    "views": 1123,
+    "posts_count": 50,
+    "views_recent": 247,
     "likes_recent": 2,
     "comments_recent": 2
    },
    "Quran/instagram": {
     "followers": 65,
     "following": 0,
-    "posts_count": 67,
-    "likes_recent": 616,
+    "posts_count": 68,
+    "likes_recent": 592,
     "comments_recent": 1,
     "views_recent": null
    },
@@ -4883,7 +4883,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11675
+    "views_recent": 11673
    },
    "AI/youtube": {
     "followers": 7,
@@ -4894,11 +4894,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 53,
+    "followers": 54,
     "views": 14360,
     "posts_count": 23,
-    "views_recent": 14078,
-    "likes_recent": 504,
+    "views_recent": 14097,
+    "likes_recent": 510,
     "comments_recent": 7
    }
   }
