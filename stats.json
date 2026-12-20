@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:27:25+03:00",
+ "generated_at": "2026-12-20T16:27:28+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1403,18 +1403,27 @@
       "followers": 52,
       "views": 14360,
       "posts_count": 23,
-      "views_recent": 14381,
-      "likes_recent": 512,
+      "views_recent": 14073,
+      "likes_recent": 496,
       "comments_recent": 7
      },
      "posts": [
+      {
+       "id": "AHybf-MdmvU",
+       "title": "ماذا تقول إذا اشتكيت وجعًا في جسدك؟ رقية نبوية من سبع مرات",
+       "url": "https://youtube.com/shorts/AHybf-MdmvU",
+       "published": "2026-12-20T13:05:37Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "2c17ayQ51bw",
        "title": "3 سنن يوم الجمعة يغفل عنها كثيرون",
        "url": "https://youtube.com/shorts/2c17ayQ51bw",
        "published": "2026-12-20T09:01:28Z",
-       "views": 385,
-       "likes": 22,
+       "views": 405,
+       "likes": 25,
        "comments": 0
       },
       {
@@ -1422,7 +1431,7 @@
        "title": "سعد بن معاذ: الصحابي الذي اهتز لموته عرش الرحمن",
        "url": "https://youtube.com/shorts/BbvnQFTGQr8",
        "published": "2026-12-19T17:02:11Z",
-       "views": 1154,
+       "views": 1162,
        "likes": 60,
        "comments": 0
       },
@@ -1458,7 +1467,7 @@
        "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/CpLOXMWDLco",
        "published": "2026-12-18T09:45:07Z",
-       "views": 322,
+       "views": 329,
        "likes": 34,
        "comments": 1
       },
@@ -1577,15 +1586,6 @@
        "published": "2026-11-24T04:34:45Z",
        "views": 42,
        "likes": 1,
-       "comments": 0
-      },
-      {
-       "id": "R9Dh1mhutJY",
-       "title": "شو سر السواك لصحة الفم في الحديث؟ | Why did the Prophet ﷺ use the Siwak?",
-       "url": "https://youtube.com/shorts/R9Dh1mhutJY",
-       "published": "2026-11-23T04:32:32Z",
-       "views": 343,
-       "likes": 19,
        "comments": 0
       }
      ]
@@ -4897,8 +4897,8 @@
     "followers": 52,
     "views": 14360,
     "posts_count": 23,
-    "views_recent": 14381,
-    "likes_recent": 512,
+    "views_recent": 14073,
+    "likes_recent": 496,
     "comments_recent": 7
    }
   }
