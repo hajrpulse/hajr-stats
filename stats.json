@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:27:24+03:00",
+ "generated_at": "2026-12-21T00:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -220,12 +220,21 @@
      "totals": {
       "followers": 2,
       "views": 1123,
-      "posts_count": 50,
-      "views_recent": 255,
+      "posts_count": 51,
+      "views_recent": 258,
       "likes_recent": 2,
       "comments_recent": 2
      },
      "posts": [
+      {
+       "id": "PbP6XdIii6w",
+       "title": "تلاوة خاشعة «بسم الله الرحمن الرحيم تبرك الذى» | عبد الباسط عبد الصمد | سورة الملك (1-3) #Shorts",
+       "url": "https://youtube.com/shorts/PbP6XdIii6w",
+       "published": "2026-12-20T21:00:37Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "gCn5g1RKkMU",
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم الرحمن» | سورة الرحمن (1-10) - سعود الشريم #Shorts",
@@ -240,7 +249,7 @@
        "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم يس» | سورة يس (1-8) - عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/NDveHG21f3s",
        "published": "2026-12-19T21:00:44Z",
-       "views": 5,
+       "views": 6,
        "likes": 0,
        "comments": 0
       },
@@ -303,7 +312,7 @@
        "title": "سورة البقرة (110-112) بصوت سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/sumyAl-aVn8",
        "published": "2026-12-15T21:00:34Z",
-       "views": 26,
+       "views": 27,
        "likes": 0,
        "comments": 0
       },
@@ -339,7 +348,7 @@
        "title": "سورة البقرة (101) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/FhS0BITxbFU",
        "published": "2026-12-13T21:00:41Z",
-       "views": 8,
+       "views": 9,
        "likes": 0,
        "comments": 0
       },
@@ -396,15 +405,6 @@
        "views": 30,
        "likes": 0,
        "comments": 0
-      },
-      {
-       "id": "S30RTAaytaI",
-       "title": "سورة البقرة (85) بصوت محمد صديق المنشاوي #Shorts",
-       "url": "https://youtube.com/shorts/S30RTAaytaI",
-       "published": "2026-12-10T20:08:28Z",
-       "views": 0,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 65,
       "following": 0,
-      "posts_count": 68,
-      "likes_recent": 615,
+      "posts_count": 69,
+      "likes_recent": 607,
       "comments_recent": 1,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18663290770026918",
+       "title": "تلاوة خاشعة «بسم الله الرحمن الرحيم تبرك الذى» | عبد الباسط عبد الصمد | سورة الملك (1-3)\n\nسورة الملك — الآيات 1-3 | القا",
+       "url": "https://www.instagram.com/reel/DhL0eRIhXzO/",
+       "published": "2026-12-20T21:01:36+0000",
+       "type": "VIDEO",
+       "likes": 16,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18109066538564649",
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم الرحمن» | سورة الرحمن (1-10) - سعود الشريم\n\nسورة الرحمن — الآيات 1-10 | ا",
@@ -613,16 +623,6 @@
        "likes": 34,
        "comments": 1,
        "views": null
-      },
-      {
-       "id": "18076883204787596",
-       "title": "سورة البقرة (89) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 89\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصحف (quran-u",
-       "url": "https://www.instagram.com/reel/DgxbXSYukq1/",
-       "published": "2026-12-10T15:01:39+0000",
-       "type": "VIDEO",
-       "likes": 24,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18037860836914609",
+       "title": "تلاوة خاشعة «بسم الله الرحمن الرحيم تبرك الذى» | عبد الباسط عبد الصمد | سورة الملك (1-3)\n\nسورة الملك — الآيات 1-3 | القا",
+       "url": "https://www.threads.com/@hajrquran.official/post/DhL0mydBrOo",
+       "published": "2026-12-20T21:02:28+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18031694729928115",
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم الرحمن» | سورة الرحمن (1-10) - سعود الشريم\n\nسورة الرحمن — الآيات 1-10 | ا",
@@ -824,16 +834,6 @@
        "title": "سورة البقرة (90) بصوت ماهر المعيقلي\n\nسورة البقرة — الآيات 90\nالقارئ: ماهر المعيقلي\n\nالمصدر: نص المصحف (quran-uthmani) وا",
        "url": "https://www.threads.com/@hajrquran.official/post/Dg0ftyUgkyQ",
        "published": "2026-12-11T19:37:23+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "18487724119118863",
-       "title": "سورة البقرة (89) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 89\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصحف (quran-u",
-       "url": "https://www.threads.com/@hajrquran.official/post/Dgxbfjjhk0I",
-       "published": "2026-12-10T15:02:46+0000",
        "type": "VIDEO",
        "views": null,
        "likes": null,
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11679
+      "views_recent": 11682
      },
      "posts": [
       {
@@ -1086,7 +1086,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1465,
+       "views": 1466,
        "likes": 22,
        "comments": null
       },
@@ -1095,7 +1095,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 39,
+       "views": 41,
        "likes": 2,
        "comments": null
       },
@@ -1400,11 +1400,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 58,
+      "followers": 60,
       "views": 14900,
       "posts_count": 24,
-      "views_recent": 15222,
-      "likes_recent": 560,
+      "views_recent": 15389,
+      "likes_recent": 569,
       "comments_recent": 9
      },
      "posts": [
@@ -1413,8 +1413,8 @@
        "title": "قال له النبي ﷺ: أنت من أهل الجنة | ثابت بن قيس",
        "url": "https://youtube.com/shorts/FnHjiSwzDaY",
        "published": "2026-12-20T17:09:28Z",
-       "views": 687,
-       "likes": 41,
+       "views": 844,
+       "likes": 50,
        "comments": 2
       },
       {
@@ -1431,7 +1431,7 @@
        "title": "3 سنن يوم الجمعة يغفل عنها كثيرون",
        "url": "https://youtube.com/shorts/2c17ayQ51bw",
        "published": "2026-12-20T09:01:28Z",
-       "views": 821,
+       "views": 826,
        "likes": 44,
        "comments": 0
       },
@@ -1458,7 +1458,7 @@
        "title": "أحبّ أمواله إليه… أبو طلحة الأنصاري وبستان بيرحاء | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/2BoTlXx_WW0",
        "published": "2026-12-18T17:34:33Z",
-       "views": 160,
+       "views": 163,
        "likes": 11,
        "comments": 0
       },
@@ -1467,7 +1467,7 @@
        "title": "سُنّة صغيرة في كل شربة ماء: التنفس ثلاثاً خارج الإناء | صحيح مسلم والبخاري #shorts",
        "url": "https://youtube.com/shorts/BvfxUNyqO_k",
        "published": "2026-12-18T13:03:03Z",
-       "views": 226,
+       "views": 227,
        "likes": 17,
        "comments": 0
       },
@@ -1584,7 +1584,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 680,
+       "views": 681,
        "likes": 6,
        "comments": 0
       }
@@ -4899,6 +4899,68 @@
     "posts_count": 24,
     "views_recent": 15222,
     "likes_recent": 560,
+    "comments_recent": 9
+   }
+  },
+  "2026-12-21": {
+   "Pulse/youtube": {
+    "followers": 13,
+    "views": 25873,
+    "posts_count": 37,
+    "views_recent": 19262,
+    "likes_recent": 102,
+    "comments_recent": 3
+   },
+   "Quran/youtube": {
+    "followers": 2,
+    "views": 1123,
+    "posts_count": 51,
+    "views_recent": 258,
+    "likes_recent": 2,
+    "comments_recent": 2
+   },
+   "Quran/instagram": {
+    "followers": 65,
+    "following": 0,
+    "posts_count": 69,
+    "likes_recent": 607,
+    "comments_recent": 1,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 32,
+    "views": 4224,
+    "posts_count": 24,
+    "views_recent": 3698,
+    "likes_recent": 323,
+    "comments_recent": 2
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 64,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 11682
+   },
+   "AI/youtube": {
+    "followers": 7,
+    "views": 1932,
+    "posts_count": 22,
+    "views_recent": 1844,
+    "likes_recent": 23,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 60,
+    "views": 14900,
+    "posts_count": 24,
+    "views_recent": 15389,
+    "likes_recent": 569,
     "comments_recent": 9
    }
   }
