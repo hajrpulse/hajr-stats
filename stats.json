@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:27:25+03:00",
+ "generated_at": "2026-12-21T23:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1152,
       "posts_count": 52,
-      "views_recent": 252,
+      "views_recent": 253,
       "likes_recent": 3,
       "comments_recent": 2
      },
@@ -303,7 +303,7 @@
        "title": "سورة البقرة (114-115) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/SSqUaULt5QE",
        "published": "2026-12-16T21:00:39Z",
-       "views": 8,
+       "views": 9,
        "likes": 0,
        "comments": 0
       },
@@ -416,10 +416,10 @@
      ],
      "handle": "@hajrquran.official",
      "totals": {
-      "followers": 70,
+      "followers": 71,
       "following": 0,
       "posts_count": 70,
-      "likes_recent": 691,
+      "likes_recent": 748,
       "comments_recent": 0,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhNwOkdiYyB/",
        "published": "2026-12-21T15:02:58+0000",
        "type": "VIDEO",
-       "likes": 101,
+       "likes": 158,
        "comments": 0,
        "views": null
       },
@@ -1400,10 +1400,10 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 60,
+      "followers": 59,
       "views": 17308,
       "posts_count": 24,
-      "views_recent": 16112,
+      "views_recent": 16114,
       "likes_recent": 590,
       "comments_recent": 9
      },
@@ -1440,7 +1440,7 @@
        "title": "سعد بن معاذ: الصحابي الذي اهتز لموته عرش الرحمن",
        "url": "https://youtube.com/shorts/BbvnQFTGQr8",
        "published": "2026-12-19T17:02:11Z",
-       "views": 1228,
+       "views": 1230,
        "likes": 67,
        "comments": 0
       },
@@ -4915,15 +4915,15 @@
     "followers": 2,
     "views": 1152,
     "posts_count": 52,
-    "views_recent": 252,
+    "views_recent": 253,
     "likes_recent": 3,
     "comments_recent": 2
    },
    "Quran/instagram": {
-    "followers": 70,
+    "followers": 71,
     "following": 0,
     "posts_count": 70,
-    "likes_recent": 691,
+    "likes_recent": 748,
     "comments_recent": 0,
     "views_recent": null
    },
@@ -4956,10 +4956,10 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 60,
+    "followers": 59,
     "views": 17308,
     "posts_count": 24,
-    "views_recent": 16112,
+    "views_recent": 16114,
     "likes_recent": 590,
     "comments_recent": 9
    }
