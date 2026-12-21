@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:27:25+03:00",
+ "generated_at": "2026-12-21T21:27:31+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 13,
       "views": 26661,
       "posts_count": 37,
-      "views_recent": 19265,
+      "views_recent": 19210,
       "likes_recent": 102,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "مؤتة: الخدعة التي أنقذت جيش المسلمين",
        "url": "https://youtube.com/shorts/4k2evqdnLiM",
        "published": "2026-12-20T16:00:47Z",
-       "views": 796,
+       "views": 740,
        "likes": 5,
        "comments": 0
       },
@@ -99,7 +99,7 @@
        "title": "جالديران ١٥١٤: يوم رجحت كفة المدافع على الخيّالة #Shorts",
        "url": "https://youtube.com/shorts/WGiuR0I8Sck",
        "published": "2026-12-12T16:00:50Z",
-       "views": 1250,
+       "views": 1251,
        "likes": 6,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1152,
       "posts_count": 52,
-      "views_recent": 248,
+      "views_recent": 252,
       "likes_recent": 3,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "تلاوة خاشعة «بسم الله الرحمن الرحيم الر تلك» | مشاري راشد العفاسي | سورة يوسف (1-3) #Shorts",
        "url": "https://youtube.com/shorts/F_nklaStcdA",
        "published": "2026-12-21T15:01:04Z",
-       "views": 0,
+       "views": 3,
        "likes": 0,
        "comments": 0
       },
@@ -240,7 +240,7 @@
        "title": "تلاوة خاشعة «بسم الله الرحمن الرحيم تبرك الذى» | عبد الباسط عبد الصمد | سورة الملك (1-3) #Shorts",
        "url": "https://youtube.com/shorts/PbP6XdIii6w",
        "published": "2026-12-20T21:00:37Z",
-       "views": 7,
+       "views": 8,
        "likes": 1,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 67,
       "following": 0,
       "posts_count": 70,
-      "likes_recent": 592,
+      "likes_recent": 665,
       "comments_recent": 0,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhNwOkdiYyB/",
        "published": "2026-12-21T15:02:58+0000",
        "type": "VIDEO",
-       "likes": 2,
+       "likes": 75,
        "comments": 0,
        "views": null
       },
@@ -1401,10 +1401,10 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 60,
-      "views": 17073,
+      "views": 17308,
       "posts_count": 24,
-      "views_recent": 16054,
-      "likes_recent": 587,
+      "views_recent": 16112,
+      "likes_recent": 589,
       "comments_recent": 9
      },
      "posts": [
@@ -1413,7 +1413,7 @@
        "title": "قال له النبي ﷺ: أنت من أهل الجنة | ثابت بن قيس",
        "url": "https://youtube.com/shorts/FnHjiSwzDaY",
        "published": "2026-12-20T17:09:28Z",
-       "views": 1189,
+       "views": 1190,
        "likes": 51,
        "comments": 2
       },
@@ -1431,8 +1431,8 @@
        "title": "3 سنن يوم الجمعة يغفل عنها كثيرون",
        "url": "https://youtube.com/shorts/2c17ayQ51bw",
        "published": "2026-12-20T09:01:28Z",
-       "views": 1055,
-       "likes": 53,
+       "views": 1106,
+       "likes": 55,
        "comments": 0
       },
       {
@@ -1440,7 +1440,7 @@
        "title": "سعد بن معاذ: الصحابي الذي اهتز لموته عرش الرحمن",
        "url": "https://youtube.com/shorts/BbvnQFTGQr8",
        "published": "2026-12-19T17:02:11Z",
-       "views": 1224,
+       "views": 1228,
        "likes": 66,
        "comments": 0
       },
@@ -1449,7 +1449,7 @@
        "title": "ماذا نقول عند نزول المطر؟ دعاء نبوي قصير",
        "url": "https://youtube.com/shorts/un7z5aJAkgc",
        "published": "2026-12-19T13:01:57Z",
-       "views": 588,
+       "views": 590,
        "likes": 40,
        "comments": 0
       },
@@ -4907,7 +4907,7 @@
     "followers": 13,
     "views": 26661,
     "posts_count": 37,
-    "views_recent": 19265,
+    "views_recent": 19210,
     "likes_recent": 102,
     "comments_recent": 3
    },
@@ -4915,7 +4915,7 @@
     "followers": 2,
     "views": 1152,
     "posts_count": 52,
-    "views_recent": 248,
+    "views_recent": 252,
     "likes_recent": 3,
     "comments_recent": 2
    },
@@ -4923,7 +4923,7 @@
     "followers": 67,
     "following": 0,
     "posts_count": 70,
-    "likes_recent": 592,
+    "likes_recent": 665,
     "comments_recent": 0,
     "views_recent": null
    },
@@ -4957,10 +4957,10 @@
    },
    "Shifa/youtube": {
     "followers": 60,
-    "views": 17073,
+    "views": 17308,
     "posts_count": 24,
-    "views_recent": 16054,
-    "likes_recent": 587,
+    "views_recent": 16112,
+    "likes_recent": 589,
     "comments_recent": 9
    }
   }
