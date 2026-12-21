@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:27:41+03:00",
+ "generated_at": "2026-12-21T17:27:53+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,8 +221,8 @@
       "followers": 2,
       "views": 1137,
       "posts_count": 51,
-      "views_recent": 276,
-      "likes_recent": 4,
+      "views_recent": 277,
+      "likes_recent": 3,
       "comments_recent": 2
      },
      "posts": [
@@ -240,8 +240,8 @@
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم الرحمن» | سورة الرحمن (1-10) - سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/gCn5g1RKkMU",
        "published": "2026-12-20T15:00:30Z",
-       "views": 16,
-       "likes": 1,
+       "views": 17,
+       "likes": 0,
        "comments": 0
       },
       {
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11684
+      "views_recent": 11687
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ريجيم أبو حمزة! 🍰😂 | بيت أبو حمزة — شورت 06",
        "url": "https://youtube.com/shorts/2mB4xrhTu3s",
        "published": "2026-12-17T15:46:15+00:00",
-       "views": 25,
+       "views": 26,
        "likes": 0,
        "comments": null
       },
@@ -1140,7 +1140,7 @@
        "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
        "url": "https://youtube.com/shorts/uLKPXVYHdoE",
        "published": "2026-11-02T11:45:06+00:00",
-       "views": 2321,
+       "views": 2323,
        "likes": 30,
        "comments": null
       },
@@ -1403,8 +1403,8 @@
       "followers": 60,
       "views": 17073,
       "posts_count": 24,
-      "views_recent": 16045,
-      "likes_recent": 587,
+      "views_recent": 16049,
+      "likes_recent": 588,
       "comments_recent": 9
      },
      "posts": [
@@ -1413,7 +1413,7 @@
        "title": "قال له النبي ﷺ: أنت من أهل الجنة | ثابت بن قيس",
        "url": "https://youtube.com/shorts/FnHjiSwzDaY",
        "published": "2026-12-20T17:09:28Z",
-       "views": 1186,
+       "views": 1187,
        "likes": 52,
        "comments": 2
       },
@@ -1432,7 +1432,7 @@
        "url": "https://youtube.com/shorts/2c17ayQ51bw",
        "published": "2026-12-20T09:01:28Z",
        "views": 1055,
-       "likes": 52,
+       "likes": 53,
        "comments": 0
       },
       {
@@ -1449,7 +1449,7 @@
        "title": "ماذا نقول عند نزول المطر؟ دعاء نبوي قصير",
        "url": "https://youtube.com/shorts/un7z5aJAkgc",
        "published": "2026-12-19T13:01:57Z",
-       "views": 585,
+       "views": 588,
        "likes": 40,
        "comments": 0
       },
@@ -4915,8 +4915,8 @@
     "followers": 2,
     "views": 1137,
     "posts_count": 51,
-    "views_recent": 276,
-    "likes_recent": 4,
+    "views_recent": 277,
+    "likes_recent": 3,
     "comments_recent": 2
    },
    "Quran/instagram": {
@@ -4945,7 +4945,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11684
+    "views_recent": 11687
    },
    "AI/youtube": {
     "followers": 7,
@@ -4959,8 +4959,8 @@
     "followers": 60,
     "views": 17073,
     "posts_count": 24,
-    "views_recent": 16045,
-    "likes_recent": 587,
+    "views_recent": 16049,
+    "likes_recent": 588,
     "comments_recent": 9
    }
   }
