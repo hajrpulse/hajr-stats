@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T21:27:31+03:00",
+ "generated_at": "2026-12-21T22:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -416,10 +416,10 @@
      ],
      "handle": "@hajrquran.official",
      "totals": {
-      "followers": 67,
+      "followers": 70,
       "following": 0,
       "posts_count": 70,
-      "likes_recent": 665,
+      "likes_recent": 691,
       "comments_recent": 0,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhNwOkdiYyB/",
        "published": "2026-12-21T15:02:58+0000",
        "type": "VIDEO",
-       "likes": 75,
+       "likes": 101,
        "comments": 0,
        "views": null
       },
@@ -1404,7 +1404,7 @@
       "views": 17308,
       "posts_count": 24,
       "views_recent": 16112,
-      "likes_recent": 589,
+      "likes_recent": 590,
       "comments_recent": 9
      },
      "posts": [
@@ -1441,7 +1441,7 @@
        "url": "https://youtube.com/shorts/BbvnQFTGQr8",
        "published": "2026-12-19T17:02:11Z",
        "views": 1228,
-       "likes": 66,
+       "likes": 67,
        "comments": 0
       },
       {
@@ -4920,10 +4920,10 @@
     "comments_recent": 2
    },
    "Quran/instagram": {
-    "followers": 67,
+    "followers": 70,
     "following": 0,
     "posts_count": 70,
-    "likes_recent": 665,
+    "likes_recent": 691,
     "comments_recent": 0,
     "views_recent": null
    },
@@ -4960,7 +4960,7 @@
     "views": 17308,
     "posts_count": 24,
     "views_recent": 16112,
-    "likes_recent": 589,
+    "likes_recent": 590,
     "comments_recent": 9
    }
   }
