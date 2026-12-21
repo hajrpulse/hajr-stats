@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:27:23+03:00",
+ "generated_at": "2026-12-21T15:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 13,
       "views": 26661,
       "posts_count": 37,
-      "views_recent": 19261,
+      "views_recent": 19264,
       "likes_recent": 102,
       "comments_recent": 3
      },
@@ -45,7 +45,7 @@
        "title": "القسطنطينية ١٢٠٤: يوم اقتحم الصليبيون عاصمة بيزنطة | نبض هجر #Shorts",
        "url": "https://youtube.com/shorts/E0iVsAaTVPw",
        "published": "2026-12-18T17:34:46Z",
-       "views": 1229,
+       "views": 1231,
        "likes": 3,
        "comments": 0
       },
@@ -90,7 +90,7 @@
        "title": "مالطا ١٥٦٥: جزيرة صغيرة صمدت أمام أسطول ضخم #Shorts",
        "url": "https://youtube.com/shorts/dVjRV8zqpr0",
        "published": "2026-12-13T16:01:23Z",
-       "views": 1267,
+       "views": 1268,
        "likes": 4,
        "comments": 0
       },
@@ -221,8 +221,8 @@
       "followers": 2,
       "views": 1137,
       "posts_count": 51,
-      "views_recent": 274,
-      "likes_recent": 2,
+      "views_recent": 276,
+      "likes_recent": 4,
       "comments_recent": 2
      },
      "posts": [
@@ -231,8 +231,8 @@
        "title": "تلاوة خاشعة «بسم الله الرحمن الرحيم تبرك الذى» | عبد الباسط عبد الصمد | سورة الملك (1-3) #Shorts",
        "url": "https://youtube.com/shorts/PbP6XdIii6w",
        "published": "2026-12-20T21:00:37Z",
-       "views": 4,
-       "likes": 0,
+       "views": 6,
+       "likes": 1,
        "comments": 0
       },
       {
@@ -241,7 +241,7 @@
        "url": "https://youtube.com/shorts/gCn5g1RKkMU",
        "published": "2026-12-20T15:00:30Z",
        "views": 16,
-       "likes": 0,
+       "likes": 1,
        "comments": 0
       },
       {
@@ -1403,7 +1403,7 @@
       "followers": 60,
       "views": 17073,
       "posts_count": 24,
-      "views_recent": 16003,
+      "views_recent": 16005,
       "likes_recent": 585,
       "comments_recent": 9
      },
@@ -1440,7 +1440,7 @@
        "title": "سعد بن معاذ: الصحابي الذي اهتز لموته عرش الرحمن",
        "url": "https://youtube.com/shorts/BbvnQFTGQr8",
        "published": "2026-12-19T17:02:11Z",
-       "views": 1221,
+       "views": 1222,
        "likes": 66,
        "comments": 0
       },
@@ -1449,7 +1449,7 @@
        "title": "ماذا نقول عند نزول المطر؟ دعاء نبوي قصير",
        "url": "https://youtube.com/shorts/un7z5aJAkgc",
        "published": "2026-12-19T13:01:57Z",
-       "views": 584,
+       "views": 585,
        "likes": 40,
        "comments": 0
       },
@@ -4907,7 +4907,7 @@
     "followers": 13,
     "views": 26661,
     "posts_count": 37,
-    "views_recent": 19261,
+    "views_recent": 19264,
     "likes_recent": 102,
     "comments_recent": 3
    },
@@ -4915,8 +4915,8 @@
     "followers": 2,
     "views": 1137,
     "posts_count": 51,
-    "views_recent": 274,
-    "likes_recent": 2,
+    "views_recent": 276,
+    "likes_recent": 4,
     "comments_recent": 2
    },
    "Quran/instagram": {
@@ -4959,7 +4959,7 @@
     "followers": 60,
     "views": 17073,
     "posts_count": 24,
-    "views_recent": 16003,
+    "views_recent": 16005,
     "likes_recent": 585,
     "comments_recent": 9
    }
