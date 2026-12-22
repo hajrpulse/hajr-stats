@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T05:27:22+03:00",
+ "generated_at": "2026-12-22T06:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1152,
       "posts_count": 53,
-      "views_recent": 225,
+      "views_recent": 227,
       "likes_recent": 3,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "راحة نفسية مع سورة مريم (1-5) «بسم الله الرحمن الرحيم كهيعص» | أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/1wUmmWrMHVg",
        "published": "2026-12-21T21:00:44Z",
-       "views": 6,
+       "views": 8,
        "likes": 0,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 71,
       "following": 0,
       "posts_count": 71,
-      "likes_recent": 815,
+      "likes_recent": 816,
       "comments_recent": 0,
       "views_recent": null
      },
@@ -440,7 +440,7 @@
        "url": "https://www.instagram.com/reel/DhNwOkdiYyB/",
        "published": "2026-12-21T15:02:58+0000",
        "type": "VIDEO",
-       "likes": 277,
+       "likes": 278,
        "comments": 0,
        "views": null
       },
@@ -1403,7 +1403,7 @@
       "followers": 59,
       "views": 17308,
       "posts_count": 24,
-      "views_recent": 16155,
+      "views_recent": 16160,
       "likes_recent": 590,
       "comments_recent": 9
      },
@@ -1413,7 +1413,7 @@
        "title": "قال له النبي ﷺ: أنت من أهل الجنة | ثابت بن قيس",
        "url": "https://youtube.com/shorts/FnHjiSwzDaY",
        "published": "2026-12-20T17:09:28Z",
-       "views": 1191,
+       "views": 1192,
        "likes": 51,
        "comments": 2
       },
@@ -1440,7 +1440,7 @@
        "title": "سعد بن معاذ: الصحابي الذي اهتز لموته عرش الرحمن",
        "url": "https://youtube.com/shorts/BbvnQFTGQr8",
        "published": "2026-12-19T17:02:11Z",
-       "views": 1232,
+       "views": 1236,
        "likes": 67,
        "comments": 0
       },
@@ -4977,7 +4977,7 @@
     "followers": 2,
     "views": 1152,
     "posts_count": 53,
-    "views_recent": 225,
+    "views_recent": 227,
     "likes_recent": 3,
     "comments_recent": 2
    },
@@ -4985,7 +4985,7 @@
     "followers": 71,
     "following": 0,
     "posts_count": 71,
-    "likes_recent": 815,
+    "likes_recent": 816,
     "comments_recent": 0,
     "views_recent": null
    },
@@ -5021,7 +5021,7 @@
     "followers": 59,
     "views": 17308,
     "posts_count": 24,
-    "views_recent": 16155,
+    "views_recent": 16160,
     "likes_recent": 590,
     "comments_recent": 9
    }
