@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:27:23+03:00",
+ "generated_at": "2026-12-22T13:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 13,
       "views": 26613,
       "posts_count": 37,
-      "views_recent": 19213,
+      "views_recent": 19216,
       "likes_recent": 102,
       "comments_recent": 3
      },
@@ -189,7 +189,7 @@
        "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
        "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
        "published": "2026-11-25T16:00:33Z",
-       "views": 1291,
+       "views": 1294,
        "likes": 10,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1169,
       "posts_count": 53,
-      "views_recent": 241,
+      "views_recent": 243,
       "likes_recent": 3,
       "comments_recent": 2
      },
@@ -240,7 +240,7 @@
        "title": "تلاوة خاشعة «بسم الله الرحمن الرحيم الر تلك» | مشاري راشد العفاسي | سورة يوسف (1-3) #Shorts",
        "url": "https://youtube.com/shorts/F_nklaStcdA",
        "published": "2026-12-21T15:01:04Z",
-       "views": 11,
+       "views": 12,
        "likes": 0,
        "comments": 0
       },
@@ -312,7 +312,7 @@
        "title": "سورة البقرة (114-115) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/SSqUaULt5QE",
        "published": "2026-12-16T21:00:39Z",
-       "views": 9,
+       "views": 10,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11693
+      "views_recent": 11694
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "ريجيم أبو حمزة! 🍰😂 | بيت أبو حمزة — شورت 06",
        "url": "https://youtube.com/shorts/2mB4xrhTu3s",
        "published": "2026-12-17T15:46:15+00:00",
-       "views": 27,
+       "views": 28,
        "likes": 0,
        "comments": null
       },
@@ -1403,7 +1403,7 @@
       "followers": 59,
       "views": 17432,
       "posts_count": 24,
-      "views_recent": 16196,
+      "views_recent": 16198,
       "likes_recent": 590,
       "comments_recent": 9
      },
@@ -1440,7 +1440,7 @@
        "title": "سعد بن معاذ: الصحابي الذي اهتز لموته عرش الرحمن",
        "url": "https://youtube.com/shorts/BbvnQFTGQr8",
        "published": "2026-12-19T17:02:11Z",
-       "views": 1238,
+       "views": 1240,
        "likes": 67,
        "comments": 0
       },
@@ -4969,7 +4969,7 @@
     "followers": 13,
     "views": 26613,
     "posts_count": 37,
-    "views_recent": 19213,
+    "views_recent": 19216,
     "likes_recent": 102,
     "comments_recent": 3
    },
@@ -4977,7 +4977,7 @@
     "followers": 2,
     "views": 1169,
     "posts_count": 53,
-    "views_recent": 241,
+    "views_recent": 243,
     "likes_recent": 3,
     "comments_recent": 2
    },
@@ -5007,7 +5007,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11693
+    "views_recent": 11694
    },
    "AI/youtube": {
     "followers": 7,
@@ -5021,7 +5021,7 @@
     "followers": 59,
     "views": 17432,
     "posts_count": 24,
-    "views_recent": 16196,
+    "views_recent": 16198,
     "likes_recent": 590,
     "comments_recent": 9
    }
