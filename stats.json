@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:27:32+03:00",
+ "generated_at": "2026-12-22T21:27:32+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -219,9 +219,9 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 2,
-      "views": 1169,
+      "views": 1201,
       "posts_count": 54,
-      "views_recent": 246,
+      "views_recent": 252,
       "likes_recent": 3,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "«بسم الله الرحمن الرحيم طه» | سورة طه (1-6) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/0Koub3G30xw",
        "published": "2026-12-22T15:00:46Z",
-       "views": 0,
+       "views": 1,
        "likes": 0,
        "comments": 0
       },
@@ -240,7 +240,7 @@
        "title": "راحة نفسية مع سورة مريم (1-5) «بسم الله الرحمن الرحيم كهيعص» | أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/1wUmmWrMHVg",
        "published": "2026-12-21T21:00:44Z",
-       "views": 23,
+       "views": 25,
        "likes": 0,
        "comments": 0
       },
@@ -249,7 +249,7 @@
        "title": "تلاوة خاشعة «بسم الله الرحمن الرحيم الر تلك» | مشاري راشد العفاسي | سورة يوسف (1-3) #Shorts",
        "url": "https://youtube.com/shorts/F_nklaStcdA",
        "published": "2026-12-21T15:01:04Z",
-       "views": 12,
+       "views": 15,
        "likes": 0,
        "comments": 0
       },
@@ -258,7 +258,7 @@
        "title": "تلاوة خاشعة «بسم الله الرحمن الرحيم تبرك الذى» | عبد الباسط عبد الصمد | سورة الملك (1-3) #Shorts",
        "url": "https://youtube.com/shorts/PbP6XdIii6w",
        "published": "2026-12-20T21:00:37Z",
-       "views": 12,
+       "views": 11,
        "likes": 1,
        "comments": 0
       },
@@ -375,7 +375,7 @@
        "title": "سورة البقرة (101) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/FhS0BITxbFU",
        "published": "2026-12-13T21:00:41Z",
-       "views": 10,
+       "views": 11,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11696
+      "views_recent": 11697
      },
      "posts": [
       {
@@ -1095,7 +1095,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 42,
+       "views": 43,
        "likes": 2,
        "comments": null
       },
@@ -1403,7 +1403,7 @@
       "followers": 59,
       "views": 17514,
       "posts_count": 24,
-      "views_recent": 16236,
+      "views_recent": 16242,
       "likes_recent": 590,
       "comments_recent": 9
      },
@@ -1431,7 +1431,7 @@
        "title": "3 سنن يوم الجمعة يغفل عنها كثيرون",
        "url": "https://youtube.com/shorts/2c17ayQ51bw",
        "published": "2026-12-20T09:01:28Z",
-       "views": 1191,
+       "views": 1194,
        "likes": 55,
        "comments": 0
       },
@@ -1584,7 +1584,7 @@
        "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
        "url": "https://youtube.com/shorts/8aZfiTgmWNI",
        "published": "2026-11-25T04:34:36Z",
-       "views": 684,
+       "views": 687,
        "likes": 6,
        "comments": 0
       }
@@ -4975,9 +4975,9 @@
    },
    "Quran/youtube": {
     "followers": 2,
-    "views": 1169,
+    "views": 1201,
     "posts_count": 54,
-    "views_recent": 246,
+    "views_recent": 252,
     "likes_recent": 3,
     "comments_recent": 2
    },
@@ -5007,7 +5007,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11696
+    "views_recent": 11697
    },
    "AI/youtube": {
     "followers": 7,
@@ -5021,7 +5021,7 @@
     "followers": 59,
     "views": 17514,
     "posts_count": 24,
-    "views_recent": 16236,
+    "views_recent": 16242,
     "likes_recent": 590,
     "comments_recent": 9
    }
