@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:27:24+03:00",
+ "generated_at": "2026-12-22T10:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,7 +15,7 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 13,
-      "views": 26661,
+      "views": 26613,
       "posts_count": 37,
       "rss_error": "rss feed unavailable",
       "views_recent": 19213,
@@ -220,10 +220,10 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 2,
-      "views": 1152,
+      "views": 1169,
       "posts_count": 53,
       "rss_error": "rss feed unavailable",
-      "views_recent": 232,
+      "views_recent": 238,
       "likes_recent": 3,
       "comments_recent": 2
      },
@@ -233,7 +233,7 @@
        "title": "راحة نفسية مع سورة مريم (1-5) «بسم الله الرحمن الرحيم كهيعص» | أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/1wUmmWrMHVg",
        "published": "2026-12-21T21:00:44Z",
-       "views": 8,
+       "views": 14,
        "likes": 0,
        "comments": 0
       },
@@ -1297,7 +1297,7 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 59,
-      "views": 17308,
+      "views": 17432,
       "posts_count": 24,
       "rss_error": "rss feed unavailable",
       "views_recent": 16180,
@@ -4864,7 +4864,7 @@
   "2026-12-22": {
    "Pulse/youtube": {
     "followers": 13,
-    "views": 26661,
+    "views": 26613,
     "posts_count": 37,
     "rss_error": "rss feed unavailable",
     "views_recent": 19213,
@@ -4873,10 +4873,10 @@
    },
    "Quran/youtube": {
     "followers": 2,
-    "views": 1152,
+    "views": 1169,
     "posts_count": 53,
     "rss_error": "rss feed unavailable",
-    "views_recent": 232,
+    "views_recent": 238,
     "likes_recent": 3,
     "comments_recent": 2
    },
@@ -4921,7 +4921,7 @@
    },
    "Shifa/youtube": {
     "followers": 59,
-    "views": 17308,
+    "views": 17432,
     "posts_count": 24,
     "rss_error": "rss feed unavailable",
     "views_recent": 16180,
