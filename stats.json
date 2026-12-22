@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:27:27+03:00",
+ "generated_at": "2026-12-22T18:27:32+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,10 +15,10 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 13,
-      "views": 26613,
+      "views": 26616,
       "posts_count": 37,
       "views_recent": 19219,
-      "likes_recent": 102,
+      "likes_recent": 103,
       "comments_recent": 3
      },
      "posts": [
@@ -28,7 +28,7 @@
        "url": "https://youtube.com/shorts/4k2evqdnLiM",
        "published": "2026-12-20T16:00:47Z",
        "views": 743,
-       "likes": 5,
+       "likes": 6,
        "comments": 0
       },
       {
@@ -220,12 +220,21 @@
      "totals": {
       "followers": 2,
       "views": 1169,
-      "posts_count": 53,
-      "views_recent": 252,
+      "posts_count": 54,
+      "views_recent": 246,
       "likes_recent": 3,
       "comments_recent": 2
      },
      "posts": [
+      {
+       "id": "0Koub3G30xw",
+       "title": "«بسم الله الرحمن الرحيم طه» | سورة طه (1-6) بصوت محمود خليل الحصري #Shorts",
+       "url": "https://youtube.com/shorts/0Koub3G30xw",
+       "published": "2026-12-22T15:00:46Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "1wUmmWrMHVg",
        "title": "راحة نفسية مع سورة مريم (1-5) «بسم الله الرحمن الرحيم كهيعص» | أحمد بن علي العجمي #Shorts",
@@ -396,15 +405,6 @@
        "views": 8,
        "likes": 0,
        "comments": 0
-      },
-      {
-       "id": "xHBKd9LpMKw",
-       "title": "سورة البقرة (93-95) بصوت سعود الشريم #Shorts",
-       "url": "https://youtube.com/shorts/xHBKd9LpMKw",
-       "published": "2026-12-11T21:00:35Z",
-       "views": 6,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 71,
       "following": 0,
-      "posts_count": 71,
-      "likes_recent": 822,
+      "posts_count": 72,
+      "likes_recent": 778,
       "comments_recent": 0,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18122977279802505",
+       "title": "«بسم الله الرحمن الرحيم طه» | سورة طه (1-6) بصوت محمود خليل الحصري\n\nسورة طه — الآيات 1-6 | القارئ: محمود خليل الحصري\nتلا",
+       "url": "https://www.instagram.com/reel/DhQU-S-B4pW/",
+       "published": "2026-12-22T15:02:36+0000",
+       "type": "VIDEO",
+       "likes": 0,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18083109143409575",
        "title": "راحة نفسية مع سورة مريم (1-5) «بسم الله الرحمن الرحيم كهيعص» | أحمد بن علي العجمي\n\nسورة مريم — الآيات 1-5 | القارئ: أحمد",
@@ -613,16 +623,6 @@
        "likes": 24,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18137956585781637",
-       "title": "سورة البقرة (93-95) بصوت سعود الشريم\n\nسورة البقرة — الآيات 93-95\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
-       "url": "https://www.instagram.com/reel/Dg0pVKzuAdp/",
-       "published": "2026-12-11T21:01:45+0000",
-       "type": "VIDEO",
-       "likes": 44,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18029564213926873",
+       "title": "«بسم الله الرحمن الرحيم طه» | سورة طه (1-6) بصوت محمود خليل الحصري\n\nسورة طه — الآيات 1-6 | القارئ: محمود خليل الحصري\n▶️ ",
+       "url": "https://www.threads.com/@hajrquran.official/post/DhQVHObCh2X",
+       "published": "2026-12-22T15:03:55+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18137978092689040",
        "title": "راحة نفسية مع سورة مريم (1-5) «بسم الله الرحمن الرحيم كهيعص» | أحمد بن علي العجمي\n\nسورة مريم — الآيات 1-5 | القارئ: أحمد",
@@ -824,16 +834,6 @@
        "title": "سورة البقرة (96) بصوت عبد الباسط عبد الصمد\n\nسورة البقرة — الآيات 96\nالقارئ: عبد الباسط عبد الصمد\n\nالمصدر: نص المصحف (qur",
        "url": "https://www.threads.com/@hajrquran.official/post/Dg2lEr1xAsj",
        "published": "2026-12-12T15:02:59+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "18128450174516480",
-       "title": "سورة البقرة (93-95) بصوت سعود الشريم\n\nسورة البقرة — الآيات 93-95\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthmani) ",
-       "url": "https://www.threads.com/@hajrquran.official/post/Dg0pmGwhLRL",
-       "published": "2026-12-11T21:03:44+0000",
        "type": "VIDEO",
        "views": null,
        "likes": null,
@@ -1401,7 +1401,7 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 59,
-      "views": 17432,
+      "views": 17514,
       "posts_count": 24,
       "views_recent": 16236,
       "likes_recent": 590,
@@ -4967,25 +4967,25 @@
   "2026-12-22": {
    "Pulse/youtube": {
     "followers": 13,
-    "views": 26613,
+    "views": 26616,
     "posts_count": 37,
     "views_recent": 19219,
-    "likes_recent": 102,
+    "likes_recent": 103,
     "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 2,
     "views": 1169,
-    "posts_count": 53,
-    "views_recent": 252,
+    "posts_count": 54,
+    "views_recent": 246,
     "likes_recent": 3,
     "comments_recent": 2
    },
    "Quran/instagram": {
     "followers": 71,
     "following": 0,
-    "posts_count": 71,
-    "likes_recent": 822,
+    "posts_count": 72,
+    "likes_recent": 778,
     "comments_recent": 0,
     "views_recent": null
    },
@@ -5019,7 +5019,7 @@
    },
    "Shifa/youtube": {
     "followers": 59,
-    "views": 17432,
+    "views": 17514,
     "posts_count": 24,
     "views_recent": 16236,
     "likes_recent": 590,
