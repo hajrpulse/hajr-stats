@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T04:27:22+03:00",
+ "generated_at": "2026-12-22T05:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11690
+      "views_recent": 11691
      },
      "posts": [
       {
@@ -1176,7 +1176,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 251,
+       "views": 252,
        "likes": 13,
        "comments": null
       }
@@ -1403,7 +1403,7 @@
       "followers": 59,
       "views": 17308,
       "posts_count": 24,
-      "views_recent": 16153,
+      "views_recent": 16155,
       "likes_recent": 590,
       "comments_recent": 9
      },
@@ -1431,7 +1431,7 @@
        "title": "3 سنن يوم الجمعة يغفل عنها كثيرون",
        "url": "https://youtube.com/shorts/2c17ayQ51bw",
        "published": "2026-12-20T09:01:28Z",
-       "views": 1138,
+       "views": 1140,
        "likes": 55,
        "comments": 0
       },
@@ -5007,7 +5007,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11690
+    "views_recent": 11691
    },
    "AI/youtube": {
     "followers": 7,
@@ -5021,7 +5021,7 @@
     "followers": 59,
     "views": 17308,
     "posts_count": 24,
-    "views_recent": 16153,
+    "views_recent": 16155,
     "likes_recent": 590,
     "comments_recent": 9
    }
