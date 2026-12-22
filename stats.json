@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:27:22+03:00",
+ "generated_at": "2026-12-23T02:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1201,
       "posts_count": 55,
-      "views_recent": 254,
+      "views_recent": 255,
       "likes_recent": 3,
       "comments_recent": 2
      },
@@ -366,7 +366,7 @@
        "title": "سورة البقرة (105-107) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/0suhEleio8Q",
        "published": "2026-12-14T21:00:51Z",
-       "views": 17,
+       "views": 18,
        "likes": 0,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 71,
       "following": 0,
       "posts_count": 73,
-      "likes_recent": 791,
+      "likes_recent": 792,
       "comments_recent": 0,
       "views_recent": null
      },
@@ -440,7 +440,7 @@
        "url": "https://www.instagram.com/reel/DhQU-S-B4pW/",
        "published": "2026-12-22T15:02:36+0000",
        "type": "VIDEO",
-       "likes": 0,
+       "likes": 1,
        "comments": 0,
        "views": null
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11699
+      "views_recent": 11700
      },
      "posts": [
       {
@@ -1095,7 +1095,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 45,
+       "views": 46,
        "likes": 2,
        "comments": null
       },
@@ -1403,7 +1403,7 @@
       "followers": 59,
       "views": 17514,
       "posts_count": 24,
-      "views_recent": 16253,
+      "views_recent": 16254,
       "likes_recent": 591,
       "comments_recent": 9
      },
@@ -1458,7 +1458,7 @@
        "title": "أحبّ أمواله إليه… أبو طلحة الأنصاري وبستان بيرحاء | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/2BoTlXx_WW0",
        "published": "2026-12-18T17:34:33Z",
-       "views": 167,
+       "views": 168,
        "likes": 11,
        "comments": 0
       },
@@ -5039,7 +5039,7 @@
     "followers": 2,
     "views": 1201,
     "posts_count": 55,
-    "views_recent": 254,
+    "views_recent": 255,
     "likes_recent": 3,
     "comments_recent": 2
    },
@@ -5047,7 +5047,7 @@
     "followers": 71,
     "following": 0,
     "posts_count": 73,
-    "likes_recent": 791,
+    "likes_recent": 792,
     "comments_recent": 0,
     "views_recent": null
    },
@@ -5069,7 +5069,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11699
+    "views_recent": 11700
    },
    "AI/youtube": {
     "followers": 7,
@@ -5083,7 +5083,7 @@
     "followers": 59,
     "views": 17514,
     "posts_count": 24,
-    "views_recent": 16253,
+    "views_recent": 16254,
     "likes_recent": 591,
     "comments_recent": 9
    }
