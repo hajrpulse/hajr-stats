@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:27:27+03:00",
+ "generated_at": "2026-12-23T18:27:35+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -220,12 +220,21 @@
      "totals": {
       "followers": 2,
       "views": 1227,
-      "posts_count": 55,
-      "views_recent": 275,
+      "posts_count": 56,
+      "views_recent": 268,
       "likes_recent": 3,
       "comments_recent": 2
      },
      "posts": [
+      {
+       "id": "XpMTSN9AQA4",
+       "title": "راحة نفسية مع سورة ال عمران (1-5) «بسم الله الرحمن الرحيم الم» | ماهر المعيقلي #Shorts",
+       "url": "https://youtube.com/shorts/XpMTSN9AQA4",
+       "published": "2026-12-23T15:00:49Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "xXqAsHauJSk",
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الواقعة (1-10) - محمد صديق المنشاوي #Shorts",
@@ -396,15 +405,6 @@
        "views": 10,
        "likes": 0,
        "comments": 0
-      },
-      {
-       "id": "0rfDuIlp-Is",
-       "title": "سورة البقرة (97-98) بصوت مشاري راشد العفاسي #Shorts",
-       "url": "https://youtube.com/shorts/0rfDuIlp-Is",
-       "published": "2026-12-12T21:00:43Z",
-       "views": 7,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 71,
       "following": 0,
-      "posts_count": 73,
-      "likes_recent": 793,
+      "posts_count": 74,
+      "likes_recent": 758,
       "comments_recent": 0,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "17877010842649125",
+       "title": "راحة نفسية مع سورة ال عمران (1-5) «بسم الله الرحمن الرحيم الم» | ماهر المعيقلي\n\nسورة ال عمران — الآيات 1-5 | القارئ: ماه",
+       "url": "https://www.instagram.com/reel/DhS5qgYs7cH/",
+       "published": "2026-12-23T15:01:40+0000",
+       "type": "VIDEO",
+       "likes": 4,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18147839185720186",
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الواقعة (1-10) - محمد صديق المنشاوي\n\nسورة الواقعة — الآيات 1-10 |",
@@ -613,16 +623,6 @@
        "likes": 3,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18173830156469223",
-       "title": "سورة البقرة (97-98) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 97-98\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصحف (q",
-       "url": "https://www.instagram.com/reel/Dg3OHWrNkOx/",
-       "published": "2026-12-12T21:01:19+0000",
-       "type": "VIDEO",
-       "likes": 39,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18107053655536737",
+       "title": "راحة نفسية مع سورة ال عمران (1-5) «بسم الله الرحمن الرحيم الم» | ماهر المعيقلي\n\nسورة ال عمران — الآيات 1-5 | القارئ: ماه",
+       "url": "https://www.threads.com/@hajrquran.official/post/DhS50E1Qho5",
+       "published": "2026-12-23T15:02:57+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18009564009006173",
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الواقعة (1-10) - محمد صديق المنشاوي\n\nسورة الواقعة — الآيات 1-10 |",
@@ -824,16 +834,6 @@
        "title": "سورة البقرة (99-100) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 99-100\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف ",
        "url": "https://www.threads.com/@hajrquran.official/post/Dg5J1h1u5ON",
        "published": "2026-12-13T15:02:25+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "18141595915648201",
-       "title": "سورة البقرة (97-98) بصوت مشاري راشد العفاسي\n\nسورة البقرة — الآيات 97-98\nالقارئ: مشاري راشد العفاسي\n\nالمصدر: نص المصحف (q",
-       "url": "https://www.threads.com/@hajrquran.official/post/Dg3ONV2pIbl",
-       "published": "2026-12-12T21:02:08+0000",
        "type": "VIDEO",
        "views": null,
        "likes": null,
@@ -5038,16 +5038,16 @@
    "Quran/youtube": {
     "followers": 2,
     "views": 1227,
-    "posts_count": 55,
-    "views_recent": 275,
+    "posts_count": 56,
+    "views_recent": 268,
     "likes_recent": 3,
     "comments_recent": 2
    },
    "Quran/instagram": {
     "followers": 71,
     "following": 0,
-    "posts_count": 73,
-    "likes_recent": 793,
+    "posts_count": 74,
+    "likes_recent": 758,
     "comments_recent": 0,
     "views_recent": null
    },
