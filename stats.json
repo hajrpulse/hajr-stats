@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:27:24+03:00",
+ "generated_at": "2026-12-23T10:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,6 @@
       "followers": 2,
       "views": 1227,
       "posts_count": 55,
-      "rss_error": "rss feed unavailable",
       "views_recent": 269,
       "likes_recent": 3,
       "comments_recent": 2
@@ -4935,7 +4934,6 @@
     "followers": 2,
     "views": 1227,
     "posts_count": 55,
-    "rss_error": "rss feed unavailable",
     "views_recent": 269,
     "likes_recent": 3,
     "comments_recent": 2
