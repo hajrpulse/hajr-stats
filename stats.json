@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:27:49+03:00",
+ "generated_at": "2026-12-23T21:30:45+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -214,197 +214,152 @@
      "platform": "youtube",
      "handle": "@HAJRTilawat",
      "status": "ok",
-     "missing": [],
-     "source": "public_page+rss+oauth",
+     "missing": [
+      "oauth_stats: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
+     ],
+     "source": "public_page+rss",
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 2,
-      "views": 1242,
-      "posts_count": 56,
-      "views_recent": 271,
-      "likes_recent": 3,
-      "comments_recent": 2
+      "views": null,
+      "posts_count": null,
+      "views_recent": 221
      },
      "posts": [
       {
        "id": "XpMTSN9AQA4",
        "title": "راحة نفسية مع سورة ال عمران (1-5) «بسم الله الرحمن الرحيم الم» | ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/XpMTSN9AQA4",
-       "published": "2026-12-23T15:00:49Z",
-       "views": 2,
+       "published": "2026-12-23T15:00:49+00:00",
+       "views": 1,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "xXqAsHauJSk",
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الواقعة (1-10) - محمد صديق المنشاوي #Shorts",
        "url": "https://youtube.com/shorts/xXqAsHauJSk",
-       "published": "2026-12-22T21:00:50Z",
+       "published": "2026-12-22T21:00:50+00:00",
        "views": 2,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "0Koub3G30xw",
        "title": "«بسم الله الرحمن الرحيم طه» | سورة طه (1-6) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/0Koub3G30xw",
-       "published": "2026-12-22T15:00:46Z",
+       "published": "2026-12-22T15:00:46+00:00",
        "views": 9,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "1wUmmWrMHVg",
        "title": "راحة نفسية مع سورة مريم (1-5) «بسم الله الرحمن الرحيم كهيعص» | أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/1wUmmWrMHVg",
-       "published": "2026-12-21T21:00:44Z",
+       "published": "2026-12-21T21:00:44+00:00",
        "views": 36,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "F_nklaStcdA",
        "title": "تلاوة خاشعة «بسم الله الرحمن الرحيم الر تلك» | مشاري راشد العفاسي | سورة يوسف (1-3) #Shorts",
        "url": "https://youtube.com/shorts/F_nklaStcdA",
-       "published": "2026-12-21T15:01:04Z",
+       "published": "2026-12-21T15:01:04+00:00",
        "views": 21,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "PbP6XdIii6w",
        "title": "تلاوة خاشعة «بسم الله الرحمن الرحيم تبرك الذى» | عبد الباسط عبد الصمد | سورة الملك (1-3) #Shorts",
        "url": "https://youtube.com/shorts/PbP6XdIii6w",
-       "published": "2026-12-20T21:00:37Z",
+       "published": "2026-12-20T21:00:37+00:00",
        "views": 13,
        "likes": 1,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "gCn5g1RKkMU",
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم الرحمن» | سورة الرحمن (1-10) - سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/gCn5g1RKkMU",
-       "published": "2026-12-20T15:00:30Z",
+       "published": "2026-12-20T15:00:30+00:00",
        "views": 22,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "NDveHG21f3s",
        "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم يس» | سورة يس (1-8) - عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/NDveHG21f3s",
-       "published": "2026-12-19T21:00:44Z",
+       "published": "2026-12-19T21:00:44+00:00",
        "views": 8,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "kzDfUUVDdyI",
        "title": "«بسم الله الرحمن الرحيم الحمد لله» | سورة الكهف (1-6) بصوت ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/kzDfUUVDdyI",
-       "published": "2026-12-18T21:00:39Z",
+       "published": "2026-12-18T21:00:39+00:00",
        "views": 23,
        "likes": 1,
-       "comments": 2
+       "comments": null
       },
       {
        "id": "VunK31Rq3eI",
        "title": "تلاوة خاشعة «إنا أرسلنك بالحق بشيرا ونذيرا ولا» | محمد صديق المنشاوي | سورة البقرة (119-120) #Shorts",
        "url": "https://youtube.com/shorts/VunK31Rq3eI",
-       "published": "2026-12-18T15:00:38Z",
+       "published": "2026-12-18T15:00:38+00:00",
        "views": 0,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "ZS2HZ5GRYuA",
        "title": "سورة البقرة (118) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/ZS2HZ5GRYuA",
-       "published": "2026-12-17T21:00:46Z",
+       "published": "2026-12-17T21:00:46+00:00",
        "views": 24,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "UQBOr70ODyA",
        "title": "سورة البقرة (116-117) بصوت أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/UQBOr70ODyA",
-       "published": "2026-12-17T15:00:30Z",
+       "published": "2026-12-17T15:00:30+00:00",
        "views": 21,
        "likes": 1,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "SSqUaULt5QE",
        "title": "سورة البقرة (114-115) بصوت مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/SSqUaULt5QE",
-       "published": "2026-12-16T21:00:39Z",
+       "published": "2026-12-16T21:00:39+00:00",
        "views": 10,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "B2hsZLoJbZA",
        "title": "سورة البقرة (113) بصوت عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/B2hsZLoJbZA",
-       "published": "2026-12-16T15:00:41Z",
+       "published": "2026-12-16T15:00:41+00:00",
        "views": 3,
        "likes": 0,
-       "comments": 0
+       "comments": null
       },
       {
        "id": "sumyAl-aVn8",
        "title": "سورة البقرة (110-112) بصوت سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/sumyAl-aVn8",
-       "published": "2026-12-15T21:00:34Z",
+       "published": "2026-12-15T21:00:34+00:00",
        "views": 28,
        "likes": 0,
-       "comments": 0
-      },
-      {
-       "id": "elToZLfu2Uc",
-       "title": "سورة البقرة (108-109) بصوت عبد الرحمن السديس #Shorts",
-       "url": "https://youtube.com/shorts/elToZLfu2Uc",
-       "published": "2026-12-15T15:00:43Z",
-       "views": 7,
-       "likes": 0,
-       "comments": 0
-      },
-      {
-       "id": "0suhEleio8Q",
-       "title": "سورة البقرة (105-107) بصوت ماهر المعيقلي #Shorts",
-       "url": "https://youtube.com/shorts/0suhEleio8Q",
-       "published": "2026-12-14T21:00:51Z",
-       "views": 18,
-       "likes": 0,
-       "comments": 0
-      },
-      {
-       "id": "JUe453G0eII",
-       "title": "سورة البقرة (103-104) بصوت محمد صديق المنشاوي #Shorts",
-       "url": "https://youtube.com/shorts/JUe453G0eII",
-       "published": "2026-12-14T15:00:51Z",
-       "views": 3,
-       "likes": 0,
-       "comments": 0
-      },
-      {
-       "id": "FhS0BITxbFU",
-       "title": "سورة البقرة (101) بصوت محمود خليل الحصري #Shorts",
-       "url": "https://youtube.com/shorts/FhS0BITxbFU",
-       "published": "2026-12-13T21:00:41Z",
-       "views": 11,
-       "likes": 0,
-       "comments": 0
-      },
-      {
-       "id": "YWEvaZs0Ls0",
-       "title": "سورة البقرة (99-100) بصوت أحمد بن علي العجمي #Shorts",
-       "url": "https://youtube.com/shorts/YWEvaZs0Ls0",
-       "published": "2026-12-13T15:00:45Z",
-       "views": 10,
-       "likes": 0,
-       "comments": 0
+       "comments": null
       }
      ]
     },
@@ -419,7 +374,7 @@
       "followers": 74,
       "following": 0,
       "posts_count": 74,
-      "likes_recent": 984,
+      "likes_recent": 987,
       "comments_recent": 1,
       "views_recent": null
      },
@@ -430,7 +385,7 @@
        "url": "https://www.instagram.com/reel/DhS5qgYs7cH/",
        "published": "2026-12-23T15:01:40+0000",
        "type": "VIDEO",
-       "likes": 230,
+       "likes": 233,
        "comments": 1,
        "views": null
       },
@@ -1403,7 +1358,7 @@
       "followers": 59,
       "views": 17537,
       "posts_count": 24,
-      "views_recent": 16265,
+      "views_recent": 16266,
       "likes_recent": 593,
       "comments_recent": 9
      },
@@ -1413,7 +1368,7 @@
        "title": "قال له النبي ﷺ: أنت من أهل الجنة | ثابت بن قيس",
        "url": "https://youtube.com/shorts/FnHjiSwzDaY",
        "published": "2026-12-20T17:09:28Z",
-       "views": 1217,
+       "views": 1218,
        "likes": 52,
        "comments": 2
       },
@@ -5037,17 +4992,15 @@
    },
    "Quran/youtube": {
     "followers": 2,
-    "views": 1242,
-    "posts_count": 56,
-    "views_recent": 271,
-    "likes_recent": 3,
-    "comments_recent": 2
+    "views": null,
+    "posts_count": null,
+    "views_recent": 221
    },
    "Quran/instagram": {
     "followers": 74,
     "following": 0,
     "posts_count": 74,
-    "likes_recent": 984,
+    "likes_recent": 987,
     "comments_recent": 1,
     "views_recent": null
    },
@@ -5083,7 +5036,7 @@
     "followers": 59,
     "views": 17537,
     "posts_count": 24,
-    "views_recent": 16265,
+    "views_recent": 16266,
     "likes_recent": 593,
     "comments_recent": 9
    }
