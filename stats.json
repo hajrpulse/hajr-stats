@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T15:27:26+03:00",
+ "generated_at": "2026-12-23T16:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1404,7 +1404,7 @@
       "views": 17531,
       "posts_count": 24,
       "views_recent": 16260,
-      "likes_recent": 592,
+      "likes_recent": 593,
       "comments_recent": 9
      },
      "posts": [
@@ -1450,7 +1450,7 @@
        "url": "https://youtube.com/shorts/un7z5aJAkgc",
        "published": "2026-12-19T13:01:57Z",
        "views": 598,
-       "likes": 41,
+       "likes": 42,
        "comments": 0
       },
       {
@@ -5084,7 +5084,7 @@
     "views": 17531,
     "posts_count": 24,
     "views_recent": 16260,
-    "likes_recent": 592,
+    "likes_recent": 593,
     "comments_recent": 9
    }
   }
