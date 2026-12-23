@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T04:27:21+03:00",
+ "generated_at": "2026-12-23T05:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1201,
       "posts_count": 55,
-      "views_recent": 265,
+      "views_recent": 267,
       "likes_recent": 3,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الواقعة (1-10) - محمد صديق المنشاوي #Shorts",
        "url": "https://youtube.com/shorts/xXqAsHauJSk",
        "published": "2026-12-22T21:00:50Z",
-       "views": 0,
+       "views": 2,
        "likes": 0,
        "comments": 0
       },
@@ -1403,7 +1403,7 @@
       "followers": 59,
       "views": 17514,
       "posts_count": 24,
-      "views_recent": 16256,
+      "views_recent": 16253,
       "likes_recent": 592,
       "comments_recent": 9
      },
@@ -1440,7 +1440,7 @@
        "title": "سعد بن معاذ: الصحابي الذي اهتز لموته عرش الرحمن",
        "url": "https://youtube.com/shorts/BbvnQFTGQr8",
        "published": "2026-12-19T17:02:11Z",
-       "views": 1241,
+       "views": 1238,
        "likes": 67,
        "comments": 0
       },
@@ -5039,7 +5039,7 @@
     "followers": 2,
     "views": 1201,
     "posts_count": 55,
-    "views_recent": 265,
+    "views_recent": 267,
     "likes_recent": 3,
     "comments_recent": 2
    },
@@ -5083,7 +5083,7 @@
     "followers": 59,
     "views": 17514,
     "posts_count": 24,
-    "views_recent": 16256,
+    "views_recent": 16253,
     "likes_recent": 592,
     "comments_recent": 9
    }
