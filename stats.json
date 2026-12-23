@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:27:22+03:00",
+ "generated_at": "2026-12-24T00:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -220,18 +220,27 @@
      "totals": {
       "followers": 2,
       "views": 1242,
-      "posts_count": 56,
-      "views_recent": 275,
+      "posts_count": 57,
+      "views_recent": 269,
       "likes_recent": 3,
       "comments_recent": 2
      },
      "posts": [
       {
+       "id": "4DCFHOppP-U",
+       "title": "سورة الفاتحة (1-7) بصوت عبد الرحمن السديس | «بسم الله الرحمن الرحيم» #Shorts",
+       "url": "https://youtube.com/shorts/4DCFHOppP-U",
+       "published": "2026-12-23T21:00:39Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
+      {
        "id": "XpMTSN9AQA4",
        "title": "راحة نفسية مع سورة ال عمران (1-5) «بسم الله الرحمن الرحيم الم» | ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/XpMTSN9AQA4",
        "published": "2026-12-23T15:00:49Z",
-       "views": 4,
+       "views": 8,
        "likes": 0,
        "comments": 0
       },
@@ -396,15 +405,6 @@
        "views": 11,
        "likes": 0,
        "comments": 0
-      },
-      {
-       "id": "YWEvaZs0Ls0",
-       "title": "سورة البقرة (99-100) بصوت أحمد بن علي العجمي #Shorts",
-       "url": "https://youtube.com/shorts/YWEvaZs0Ls0",
-       "published": "2026-12-13T15:00:45Z",
-       "views": 10,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 74,
       "following": 0,
-      "posts_count": 74,
-      "likes_recent": 990,
+      "posts_count": 75,
+      "likes_recent": 1003,
       "comments_recent": 1,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18122301311024763",
+       "title": "سورة الفاتحة (1-7) بصوت عبد الرحمن السديس | «بسم الله الرحمن الرحيم»\n\nسورة الفاتحة — الآيات 1-7 | القارئ: عبد الرحمن الس",
+       "url": "https://www.instagram.com/reel/DhTi3n6Iatc/",
+       "published": "2026-12-23T21:01:22+0000",
+       "type": "VIDEO",
+       "likes": 16,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "17877010842649125",
        "title": "راحة نفسية مع سورة ال عمران (1-5) «بسم الله الرحمن الرحيم الم» | ماهر المعيقلي\n\nسورة ال عمران — الآيات 1-5 | القارئ: ماه",
@@ -613,16 +623,6 @@
        "likes": 37,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18121213325016441",
-       "title": "سورة البقرة (99-100) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 99-100\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف ",
-       "url": "https://www.instagram.com/reel/Dg5JtD5SNx-/",
-       "published": "2026-12-13T15:01:34+0000",
-       "type": "VIDEO",
-       "likes": 3,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18011994252008323",
+       "title": "سورة الفاتحة (1-7) بصوت عبد الرحمن السديس | «بسم الله الرحمن الرحيم»\n\nسورة الفاتحة — الآيات 1-7 | القارئ: عبد الرحمن الس",
+       "url": "https://www.threads.com/@hajrquran.official/post/DhTi9YYMYi1",
+       "published": "2026-12-23T21:02:13+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18107053655536737",
        "title": "راحة نفسية مع سورة ال عمران (1-5) «بسم الله الرحمن الرحيم الم» | ماهر المعيقلي\n\nسورة ال عمران — الآيات 1-5 | القارئ: ماه",
@@ -824,16 +834,6 @@
        "title": "سورة البقرة (101) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 101\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-u",
        "url": "https://www.threads.com/@hajrquran.official/post/Dg5zDTqhaLI",
        "published": "2026-12-13T21:02:33+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "18032979971866139",
-       "title": "سورة البقرة (99-100) بصوت أحمد بن علي العجمي\n\nسورة البقرة — الآيات 99-100\nالقارئ: أحمد بن علي العجمي\n\nالمصدر: نص المصحف ",
-       "url": "https://www.threads.com/@hajrquran.official/post/Dg5J1h1u5ON",
-       "published": "2026-12-13T15:02:25+0000",
        "type": "VIDEO",
        "views": null,
        "likes": null,
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11703
+      "views_recent": 11709
      },
      "posts": [
       {
@@ -1095,7 +1095,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 46,
+       "views": 49,
        "likes": 2,
        "comments": null
       },
@@ -1140,7 +1140,7 @@
        "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
        "url": "https://youtube.com/shorts/uLKPXVYHdoE",
        "published": "2026-11-02T11:45:06+00:00",
-       "views": 2323,
+       "views": 2325,
        "likes": 30,
        "comments": null
       },
@@ -1176,7 +1176,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 252,
+       "views": 253,
        "likes": 13,
        "comments": null
       }
@@ -5070,6 +5070,68 @@
     "views": null,
     "posts_count": null,
     "views_recent": 11703
+   },
+   "AI/youtube": {
+    "followers": 7,
+    "views": 1932,
+    "posts_count": 22,
+    "views_recent": 1844,
+    "likes_recent": 23,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 59,
+    "views": 17537,
+    "posts_count": 24,
+    "views_recent": 16266,
+    "likes_recent": 593,
+    "comments_recent": 9
+   }
+  },
+  "2026-12-24": {
+   "Pulse/youtube": {
+    "followers": 13,
+    "views": 26622,
+    "posts_count": 37,
+    "views_recent": 19223,
+    "likes_recent": 103,
+    "comments_recent": 3
+   },
+   "Quran/youtube": {
+    "followers": 2,
+    "views": 1242,
+    "posts_count": 57,
+    "views_recent": 269,
+    "likes_recent": 3,
+    "comments_recent": 2
+   },
+   "Quran/instagram": {
+    "followers": 74,
+    "following": 0,
+    "posts_count": 75,
+    "likes_recent": 1003,
+    "comments_recent": 1,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 32,
+    "views": 4225,
+    "posts_count": 24,
+    "views_recent": 3698,
+    "likes_recent": 323,
+    "comments_recent": 2
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 64,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 11709
    },
    "AI/youtube": {
     "followers": 7,
