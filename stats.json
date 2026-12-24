@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:27:23+03:00",
+ "generated_at": "2026-12-24T23:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 13,
       "views": 26625,
       "posts_count": 38,
-      "views_recent": 18811,
+      "views_recent": 18833,
       "likes_recent": 94,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "القادسية: المعركة التي كسرت شوكة الفرس في العراق",
        "url": "https://youtube.com/shorts/248fT8zNygc",
        "published": "2026-12-24T16:00:38Z",
-       "views": 802,
+       "views": 823,
        "likes": 1,
        "comments": 0
       },
@@ -180,7 +180,7 @@
        "title": "الزلاقة ١٠٨٦: يوم هزيمة ملك قشتالة #Shorts",
        "url": "https://youtube.com/shorts/LVJ_vxK-YWU",
        "published": "2026-11-27T04:29:08Z",
-       "views": 852,
+       "views": 853,
        "likes": 6,
        "comments": 1
       },
@@ -419,7 +419,7 @@
       "followers": 77,
       "following": 0,
       "posts_count": 76,
-      "likes_recent": 1189,
+      "likes_recent": 1190,
       "comments_recent": 3,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhVemTvh-BY/",
        "published": "2026-12-24T15:02:31+0000",
        "type": "VIDEO",
-       "likes": 178,
+       "likes": 179,
        "comments": 2,
        "views": null
       },
@@ -5093,7 +5093,7 @@
     "followers": 13,
     "views": 26625,
     "posts_count": 38,
-    "views_recent": 18811,
+    "views_recent": 18833,
     "likes_recent": 94,
     "comments_recent": 3
    },
@@ -5109,7 +5109,7 @@
     "followers": 77,
     "following": 0,
     "posts_count": 76,
-    "likes_recent": 1189,
+    "likes_recent": 1190,
     "comments_recent": 3,
     "views_recent": null
    },
