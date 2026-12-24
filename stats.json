@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:27:22+03:00",
+ "generated_at": "2026-12-24T08:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,6 @@
       "followers": 13,
       "views": 26622,
       "posts_count": 37,
-      "rss_error": "rss feed unavailable",
       "views_recent": 19224,
       "likes_recent": 103,
       "comments_recent": 3
@@ -220,10 +219,10 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 2,
-      "views": 1242,
+      "views": 1258,
       "posts_count": 57,
       "rss_error": "rss feed unavailable",
-      "views_recent": 280,
+      "views_recent": 282,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -242,7 +241,7 @@
        "title": "راحة نفسية مع سورة ال عمران (1-5) «بسم الله الرحمن الرحيم الم» | ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/XpMTSN9AQA4",
        "published": "2026-12-23T15:00:49Z",
-       "views": 12,
+       "views": 13,
        "likes": 1,
        "comments": 0
       },
@@ -260,7 +259,7 @@
        "title": "«بسم الله الرحمن الرحيم طه» | سورة طه (1-6) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/0Koub3G30xw",
        "published": "2026-12-22T15:00:46Z",
-       "views": 11,
+       "views": 12,
        "likes": 0,
        "comments": 0
       },
@@ -421,7 +420,7 @@
       "followers": 74,
       "following": 0,
       "posts_count": 75,
-      "likes_recent": 1024,
+      "likes_recent": 1028,
       "comments_recent": 1,
       "views_recent": null
      },
@@ -432,7 +431,7 @@
        "url": "https://www.instagram.com/reel/DhTi3n6Iatc/",
        "published": "2026-12-23T21:01:22+0000",
        "type": "VIDEO",
-       "likes": 36,
+       "likes": 37,
        "comments": 0,
        "views": null
       },
@@ -442,7 +441,7 @@
        "url": "https://www.instagram.com/reel/DhS5qgYs7cH/",
        "published": "2026-12-23T15:01:40+0000",
        "type": "VIDEO",
-       "likes": 237,
+       "likes": 238,
        "comments": 1,
        "views": null
       },
@@ -452,7 +451,7 @@
        "url": "https://www.instagram.com/reel/DhQ-EwWTpQ_/",
        "published": "2026-12-22T21:01:34+0000",
        "type": "VIDEO",
-       "likes": 37,
+       "likes": 38,
        "comments": 0,
        "views": null
       },
@@ -462,7 +461,7 @@
        "url": "https://www.instagram.com/reel/DhQU-S-B4pW/",
        "published": "2026-12-22T15:02:36+0000",
        "type": "VIDEO",
-       "likes": 1,
+       "likes": 2,
        "comments": 0,
        "views": null
       },
@@ -4990,17 +4989,16 @@
     "followers": 13,
     "views": 26622,
     "posts_count": 37,
-    "rss_error": "rss feed unavailable",
     "views_recent": 19224,
     "likes_recent": 103,
     "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 2,
-    "views": 1242,
+    "views": 1258,
     "posts_count": 57,
     "rss_error": "rss feed unavailable",
-    "views_recent": 280,
+    "views_recent": 282,
     "likes_recent": 4,
     "comments_recent": 2
    },
@@ -5008,7 +5006,7 @@
     "followers": 74,
     "following": 0,
     "posts_count": 75,
-    "likes_recent": 1024,
+    "likes_recent": 1028,
     "comments_recent": 1,
     "views_recent": null
    },
