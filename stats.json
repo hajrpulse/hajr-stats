@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:27:46+03:00",
+ "generated_at": "2026-12-24T22:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1283,
       "posts_count": 58,
-      "views_recent": 301,
+      "views_recent": 305,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -240,7 +240,7 @@
        "title": "سورة الفاتحة (1-7) بصوت عبد الرحمن السديس | «بسم الله الرحمن الرحيم» #Shorts",
        "url": "https://youtube.com/shorts/4DCFHOppP-U",
        "published": "2026-12-23T21:00:39Z",
-       "views": 14,
+       "views": 15,
        "likes": 0,
        "comments": 0
       },
@@ -249,7 +249,7 @@
        "title": "راحة نفسية مع سورة ال عمران (1-5) «بسم الله الرحمن الرحيم الم» | ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/XpMTSN9AQA4",
        "published": "2026-12-23T15:00:49Z",
-       "views": 27,
+       "views": 30,
        "likes": 1,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 77,
       "following": 0,
       "posts_count": 76,
-      "likes_recent": 1185,
+      "likes_recent": 1189,
       "comments_recent": 3,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhVemTvh-BY/",
        "published": "2026-12-24T15:02:31+0000",
        "type": "VIDEO",
-       "likes": 174,
+       "likes": 178,
        "comments": 2,
        "views": null
       },
@@ -5101,7 +5101,7 @@
     "followers": 2,
     "views": 1283,
     "posts_count": 58,
-    "views_recent": 301,
+    "views_recent": 305,
     "likes_recent": 4,
     "comments_recent": 2
    },
@@ -5109,7 +5109,7 @@
     "followers": 77,
     "following": 0,
     "posts_count": 76,
-    "likes_recent": 1185,
+    "likes_recent": 1189,
     "comments_recent": 3,
     "views_recent": null
    },
