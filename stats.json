@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:27:32+03:00",
+ "generated_at": "2026-12-24T14:27:31+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1403,7 +1403,7 @@
       "followers": 60,
       "views": 17546,
       "posts_count": 25,
-      "views_recent": 15612,
+      "views_recent": 15631,
       "likes_recent": 591,
       "comments_recent": 9
      },
@@ -1413,7 +1413,7 @@
        "title": "ركعتان فقط تُغنيان عن ٣٦٠ صدقة كل يوم | صلاة الضحى",
        "url": "https://youtube.com/shorts/ejH9oDtE0zI",
        "published": "2026-12-24T09:01:42Z",
-       "views": 36,
+       "views": 55,
        "likes": 4,
        "comments": 0
       },
@@ -5145,7 +5145,7 @@
     "followers": 60,
     "views": 17546,
     "posts_count": 25,
-    "views_recent": 15612,
+    "views_recent": 15631,
     "likes_recent": 591,
     "comments_recent": 9
    }
