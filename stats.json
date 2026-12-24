@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:27:29+03:00",
+ "generated_at": "2026-12-24T13:27:32+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1258,
       "posts_count": 57,
-      "views_recent": 284,
+      "views_recent": 287,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "سورة الفاتحة (1-7) بصوت عبد الرحمن السديس | «بسم الله الرحمن الرحيم» #Shorts",
        "url": "https://youtube.com/shorts/4DCFHOppP-U",
        "published": "2026-12-23T21:00:39Z",
-       "views": 7,
+       "views": 8,
        "likes": 0,
        "comments": 0
       },
@@ -240,7 +240,7 @@
        "title": "راحة نفسية مع سورة ال عمران (1-5) «بسم الله الرحمن الرحيم الم» | ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/XpMTSN9AQA4",
        "published": "2026-12-23T15:00:49Z",
-       "views": 13,
+       "views": 15,
        "likes": 1,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11711
+      "views_recent": 11712
      },
      "posts": [
       {
@@ -1176,7 +1176,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 253,
+       "views": 254,
        "likes": 13,
        "comments": null
       }
@@ -1400,14 +1400,23 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 59,
+      "followers": 60,
       "views": 17546,
-      "posts_count": 24,
-      "views_recent": 16267,
-      "likes_recent": 593,
+      "posts_count": 25,
+      "views_recent": 15612,
+      "likes_recent": 591,
       "comments_recent": 9
      },
      "posts": [
+      {
+       "id": "ejH9oDtE0zI",
+       "title": "ركعتان فقط تُغنيان عن ٣٦٠ صدقة كل يوم | صلاة الضحى",
+       "url": "https://youtube.com/shorts/ejH9oDtE0zI",
+       "published": "2026-12-24T09:01:42Z",
+       "views": 36,
+       "likes": 4,
+       "comments": 0
+      },
       {
        "id": "FnHjiSwzDaY",
        "title": "قال له النبي ﷺ: أنت من أهل الجنة | ثابت بن قيس",
@@ -1577,15 +1586,6 @@
        "published": "2026-11-26T04:34:52Z",
        "views": 51,
        "likes": 1,
-       "comments": 0
-      },
-      {
-       "id": "8aZfiTgmWNI",
-       "title": "ما القسط الهندي والبحري في الطب النبوي؟ | What is costus in Prophetic medicine?",
-       "url": "https://youtube.com/shorts/8aZfiTgmWNI",
-       "published": "2026-11-25T04:34:36Z",
-       "views": 691,
-       "likes": 6,
        "comments": 0
       }
      ]
@@ -5101,7 +5101,7 @@
     "followers": 2,
     "views": 1258,
     "posts_count": 57,
-    "views_recent": 284,
+    "views_recent": 287,
     "likes_recent": 4,
     "comments_recent": 2
    },
@@ -5131,7 +5131,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11711
+    "views_recent": 11712
    },
    "AI/youtube": {
     "followers": 7,
@@ -5142,11 +5142,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 59,
+    "followers": 60,
     "views": 17546,
-    "posts_count": 24,
-    "views_recent": 16267,
-    "likes_recent": 593,
+    "posts_count": 25,
+    "views_recent": 15612,
+    "likes_recent": 591,
     "comments_recent": 9
    }
   }
