@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:27:21+03:00",
+ "generated_at": "2026-12-24T21:27:46+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,13 +15,22 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 13,
-      "views": 26624,
-      "posts_count": 37,
-      "views_recent": 19224,
-      "likes_recent": 103,
+      "views": 26625,
+      "posts_count": 38,
+      "views_recent": 18811,
+      "likes_recent": 94,
       "comments_recent": 3
      },
      "posts": [
+      {
+       "id": "248fT8zNygc",
+       "title": "القادسية: المعركة التي كسرت شوكة الفرس في العراق",
+       "url": "https://youtube.com/shorts/248fT8zNygc",
+       "published": "2026-12-24T16:00:38Z",
+       "views": 802,
+       "likes": 1,
+       "comments": 0
+      },
       {
        "id": "4k2evqdnLiM",
        "title": "مؤتة: الخدعة التي أنقذت جيش المسلمين",
@@ -192,15 +201,6 @@
        "views": 1294,
        "likes": 10,
        "comments": 0
-      },
-      {
-       "id": "ZirVRspFnOQ",
-       "title": "حصار فيينا ١٦٨٣: اليوم الذي توقّف فيه الزحف #Shorts",
-       "url": "https://youtube.com/shorts/ZirVRspFnOQ",
-       "published": "2026-11-24T16:01:20Z",
-       "views": 1215,
-       "likes": 10,
-       "comments": 0
       }
      ]
     }
@@ -219,9 +219,9 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 2,
-      "views": 1258,
+      "views": 1283,
       "posts_count": 58,
-      "views_recent": 291,
+      "views_recent": 301,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم والضحى» | سورة الضحى (1-10) - سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/3oZw9AkuRR0",
        "published": "2026-12-24T15:00:34Z",
-       "views": 0,
+       "views": 6,
        "likes": 0,
        "comments": 0
       },
@@ -240,7 +240,7 @@
        "title": "سورة الفاتحة (1-7) بصوت عبد الرحمن السديس | «بسم الله الرحمن الرحيم» #Shorts",
        "url": "https://youtube.com/shorts/4DCFHOppP-U",
        "published": "2026-12-23T21:00:39Z",
-       "views": 12,
+       "views": 14,
        "likes": 0,
        "comments": 0
       },
@@ -249,7 +249,7 @@
        "title": "راحة نفسية مع سورة ال عمران (1-5) «بسم الله الرحمن الرحيم الم» | ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/XpMTSN9AQA4",
        "published": "2026-12-23T15:00:49Z",
-       "views": 25,
+       "views": 27,
        "likes": 1,
        "comments": 0
       },
@@ -416,11 +416,11 @@
      ],
      "handle": "@hajrquran.official",
      "totals": {
-      "followers": 74,
+      "followers": 77,
       "following": 0,
       "posts_count": 76,
-      "likes_recent": 991,
-      "comments_recent": 1,
+      "likes_recent": 1185,
+      "comments_recent": 3,
       "views_recent": null
      },
      "posts": [
@@ -430,8 +430,8 @@
        "url": "https://www.instagram.com/reel/DhVemTvh-BY/",
        "published": "2026-12-24T15:02:31+0000",
        "type": "VIDEO",
-       "likes": 0,
-       "comments": 0,
+       "likes": 174,
+       "comments": 2,
        "views": null
       },
       {
@@ -440,7 +440,7 @@
        "url": "https://www.instagram.com/reel/DhTi3n6Iatc/",
        "published": "2026-12-23T21:01:22+0000",
        "type": "VIDEO",
-       "likes": 37,
+       "likes": 38,
        "comments": 0,
        "views": null
       },
@@ -450,7 +450,7 @@
        "url": "https://www.instagram.com/reel/DhS5qgYs7cH/",
        "published": "2026-12-23T15:01:40+0000",
        "type": "VIDEO",
-       "likes": 238,
+       "likes": 240,
        "comments": 1,
        "views": null
       },
@@ -460,7 +460,7 @@
        "url": "https://www.instagram.com/reel/DhQ-EwWTpQ_/",
        "published": "2026-12-22T21:01:34+0000",
        "type": "VIDEO",
-       "likes": 38,
+       "likes": 39,
        "comments": 0,
        "views": null
       },
@@ -470,7 +470,7 @@
        "url": "https://www.instagram.com/reel/DhQU-S-B4pW/",
        "published": "2026-12-22T15:02:36+0000",
        "type": "VIDEO",
-       "likes": 2,
+       "likes": 3,
        "comments": 0,
        "views": null
       },
@@ -480,7 +480,7 @@
        "url": "https://www.instagram.com/reel/DhOZRShB7aw/",
        "published": "2026-12-21T21:01:37+0000",
        "type": "VIDEO",
-       "likes": 2,
+       "likes": 3,
        "comments": 0,
        "views": null
       },
@@ -490,7 +490,7 @@
        "url": "https://www.instagram.com/reel/DhNwOkdiYyB/",
        "published": "2026-12-21T15:02:58+0000",
        "type": "VIDEO",
-       "likes": 281,
+       "likes": 282,
        "comments": 0,
        "views": null
       },
@@ -500,7 +500,7 @@
        "url": "https://www.instagram.com/reel/DhL0eRIhXzO/",
        "published": "2026-12-20T21:01:36+0000",
        "type": "VIDEO",
-       "likes": 34,
+       "likes": 35,
        "comments": 0,
        "views": null
       },
@@ -510,7 +510,7 @@
        "url": "https://www.instagram.com/reel/DhLLVi3Mzx4/",
        "published": "2026-12-20T15:01:53+0000",
        "type": "VIDEO",
-       "likes": 38,
+       "likes": 39,
        "comments": 0,
        "views": null
       },
@@ -520,7 +520,7 @@
        "url": "https://www.instagram.com/reel/DhJPrMgKHZH/",
        "published": "2026-12-19T21:01:25+0000",
        "type": "VIDEO",
-       "likes": 29,
+       "likes": 30,
        "comments": 0,
        "views": null
       },
@@ -530,7 +530,7 @@
        "url": "https://www.instagram.com/reel/DhGq4qyhOlh/",
        "published": "2026-12-18T21:01:37+0000",
        "type": "VIDEO",
-       "likes": 2,
+       "likes": 3,
        "comments": 0,
        "views": null
       },
@@ -540,7 +540,7 @@
        "url": "https://www.instagram.com/reel/DhGBs-0RX15/",
        "published": "2026-12-18T15:01:48+0000",
        "type": "VIDEO",
-       "likes": 23,
+       "likes": 24,
        "comments": 0,
        "views": null
       },
@@ -550,7 +550,7 @@
        "url": "https://www.instagram.com/reel/DhEGGiYv1er/",
        "published": "2026-12-17T21:01:26+0000",
        "type": "VIDEO",
-       "likes": 28,
+       "likes": 29,
        "comments": 0,
        "views": null
       },
@@ -560,7 +560,7 @@
        "url": "https://www.instagram.com/reel/DhDdA7QTnDw/",
        "published": "2026-12-17T15:02:45+0000",
        "type": "VIDEO",
-       "likes": 33,
+       "likes": 34,
        "comments": 0,
        "views": null
       },
@@ -570,7 +570,7 @@
        "url": "https://www.instagram.com/reel/DhBhiP4hTt3/",
        "published": "2026-12-16T21:03:27+0000",
        "type": "VIDEO",
-       "likes": 42,
+       "likes": 43,
        "comments": 0,
        "views": null
       },
@@ -580,7 +580,7 @@
        "url": "https://www.instagram.com/reel/DhA4JeFhoKj/",
        "published": "2026-12-16T15:02:07+0000",
        "type": "VIDEO",
-       "likes": 27,
+       "likes": 28,
        "comments": 0,
        "views": null
       },
@@ -590,7 +590,7 @@
        "url": "https://www.instagram.com/reel/Dg-8wj0Pjab/",
        "published": "2026-12-15T21:03:31+0000",
        "type": "VIDEO",
-       "likes": 47,
+       "likes": 48,
        "comments": 0,
        "views": null
       },
@@ -600,7 +600,7 @@
        "url": "https://www.instagram.com/reel/Dg-TVnOsvtu/",
        "published": "2026-12-15T15:02:00+0000",
        "type": "VIDEO",
-       "likes": 31,
+       "likes": 32,
        "comments": 0,
        "views": null
       },
@@ -610,7 +610,7 @@
        "url": "https://www.instagram.com/reel/Dg8XsERhim8/",
        "published": "2026-12-14T21:01:12+0000",
        "type": "VIDEO",
-       "likes": 31,
+       "likes": 32,
        "comments": 0,
        "views": null
       },
@@ -620,7 +620,7 @@
        "url": "https://www.instagram.com/reel/Dg7umdLhTRP/",
        "published": "2026-12-14T15:02:12+0000",
        "type": "VIDEO",
-       "likes": 28,
+       "likes": 29,
        "comments": 0,
        "views": null
       }
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11712
+      "views_recent": 11715
      },
      "posts": [
       {
@@ -1122,7 +1122,7 @@
        "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
        "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
        "published": "2026-11-08T13:00:11+00:00",
-       "views": 6914,
+       "views": 6916,
        "likes": 127,
        "comments": null
       },
@@ -1167,7 +1167,7 @@
        "title": "انقطع النت في بيت أبو حمزة! | بيت أبو حمزة — الحلقة 1",
        "url": "https://youtube.com/shorts/HBW_BB901X0",
        "published": "2026-10-24T23:06:13+00:00",
-       "views": 187,
+       "views": 188,
        "likes": 18,
        "comments": null
       },
@@ -1401,9 +1401,9 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 60,
-      "views": 17546,
+      "views": 17550,
       "posts_count": 25,
-      "views_recent": 15588,
+      "views_recent": 15608,
       "likes_recent": 590,
       "comments_recent": 9
      },
@@ -1422,7 +1422,7 @@
        "title": "ركعتان فقط تُغنيان عن ٣٦٠ صدقة كل يوم | صلاة الضحى",
        "url": "https://youtube.com/shorts/ejH9oDtE0zI",
        "published": "2026-12-24T09:01:42Z",
-       "views": 62,
+       "views": 82,
        "likes": 4,
        "comments": 0
       },
@@ -1431,7 +1431,7 @@
        "title": "قال له النبي ﷺ: أنت من أهل الجنة | ثابت بن قيس",
        "url": "https://youtube.com/shorts/FnHjiSwzDaY",
        "published": "2026-12-20T17:09:28Z",
-       "views": 1219,
+       "views": 1218,
        "likes": 52,
        "comments": 2
       },
@@ -1539,7 +1539,7 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 984,
+       "views": 985,
        "likes": 30,
        "comments": 1
       },
@@ -5091,26 +5091,26 @@
   "2026-12-24": {
    "Pulse/youtube": {
     "followers": 13,
-    "views": 26624,
-    "posts_count": 37,
-    "views_recent": 19224,
-    "likes_recent": 103,
+    "views": 26625,
+    "posts_count": 38,
+    "views_recent": 18811,
+    "likes_recent": 94,
     "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 2,
-    "views": 1258,
+    "views": 1283,
     "posts_count": 58,
-    "views_recent": 291,
+    "views_recent": 301,
     "likes_recent": 4,
     "comments_recent": 2
    },
    "Quran/instagram": {
-    "followers": 74,
+    "followers": 77,
     "following": 0,
     "posts_count": 76,
-    "likes_recent": 991,
-    "comments_recent": 1,
+    "likes_recent": 1185,
+    "comments_recent": 3,
     "views_recent": null
    },
    "Quran/threads": {
@@ -5131,7 +5131,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11712
+    "views_recent": 11715
    },
    "AI/youtube": {
     "followers": 7,
@@ -5143,9 +5143,9 @@
    },
    "Shifa/youtube": {
     "followers": 60,
-    "views": 17546,
+    "views": 17550,
     "posts_count": 25,
-    "views_recent": 15588,
+    "views_recent": 15608,
     "likes_recent": 590,
     "comments_recent": 9
    }
