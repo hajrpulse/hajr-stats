@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:27:23+03:00",
+ "generated_at": "2026-12-24T18:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -220,12 +220,21 @@
      "totals": {
       "followers": 2,
       "views": 1258,
-      "posts_count": 57,
-      "views_recent": 302,
+      "posts_count": 58,
+      "views_recent": 291,
       "likes_recent": 4,
       "comments_recent": 2
      },
      "posts": [
+      {
+       "id": "3oZw9AkuRR0",
+       "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم والضحى» | سورة الضحى (1-10) - سعود الشريم #Shorts",
+       "url": "https://youtube.com/shorts/3oZw9AkuRR0",
+       "published": "2026-12-24T15:00:34Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "4DCFHOppP-U",
        "title": "سورة الفاتحة (1-7) بصوت عبد الرحمن السديس | «بسم الله الرحمن الرحيم» #Shorts",
@@ -396,15 +405,6 @@
        "views": 3,
        "likes": 0,
        "comments": 0
-      },
-      {
-       "id": "FhS0BITxbFU",
-       "title": "سورة البقرة (101) بصوت محمود خليل الحصري #Shorts",
-       "url": "https://youtube.com/shorts/FhS0BITxbFU",
-       "published": "2026-12-13T21:00:41Z",
-       "views": 11,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 74,
       "following": 0,
-      "posts_count": 75,
-      "likes_recent": 1028,
+      "posts_count": 76,
+      "likes_recent": 991,
       "comments_recent": 1,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18137633153505392",
+       "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم والضحى» | سورة الضحى (1-10) - سعود الشريم\n\nسورة الضحى — الآيات 1-10 | الق",
+       "url": "https://www.instagram.com/reel/DhVemTvh-BY/",
+       "published": "2026-12-24T15:02:31+0000",
+       "type": "VIDEO",
+       "likes": 0,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18122301311024763",
        "title": "سورة الفاتحة (1-7) بصوت عبد الرحمن السديس | «بسم الله الرحمن الرحيم»\n\nسورة الفاتحة — الآيات 1-7 | القارئ: عبد الرحمن الس",
@@ -613,16 +623,6 @@
        "likes": 28,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18481143310187151",
-       "title": "سورة البقرة (101) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 101\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-u",
-       "url": "https://www.instagram.com/reel/Dg5y6QvMIER/",
-       "published": "2026-12-13T21:01:37+0000",
-       "type": "VIDEO",
-       "likes": 37,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18584363659078984",
+       "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم والضحى» | سورة الضحى (1-10) - سعود الشريم\n\nسورة الضحى — الآيات 1-10 | الق",
+       "url": "https://www.threads.com/@hajrquran.official/post/DhVeuzQIU7z",
+       "published": "2026-12-24T15:03:43+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18011994252008323",
        "title": "سورة الفاتحة (1-7) بصوت عبد الرحمن السديس | «بسم الله الرحمن الرحيم»\n\nسورة الفاتحة — الآيات 1-7 | القارئ: عبد الرحمن الس",
@@ -824,16 +834,6 @@
        "title": "سورة البقرة (103-104) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 103-104\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصح",
        "url": "https://www.threads.com/@hajrquran.official/post/Dg7uxutM-oQ",
        "published": "2026-12-14T15:03:46+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "18134219233923668",
-       "title": "سورة البقرة (101) بصوت محمود خليل الحصري\n\nسورة البقرة — الآيات 101\nالقارئ: محمود خليل الحصري\n\nالمصدر: نص المصحف (quran-u",
-       "url": "https://www.threads.com/@hajrquran.official/post/Dg5zDTqhaLI",
-       "published": "2026-12-13T21:02:33+0000",
        "type": "VIDEO",
        "views": null,
        "likes": null,
@@ -5100,16 +5100,16 @@
    "Quran/youtube": {
     "followers": 2,
     "views": 1258,
-    "posts_count": 57,
-    "views_recent": 302,
+    "posts_count": 58,
+    "views_recent": 291,
     "likes_recent": 4,
     "comments_recent": 2
    },
    "Quran/instagram": {
     "followers": 74,
     "following": 0,
-    "posts_count": 75,
-    "likes_recent": 1028,
+    "posts_count": 76,
+    "likes_recent": 991,
     "comments_recent": 1,
     "views_recent": null
    },
