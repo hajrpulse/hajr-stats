@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T23:27:23+03:00",
+ "generated_at": "2026-12-25T00:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -220,18 +220,27 @@
      "totals": {
       "followers": 2,
       "views": 1283,
-      "posts_count": 58,
+      "posts_count": 59,
       "views_recent": 305,
       "likes_recent": 4,
       "comments_recent": 2
      },
      "posts": [
       {
+       "id": "ZDPqo_VbF7E",
+       "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم ألم نشرح» | سورة الشرح (1-8) - عبد الباسط عبد الصمد #Shorts",
+       "url": "https://youtube.com/shorts/ZDPqo_VbF7E",
+       "published": "2026-12-24T21:00:36Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
+      {
        "id": "3oZw9AkuRR0",
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم والضحى» | سورة الضحى (1-10) - سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/3oZw9AkuRR0",
        "published": "2026-12-24T15:00:34Z",
-       "views": 6,
+       "views": 9,
        "likes": 0,
        "comments": 0
       },
@@ -396,15 +405,6 @@
        "views": 18,
        "likes": 0,
        "comments": 0
-      },
-      {
-       "id": "JUe453G0eII",
-       "title": "سورة البقرة (103-104) بصوت محمد صديق المنشاوي #Shorts",
-       "url": "https://youtube.com/shorts/JUe453G0eII",
-       "published": "2026-12-14T15:00:51Z",
-       "views": 3,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 77,
       "following": 0,
-      "posts_count": 76,
-      "likes_recent": 1190,
+      "posts_count": 77,
+      "likes_recent": 1162,
       "comments_recent": 3,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18123559018992310",
+       "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم ألم نشرح» | سورة الشرح (1-8) - عبد الباسط عبد الصمد\n\nسورة الشرح — الآيات 1-8 | الق",
+       "url": "https://www.instagram.com/reel/DhWHpIfhimg/",
+       "published": "2026-12-24T21:01:13+0000",
+       "type": "VIDEO",
+       "likes": 1,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18137633153505392",
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم والضحى» | سورة الضحى (1-10) - سعود الشريم\n\nسورة الضحى — الآيات 1-10 | الق",
@@ -613,16 +623,6 @@
        "likes": 32,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18118265669026918",
-       "title": "سورة البقرة (103-104) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 103-104\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصح",
-       "url": "https://www.instagram.com/reel/Dg7umdLhTRP/",
-       "published": "2026-12-14T15:02:12+0000",
-       "type": "VIDEO",
-       "likes": 29,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "17919176385589965",
+       "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم ألم نشرح» | سورة الشرح (1-8) - عبد الباسط عبد الصمد\n\nسورة الشرح — الآيات 1-8 | الق",
+       "url": "https://www.threads.com/@hajrquran.official/post/DhWHvj0hsJw",
+       "published": "2026-12-24T21:02:05+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18584363659078984",
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم والضحى» | سورة الضحى (1-10) - سعود الشريم\n\nسورة الضحى — الآيات 1-10 | الق",
@@ -824,16 +834,6 @@
        "title": "سورة البقرة (105-107) بصوت ماهر المعيقلي\n\nسورة البقرة — الآيات 105-107\nالقارئ: ماهر المعيقلي\n\nالمصدر: نص المصحف (quran-u",
        "url": "https://www.threads.com/@hajrquran.official/post/Dg8Xy8QBrhJ",
        "published": "2026-12-14T21:02:07+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "18107097857422625",
-       "title": "سورة البقرة (103-104) بصوت محمد صديق المنشاوي\n\nسورة البقرة — الآيات 103-104\nالقارئ: محمد صديق المنشاوي\n\nالمصدر: نص المصح",
-       "url": "https://www.threads.com/@hajrquran.official/post/Dg7uxutM-oQ",
-       "published": "2026-12-14T15:03:46+0000",
        "type": "VIDEO",
        "views": null,
        "likes": null,
@@ -1403,7 +1403,7 @@
       "followers": 60,
       "views": 17550,
       "posts_count": 25,
-      "views_recent": 15608,
+      "views_recent": 15609,
       "likes_recent": 590,
       "comments_recent": 9
      },
@@ -1458,7 +1458,7 @@
        "title": "سعد بن معاذ: الصحابي الذي اهتز لموته عرش الرحمن",
        "url": "https://youtube.com/shorts/BbvnQFTGQr8",
        "published": "2026-12-19T17:02:11Z",
-       "views": 1238,
+       "views": 1239,
        "likes": 67,
        "comments": 0
       },
@@ -5146,6 +5146,68 @@
     "views": 17550,
     "posts_count": 25,
     "views_recent": 15608,
+    "likes_recent": 590,
+    "comments_recent": 9
+   }
+  },
+  "2026-12-25": {
+   "Pulse/youtube": {
+    "followers": 13,
+    "views": 26625,
+    "posts_count": 38,
+    "views_recent": 18833,
+    "likes_recent": 94,
+    "comments_recent": 3
+   },
+   "Quran/youtube": {
+    "followers": 2,
+    "views": 1283,
+    "posts_count": 59,
+    "views_recent": 305,
+    "likes_recent": 4,
+    "comments_recent": 2
+   },
+   "Quran/instagram": {
+    "followers": 77,
+    "following": 0,
+    "posts_count": 77,
+    "likes_recent": 1162,
+    "comments_recent": 3,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 32,
+    "views": 4225,
+    "posts_count": 24,
+    "views_recent": 3698,
+    "likes_recent": 323,
+    "comments_recent": 2
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 64,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 11715
+   },
+   "AI/youtube": {
+    "followers": 7,
+    "views": 1933,
+    "posts_count": 22,
+    "views_recent": 1845,
+    "likes_recent": 23,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 60,
+    "views": 17550,
+    "posts_count": 25,
+    "views_recent": 15609,
     "likes_recent": 590,
     "comments_recent": 9
    }
