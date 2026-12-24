@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T15:27:39+03:00",
+ "generated_at": "2026-12-24T16:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1258,
       "posts_count": 57,
-      "views_recent": 288,
+      "views_recent": 292,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "سورة الفاتحة (1-7) بصوت عبد الرحمن السديس | «بسم الله الرحمن الرحيم» #Shorts",
        "url": "https://youtube.com/shorts/4DCFHOppP-U",
        "published": "2026-12-23T21:00:39Z",
-       "views": 8,
+       "views": 12,
        "likes": 0,
        "comments": 0
       },
@@ -1403,11 +1403,20 @@
       "followers": 60,
       "views": 17546,
       "posts_count": 25,
-      "views_recent": 15638,
-      "likes_recent": 591,
+      "views_recent": 15588,
+      "likes_recent": 590,
       "comments_recent": 9
      },
      "posts": [
+      {
+       "id": "Eh_atri7R2g",
+       "title": "ماذا كان يقول النبي ﷺ عند الكرب والضيق الشديد؟",
+       "url": "https://youtube.com/shorts/Eh_atri7R2g",
+       "published": "2026-12-24T13:00:06Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "ejH9oDtE0zI",
        "title": "ركعتان فقط تُغنيان عن ٣٦٠ صدقة كل يوم | صلاة الضحى",
@@ -1530,7 +1539,7 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 983,
+       "views": 984,
        "likes": 30,
        "comments": 1
       },
@@ -1577,15 +1586,6 @@
        "published": "2026-11-27T04:29:06Z",
        "views": 1323,
        "likes": 77,
-       "comments": 0
-      },
-      {
-       "id": "u31BJSTwhvU",
-       "title": "الكمأة من المنّ: كيف تنفع العين؟ | Desert truffles in the Hadith — for the eyes?",
-       "url": "https://youtube.com/shorts/u31BJSTwhvU",
-       "published": "2026-11-26T04:34:52Z",
-       "views": 51,
-       "likes": 1,
        "comments": 0
       }
      ]
@@ -5101,7 +5101,7 @@
     "followers": 2,
     "views": 1258,
     "posts_count": 57,
-    "views_recent": 288,
+    "views_recent": 292,
     "likes_recent": 4,
     "comments_recent": 2
    },
@@ -5145,8 +5145,8 @@
     "followers": 60,
     "views": 17546,
     "posts_count": 25,
-    "views_recent": 15638,
-    "likes_recent": 591,
+    "views_recent": 15588,
+    "likes_recent": 590,
     "comments_recent": 9
    }
   }
