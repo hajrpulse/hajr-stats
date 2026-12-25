@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:27:21+03:00",
+ "generated_at": "2026-12-25T12:27:47+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 13,
       "views": 27451,
       "posts_count": 38,
-      "views_recent": 18835,
+      "views_recent": 18837,
       "likes_recent": 94,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "القادسية: المعركة التي كسرت شوكة الفرس في العراق",
        "url": "https://youtube.com/shorts/248fT8zNygc",
        "published": "2026-12-24T16:00:38Z",
-       "views": 825,
+       "views": 827,
        "likes": 1,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1319,
       "posts_count": 59,
-      "views_recent": 324,
+      "views_recent": 327,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم ألم نشرح» | سورة الشرح (1-8) - عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/ZDPqo_VbF7E",
        "published": "2026-12-24T21:00:36Z",
-       "views": 4,
+       "views": 7,
        "likes": 0,
        "comments": 0
       },
@@ -1400,21 +1400,30 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 63,
+      "followers": 64,
       "views": 17640,
-      "posts_count": 27,
-      "views_recent": 14381,
-      "likes_recent": 521,
+      "posts_count": 28,
+      "views_recent": 13121,
+      "likes_recent": 509,
       "comments_recent": 9
      },
      "posts": [
+      {
+       "id": "qWNuBkjMzUM",
+       "title": "أفشوا السلام بينكم: سنة تنشر المحبة",
+       "url": "https://youtube.com/shorts/qWNuBkjMzUM",
+       "published": "2026-12-25T09:02:07Z",
+       "views": 4,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "r9HXNyMgfOc",
        "title": "ماذا كان يقول النبي ﷺ عند الكرب والضيق الشديد؟",
        "url": "https://youtube.com/shorts/r9HXNyMgfOc",
        "published": "2026-12-25T06:45:50Z",
-       "views": 21,
-       "likes": 4,
+       "views": 65,
+       "likes": 6,
        "comments": 0
       },
       {
@@ -1422,8 +1431,8 @@
        "title": "الصحابي الذي سمّاه الله من فوق سبع سماوات | أُبيّ بن كعب",
        "url": "https://youtube.com/shorts/m9thyJdepls",
        "published": "2026-12-25T06:38:00Z",
-       "views": 67,
-       "likes": 3,
+       "views": 158,
+       "likes": 8,
        "comments": 0
       },
       {
@@ -1577,15 +1586,6 @@
        "published": "2026-11-29T04:30:40Z",
        "views": 1525,
        "likes": 24,
-       "comments": 0
-      },
-      {
-       "id": "S98HP7SHcGw",
-       "title": "ماذا تقول بعد آخر رشفة؟ | صحيح مسلم",
-       "url": "https://youtube.com/shorts/S98HP7SHcGw",
-       "published": "2026-11-28T04:30:36Z",
-       "views": 1399,
-       "likes": 19,
        "comments": 0
       }
      ]
@@ -5155,7 +5155,7 @@
     "followers": 13,
     "views": 27451,
     "posts_count": 38,
-    "views_recent": 18835,
+    "views_recent": 18837,
     "likes_recent": 94,
     "comments_recent": 3
    },
@@ -5163,7 +5163,7 @@
     "followers": 2,
     "views": 1319,
     "posts_count": 59,
-    "views_recent": 324,
+    "views_recent": 327,
     "likes_recent": 4,
     "comments_recent": 2
    },
@@ -5204,11 +5204,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 63,
+    "followers": 64,
     "views": 17640,
-    "posts_count": 27,
-    "views_recent": 14381,
-    "likes_recent": 521,
+    "posts_count": 28,
+    "views_recent": 13121,
+    "likes_recent": 509,
     "comments_recent": 9
    }
   }
