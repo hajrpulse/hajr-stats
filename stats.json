@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T03:27:21+03:00",
+ "generated_at": "2026-12-25T04:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1283,
       "posts_count": 59,
-      "views_recent": 312,
+      "views_recent": 317,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -249,7 +249,7 @@
        "title": "سورة الفاتحة (1-7) بصوت عبد الرحمن السديس | «بسم الله الرحمن الرحيم» #Shorts",
        "url": "https://youtube.com/shorts/4DCFHOppP-U",
        "published": "2026-12-23T21:00:39Z",
-       "views": 16,
+       "views": 20,
        "likes": 0,
        "comments": 0
       },
@@ -258,7 +258,7 @@
        "title": "راحة نفسية مع سورة ال عمران (1-5) «بسم الله الرحمن الرحيم الم» | ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/XpMTSN9AQA4",
        "published": "2026-12-23T15:00:49Z",
-       "views": 36,
+       "views": 37,
        "likes": 1,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 78,
       "following": 0,
       "posts_count": 77,
-      "likes_recent": 1350,
+      "likes_recent": 1363,
       "comments_recent": 3,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhWHpIfhimg/",
        "published": "2026-12-24T21:01:13+0000",
        "type": "VIDEO",
-       "likes": 189,
+       "likes": 202,
        "comments": 0,
        "views": null
       },
@@ -1403,7 +1403,7 @@
       "followers": 60,
       "views": 17550,
       "posts_count": 25,
-      "views_recent": 15613,
+      "views_recent": 15615,
       "likes_recent": 590,
       "comments_recent": 9
      },
@@ -1422,7 +1422,7 @@
        "title": "ركعتان فقط تُغنيان عن ٣٦٠ صدقة كل يوم | صلاة الضحى",
        "url": "https://youtube.com/shorts/ejH9oDtE0zI",
        "published": "2026-12-24T09:01:42Z",
-       "views": 86,
+       "views": 88,
        "likes": 4,
        "comments": 0
       },
@@ -5163,7 +5163,7 @@
     "followers": 2,
     "views": 1283,
     "posts_count": 59,
-    "views_recent": 312,
+    "views_recent": 317,
     "likes_recent": 4,
     "comments_recent": 2
    },
@@ -5171,7 +5171,7 @@
     "followers": 78,
     "following": 0,
     "posts_count": 77,
-    "likes_recent": 1350,
+    "likes_recent": 1363,
     "comments_recent": 3,
     "views_recent": null
    },
@@ -5207,7 +5207,7 @@
     "followers": 60,
     "views": 17550,
     "posts_count": 25,
-    "views_recent": 15613,
+    "views_recent": 15615,
     "likes_recent": 590,
     "comments_recent": 9
    }
