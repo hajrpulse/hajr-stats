@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:27:21+03:00",
+ "generated_at": "2026-12-25T06:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,6 @@
       "followers": 13,
       "views": 26625,
       "posts_count": 38,
-      "rss_error": "rss feed unavailable",
       "views_recent": 18835,
       "likes_recent": 94,
       "comments_recent": 3
@@ -220,10 +219,10 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 2,
-      "views": 1283,
+      "views": 1319,
       "posts_count": 59,
       "rss_error": "rss feed unavailable",
-      "views_recent": 317,
+      "views_recent": 322,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -233,7 +232,7 @@
        "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم ألم نشرح» | سورة الشرح (1-8) - عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/ZDPqo_VbF7E",
        "published": "2026-12-24T21:00:36Z",
-       "views": 0,
+       "views": 4,
        "likes": 0,
        "comments": 0
       },
@@ -287,7 +286,7 @@
        "title": "راحة نفسية مع سورة مريم (1-5) «بسم الله الرحمن الرحيم كهيعص» | أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/1wUmmWrMHVg",
        "published": "2026-12-21T21:00:44Z",
-       "views": 36,
+       "views": 37,
        "likes": 0,
        "comments": 0
       },
@@ -5052,17 +5051,16 @@
     "followers": 13,
     "views": 26625,
     "posts_count": 38,
-    "rss_error": "rss feed unavailable",
     "views_recent": 18835,
     "likes_recent": 94,
     "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 2,
-    "views": 1283,
+    "views": 1319,
     "posts_count": 59,
     "rss_error": "rss feed unavailable",
-    "views_recent": 317,
+    "views_recent": 322,
     "likes_recent": 4,
     "comments_recent": 2
    },
