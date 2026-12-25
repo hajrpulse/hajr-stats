@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T15:27:21+03:00",
+ "generated_at": "2026-12-25T16:27:47+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1319,
       "posts_count": 59,
-      "views_recent": 328,
+      "views_recent": 331,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -240,7 +240,7 @@
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم والضحى» | سورة الضحى (1-10) - سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/3oZw9AkuRR0",
        "published": "2026-12-24T15:00:34Z",
-       "views": 9,
+       "views": 12,
        "likes": 0,
        "comments": 0
       },
@@ -1066,10 +1066,10 @@
      "source": "public_page+rss",
      "channel_id": "UCqOaBMVJ3AkNnq25DylDBLQ",
      "totals": {
-      "followers": 70,
+      "followers": 69,
       "views": null,
       "posts_count": null,
-      "views_recent": 12564
+      "views_recent": 12609
      },
      "posts": [
       {
@@ -1077,8 +1077,8 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 843,
-       "likes": 18,
+       "views": 888,
+       "likes": 20,
        "comments": null
       },
       {
@@ -1411,18 +1411,27 @@
      "totals": {
       "followers": 66,
       "views": 17640,
-      "posts_count": 28,
-      "views_recent": 13542,
-      "likes_recent": 537,
+      "posts_count": 29,
+      "views_recent": 12135,
+      "likes_recent": 516,
       "comments_recent": 9
      },
      "posts": [
+      {
+       "id": "7bBNTn69pdQ",
+       "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
+       "url": "https://youtube.com/shorts/7bBNTn69pdQ",
+       "published": "2026-12-25T13:01:39Z",
+       "views": 41,
+       "likes": 3,
+       "comments": 0
+      },
       {
        "id": "qWNuBkjMzUM",
        "title": "أفشوا السلام بينكم: سنة تنشر المحبة",
        "url": "https://youtube.com/shorts/qWNuBkjMzUM",
        "published": "2026-12-25T09:02:07Z",
-       "views": 126,
+       "views": 128,
        "likes": 6,
        "comments": 0
       },
@@ -1440,7 +1449,7 @@
        "title": "الصحابي الذي سمّاه الله من فوق سبع سماوات | أُبيّ بن كعب",
        "url": "https://youtube.com/shorts/m9thyJdepls",
        "published": "2026-12-25T06:38:00Z",
-       "views": 331,
+       "views": 405,
        "likes": 20,
        "comments": 0
       },
@@ -1449,7 +1458,7 @@
        "title": "ركعتان فقط تُغنيان عن ٣٦٠ صدقة كل يوم | صلاة الضحى",
        "url": "https://youtube.com/shorts/ejH9oDtE0zI",
        "published": "2026-12-24T09:01:42Z",
-       "views": 96,
+       "views": 97,
        "likes": 5,
        "comments": 0
       },
@@ -1586,15 +1595,6 @@
        "published": "2026-12-03T04:30:58Z",
        "views": 1111,
        "likes": 22,
-       "comments": 0
-      },
-      {
-       "id": "9hTFrtya_iU",
-       "title": "ثلاثة آداب قبل أول لقمة | صحيح البخاري",
-       "url": "https://youtube.com/shorts/9hTFrtya_iU",
-       "published": "2026-11-29T04:30:40Z",
-       "views": 1525,
-       "likes": 24,
        "comments": 0
       }
      ]
@@ -5172,7 +5172,7 @@
     "followers": 2,
     "views": 1319,
     "posts_count": 59,
-    "views_recent": 328,
+    "views_recent": 331,
     "likes_recent": 4,
     "comments_recent": 2
    },
@@ -5199,10 +5199,10 @@
     "comments_recent": 2
    },
    "BaytAbuHamza/youtube": {
-    "followers": 70,
+    "followers": 69,
     "views": null,
     "posts_count": null,
-    "views_recent": 12564
+    "views_recent": 12609
    },
    "AI/youtube": {
     "followers": 7,
@@ -5215,9 +5215,9 @@
    "Shifa/youtube": {
     "followers": 66,
     "views": 17640,
-    "posts_count": 28,
-    "views_recent": 13542,
-    "likes_recent": 537,
+    "posts_count": 29,
+    "views_recent": 12135,
+    "likes_recent": 516,
     "comments_recent": 9
    }
   }
