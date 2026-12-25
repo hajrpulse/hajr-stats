@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:27:22+03:00",
+ "generated_at": "2026-12-26T00:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 27453,
       "posts_count": 39,
-      "views_recent": 18540,
+      "views_recent": 18541,
       "likes_recent": 85,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "معركة هاستينغز ١٠٦٦: يوم صار فيه دوق نورماندي ملكًا على إنجلترا",
        "url": "https://youtube.com/shorts/6307GroaXaY",
        "published": "2026-12-25T16:00:42Z",
-       "views": 999,
+       "views": 1000,
        "likes": 1,
        "comments": 0
       },
@@ -220,12 +220,21 @@
      "totals": {
       "followers": 2,
       "views": 1333,
-      "posts_count": 60,
-      "views_recent": 322,
+      "posts_count": 61,
+      "views_recent": 315,
       "likes_recent": 4,
       "comments_recent": 2
      },
      "posts": [
+      {
+       "id": "6YmQPGlxaVU",
+       "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم إذا زلزلت» | سورة الزلزلة (1-8) - أحمد بن علي العجمي #Shorts",
+       "url": "https://youtube.com/shorts/6YmQPGlxaVU",
+       "published": "2026-12-25T21:00:33Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "MiZwwTXQKgw",
        "title": "راحة نفسية مع سورة القدر (1-5) «بسم الله الرحمن الرحيم إنا أنزلنه» | مشاري راشد العفاسي #Shorts",
@@ -396,15 +405,6 @@
        "views": 28,
        "likes": 0,
        "comments": 0
-      },
-      {
-       "id": "elToZLfu2Uc",
-       "title": "سورة البقرة (108-109) بصوت عبد الرحمن السديس #Shorts",
-       "url": "https://youtube.com/shorts/elToZLfu2Uc",
-       "published": "2026-12-15T15:00:43Z",
-       "views": 7,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 79,
       "following": 0,
-      "posts_count": 78,
-      "likes_recent": 1381,
+      "posts_count": 79,
+      "likes_recent": 1349,
       "comments_recent": 3,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18123174794160309",
+       "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم إذا زلزلت» | سورة الزلزلة (1-8) - أحمد بن علي العجمي\n\nسورة الزلزلة — الآيات 1-8 | ",
+       "url": "https://www.instagram.com/reel/DhYsgoGBtTc/",
+       "published": "2026-12-25T21:02:09+0000",
+       "type": "VIDEO",
+       "likes": 0,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18063846107567355",
        "title": "راحة نفسية مع سورة القدر (1-5) «بسم الله الرحمن الرحيم إنا أنزلنه» | مشاري راشد العفاسي\n\nسورة القدر — الآيات 1-5 | القار",
@@ -613,16 +623,6 @@
        "likes": 48,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18133613881848958",
-       "title": "سورة البقرة (108-109) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 108-109\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف ",
-       "url": "https://www.instagram.com/reel/Dg-TVnOsvtu/",
-       "published": "2026-12-15T15:02:00+0000",
-       "type": "VIDEO",
-       "likes": 32,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "17901788565420699",
+       "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم إذا زلزلت» | سورة الزلزلة (1-8) - أحمد بن علي العجمي\n\nسورة الزلزلة — الآيات 1-8 | ",
+       "url": "https://www.threads.com/@hajrquran.official/post/DhYstorhJzP",
+       "published": "2026-12-25T21:03:37+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18138584128754398",
        "title": "راحة نفسية مع سورة القدر (1-5) «بسم الله الرحمن الرحيم إنا أنزلنه» | مشاري راشد العفاسي\n\nسورة القدر — الآيات 1-5 | القار",
@@ -824,16 +834,6 @@
        "title": "سورة البقرة (110-112) بصوت سعود الشريم\n\nسورة البقرة — الآيات 110-112\nالقارئ: سعود الشريم\n\nالمصدر: نص المصحف (quran-uthma",
        "url": "https://www.threads.com/@hajrquran.official/post/Dg-84Frhc9m",
        "published": "2026-12-15T21:04:37+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "18118106366121514",
-       "title": "سورة البقرة (108-109) بصوت عبد الرحمن السديس\n\nسورة البقرة — الآيات 108-109\nالقارئ: عبد الرحمن السديس\n\nالمصدر: نص المصحف ",
-       "url": "https://www.threads.com/@hajrquran.official/post/Dg-Tp1oSEB5",
-       "published": "2026-12-15T15:04:44+0000",
        "type": "VIDEO",
        "views": null,
        "likes": null,
@@ -1412,7 +1412,7 @@
       "followers": 73,
       "views": 18150,
       "posts_count": 30,
-      "views_recent": 12484,
+      "views_recent": 12565,
       "likes_recent": 550,
       "comments_recent": 10
      },
@@ -1422,7 +1422,7 @@
        "title": "أشبهت خَلقي وخُلقي | جعفر بن أبي طالب",
        "url": "https://youtube.com/shorts/5y3QmlErakg",
        "published": "2026-12-25T17:02:06Z",
-       "views": 385,
+       "views": 454,
        "likes": 13,
        "comments": 0
       },
@@ -1431,8 +1431,8 @@
        "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/7bBNTn69pdQ",
        "published": "2026-12-25T13:01:39Z",
-       "views": 997,
-       "likes": 43,
+       "views": 1003,
+       "likes": 42,
        "comments": 1
       },
       {
@@ -1449,8 +1449,8 @@
        "title": "ماذا كان يقول النبي ﷺ عند الكرب والضيق الشديد؟",
        "url": "https://youtube.com/shorts/r9HXNyMgfOc",
        "published": "2026-12-25T06:45:50Z",
-       "views": 240,
-       "likes": 17,
+       "views": 244,
+       "likes": 18,
        "comments": 0
       },
       {
@@ -1467,7 +1467,7 @@
        "title": "ركعتان فقط تُغنيان عن ٣٦٠ صدقة كل يوم | صلاة الضحى",
        "url": "https://youtube.com/shorts/ejH9oDtE0zI",
        "published": "2026-12-24T09:01:42Z",
-       "views": 109,
+       "views": 111,
        "likes": 5,
        "comments": 0
       },
@@ -5217,6 +5217,68 @@
     "views": 18150,
     "posts_count": 30,
     "views_recent": 12484,
+    "likes_recent": 550,
+    "comments_recent": 10
+   }
+  },
+  "2026-12-26": {
+   "Pulse/youtube": {
+    "followers": 14,
+    "views": 27453,
+    "posts_count": 39,
+    "views_recent": 18541,
+    "likes_recent": 85,
+    "comments_recent": 3
+   },
+   "Quran/youtube": {
+    "followers": 2,
+    "views": 1333,
+    "posts_count": 61,
+    "views_recent": 315,
+    "likes_recent": 4,
+    "comments_recent": 2
+   },
+   "Quran/instagram": {
+    "followers": 79,
+    "following": 0,
+    "posts_count": 79,
+    "likes_recent": 1349,
+    "comments_recent": 3,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 32,
+    "views": 4225,
+    "posts_count": 24,
+    "views_recent": 3699,
+    "likes_recent": 323,
+    "comments_recent": 2
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 69,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 13050
+   },
+   "AI/youtube": {
+    "followers": 7,
+    "views": 1933,
+    "posts_count": 22,
+    "views_recent": 1845,
+    "likes_recent": 23,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 73,
+    "views": 18150,
+    "posts_count": 30,
+    "views_recent": 12565,
     "likes_recent": 550,
     "comments_recent": 10
    }
