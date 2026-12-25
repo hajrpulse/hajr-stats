@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:27:25+03:00",
+ "generated_at": "2026-12-25T23:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 14,
       "views": 27453,
       "posts_count": 39,
-      "views_recent": 18375,
-      "likes_recent": 86,
+      "views_recent": 18540,
+      "likes_recent": 85,
       "comments_recent": 3
      },
      "posts": [
@@ -27,8 +27,8 @@
        "title": "معركة هاستينغز ١٠٦٦: يوم صار فيه دوق نورماندي ملكًا على إنجلترا",
        "url": "https://youtube.com/shorts/6307GroaXaY",
        "published": "2026-12-25T16:00:42Z",
-       "views": 834,
-       "likes": 2,
+       "views": 999,
+       "likes": 1,
        "comments": 0
       },
       {
@@ -1412,8 +1412,8 @@
       "followers": 73,
       "views": 18150,
       "posts_count": 30,
-      "views_recent": 12219,
-      "likes_recent": 543,
+      "views_recent": 12484,
+      "likes_recent": 550,
       "comments_recent": 10
      },
      "posts": [
@@ -1422,8 +1422,8 @@
        "title": "أشبهت خَلقي وخُلقي | جعفر بن أبي طالب",
        "url": "https://youtube.com/shorts/5y3QmlErakg",
        "published": "2026-12-25T17:02:06Z",
-       "views": 121,
-       "likes": 6,
+       "views": 385,
+       "likes": 13,
        "comments": 0
       },
       {
@@ -1458,7 +1458,7 @@
        "title": "الصحابي الذي سمّاه الله من فوق سبع سماوات | أُبيّ بن كعب",
        "url": "https://youtube.com/shorts/m9thyJdepls",
        "published": "2026-12-25T06:38:00Z",
-       "views": 432,
+       "views": 433,
        "likes": 22,
        "comments": 0
       },
@@ -5164,8 +5164,8 @@
     "followers": 14,
     "views": 27453,
     "posts_count": 39,
-    "views_recent": 18375,
-    "likes_recent": 86,
+    "views_recent": 18540,
+    "likes_recent": 85,
     "comments_recent": 3
    },
    "Quran/youtube": {
@@ -5216,8 +5216,8 @@
     "followers": 73,
     "views": 18150,
     "posts_count": 30,
-    "views_recent": 12219,
-    "likes_recent": 543,
+    "views_recent": 12484,
+    "likes_recent": 550,
     "comments_recent": 10
    }
   }
