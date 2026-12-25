@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:27:21+03:00",
+ "generated_at": "2026-12-25T07:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,8 +15,9 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 13,
-      "views": 26625,
+      "views": 27451,
       "posts_count": 38,
+      "rss_error": "rss feed unavailable",
       "views_recent": 18835,
       "likes_recent": 94,
       "comments_recent": 3
@@ -1296,7 +1297,7 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 60,
-      "views": 17550,
+      "views": 17640,
       "posts_count": 25,
       "rss_error": "rss feed unavailable",
       "views_recent": 15615,
@@ -5049,8 +5050,9 @@
   "2026-12-25": {
    "Pulse/youtube": {
     "followers": 13,
-    "views": 26625,
+    "views": 27451,
     "posts_count": 38,
+    "rss_error": "rss feed unavailable",
     "views_recent": 18835,
     "likes_recent": 94,
     "comments_recent": 3
@@ -5105,7 +5107,7 @@
    },
    "Shifa/youtube": {
     "followers": 60,
-    "views": 17550,
+    "views": 17640,
     "posts_count": 25,
     "rss_error": "rss feed unavailable",
     "views_recent": 15615,
