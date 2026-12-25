@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T10:27:24+03:00",
+ "generated_at": "2026-12-25T11:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,6 @@
       "followers": 13,
       "views": 27451,
       "posts_count": 38,
-      "rss_error": "rss feed unavailable",
       "views_recent": 18835,
       "likes_recent": 94,
       "comments_recent": 3
@@ -222,8 +221,7 @@
       "followers": 2,
       "views": 1319,
       "posts_count": 59,
-      "rss_error": "rss feed unavailable",
-      "views_recent": 323,
+      "views_recent": 324,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -260,7 +258,7 @@
        "title": "راحة نفسية مع سورة ال عمران (1-5) «بسم الله الرحمن الرحيم الم» | ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/XpMTSN9AQA4",
        "published": "2026-12-23T15:00:49Z",
-       "views": 37,
+       "views": 38,
        "likes": 1,
        "comments": 0
       },
@@ -421,7 +419,7 @@
       "followers": 78,
       "following": 0,
       "posts_count": 77,
-      "likes_recent": 1364,
+      "likes_recent": 1365,
       "comments_recent": 3,
       "views_recent": null
      },
@@ -432,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhWHpIfhimg/",
        "published": "2026-12-24T21:01:13+0000",
        "type": "VIDEO",
-       "likes": 203,
+       "likes": 204,
        "comments": 0,
        "views": null
       },
@@ -865,7 +863,6 @@
       "followers": 32,
       "views": 4225,
       "posts_count": 24,
-      "rss_error": "rss feed unavailable",
       "views_recent": 3698,
       "likes_recent": 323,
       "comments_recent": 2
@@ -1072,10 +1069,118 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "rss_error": "rss feed unavailable",
-      "views_recent": 0
+      "views_recent": 11718
      },
-     "posts": []
+     "posts": [
+      {
+       "id": "2mB4xrhTu3s",
+       "title": "ريجيم أبو حمزة! 🍰😂 | بيت أبو حمزة — شورت 06",
+       "url": "https://youtube.com/shorts/2mB4xrhTu3s",
+       "published": "2026-12-17T15:46:15+00:00",
+       "views": 33,
+       "likes": 0,
+       "comments": null
+      },
+      {
+       "id": "M9-rI68Zg3o",
+       "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
+       "url": "https://youtube.com/shorts/M9-rI68Zg3o",
+       "published": "2026-12-11T14:00:22+00:00",
+       "views": 1469,
+       "likes": 22,
+       "comments": null
+      },
+      {
+       "id": "WwIEUPZXdn4",
+       "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
+       "url": "https://youtube.com/shorts/WwIEUPZXdn4",
+       "published": "2026-12-10T07:32:45+00:00",
+       "views": 49,
+       "likes": 2,
+       "comments": null
+      },
+      {
+       "id": "UCh492BTsVw",
+       "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
+       "url": "https://youtube.com/shorts/UCh492BTsVw",
+       "published": "2026-12-10T00:07:13+00:00",
+       "views": 69,
+       "likes": 2,
+       "comments": null
+      },
+      {
+       "id": "DwqPvrWsM4Y",
+       "title": "أبو واصف وخصم الـ100% | بيت أبو حمزة — شورت 03",
+       "url": "https://youtube.com/shorts/DwqPvrWsM4Y",
+       "published": "2026-11-09T19:12:06+00:00",
+       "views": 117,
+       "likes": 7,
+       "comments": null
+      },
+      {
+       "id": "WhlqA0Uxb9M",
+       "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
+       "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
+       "published": "2026-11-08T13:00:11+00:00",
+       "views": 6916,
+       "likes": 127,
+       "comments": null
+      },
+      {
+       "id": "LWBsHc5WW1E",
+       "title": "الريموت اختفى! مين المتهم؟ | بيت أبو حمزة — الحلقة 4",
+       "url": "https://youtube.com/shorts/LWBsHc5WW1E",
+       "published": "2026-11-08T11:53:31+00:00",
+       "views": 91,
+       "likes": 8,
+       "comments": null
+      },
+      {
+       "id": "uLKPXVYHdoE",
+       "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
+       "url": "https://youtube.com/shorts/uLKPXVYHdoE",
+       "published": "2026-11-02T11:45:06+00:00",
+       "views": 2326,
+       "likes": 30,
+       "comments": null
+      },
+      {
+       "id": "WVQYQ2I0Xv4",
+       "title": "سيدي وستي وصلوا فجأة! البيت انقلب | بيت أبو حمزة — الحلقة 3",
+       "url": "https://youtube.com/shorts/WVQYQ2I0Xv4",
+       "published": "2026-11-01T04:22:24+00:00",
+       "views": 113,
+       "likes": 11,
+       "comments": null
+      },
+      {
+       "id": "GbzvvFq84Fs",
+       "title": "رهف رسمت على الحيط الجديد! شو صار بعدين؟ | بيت أبو حمزة — الحلقة 2",
+       "url": "https://youtube.com/shorts/GbzvvFq84Fs",
+       "published": "2026-10-31T20:37:16+00:00",
+       "views": 93,
+       "likes": 10,
+       "comments": null
+      },
+      {
+       "id": "HBW_BB901X0",
+       "title": "انقطع النت في بيت أبو حمزة! | بيت أبو حمزة — الحلقة 1",
+       "url": "https://youtube.com/shorts/HBW_BB901X0",
+       "published": "2026-10-24T23:06:13+00:00",
+       "views": 188,
+       "likes": 18,
+       "comments": null
+      },
+      {
+       "id": "IrN8NAUu0GM",
+       "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
+       "url": "https://youtube.com/shorts/IrN8NAUu0GM",
+       "published": "2026-10-24T20:28:27+00:00",
+       "views": 254,
+       "likes": 13,
+       "comments": null
+      }
+     ]
     }
    ]
   },
@@ -1094,7 +1199,6 @@
       "followers": 7,
       "views": 1933,
       "posts_count": 22,
-      "rss_error": "rss feed unavailable",
       "views_recent": 1845,
       "likes_recent": 23,
       "comments_recent": 0
@@ -1299,9 +1403,8 @@
       "followers": 63,
       "views": 17640,
       "posts_count": 27,
-      "rss_error": "rss feed unavailable",
-      "views_recent": 14362,
-      "likes_recent": 519,
+      "views_recent": 14381,
+      "likes_recent": 521,
       "comments_recent": 9
      },
      "posts": [
@@ -1310,8 +1413,8 @@
        "title": "ماذا كان يقول النبي ﷺ عند الكرب والضيق الشديد؟",
        "url": "https://youtube.com/shorts/r9HXNyMgfOc",
        "published": "2026-12-25T06:45:50Z",
-       "views": 16,
-       "likes": 3,
+       "views": 21,
+       "likes": 4,
        "comments": 0
       },
       {
@@ -1319,8 +1422,8 @@
        "title": "الصحابي الذي سمّاه الله من فوق سبع سماوات | أُبيّ بن كعب",
        "url": "https://youtube.com/shorts/m9thyJdepls",
        "published": "2026-12-25T06:38:00Z",
-       "views": 53,
-       "likes": 2,
+       "views": 67,
+       "likes": 3,
        "comments": 0
       },
       {
@@ -5052,7 +5155,6 @@
     "followers": 13,
     "views": 27451,
     "posts_count": 38,
-    "rss_error": "rss feed unavailable",
     "views_recent": 18835,
     "likes_recent": 94,
     "comments_recent": 3
@@ -5061,8 +5163,7 @@
     "followers": 2,
     "views": 1319,
     "posts_count": 59,
-    "rss_error": "rss feed unavailable",
-    "views_recent": 323,
+    "views_recent": 324,
     "likes_recent": 4,
     "comments_recent": 2
    },
@@ -5070,7 +5171,7 @@
     "followers": 78,
     "following": 0,
     "posts_count": 77,
-    "likes_recent": 1364,
+    "likes_recent": 1365,
     "comments_recent": 3,
     "views_recent": null
    },
@@ -5084,7 +5185,6 @@
     "followers": 32,
     "views": 4225,
     "posts_count": 24,
-    "rss_error": "rss feed unavailable",
     "views_recent": 3698,
     "likes_recent": 323,
     "comments_recent": 2
@@ -5093,14 +5193,12 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "rss_error": "rss feed unavailable",
-    "views_recent": 0
+    "views_recent": 11718
    },
    "AI/youtube": {
     "followers": 7,
     "views": 1933,
     "posts_count": 22,
-    "rss_error": "rss feed unavailable",
     "views_recent": 1845,
     "likes_recent": 23,
     "comments_recent": 0
@@ -5109,9 +5207,8 @@
     "followers": 63,
     "views": 17640,
     "posts_count": 27,
-    "rss_error": "rss feed unavailable",
-    "views_recent": 14362,
-    "likes_recent": 519,
+    "views_recent": 14381,
+    "likes_recent": 521,
     "comments_recent": 9
    }
   }
