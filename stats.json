@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T18:27:34+03:00",
+ "generated_at": "2026-12-25T19:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -16,12 +16,21 @@
      "totals": {
       "followers": 13,
       "views": 27451,
-      "posts_count": 38,
-      "views_recent": 18834,
-      "likes_recent": 94,
+      "posts_count": 39,
+      "views_recent": 17633,
+      "likes_recent": 84,
       "comments_recent": 3
      },
      "posts": [
+      {
+       "id": "6307GroaXaY",
+       "title": "معركة هاستينغز ١٠٦٦: يوم صار فيه دوق نورماندي ملكًا على إنجلترا",
+       "url": "https://youtube.com/shorts/6307GroaXaY",
+       "published": "2026-12-25T16:00:42Z",
+       "views": 93,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "248fT8zNygc",
        "title": "القادسية: المعركة التي كسرت شوكة الفرس في العراق",
@@ -192,15 +201,6 @@
        "views": 663,
        "likes": 4,
        "comments": 0
-      },
-      {
-       "id": "c0kwny5Dx4Y",
-       "title": "فتح عكا ١٢٩١: نهاية الإمارات الصليبية #Shorts",
-       "url": "https://youtube.com/shorts/c0kwny5Dx4Y",
-       "published": "2026-11-25T16:00:33Z",
-       "views": 1294,
-       "likes": 10,
-       "comments": 0
       }
      ]
     }
@@ -219,9 +219,9 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 2,
-      "views": 1319,
+      "views": 1333,
       "posts_count": 60,
-      "views_recent": 317,
+      "views_recent": 318,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -357,7 +357,7 @@
        "title": "سورة البقرة (118) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/ZS2HZ5GRYuA",
        "published": "2026-12-17T21:00:46Z",
-       "views": 24,
+       "views": 25,
        "likes": 0,
        "comments": 0
       },
@@ -416,10 +416,10 @@
      ],
      "handle": "@hajrquran.official",
      "totals": {
-      "followers": 78,
+      "followers": 79,
       "following": 0,
       "posts_count": 78,
-      "likes_recent": 1343,
+      "likes_recent": 1380,
       "comments_recent": 3,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhYDXfnPmcf/",
        "published": "2026-12-25T15:02:20+0000",
        "type": "VIDEO",
-       "likes": 4,
+       "likes": 41,
        "comments": 0,
        "views": null
       },
@@ -1069,7 +1069,7 @@
       "followers": 69,
       "views": null,
       "posts_count": null,
-      "views_recent": 12973
+      "views_recent": 13033
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 1250,
+       "views": 1304,
        "likes": 17,
        "comments": null
       },
@@ -1113,7 +1113,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 69,
+       "views": 70,
        "likes": 2,
        "comments": null
       },
@@ -1131,7 +1131,7 @@
        "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
        "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
        "published": "2026-11-08T13:00:11+00:00",
-       "views": 6916,
+       "views": 6918,
        "likes": 127,
        "comments": null
       },
@@ -1149,7 +1149,7 @@
        "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
        "url": "https://youtube.com/shorts/uLKPXVYHdoE",
        "published": "2026-11-02T11:45:06+00:00",
-       "views": 2326,
+       "views": 2329,
        "likes": 30,
        "comments": null
       },
@@ -1409,11 +1409,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 67,
-      "views": 17640,
+      "followers": 70,
+      "views": 18150,
       "posts_count": 29,
-      "views_recent": 12578,
-      "likes_recent": 537,
+      "views_recent": 12853,
+      "likes_recent": 552,
       "comments_recent": 10
      },
      "posts": [
@@ -1422,8 +1422,8 @@
        "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/7bBNTn69pdQ",
        "published": "2026-12-25T13:01:39Z",
-       "views": 449,
-       "likes": 24,
+       "views": 687,
+       "likes": 38,
        "comments": 1
       },
       {
@@ -1431,7 +1431,7 @@
        "title": "أفشوا السلام بينكم: سنة تنشر المحبة",
        "url": "https://youtube.com/shorts/qWNuBkjMzUM",
        "published": "2026-12-25T09:02:07Z",
-       "views": 128,
+       "views": 151,
        "likes": 6,
        "comments": 0
       },
@@ -1449,8 +1449,8 @@
        "title": "الصحابي الذي سمّاه الله من فوق سبع سماوات | أُبيّ بن كعب",
        "url": "https://youtube.com/shorts/m9thyJdepls",
        "published": "2026-12-25T06:38:00Z",
-       "views": 405,
-       "likes": 20,
+       "views": 419,
+       "likes": 21,
        "comments": 0
       },
       {
@@ -5163,24 +5163,24 @@
    "Pulse/youtube": {
     "followers": 13,
     "views": 27451,
-    "posts_count": 38,
-    "views_recent": 18834,
-    "likes_recent": 94,
+    "posts_count": 39,
+    "views_recent": 17633,
+    "likes_recent": 84,
     "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 2,
-    "views": 1319,
+    "views": 1333,
     "posts_count": 60,
-    "views_recent": 317,
+    "views_recent": 318,
     "likes_recent": 4,
     "comments_recent": 2
    },
    "Quran/instagram": {
-    "followers": 78,
+    "followers": 79,
     "following": 0,
     "posts_count": 78,
-    "likes_recent": 1343,
+    "likes_recent": 1380,
     "comments_recent": 3,
     "views_recent": null
    },
@@ -5202,7 +5202,7 @@
     "followers": 69,
     "views": null,
     "posts_count": null,
-    "views_recent": 12973
+    "views_recent": 13033
    },
    "AI/youtube": {
     "followers": 7,
@@ -5213,11 +5213,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 67,
-    "views": 17640,
+    "followers": 70,
+    "views": 18150,
     "posts_count": 29,
-    "views_recent": 12578,
-    "likes_recent": 537,
+    "views_recent": 12853,
+    "likes_recent": 552,
     "comments_recent": 10
    }
   }
