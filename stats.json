@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:27:21+03:00",
+ "generated_at": "2026-12-25T15:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1066,10 +1066,10 @@
      "source": "public_page+rss",
      "channel_id": "UCqOaBMVJ3AkNnq25DylDBLQ",
      "totals": {
-      "followers": 68,
+      "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 11970
+      "views_recent": 12564
      },
      "posts": [
       {
@@ -1077,8 +1077,8 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 252,
-       "likes": 7,
+       "views": 843,
+       "likes": 18,
        "comments": null
       },
       {
@@ -1086,7 +1086,7 @@
        "title": "ريجيم أبو حمزة! 🍰😂 | بيت أبو حمزة — شورت 06",
        "url": "https://youtube.com/shorts/2mB4xrhTu3s",
        "published": "2026-12-17T15:46:15+00:00",
-       "views": 33,
+       "views": 35,
        "likes": 0,
        "comments": null
       },
@@ -1095,7 +1095,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1469,
+       "views": 1470,
        "likes": 22,
        "comments": null
       },
@@ -1412,8 +1412,8 @@
       "followers": 66,
       "views": 17640,
       "posts_count": 28,
-      "views_recent": 13462,
-      "likes_recent": 536,
+      "views_recent": 13542,
+      "likes_recent": 537,
       "comments_recent": 9
      },
      "posts": [
@@ -1422,8 +1422,8 @@
        "title": "أفشوا السلام بينكم: سنة تنشر المحبة",
        "url": "https://youtube.com/shorts/qWNuBkjMzUM",
        "published": "2026-12-25T09:02:07Z",
-       "views": 59,
-       "likes": 5,
+       "views": 126,
+       "likes": 6,
        "comments": 0
       },
       {
@@ -1440,7 +1440,7 @@
        "title": "الصحابي الذي سمّاه الله من فوق سبع سماوات | أُبيّ بن كعب",
        "url": "https://youtube.com/shorts/m9thyJdepls",
        "published": "2026-12-25T06:38:00Z",
-       "views": 317,
+       "views": 331,
        "likes": 20,
        "comments": 0
       },
@@ -1449,7 +1449,7 @@
        "title": "ركعتان فقط تُغنيان عن ٣٦٠ صدقة كل يوم | صلاة الضحى",
        "url": "https://youtube.com/shorts/ejH9oDtE0zI",
        "published": "2026-12-24T09:01:42Z",
-       "views": 97,
+       "views": 96,
        "likes": 5,
        "comments": 0
       },
@@ -5199,10 +5199,10 @@
     "comments_recent": 2
    },
    "BaytAbuHamza/youtube": {
-    "followers": 68,
+    "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 11970
+    "views_recent": 12564
    },
    "AI/youtube": {
     "followers": 7,
@@ -5216,8 +5216,8 @@
     "followers": 66,
     "views": 17640,
     "posts_count": 28,
-    "views_recent": 13462,
-    "likes_recent": 536,
+    "views_recent": 13542,
+    "likes_recent": 537,
     "comments_recent": 9
    }
   }
