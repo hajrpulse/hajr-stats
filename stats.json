@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:27:22+03:00",
+ "generated_at": "2026-12-25T03:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 13,
       "views": 26625,
       "posts_count": 38,
-      "views_recent": 18833,
+      "views_recent": 18835,
       "likes_recent": 94,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "القادسية: المعركة التي كسرت شوكة الفرس في العراق",
        "url": "https://youtube.com/shorts/248fT8zNygc",
        "published": "2026-12-24T16:00:38Z",
-       "views": 823,
+       "views": 825,
        "likes": 1,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 78,
       "following": 0,
       "posts_count": 77,
-      "likes_recent": 1287,
+      "likes_recent": 1350,
       "comments_recent": 3,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhWHpIfhimg/",
        "published": "2026-12-24T21:01:13+0000",
        "type": "VIDEO",
-       "likes": 126,
+       "likes": 189,
        "comments": 0,
        "views": null
       },
@@ -1069,7 +1069,7 @@
       "followers": 64,
       "views": null,
       "posts_count": null,
-      "views_recent": 11715
+      "views_recent": 11717
      },
      "posts": [
       {
@@ -1086,7 +1086,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1467,
+       "views": 1469,
        "likes": 22,
        "comments": null
       },
@@ -5155,7 +5155,7 @@
     "followers": 13,
     "views": 26625,
     "posts_count": 38,
-    "views_recent": 18833,
+    "views_recent": 18835,
     "likes_recent": 94,
     "comments_recent": 3
    },
@@ -5171,7 +5171,7 @@
     "followers": 78,
     "following": 0,
     "posts_count": 77,
-    "likes_recent": 1287,
+    "likes_recent": 1350,
     "comments_recent": 3,
     "views_recent": null
    },
@@ -5193,7 +5193,7 @@
     "followers": 64,
     "views": null,
     "posts_count": null,
-    "views_recent": 11715
+    "views_recent": 11717
    },
    "AI/youtube": {
     "followers": 7,
