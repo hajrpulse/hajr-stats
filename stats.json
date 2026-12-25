@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T07:27:21+03:00",
+ "generated_at": "2026-12-25T08:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1296,12 +1296,12 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 60,
+      "followers": 61,
       "views": 17640,
       "posts_count": 25,
       "rss_error": "rss feed unavailable",
       "views_recent": 15615,
-      "likes_recent": 590,
+      "likes_recent": 591,
       "comments_recent": 9
      },
      "posts": [
@@ -1320,7 +1320,7 @@
        "url": "https://youtube.com/shorts/ejH9oDtE0zI",
        "published": "2026-12-24T09:01:42Z",
        "views": 88,
-       "likes": 4,
+       "likes": 5,
        "comments": 0
       },
       {
@@ -5106,12 +5106,12 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 60,
+    "followers": 61,
     "views": 17640,
     "posts_count": 25,
     "rss_error": "rss feed unavailable",
     "views_recent": 15615,
-    "likes_recent": 590,
+    "likes_recent": 591,
     "comments_recent": 9
    }
   }
