@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T01:27:18+03:00",
+ "generated_at": "2026-12-26T02:27:20+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -419,7 +419,7 @@
       "followers": 79,
       "following": 0,
       "posts_count": 79,
-      "likes_recent": 1349,
+      "likes_recent": 1350,
       "comments_recent": 3,
       "views_recent": null
      },
@@ -450,7 +450,7 @@
        "url": "https://www.instagram.com/reel/DhWHpIfhimg/",
        "published": "2026-12-24T21:01:13+0000",
        "type": "VIDEO",
-       "likes": 205,
+       "likes": 206,
        "comments": 0,
        "views": null
       },
@@ -1069,7 +1069,7 @@
       "followers": 69,
       "views": null,
       "posts_count": null,
-      "views_recent": 13051
+      "views_recent": 13074
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 1317,
+       "views": 1338,
        "likes": 18,
        "comments": null
       },
@@ -1095,7 +1095,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1471,
+       "views": 1473,
        "likes": 22,
        "comments": null
       },
@@ -1412,8 +1412,8 @@
       "followers": 73,
       "views": 18150,
       "posts_count": 30,
-      "views_recent": 12659,
-      "likes_recent": 553,
+      "views_recent": 12770,
+      "likes_recent": 554,
       "comments_recent": 10
      },
      "posts": [
@@ -1422,8 +1422,8 @@
        "title": "أشبهت خَلقي وخُلقي | جعفر بن أبي طالب",
        "url": "https://youtube.com/shorts/5y3QmlErakg",
        "published": "2026-12-25T17:02:06Z",
-       "views": 537,
-       "likes": 14,
+       "views": 636,
+       "likes": 15,
        "comments": 0
       },
       {
@@ -1440,7 +1440,7 @@
        "title": "أفشوا السلام بينكم: سنة تنشر المحبة",
        "url": "https://youtube.com/shorts/qWNuBkjMzUM",
        "published": "2026-12-25T09:02:07Z",
-       "views": 151,
+       "views": 157,
        "likes": 6,
        "comments": 0
       },
@@ -1449,7 +1449,7 @@
        "title": "ماذا كان يقول النبي ﷺ عند الكرب والضيق الشديد؟",
        "url": "https://youtube.com/shorts/r9HXNyMgfOc",
        "published": "2026-12-25T06:45:50Z",
-       "views": 245,
+       "views": 246,
        "likes": 19,
        "comments": 0
       },
@@ -1458,7 +1458,7 @@
        "title": "الصحابي الذي سمّاه الله من فوق سبع سماوات | أُبيّ بن كعب",
        "url": "https://youtube.com/shorts/m9thyJdepls",
        "published": "2026-12-25T06:38:00Z",
-       "views": 441,
+       "views": 443,
        "likes": 23,
        "comments": 0
       },
@@ -1584,7 +1584,7 @@
        "title": "التلبينة النبوية: ماذا قال النبي ﷺ عنها؟ | صحيح البخاري",
        "url": "https://youtube.com/shorts/XuuI_OZXoAM",
        "published": "2026-12-08T14:30:36Z",
-       "views": 985,
+       "views": 988,
        "likes": 30,
        "comments": 1
       },
@@ -5242,7 +5242,7 @@
     "followers": 79,
     "following": 0,
     "posts_count": 79,
-    "likes_recent": 1349,
+    "likes_recent": 1350,
     "comments_recent": 3,
     "views_recent": null
    },
@@ -5264,7 +5264,7 @@
     "followers": 69,
     "views": null,
     "posts_count": null,
-    "views_recent": 13051
+    "views_recent": 13074
    },
    "AI/youtube": {
     "followers": 7,
@@ -5278,8 +5278,8 @@
     "followers": 73,
     "views": 18150,
     "posts_count": 30,
-    "views_recent": 12659,
-    "likes_recent": 553,
+    "views_recent": 12770,
+    "likes_recent": 554,
     "comments_recent": 10
    }
   }
