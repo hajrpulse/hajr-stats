@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:27:21+03:00",
+ "generated_at": "2026-12-25T10:27:24+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -421,7 +421,7 @@
       "followers": 78,
       "following": 0,
       "posts_count": 77,
-      "likes_recent": 1363,
+      "likes_recent": 1364,
       "comments_recent": 3,
       "views_recent": null
      },
@@ -432,7 +432,7 @@
        "url": "https://www.instagram.com/reel/DhWHpIfhimg/",
        "published": "2026-12-24T21:01:13+0000",
        "type": "VIDEO",
-       "likes": 202,
+       "likes": 203,
        "comments": 0,
        "views": null
       },
@@ -1296,22 +1296,31 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 61,
+      "followers": 63,
       "views": 17640,
-      "posts_count": 25,
+      "posts_count": 27,
       "rss_error": "rss feed unavailable",
-      "views_recent": 15615,
-      "likes_recent": 591,
+      "views_recent": 14362,
+      "likes_recent": 519,
       "comments_recent": 9
      },
      "posts": [
       {
-       "id": "Eh_atri7R2g",
+       "id": "r9HXNyMgfOc",
        "title": "ماذا كان يقول النبي ﷺ عند الكرب والضيق الشديد؟",
-       "url": "https://youtube.com/shorts/Eh_atri7R2g",
-       "published": "2026-12-24T13:00:06Z",
-       "views": 0,
-       "likes": 0,
+       "url": "https://youtube.com/shorts/r9HXNyMgfOc",
+       "published": "2026-12-25T06:45:50Z",
+       "views": 16,
+       "likes": 3,
+       "comments": 0
+      },
+      {
+       "id": "m9thyJdepls",
+       "title": "الصحابي الذي سمّاه الله من فوق سبع سماوات | أُبيّ بن كعب",
+       "url": "https://youtube.com/shorts/m9thyJdepls",
+       "published": "2026-12-25T06:38:00Z",
+       "views": 53,
+       "likes": 2,
        "comments": 0
       },
       {
@@ -1319,7 +1328,7 @@
        "title": "ركعتان فقط تُغنيان عن ٣٦٠ صدقة كل يوم | صلاة الضحى",
        "url": "https://youtube.com/shorts/ejH9oDtE0zI",
        "published": "2026-12-24T09:01:42Z",
-       "views": 88,
+       "views": 89,
        "likes": 5,
        "comments": 0
       },
@@ -1474,15 +1483,6 @@
        "published": "2026-11-28T04:30:36Z",
        "views": 1399,
        "likes": 19,
-       "comments": 0
-      },
-      {
-       "id": "NJZ0wAKbX4s",
-       "title": "فضل ماء زمزم: ماذا يعني طعام طُعم؟",
-       "url": "https://youtube.com/shorts/NJZ0wAKbX4s",
-       "published": "2026-11-27T04:29:06Z",
-       "views": 1323,
-       "likes": 77,
        "comments": 0
       }
      ]
@@ -5070,7 +5070,7 @@
     "followers": 78,
     "following": 0,
     "posts_count": 77,
-    "likes_recent": 1363,
+    "likes_recent": 1364,
     "comments_recent": 3,
     "views_recent": null
    },
@@ -5106,12 +5106,12 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 61,
+    "followers": 63,
     "views": 17640,
-    "posts_count": 25,
+    "posts_count": 27,
     "rss_error": "rss feed unavailable",
-    "views_recent": 15615,
-    "likes_recent": 591,
+    "views_recent": 14362,
+    "likes_recent": 519,
     "comments_recent": 9
    }
   }
