@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:27:23+03:00",
+ "generated_at": "2026-12-25T14:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1319,
       "posts_count": 59,
-      "views_recent": 327,
+      "views_recent": 328,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -258,7 +258,7 @@
        "title": "راحة نفسية مع سورة ال عمران (1-5) «بسم الله الرحمن الرحيم الم» | ماهر المعيقلي #Shorts",
        "url": "https://youtube.com/shorts/XpMTSN9AQA4",
        "published": "2026-12-23T15:00:49Z",
-       "views": 38,
+       "views": 39,
        "likes": 1,
        "comments": 0
       },
@@ -1066,10 +1066,10 @@
      "source": "public_page+rss",
      "channel_id": "UCqOaBMVJ3AkNnq25DylDBLQ",
      "totals": {
-      "followers": 64,
+      "followers": 68,
       "views": null,
       "posts_count": null,
-      "views_recent": 11729
+      "views_recent": 11970
      },
      "posts": [
       {
@@ -1077,8 +1077,8 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 11,
-       "likes": 1,
+       "views": 252,
+       "likes": 7,
        "comments": null
       },
       {
@@ -1409,11 +1409,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 65,
+      "followers": 66,
       "views": 17640,
       "posts_count": 28,
-      "views_recent": 13301,
-      "likes_recent": 520,
+      "views_recent": 13462,
+      "likes_recent": 536,
       "comments_recent": 9
      },
      "posts": [
@@ -1422,8 +1422,8 @@
        "title": "أفشوا السلام بينكم: سنة تنشر المحبة",
        "url": "https://youtube.com/shorts/qWNuBkjMzUM",
        "published": "2026-12-25T09:02:07Z",
-       "views": 30,
-       "likes": 2,
+       "views": 59,
+       "likes": 5,
        "comments": 0
       },
       {
@@ -1431,8 +1431,8 @@
        "title": "ماذا كان يقول النبي ﷺ عند الكرب والضيق الشديد؟",
        "url": "https://youtube.com/shorts/r9HXNyMgfOc",
        "published": "2026-12-25T06:45:50Z",
-       "views": 136,
-       "likes": 11,
+       "views": 184,
+       "likes": 16,
        "comments": 0
       },
       {
@@ -1440,8 +1440,8 @@
        "title": "الصحابي الذي سمّاه الله من فوق سبع سماوات | أُبيّ بن كعب",
        "url": "https://youtube.com/shorts/m9thyJdepls",
        "published": "2026-12-25T06:38:00Z",
-       "views": 241,
-       "likes": 12,
+       "views": 317,
+       "likes": 20,
        "comments": 0
       },
       {
@@ -1449,7 +1449,7 @@
        "title": "ركعتان فقط تُغنيان عن ٣٦٠ صدقة كل يوم | صلاة الضحى",
        "url": "https://youtube.com/shorts/ejH9oDtE0zI",
        "published": "2026-12-24T09:01:42Z",
-       "views": 89,
+       "views": 97,
        "likes": 5,
        "comments": 0
       },
@@ -5172,7 +5172,7 @@
     "followers": 2,
     "views": 1319,
     "posts_count": 59,
-    "views_recent": 327,
+    "views_recent": 328,
     "likes_recent": 4,
     "comments_recent": 2
    },
@@ -5199,10 +5199,10 @@
     "comments_recent": 2
    },
    "BaytAbuHamza/youtube": {
-    "followers": 64,
+    "followers": 68,
     "views": null,
     "posts_count": null,
-    "views_recent": 11729
+    "views_recent": 11970
    },
    "AI/youtube": {
     "followers": 7,
@@ -5213,11 +5213,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 65,
+    "followers": 66,
     "views": 17640,
     "posts_count": 28,
-    "views_recent": 13301,
-    "likes_recent": 520,
+    "views_recent": 13462,
+    "likes_recent": 536,
     "comments_recent": 9
    }
   }
