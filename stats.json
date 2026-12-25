@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:27:47+03:00",
+ "generated_at": "2026-12-25T17:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1319,
       "posts_count": 59,
-      "views_recent": 331,
+      "views_recent": 333,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -276,7 +276,7 @@
        "title": "«بسم الله الرحمن الرحيم طه» | سورة طه (1-6) بصوت محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/0Koub3G30xw",
        "published": "2026-12-22T15:00:46Z",
-       "views": 15,
+       "views": 16,
        "likes": 0,
        "comments": 0
       },
@@ -285,7 +285,7 @@
        "title": "راحة نفسية مع سورة مريم (1-5) «بسم الله الرحمن الرحيم كهيعص» | أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/1wUmmWrMHVg",
        "published": "2026-12-21T21:00:44Z",
-       "views": 37,
+       "views": 38,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 69,
       "views": null,
       "posts_count": null,
-      "views_recent": 12609
+      "views_recent": 12887
      },
      "posts": [
       {
@@ -1077,8 +1077,8 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 888,
-       "likes": 20,
+       "views": 1164,
+       "likes": 18,
        "comments": null
       },
       {
@@ -1122,7 +1122,7 @@
        "title": "أبو واصف وخصم الـ100% | بيت أبو حمزة — شورت 03",
        "url": "https://youtube.com/shorts/DwqPvrWsM4Y",
        "published": "2026-11-09T19:12:06+00:00",
-       "views": 117,
+       "views": 119,
        "likes": 7,
        "comments": null
       },
@@ -1412,8 +1412,8 @@
       "followers": 66,
       "views": 17640,
       "posts_count": 29,
-      "views_recent": 12135,
-      "likes_recent": 516,
+      "views_recent": 12286,
+      "likes_recent": 525,
       "comments_recent": 9
      },
      "posts": [
@@ -1422,8 +1422,8 @@
        "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/7bBNTn69pdQ",
        "published": "2026-12-25T13:01:39Z",
-       "views": 41,
-       "likes": 3,
+       "views": 192,
+       "likes": 12,
        "comments": 0
       },
       {
@@ -5172,7 +5172,7 @@
     "followers": 2,
     "views": 1319,
     "posts_count": 59,
-    "views_recent": 331,
+    "views_recent": 333,
     "likes_recent": 4,
     "comments_recent": 2
    },
@@ -5202,7 +5202,7 @@
     "followers": 69,
     "views": null,
     "posts_count": null,
-    "views_recent": 12609
+    "views_recent": 12887
    },
    "AI/youtube": {
     "followers": 7,
@@ -5216,8 +5216,8 @@
     "followers": 66,
     "views": 17640,
     "posts_count": 29,
-    "views_recent": 12135,
-    "likes_recent": 516,
+    "views_recent": 12286,
+    "likes_recent": 525,
     "comments_recent": 9
    }
   }
