@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:27:21+03:00",
+ "generated_at": "2026-12-26T01:27:18+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 27453,
       "posts_count": 39,
-      "views_recent": 18541,
+      "views_recent": 18544,
       "likes_recent": 85,
       "comments_recent": 3
      },
@@ -36,7 +36,7 @@
        "title": "القادسية: المعركة التي كسرت شوكة الفرس في العراق",
        "url": "https://youtube.com/shorts/248fT8zNygc",
        "published": "2026-12-24T16:00:38Z",
-       "views": 824,
+       "views": 827,
        "likes": 1,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1333,
       "posts_count": 61,
-      "views_recent": 315,
+      "views_recent": 316,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم إذا زلزلت» | سورة الزلزلة (1-8) - أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/6YmQPGlxaVU",
        "published": "2026-12-25T21:00:33Z",
-       "views": 0,
+       "views": 1,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 69,
       "views": null,
       "posts_count": null,
-      "views_recent": 13050
+      "views_recent": 13051
      },
      "posts": [
       {
@@ -1185,7 +1185,7 @@
        "title": "تعرّفوا على عيلة أبو حمزة | بيت أبو حمزة — الحلقة 0",
        "url": "https://youtube.com/shorts/IrN8NAUu0GM",
        "published": "2026-10-24T20:28:27+00:00",
-       "views": 254,
+       "views": 255,
        "likes": 13,
        "comments": null
       }
@@ -1412,8 +1412,8 @@
       "followers": 73,
       "views": 18150,
       "posts_count": 30,
-      "views_recent": 12565,
-      "likes_recent": 550,
+      "views_recent": 12659,
+      "likes_recent": 553,
       "comments_recent": 10
      },
      "posts": [
@@ -1422,8 +1422,8 @@
        "title": "أشبهت خَلقي وخُلقي | جعفر بن أبي طالب",
        "url": "https://youtube.com/shorts/5y3QmlErakg",
        "published": "2026-12-25T17:02:06Z",
-       "views": 454,
-       "likes": 13,
+       "views": 537,
+       "likes": 14,
        "comments": 0
       },
       {
@@ -1449,8 +1449,8 @@
        "title": "ماذا كان يقول النبي ﷺ عند الكرب والضيق الشديد؟",
        "url": "https://youtube.com/shorts/r9HXNyMgfOc",
        "published": "2026-12-25T06:45:50Z",
-       "views": 244,
-       "likes": 18,
+       "views": 245,
+       "likes": 19,
        "comments": 0
       },
       {
@@ -1458,8 +1458,8 @@
        "title": "الصحابي الذي سمّاه الله من فوق سبع سماوات | أُبيّ بن كعب",
        "url": "https://youtube.com/shorts/m9thyJdepls",
        "published": "2026-12-25T06:38:00Z",
-       "views": 433,
-       "likes": 22,
+       "views": 441,
+       "likes": 23,
        "comments": 0
       },
       {
@@ -1521,7 +1521,7 @@
        "title": "أحبّ أمواله إليه… أبو طلحة الأنصاري وبستان بيرحاء | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/2BoTlXx_WW0",
        "published": "2026-12-18T17:34:33Z",
-       "views": 168,
+       "views": 169,
        "likes": 11,
        "comments": 0
       },
@@ -1539,7 +1539,7 @@
        "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
        "url": "https://youtube.com/shorts/CpLOXMWDLco",
        "published": "2026-12-18T09:45:07Z",
-       "views": 332,
+       "views": 333,
        "likes": 34,
        "comments": 1
       },
@@ -5226,7 +5226,7 @@
     "followers": 14,
     "views": 27453,
     "posts_count": 39,
-    "views_recent": 18541,
+    "views_recent": 18544,
     "likes_recent": 85,
     "comments_recent": 3
    },
@@ -5234,7 +5234,7 @@
     "followers": 2,
     "views": 1333,
     "posts_count": 61,
-    "views_recent": 315,
+    "views_recent": 316,
     "likes_recent": 4,
     "comments_recent": 2
    },
@@ -5264,7 +5264,7 @@
     "followers": 69,
     "views": null,
     "posts_count": null,
-    "views_recent": 13050
+    "views_recent": 13051
    },
    "AI/youtube": {
     "followers": 7,
@@ -5278,8 +5278,8 @@
     "followers": 73,
     "views": 18150,
     "posts_count": 30,
-    "views_recent": 12565,
-    "likes_recent": 550,
+    "views_recent": 12659,
+    "likes_recent": 553,
     "comments_recent": 10
    }
   }
