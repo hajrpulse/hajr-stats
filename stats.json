@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:27:26+03:00",
+ "generated_at": "2026-12-26T17:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13152
+      "views_recent": 13155
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 1414,
+       "views": 1417,
        "likes": 20,
        "comments": null
       },
@@ -1409,11 +1409,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 74,
+      "followers": 75,
       "views": 20174,
       "posts_count": 31,
-      "views_recent": 12377,
-      "likes_recent": 551,
+      "views_recent": 12431,
+      "likes_recent": 558,
       "comments_recent": 10
      },
      "posts": [
@@ -1422,8 +1422,8 @@
        "title": "ماذا كان يقول النبي ﷺ إذا عاد مريضًا؟",
        "url": "https://youtube.com/shorts/HTYnAQjMjWA",
        "published": "2026-12-26T13:02:46Z",
-       "views": 19,
-       "likes": 4,
+       "views": 54,
+       "likes": 10,
        "comments": 0
       },
       {
@@ -1440,8 +1440,8 @@
        "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/7bBNTn69pdQ",
        "published": "2026-12-25T13:01:39Z",
-       "views": 1042,
-       "likes": 43,
+       "views": 1054,
+       "likes": 44,
        "comments": 1
       },
       {
@@ -1449,7 +1449,7 @@
        "title": "أفشوا السلام بينكم: سنة تنشر المحبة",
        "url": "https://youtube.com/shorts/qWNuBkjMzUM",
        "published": "2026-12-25T09:02:07Z",
-       "views": 162,
+       "views": 166,
        "likes": 7,
        "comments": 0
       },
@@ -1476,7 +1476,7 @@
        "title": "ركعتان فقط تُغنيان عن ٣٦٠ صدقة كل يوم | صلاة الضحى",
        "url": "https://youtube.com/shorts/ejH9oDtE0zI",
        "published": "2026-12-24T09:01:42Z",
-       "views": 125,
+       "views": 128,
        "likes": 6,
        "comments": 0
       },
@@ -5264,7 +5264,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13152
+    "views_recent": 13155
    },
    "AI/youtube": {
     "followers": 7,
@@ -5275,11 +5275,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 74,
+    "followers": 75,
     "views": 20174,
     "posts_count": 31,
-    "views_recent": 12377,
-    "likes_recent": 551,
+    "views_recent": 12431,
+    "likes_recent": 558,
     "comments_recent": 10
    }
   }
