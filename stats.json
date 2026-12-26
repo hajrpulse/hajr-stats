@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:27:23+03:00",
+ "generated_at": "2026-12-26T15:27:38+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 28458,
       "posts_count": 39,
-      "views_recent": 18563,
+      "views_recent": 18565,
       "likes_recent": 85,
       "comments_recent": 3
      },
@@ -36,7 +36,7 @@
        "title": "القادسية: المعركة التي كسرت شوكة الفرس في العراق",
        "url": "https://youtube.com/shorts/248fT8zNygc",
        "published": "2026-12-24T16:00:38Z",
-       "views": 840,
+       "views": 841,
        "likes": 1,
        "comments": 0
       },
@@ -162,7 +162,7 @@
        "title": "رودس ١٥٢٢: جزيرة سلّمت مفاتيحها #Shorts",
        "url": "https://youtube.com/shorts/IsrgyLMWL4w",
        "published": "2026-11-29T16:00:29Z",
-       "views": 1392,
+       "views": 1393,
        "likes": 6,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13152
+      "views_recent": 13151
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 1414,
+       "views": 1413,
        "likes": 20,
        "comments": null
       },
@@ -1412,8 +1412,8 @@
       "followers": 73,
       "views": 20174,
       "posts_count": 30,
-      "views_recent": 12899,
-      "likes_recent": 562,
+      "views_recent": 12907,
+      "likes_recent": 563,
       "comments_recent": 10
      },
      "posts": [
@@ -1431,8 +1431,8 @@
        "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/7bBNTn69pdQ",
        "published": "2026-12-25T13:01:39Z",
-       "views": 1037,
-       "likes": 42,
+       "views": 1042,
+       "likes": 43,
        "comments": 1
       },
       {
@@ -1458,7 +1458,7 @@
        "title": "الصحابي الذي سمّاه الله من فوق سبع سماوات | أُبيّ بن كعب",
        "url": "https://youtube.com/shorts/m9thyJdepls",
        "published": "2026-12-25T06:38:00Z",
-       "views": 457,
+       "views": 460,
        "likes": 26,
        "comments": 0
       },
@@ -5226,7 +5226,7 @@
     "followers": 14,
     "views": 28458,
     "posts_count": 39,
-    "views_recent": 18563,
+    "views_recent": 18565,
     "likes_recent": 85,
     "comments_recent": 3
    },
@@ -5264,7 +5264,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13152
+    "views_recent": 13151
    },
    "AI/youtube": {
     "followers": 7,
@@ -5278,8 +5278,8 @@
     "followers": 73,
     "views": 20174,
     "posts_count": 30,
-    "views_recent": 12899,
-    "likes_recent": 562,
+    "views_recent": 12907,
+    "likes_recent": 563,
     "comments_recent": 10
    }
   }
