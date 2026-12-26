@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T12:27:22+03:00",
+ "generated_at": "2026-12-26T13:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1409,11 +1409,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 73,
+      "followers": 74,
       "views": 20174,
       "posts_count": 30,
-      "views_recent": 12873,
-      "likes_recent": 558,
+      "views_recent": 12894,
+      "likes_recent": 560,
       "comments_recent": 10
      },
      "posts": [
@@ -1422,8 +1422,8 @@
        "title": "أشبهت خَلقي وخُلقي | جعفر بن أبي طالب",
        "url": "https://youtube.com/shorts/5y3QmlErakg",
        "published": "2026-12-25T17:02:06Z",
-       "views": 682,
-       "likes": 15,
+       "views": 688,
+       "likes": 16,
        "comments": 0
       },
       {
@@ -1431,7 +1431,7 @@
        "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/7bBNTn69pdQ",
        "published": "2026-12-25T13:01:39Z",
-       "views": 1031,
+       "views": 1037,
        "likes": 42,
        "comments": 1
       },
@@ -1440,7 +1440,7 @@
        "title": "أفشوا السلام بينكم: سنة تنشر المحبة",
        "url": "https://youtube.com/shorts/qWNuBkjMzUM",
        "published": "2026-12-25T09:02:07Z",
-       "views": 160,
+       "views": 162,
        "likes": 7,
        "comments": 0
       },
@@ -1450,7 +1450,7 @@
        "url": "https://youtube.com/shorts/r9HXNyMgfOc",
        "published": "2026-12-25T06:45:50Z",
        "views": 253,
-       "likes": 19,
+       "likes": 20,
        "comments": 0
       },
       {
@@ -1467,7 +1467,7 @@
        "title": "ركعتان فقط تُغنيان عن ٣٦٠ صدقة كل يوم | صلاة الضحى",
        "url": "https://youtube.com/shorts/ejH9oDtE0zI",
        "published": "2026-12-24T09:01:42Z",
-       "views": 118,
+       "views": 125,
        "likes": 6,
        "comments": 0
       },
@@ -5275,11 +5275,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 73,
+    "followers": 74,
     "views": 20174,
     "posts_count": 30,
-    "views_recent": 12873,
-    "likes_recent": 558,
+    "views_recent": 12894,
+    "likes_recent": 560,
     "comments_recent": 10
    }
   }
