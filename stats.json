@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T13:27:21+03:00",
+ "generated_at": "2026-12-26T14:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13093
+      "views_recent": 13152
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 1355,
+       "views": 1414,
        "likes": 20,
        "comments": null
       },
@@ -1409,11 +1409,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 74,
+      "followers": 73,
       "views": 20174,
       "posts_count": 30,
-      "views_recent": 12894,
-      "likes_recent": 560,
+      "views_recent": 12899,
+      "likes_recent": 562,
       "comments_recent": 10
      },
      "posts": [
@@ -1449,8 +1449,8 @@
        "title": "ماذا كان يقول النبي ﷺ عند الكرب والضيق الشديد؟",
        "url": "https://youtube.com/shorts/r9HXNyMgfOc",
        "published": "2026-12-25T06:45:50Z",
-       "views": 253,
-       "likes": 20,
+       "views": 256,
+       "likes": 21,
        "comments": 0
       },
       {
@@ -1458,8 +1458,8 @@
        "title": "الصحابي الذي سمّاه الله من فوق سبع سماوات | أُبيّ بن كعب",
        "url": "https://youtube.com/shorts/m9thyJdepls",
        "published": "2026-12-25T06:38:00Z",
-       "views": 455,
-       "likes": 25,
+       "views": 457,
+       "likes": 26,
        "comments": 0
       },
       {
@@ -5264,7 +5264,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13093
+    "views_recent": 13152
    },
    "AI/youtube": {
     "followers": 7,
@@ -5275,11 +5275,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 74,
+    "followers": 73,
     "views": 20174,
     "posts_count": 30,
-    "views_recent": 12894,
-    "likes_recent": 560,
+    "views_recent": 12899,
+    "likes_recent": 562,
     "comments_recent": 10
    }
   }
