@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T02:27:20+03:00",
+ "generated_at": "2026-12-26T03:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 27453,
       "posts_count": 39,
-      "views_recent": 18544,
+      "views_recent": 18548,
       "likes_recent": 85,
       "comments_recent": 3
      },
@@ -27,7 +27,7 @@
        "title": "معركة هاستينغز ١٠٦٦: يوم صار فيه دوق نورماندي ملكًا على إنجلترا",
        "url": "https://youtube.com/shorts/6307GroaXaY",
        "published": "2026-12-25T16:00:42Z",
-       "views": 1000,
+       "views": 1003,
        "likes": 1,
        "comments": 0
       },
@@ -81,7 +81,7 @@
        "title": "ديو ١٥٠٩: معركة رجحت كفة البرتغال في المحيط الهندي #Shorts",
        "url": "https://youtube.com/shorts/FeR1gb50Gs8",
        "published": "2026-12-16T16:00:56Z",
-       "views": 1280,
+       "views": 1281,
        "likes": 2,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1333,
       "posts_count": 61,
-      "views_recent": 316,
+      "views_recent": 318,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -249,7 +249,7 @@
        "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم ألم نشرح» | سورة الشرح (1-8) - عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/ZDPqo_VbF7E",
        "published": "2026-12-24T21:00:36Z",
-       "views": 10,
+       "views": 12,
        "likes": 0,
        "comments": 0
       },
@@ -1412,7 +1412,7 @@
       "followers": 73,
       "views": 18150,
       "posts_count": 30,
-      "views_recent": 12770,
+      "views_recent": 12795,
       "likes_recent": 554,
       "comments_recent": 10
      },
@@ -1431,7 +1431,7 @@
        "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/7bBNTn69pdQ",
        "published": "2026-12-25T13:01:39Z",
-       "views": 1003,
+       "views": 1018,
        "likes": 42,
        "comments": 1
       },
@@ -1449,7 +1449,7 @@
        "title": "ماذا كان يقول النبي ﷺ عند الكرب والضيق الشديد؟",
        "url": "https://youtube.com/shorts/r9HXNyMgfOc",
        "published": "2026-12-25T06:45:50Z",
-       "views": 246,
+       "views": 251,
        "likes": 19,
        "comments": 0
       },
@@ -1467,7 +1467,7 @@
        "title": "ركعتان فقط تُغنيان عن ٣٦٠ صدقة كل يوم | صلاة الضحى",
        "url": "https://youtube.com/shorts/ejH9oDtE0zI",
        "published": "2026-12-24T09:01:42Z",
-       "views": 111,
+       "views": 116,
        "likes": 5,
        "comments": 0
       },
@@ -5226,7 +5226,7 @@
     "followers": 14,
     "views": 27453,
     "posts_count": 39,
-    "views_recent": 18544,
+    "views_recent": 18548,
     "likes_recent": 85,
     "comments_recent": 3
    },
@@ -5234,7 +5234,7 @@
     "followers": 2,
     "views": 1333,
     "posts_count": 61,
-    "views_recent": 316,
+    "views_recent": 318,
     "likes_recent": 4,
     "comments_recent": 2
    },
@@ -5278,7 +5278,7 @@
     "followers": 73,
     "views": 18150,
     "posts_count": 30,
-    "views_recent": 12770,
+    "views_recent": 12795,
     "likes_recent": 554,
     "comments_recent": 10
    }
