@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T19:27:25+03:00",
+ "generated_at": "2026-12-26T20:27:39+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 28475,
       "posts_count": 40,
-      "views_recent": 17900,
+      "views_recent": 17901,
       "likes_recent": 81,
       "comments_recent": 3
      },
@@ -45,7 +45,7 @@
        "title": "القادسية: المعركة التي كسرت شوكة الفرس في العراق",
        "url": "https://youtube.com/shorts/248fT8zNygc",
        "published": "2026-12-24T16:00:38Z",
-       "views": 841,
+       "views": 842,
        "likes": 1,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13155
+      "views_recent": 13145
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 1417,
+       "views": 1407,
        "likes": 20,
        "comments": null
       },
@@ -1413,7 +1413,7 @@
       "views": 20307,
       "posts_count": 31,
       "views_recent": 12589,
-      "likes_recent": 569,
+      "likes_recent": 570,
       "comments_recent": 10
      },
      "posts": [
@@ -1422,7 +1422,7 @@
        "title": "ماذا كان يقول النبي ﷺ إذا عاد مريضًا؟",
        "url": "https://youtube.com/shorts/HTYnAQjMjWA",
        "published": "2026-12-26T13:02:46Z",
-       "views": 184,
+       "views": 186,
        "likes": 19,
        "comments": 0
       },
@@ -1449,8 +1449,8 @@
        "title": "أفشوا السلام بينكم: سنة تنشر المحبة",
        "url": "https://youtube.com/shorts/qWNuBkjMzUM",
        "published": "2026-12-25T09:02:07Z",
-       "views": 166,
-       "likes": 7,
+       "views": 167,
+       "likes": 8,
        "comments": 0
       },
       {
@@ -1458,7 +1458,7 @@
        "title": "ماذا كان يقول النبي ﷺ عند الكرب والضيق الشديد؟",
        "url": "https://youtube.com/shorts/r9HXNyMgfOc",
        "published": "2026-12-25T06:45:50Z",
-       "views": 263,
+       "views": 260,
        "likes": 21,
        "comments": 0
       },
@@ -5226,7 +5226,7 @@
     "followers": 14,
     "views": 28475,
     "posts_count": 40,
-    "views_recent": 17900,
+    "views_recent": 17901,
     "likes_recent": 81,
     "comments_recent": 3
    },
@@ -5264,7 +5264,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13155
+    "views_recent": 13145
    },
    "AI/youtube": {
     "followers": 7,
@@ -5279,7 +5279,7 @@
     "views": 20307,
     "posts_count": 31,
     "views_recent": 12589,
-    "likes_recent": 569,
+    "likes_recent": 570,
     "comments_recent": 10
    }
   }
