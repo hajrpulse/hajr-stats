@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:27:24+03:00",
+ "generated_at": "2026-12-26T19:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,19 +15,28 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 14,
-      "views": 28458,
-      "posts_count": 39,
-      "views_recent": 18565,
-      "likes_recent": 85,
+      "views": 28475,
+      "posts_count": 40,
+      "views_recent": 17900,
+      "likes_recent": 81,
       "comments_recent": 3
      },
      "posts": [
+      {
+       "id": "NHEPYXbvdxQ",
+       "title": "واترلو ١٨١٥: المعركة التي أنهت حكم نابليون",
+       "url": "https://youtube.com/shorts/NHEPYXbvdxQ",
+       "published": "2026-12-26T16:00:40Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "6307GroaXaY",
        "title": "معركة هاستينغز ١٠٦٦: يوم صار فيه دوق نورماندي ملكًا على إنجلترا",
        "url": "https://youtube.com/shorts/6307GroaXaY",
        "published": "2026-12-25T16:00:42Z",
-       "views": 1004,
+       "views": 1002,
        "likes": 1,
        "comments": 0
       },
@@ -192,15 +201,6 @@
        "views": 853,
        "likes": 6,
        "comments": 1
-      },
-      {
-       "id": "0ToFh7hlVHE",
-       "title": "فتح مصر العثماني ١٥١٧ #Shorts",
-       "url": "https://youtube.com/shorts/0ToFh7hlVHE",
-       "published": "2026-11-26T16:00:43Z",
-       "views": 663,
-       "likes": 4,
-       "comments": 0
       }
      ]
     }
@@ -219,10 +219,10 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 2,
-      "views": 1344,
+      "views": 1355,
       "posts_count": 62,
-      "views_recent": 300,
-      "likes_recent": 4,
+      "views_recent": 304,
+      "likes_recent": 5,
       "comments_recent": 2
      },
      "posts": [
@@ -231,8 +231,8 @@
        "title": "تلاوة خاشعة «بسم الله الرحمن الرحيم والعصر» | محمود خليل الحصري | سورة العصر (1-3) #Shorts",
        "url": "https://youtube.com/shorts/Z-sVVLwp4hg",
        "published": "2026-12-26T15:00:53Z",
-       "views": 0,
-       "likes": 0,
+       "views": 2,
+       "likes": 1,
        "comments": 0
       },
       {
@@ -240,7 +240,7 @@
        "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم إذا زلزلت» | سورة الزلزلة (1-8) - أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/6YmQPGlxaVU",
        "published": "2026-12-25T21:00:33Z",
-       "views": 2,
+       "views": 4,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13145
+      "views_recent": 13155
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 1407,
+       "views": 1417,
        "likes": 20,
        "comments": null
       },
@@ -1208,7 +1208,7 @@
       "followers": 7,
       "views": 1933,
       "posts_count": 22,
-      "views_recent": 1845,
+      "views_recent": 1846,
       "likes_recent": 23,
       "comments_recent": 0
      },
@@ -1344,7 +1344,7 @@
        "title": "بناء وإطلاق مشروع رقمي SaaS في يومين بالذكاء الاصطناعي | هجر AI #Shorts",
        "url": "https://youtube.com/shorts/zYCYHUqhAGA",
        "published": "2026-11-17T10:34:31Z",
-       "views": 26,
+       "views": 27,
        "likes": 1,
        "comments": 0
       },
@@ -1409,11 +1409,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 77,
-      "views": 20174,
+      "followers": 79,
+      "views": 20307,
       "posts_count": 31,
-      "views_recent": 12514,
-      "likes_recent": 563,
+      "views_recent": 12589,
+      "likes_recent": 569,
       "comments_recent": 10
      },
      "posts": [
@@ -1422,8 +1422,8 @@
        "title": "ماذا كان يقول النبي ﷺ إذا عاد مريضًا؟",
        "url": "https://youtube.com/shorts/HTYnAQjMjWA",
        "published": "2026-12-26T13:02:46Z",
-       "views": 126,
-       "likes": 14,
+       "views": 184,
+       "likes": 19,
        "comments": 0
       },
       {
@@ -1431,7 +1431,7 @@
        "title": "أشبهت خَلقي وخُلقي | جعفر بن أبي طالب",
        "url": "https://youtube.com/shorts/5y3QmlErakg",
        "published": "2026-12-25T17:02:06Z",
-       "views": 704,
+       "views": 716,
        "likes": 16,
        "comments": 0
       },
@@ -1440,8 +1440,8 @@
        "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/7bBNTn69pdQ",
        "published": "2026-12-25T13:01:39Z",
-       "views": 1055,
-       "likes": 45,
+       "views": 1060,
+       "likes": 46,
        "comments": 1
       },
       {
@@ -5224,18 +5224,18 @@
   "2026-12-26": {
    "Pulse/youtube": {
     "followers": 14,
-    "views": 28458,
-    "posts_count": 39,
-    "views_recent": 18565,
-    "likes_recent": 85,
+    "views": 28475,
+    "posts_count": 40,
+    "views_recent": 17900,
+    "likes_recent": 81,
     "comments_recent": 3
    },
    "Quran/youtube": {
     "followers": 2,
-    "views": 1344,
+    "views": 1355,
     "posts_count": 62,
-    "views_recent": 300,
-    "likes_recent": 4,
+    "views_recent": 304,
+    "likes_recent": 5,
     "comments_recent": 2
    },
    "Quran/instagram": {
@@ -5264,22 +5264,22 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13145
+    "views_recent": 13155
    },
    "AI/youtube": {
     "followers": 7,
     "views": 1933,
     "posts_count": 22,
-    "views_recent": 1845,
+    "views_recent": 1846,
     "likes_recent": 23,
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 77,
-    "views": 20174,
+    "followers": 79,
+    "views": 20307,
     "posts_count": 31,
-    "views_recent": 12514,
-    "likes_recent": 563,
+    "views_recent": 12589,
+    "likes_recent": 569,
     "comments_recent": 10
    }
   }
