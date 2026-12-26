@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T15:27:38+03:00",
+ "generated_at": "2026-12-26T16:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1344,
       "posts_count": 61,
-      "views_recent": 326,
+      "views_recent": 328,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم إذا زلزلت» | سورة الزلزلة (1-8) - أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/6YmQPGlxaVU",
        "published": "2026-12-25T21:00:33Z",
-       "views": 1,
+       "views": 2,
        "likes": 0,
        "comments": 0
       },
@@ -240,7 +240,7 @@
        "title": "راحة نفسية مع سورة القدر (1-5) «بسم الله الرحمن الرحيم إنا أنزلنه» | مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/MiZwwTXQKgw",
        "published": "2026-12-25T15:00:39Z",
-       "views": 0,
+       "views": 1,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13151
+      "views_recent": 13152
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 1413,
+       "views": 1414,
        "likes": 20,
        "comments": null
       },
@@ -1409,20 +1409,29 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 73,
+      "followers": 74,
       "views": 20174,
-      "posts_count": 30,
-      "views_recent": 12907,
-      "likes_recent": 563,
+      "posts_count": 31,
+      "views_recent": 12377,
+      "likes_recent": 551,
       "comments_recent": 10
      },
      "posts": [
+      {
+       "id": "HTYnAQjMjWA",
+       "title": "ماذا كان يقول النبي ﷺ إذا عاد مريضًا؟",
+       "url": "https://youtube.com/shorts/HTYnAQjMjWA",
+       "published": "2026-12-26T13:02:46Z",
+       "views": 19,
+       "likes": 4,
+       "comments": 0
+      },
       {
        "id": "5y3QmlErakg",
        "title": "أشبهت خَلقي وخُلقي | جعفر بن أبي طالب",
        "url": "https://youtube.com/shorts/5y3QmlErakg",
        "published": "2026-12-25T17:02:06Z",
-       "views": 688,
+       "views": 704,
        "likes": 16,
        "comments": 0
       },
@@ -1587,15 +1596,6 @@
        "views": 988,
        "likes": 30,
        "comments": 1
-      },
-      {
-       "id": "XvdysYkDJNE",
-       "title": "ما فضل البدء باليمين في العناية الشخصية؟ | صحيح البخاري",
-       "url": "https://youtube.com/shorts/XvdysYkDJNE",
-       "published": "2026-12-07T13:45:24Z",
-       "views": 565,
-       "likes": 16,
-       "comments": 0
       }
      ]
     }
@@ -5234,7 +5234,7 @@
     "followers": 2,
     "views": 1344,
     "posts_count": 61,
-    "views_recent": 326,
+    "views_recent": 328,
     "likes_recent": 4,
     "comments_recent": 2
    },
@@ -5264,7 +5264,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13151
+    "views_recent": 13152
    },
    "AI/youtube": {
     "followers": 7,
@@ -5275,11 +5275,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 73,
+    "followers": 74,
     "views": 20174,
-    "posts_count": 30,
-    "views_recent": 12907,
-    "likes_recent": 563,
+    "posts_count": 31,
+    "views_recent": 12377,
+    "likes_recent": 551,
     "comments_recent": 10
    }
   }
