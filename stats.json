@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:27:24+03:00",
+ "generated_at": "2026-12-28T02:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1373,
       "posts_count": 65,
-      "views_recent": 291,
+      "views_recent": 290,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "راحة نفسية مع سورة الفلق (1-5) «بسم الله الرحمن الرحيم قل أعوذ» | سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/8VRKZLFSZkY",
        "published": "2026-12-27T21:00:33Z",
-       "views": 1,
+       "views": 0,
        "likes": 0,
        "comments": 0
       },
@@ -1409,11 +1409,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 84,
+      "followers": 85,
       "views": 20886,
       "posts_count": 34,
-      "views_recent": 10584,
-      "likes_recent": 566,
+      "views_recent": 10669,
+      "likes_recent": 572,
       "comments_recent": 6
      },
      "posts": [
@@ -1431,8 +1431,8 @@
        "title": "لماذا أمرنا النبي ﷺ بتغطية الإناء إذا جاء الليل؟",
        "url": "https://youtube.com/shorts/noFSoerWl1A",
        "published": "2026-12-27T18:08:04Z",
-       "views": 417,
-       "likes": 46,
+       "views": 499,
+       "likes": 51,
        "comments": 0
       },
       {
@@ -1476,8 +1476,8 @@
        "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/7bBNTn69pdQ",
        "published": "2026-12-25T13:01:39Z",
-       "views": 1207,
-       "likes": 55,
+       "views": 1210,
+       "likes": 56,
        "comments": 1
       },
       {
@@ -5358,7 +5358,7 @@
     "followers": 2,
     "views": 1373,
     "posts_count": 65,
-    "views_recent": 291,
+    "views_recent": 290,
     "likes_recent": 4,
     "comments_recent": 2
    },
@@ -5399,11 +5399,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 84,
+    "followers": 85,
     "views": 20886,
     "posts_count": 34,
-    "views_recent": 10584,
-    "likes_recent": 566,
+    "views_recent": 10669,
+    "likes_recent": 572,
     "comments_recent": 6
    }
   }
