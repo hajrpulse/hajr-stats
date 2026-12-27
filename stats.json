@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T02:27:21+03:00",
+ "generated_at": "2026-12-27T03:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 28475,
       "posts_count": 40,
-      "views_recent": 18832,
+      "views_recent": 18831,
       "likes_recent": 84,
       "comments_recent": 3
      },
@@ -144,7 +144,7 @@
        "title": "أنقرة ١٤٠٢: يوم وقع السلطان بايزيد في الأسر #Shorts",
        "url": "https://youtube.com/shorts/lEv5qbgaEaY",
        "published": "2026-12-10T10:32:08Z",
-       "views": 1217,
+       "views": 1216,
        "likes": 5,
        "comments": 0
       },
@@ -1412,7 +1412,7 @@
       "followers": 78,
       "views": 20307,
       "posts_count": 32,
-      "views_recent": 11794,
+      "views_recent": 11815,
       "likes_recent": 544,
       "comments_recent": 9
      },
@@ -1431,7 +1431,7 @@
        "title": "ماذا كان يقول النبي ﷺ إذا عاد مريضًا؟",
        "url": "https://youtube.com/shorts/HTYnAQjMjWA",
        "published": "2026-12-26T13:02:46Z",
-       "views": 236,
+       "views": 240,
        "likes": 18,
        "comments": 0
       },
@@ -1449,7 +1449,7 @@
        "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/7bBNTn69pdQ",
        "published": "2026-12-25T13:01:39Z",
-       "views": 1089,
+       "views": 1101,
        "likes": 47,
        "comments": 1
       },
@@ -1458,7 +1458,7 @@
        "title": "أفشوا السلام بينكم: سنة تنشر المحبة",
        "url": "https://youtube.com/shorts/qWNuBkjMzUM",
        "published": "2026-12-25T09:02:07Z",
-       "views": 170,
+       "views": 175,
        "likes": 8,
        "comments": 0
       },
@@ -5288,7 +5288,7 @@
     "followers": 14,
     "views": 28475,
     "posts_count": 40,
-    "views_recent": 18832,
+    "views_recent": 18831,
     "likes_recent": 84,
     "comments_recent": 3
    },
@@ -5340,7 +5340,7 @@
     "followers": 78,
     "views": 20307,
     "posts_count": 32,
-    "views_recent": 11794,
+    "views_recent": 11815,
     "likes_recent": 544,
     "comments_recent": 9
    }
