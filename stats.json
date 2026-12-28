@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T18:27:30+03:00",
+ "generated_at": "2026-12-28T19:27:33+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,13 +15,22 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 14,
-      "views": 30528,
-      "posts_count": 41,
-      "views_recent": 19127,
-      "likes_recent": 84,
+      "views": 30558,
+      "posts_count": 42,
+      "views_recent": 18991,
+      "likes_recent": 81,
       "comments_recent": 2
      },
      "posts": [
+      {
+       "id": "l45pjgqED9s",
+       "title": "كارلوفتس ١٦٩٩: المعاهدة التي أنهت حربًا طويلة وغيّرت خريطة المجر",
+       "url": "https://youtube.com/shorts/l45pjgqED9s",
+       "published": "2026-12-28T16:00:27Z",
+       "views": 12,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "27nNODFeoPc",
        "title": "كاندية ١٦٦٩: أطول حصار عرفته الحروب العثمانية",
@@ -36,7 +45,7 @@
        "title": "واترلو ١٨١٥: المعركة التي أنهت حكم نابليون",
        "url": "https://youtube.com/shorts/NHEPYXbvdxQ",
        "published": "2026-12-26T16:00:40Z",
-       "views": 957,
+       "views": 956,
        "likes": 3,
        "comments": 0
       },
@@ -192,15 +201,6 @@
        "views": 458,
        "likes": 2,
        "comments": 0
-      },
-      {
-       "id": "1vxaeD5fIJk",
-       "title": "المنصورة ١٢٥٠: من معركة المنصورة إلى أسر لويس التاسع #Shorts",
-       "url": "https://youtube.com/shorts/1vxaeD5fIJk",
-       "published": "2026-11-27T16:00:33Z",
-       "views": 147,
-       "likes": 3,
-       "comments": 0
       }
      ]
     }
@@ -219,9 +219,9 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 2,
-      "views": 1388,
+      "views": 1394,
       "posts_count": 66,
-      "views_recent": 271,
+      "views_recent": 273,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "«بسم الله الرحمن الرحيم قل أعوذ» | سورة الناس (1-6) بصوت عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/iorAh-L_VNU",
        "published": "2026-12-28T15:04:38Z",
-       "views": 0,
+       "views": 1,
        "likes": 0,
        "comments": 0
       },
@@ -249,7 +249,7 @@
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم قل» | سورة الإخلاص (1-4) - عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/G8PtFA9m9HA",
        "published": "2026-12-27T17:38:55Z",
-       "views": 5,
+       "views": 6,
        "likes": 0,
        "comments": 0
       },
@@ -1421,8 +1421,8 @@
       "followers": 88,
       "views": 21756,
       "posts_count": 36,
-      "views_recent": 8885,
-      "likes_recent": 481,
+      "views_recent": 8893,
+      "likes_recent": 482,
       "comments_recent": 3
      },
      "posts": [
@@ -1440,7 +1440,7 @@
        "title": "إماطة الأذى عن الطريق شعبة من الإيمان",
        "url": "https://youtube.com/shorts/y6hF4p_JZ_Q",
        "published": "2026-12-28T09:01:29Z",
-       "views": 34,
+       "views": 39,
        "likes": 5,
        "comments": 0
       },
@@ -1467,7 +1467,7 @@
        "title": "تبسّمك في وجه أخيك لك صدقة",
        "url": "https://youtube.com/shorts/WaMQhyqBcTs",
        "published": "2026-12-27T17:49:14Z",
-       "views": 133,
+       "views": 136,
        "likes": 14,
        "comments": 0
       },
@@ -1495,7 +1495,7 @@
        "url": "https://youtube.com/shorts/5y3QmlErakg",
        "published": "2026-12-25T17:02:06Z",
        "views": 764,
-       "likes": 19,
+       "likes": 20,
        "comments": 0
       },
       {
@@ -5357,17 +5357,17 @@
   "2026-12-28": {
    "Pulse/youtube": {
     "followers": 14,
-    "views": 30528,
-    "posts_count": 41,
-    "views_recent": 19127,
-    "likes_recent": 84,
+    "views": 30558,
+    "posts_count": 42,
+    "views_recent": 18991,
+    "likes_recent": 81,
     "comments_recent": 2
    },
    "Quran/youtube": {
     "followers": 2,
-    "views": 1388,
+    "views": 1394,
     "posts_count": 66,
-    "views_recent": 271,
+    "views_recent": 273,
     "likes_recent": 4,
     "comments_recent": 2
    },
@@ -5411,8 +5411,8 @@
     "followers": 88,
     "views": 21756,
     "posts_count": 36,
-    "views_recent": 8885,
-    "likes_recent": 481,
+    "views_recent": 8893,
+    "likes_recent": 482,
     "comments_recent": 3
    }
   }
