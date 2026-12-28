@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:28:14+03:00",
+ "generated_at": "2026-12-28T22:27:32+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 30558,
       "posts_count": 42,
-      "views_recent": 19060,
+      "views_recent": 19082,
       "likes_recent": 81,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "كارلوفتس ١٦٩٩: المعاهدة التي أنهت حربًا طويلة وغيّرت خريطة المجر",
        "url": "https://youtube.com/shorts/l45pjgqED9s",
        "published": "2026-12-28T16:00:27Z",
-       "views": 80,
+       "views": 96,
        "likes": 0,
        "comments": 0
       },
@@ -45,7 +45,7 @@
        "title": "واترلو ١٨١٥: المعركة التي أنهت حكم نابليون",
        "url": "https://youtube.com/shorts/NHEPYXbvdxQ",
        "published": "2026-12-26T16:00:40Z",
-       "views": 957,
+       "views": 962,
        "likes": 3,
        "comments": 0
       },
@@ -54,7 +54,7 @@
        "title": "معركة هاستينغز ١٠٦٦: يوم صار فيه دوق نورماندي ملكًا على إنجلترا",
        "url": "https://youtube.com/shorts/6307GroaXaY",
        "published": "2026-12-25T16:00:42Z",
-       "views": 1231,
+       "views": 1232,
        "likes": 3,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13187
+      "views_recent": 13188
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "أبو حمزة صار عمره أربع سنين! 😂 | بيت أبو حمزة — شورت 08",
        "url": "https://youtube.com/shorts/9hTEuQ8jSK8",
        "published": "2026-12-28T13:22:02+00:00",
-       "views": 6,
+       "views": 7,
        "likes": 1,
        "comments": null
       },
@@ -1418,11 +1418,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 87,
+      "followers": 88,
       "views": 21756,
       "posts_count": 37,
-      "views_recent": 8707,
-      "likes_recent": 468,
+      "views_recent": 8771,
+      "likes_recent": 469,
       "comments_recent": 3
      },
      "posts": [
@@ -1431,8 +1431,8 @@
        "title": "حِبُّ رسول الله ﷺ | زيد بن حارثة",
        "url": "https://youtube.com/shorts/BMlC3ABch3g",
        "published": "2026-12-28T17:01:55Z",
-       "views": 32,
-       "likes": 3,
+       "views": 88,
+       "likes": 4,
        "comments": 0
       },
       {
@@ -1449,7 +1449,7 @@
        "title": "إماطة الأذى عن الطريق شعبة من الإيمان",
        "url": "https://youtube.com/shorts/y6hF4p_JZ_Q",
        "published": "2026-12-28T09:01:29Z",
-       "views": 39,
+       "views": 40,
        "likes": 4,
        "comments": 0
       },
@@ -1467,7 +1467,7 @@
        "title": "لماذا أمرنا النبي ﷺ بتغطية الإناء إذا جاء الليل؟",
        "url": "https://youtube.com/shorts/noFSoerWl1A",
        "published": "2026-12-27T18:08:04Z",
-       "views": 616,
+       "views": 620,
        "likes": 54,
        "comments": 0
       },
@@ -1476,7 +1476,7 @@
        "title": "تبسّمك في وجه أخيك لك صدقة",
        "url": "https://youtube.com/shorts/WaMQhyqBcTs",
        "published": "2026-12-27T17:49:14Z",
-       "views": 136,
+       "views": 138,
        "likes": 14,
        "comments": 0
       },
@@ -1503,7 +1503,7 @@
        "title": "أشبهت خَلقي وخُلقي | جعفر بن أبي طالب",
        "url": "https://youtube.com/shorts/5y3QmlErakg",
        "published": "2026-12-25T17:02:06Z",
-       "views": 764,
+       "views": 765,
        "likes": 20,
        "comments": 0
       },
@@ -5359,7 +5359,7 @@
     "followers": 14,
     "views": 30558,
     "posts_count": 42,
-    "views_recent": 19060,
+    "views_recent": 19082,
     "likes_recent": 81,
     "comments_recent": 2
    },
@@ -5397,7 +5397,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13187
+    "views_recent": 13188
    },
    "AI/youtube": {
     "followers": 7,
@@ -5408,11 +5408,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 87,
+    "followers": 88,
     "views": 21756,
     "posts_count": 37,
-    "views_recent": 8707,
-    "likes_recent": 468,
+    "views_recent": 8771,
+    "likes_recent": 469,
     "comments_recent": 3
    }
   }
