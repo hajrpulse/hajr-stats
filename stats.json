@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T01:27:42+03:00",
+ "generated_at": "2026-12-29T02:27:46+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1394,
       "posts_count": 66,
-      "views_recent": 282,
+      "views_recent": 285,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "«بسم الله الرحمن الرحيم قل أعوذ» | سورة الناس (1-6) بصوت عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/iorAh-L_VNU",
        "published": "2026-12-28T15:04:38Z",
-       "views": 4,
+       "views": 6,
        "likes": 0,
        "comments": 0
       },
@@ -249,7 +249,7 @@
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم قل» | سورة الإخلاص (1-4) - عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/G8PtFA9m9HA",
        "published": "2026-12-27T17:38:55Z",
-       "views": 10,
+       "views": 11,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13191
+      "views_recent": 13194
      },
      "posts": [
       {
@@ -1140,7 +1140,7 @@
        "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
        "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
        "published": "2026-11-08T13:00:11+00:00",
-       "views": 6921,
+       "views": 6922,
        "likes": 127,
        "comments": null
       },
@@ -1167,7 +1167,7 @@
        "title": "سيدي وستي وصلوا فجأة! البيت انقلب | بيت أبو حمزة — الحلقة 3",
        "url": "https://youtube.com/shorts/WVQYQ2I0Xv4",
        "published": "2026-11-01T04:22:24+00:00",
-       "views": 113,
+       "views": 115,
        "likes": 11,
        "comments": null
       },
@@ -1421,7 +1421,7 @@
       "followers": 89,
       "views": 21756,
       "posts_count": 37,
-      "views_recent": 8873,
+      "views_recent": 8883,
       "likes_recent": 474,
       "comments_recent": 3
      },
@@ -1431,7 +1431,7 @@
        "title": "حِبُّ رسول الله ﷺ | زيد بن حارثة",
        "url": "https://youtube.com/shorts/BMlC3ABch3g",
        "published": "2026-12-28T17:01:55Z",
-       "views": 169,
+       "views": 173,
        "likes": 6,
        "comments": 0
       },
@@ -1503,7 +1503,7 @@
        "title": "أشبهت خَلقي وخُلقي | جعفر بن أبي طالب",
        "url": "https://youtube.com/shorts/5y3QmlErakg",
        "published": "2026-12-25T17:02:06Z",
-       "views": 765,
+       "views": 770,
        "likes": 20,
        "comments": 0
       },
@@ -1512,7 +1512,7 @@
        "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/7bBNTn69pdQ",
        "published": "2026-12-25T13:01:39Z",
-       "views": 1240,
+       "views": 1241,
        "likes": 57,
        "comments": 1
       },
@@ -5429,7 +5429,7 @@
     "followers": 2,
     "views": 1394,
     "posts_count": 66,
-    "views_recent": 282,
+    "views_recent": 285,
     "likes_recent": 4,
     "comments_recent": 2
    },
@@ -5459,7 +5459,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13191
+    "views_recent": 13194
    },
    "AI/youtube": {
     "followers": 7,
@@ -5473,7 +5473,7 @@
     "followers": 89,
     "views": 21756,
     "posts_count": 37,
-    "views_recent": 8873,
+    "views_recent": 8883,
     "likes_recent": 474,
     "comments_recent": 3
    }
