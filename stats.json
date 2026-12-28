@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:27:33+03:00",
+ "generated_at": "2026-12-28T20:27:39+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 30558,
       "posts_count": 42,
-      "views_recent": 18991,
+      "views_recent": 19015,
       "likes_recent": 81,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "كارلوفتس ١٦٩٩: المعاهدة التي أنهت حربًا طويلة وغيّرت خريطة المجر",
        "url": "https://youtube.com/shorts/l45pjgqED9s",
        "published": "2026-12-28T16:00:27Z",
-       "views": 12,
+       "views": 35,
        "likes": 0,
        "comments": 0
       },
@@ -45,7 +45,7 @@
        "title": "واترلو ١٨١٥: المعركة التي أنهت حكم نابليون",
        "url": "https://youtube.com/shorts/NHEPYXbvdxQ",
        "published": "2026-12-26T16:00:40Z",
-       "views": 956,
+       "views": 957,
        "likes": 3,
        "comments": 0
       },
@@ -1420,12 +1420,21 @@
      "totals": {
       "followers": 88,
       "views": 21756,
-      "posts_count": 36,
-      "views_recent": 8893,
-      "likes_recent": 482,
+      "posts_count": 37,
+      "views_recent": 8690,
+      "likes_recent": 469,
       "comments_recent": 3
      },
      "posts": [
+      {
+       "id": "BMlC3ABch3g",
+       "title": "حِبُّ رسول الله ﷺ | زيد بن حارثة",
+       "url": "https://youtube.com/shorts/BMlC3ABch3g",
+       "published": "2026-12-28T17:01:55Z",
+       "views": 24,
+       "likes": 3,
+       "comments": 0
+      },
       {
        "id": "oUuxwOpkFvU",
        "title": "ماذا يُقال عند العطاس؟",
@@ -1440,7 +1449,7 @@
        "title": "إماطة الأذى عن الطريق شعبة من الإيمان",
        "url": "https://youtube.com/shorts/y6hF4p_JZ_Q",
        "published": "2026-12-28T09:01:29Z",
-       "views": 39,
+       "views": 34,
        "likes": 5,
        "comments": 0
       },
@@ -1458,8 +1467,8 @@
        "title": "لماذا أمرنا النبي ﷺ بتغطية الإناء إذا جاء الليل؟",
        "url": "https://youtube.com/shorts/noFSoerWl1A",
        "published": "2026-12-27T18:08:04Z",
-       "views": 611,
-       "likes": 53,
+       "views": 616,
+       "likes": 54,
        "comments": 0
       },
       {
@@ -1595,15 +1604,6 @@
        "published": "2026-12-18T17:34:33Z",
        "views": 169,
        "likes": 11,
-       "comments": 0
-      },
-      {
-       "id": "BvfxUNyqO_k",
-       "title": "سُنّة صغيرة في كل شربة ماء: التنفس ثلاثاً خارج الإناء | صحيح مسلم والبخاري #shorts",
-       "url": "https://youtube.com/shorts/BvfxUNyqO_k",
-       "published": "2026-12-18T13:03:03Z",
-       "views": 227,
-       "likes": 17,
        "comments": 0
       }
      ]
@@ -5359,7 +5359,7 @@
     "followers": 14,
     "views": 30558,
     "posts_count": 42,
-    "views_recent": 18991,
+    "views_recent": 19015,
     "likes_recent": 81,
     "comments_recent": 2
    },
@@ -5410,9 +5410,9 @@
    "Shifa/youtube": {
     "followers": 88,
     "views": 21756,
-    "posts_count": 36,
-    "views_recent": 8893,
-    "likes_recent": 482,
+    "posts_count": 37,
+    "views_recent": 8690,
+    "likes_recent": 469,
     "comments_recent": 3
    }
   }
