@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:27:32+03:00",
+ "generated_at": "2026-12-28T23:28:01+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1394,
       "posts_count": 66,
-      "views_recent": 273,
+      "views_recent": 280,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "«بسم الله الرحمن الرحيم قل أعوذ» | سورة الناس (1-6) بصوت عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/iorAh-L_VNU",
        "published": "2026-12-28T15:04:38Z",
-       "views": 1,
+       "views": 4,
        "likes": 0,
        "comments": 0
       },
@@ -249,7 +249,7 @@
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم قل» | سورة الإخلاص (1-4) - عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/G8PtFA9m9HA",
        "published": "2026-12-27T17:38:55Z",
-       "views": 6,
+       "views": 10,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13188
+      "views_recent": 13189
      },
      "posts": [
       {
@@ -1140,7 +1140,7 @@
        "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
        "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
        "published": "2026-11-08T13:00:11+00:00",
-       "views": 6921,
+       "views": 6922,
        "likes": 127,
        "comments": null
       },
@@ -1421,8 +1421,8 @@
       "followers": 88,
       "views": 21756,
       "posts_count": 37,
-      "views_recent": 8771,
-      "likes_recent": 469,
+      "views_recent": 8814,
+      "likes_recent": 470,
       "comments_recent": 3
      },
      "posts": [
@@ -1431,7 +1431,7 @@
        "title": "حِبُّ رسول الله ﷺ | زيد بن حارثة",
        "url": "https://youtube.com/shorts/BMlC3ABch3g",
        "published": "2026-12-28T17:01:55Z",
-       "views": 88,
+       "views": 133,
        "likes": 4,
        "comments": 0
       },
@@ -1449,8 +1449,8 @@
        "title": "إماطة الأذى عن الطريق شعبة من الإيمان",
        "url": "https://youtube.com/shorts/y6hF4p_JZ_Q",
        "published": "2026-12-28T09:01:29Z",
-       "views": 40,
-       "likes": 4,
+       "views": 41,
+       "likes": 5,
        "comments": 0
       },
       {
@@ -1467,7 +1467,7 @@
        "title": "لماذا أمرنا النبي ﷺ بتغطية الإناء إذا جاء الليل؟",
        "url": "https://youtube.com/shorts/noFSoerWl1A",
        "published": "2026-12-27T18:08:04Z",
-       "views": 620,
+       "views": 616,
        "likes": 54,
        "comments": 0
       },
@@ -1485,7 +1485,7 @@
        "title": "دلّوني على السوق | عبد الرحمن بن عوف",
        "url": "https://youtube.com/shorts/EFsHTMfFaSY",
        "published": "2026-12-26T18:15:26Z",
-       "views": 118,
+       "views": 119,
        "likes": 6,
        "comments": 0
       },
@@ -5367,7 +5367,7 @@
     "followers": 2,
     "views": 1394,
     "posts_count": 66,
-    "views_recent": 273,
+    "views_recent": 280,
     "likes_recent": 4,
     "comments_recent": 2
    },
@@ -5397,7 +5397,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13188
+    "views_recent": 13189
    },
    "AI/youtube": {
     "followers": 7,
@@ -5411,8 +5411,8 @@
     "followers": 88,
     "views": 21756,
     "posts_count": 37,
-    "views_recent": 8771,
-    "likes_recent": 469,
+    "views_recent": 8814,
+    "likes_recent": 470,
     "comments_recent": 3
    }
   }
