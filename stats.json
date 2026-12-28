@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T05:27:21+03:00",
+ "generated_at": "2026-12-28T06:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,9 +15,9 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 14,
-      "views": 29652,
+      "views": 29651,
       "posts_count": 41,
-      "views_recent": 19095,
+      "views_recent": 19098,
       "likes_recent": 85,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "كاندية ١٦٦٩: أطول حصار عرفته الحروب العثمانية",
        "url": "https://youtube.com/shorts/27nNODFeoPc",
        "published": "2026-12-27T16:58:21Z",
-       "views": 876,
+       "views": 877,
        "likes": 5,
        "comments": 0
       },
@@ -36,7 +36,7 @@
        "title": "واترلو ١٨١٥: المعركة التي أنهت حكم نابليون",
        "url": "https://youtube.com/shorts/NHEPYXbvdxQ",
        "published": "2026-12-26T16:00:40Z",
-       "views": 926,
+       "views": 928,
        "likes": 3,
        "comments": 0
       },
@@ -863,6 +863,7 @@
       "followers": 32,
       "views": 4227,
       "posts_count": 24,
+      "rss_error": "rss feed unavailable",
       "views_recent": 3699,
       "likes_recent": 323,
       "comments_recent": 2
@@ -1412,8 +1413,9 @@
       "followers": 85,
       "views": 20886,
       "posts_count": 34,
-      "views_recent": 10797,
-      "likes_recent": 572,
+      "rss_error": "rss feed unavailable",
+      "views_recent": 10810,
+      "likes_recent": 573,
       "comments_recent": 6
      },
      "posts": [
@@ -1431,8 +1433,8 @@
        "title": "لماذا أمرنا النبي ﷺ بتغطية الإناء إذا جاء الليل؟",
        "url": "https://youtube.com/shorts/noFSoerWl1A",
        "published": "2026-12-27T18:08:04Z",
-       "views": 568,
-       "likes": 51,
+       "views": 576,
+       "likes": 52,
        "comments": 0
       },
       {
@@ -1476,7 +1478,7 @@
        "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/7bBNTn69pdQ",
        "published": "2026-12-25T13:01:39Z",
-       "views": 1212,
+       "views": 1216,
        "likes": 56,
        "comments": 1
       },
@@ -1503,7 +1505,7 @@
        "title": "الصحابي الذي سمّاه الله من فوق سبع سماوات | أُبيّ بن كعب",
        "url": "https://youtube.com/shorts/m9thyJdepls",
        "published": "2026-12-25T06:38:00Z",
-       "views": 492,
+       "views": 493,
        "likes": 26,
        "comments": 0
       },
@@ -5348,9 +5350,9 @@
   "2026-12-28": {
    "Pulse/youtube": {
     "followers": 14,
-    "views": 29652,
+    "views": 29651,
     "posts_count": 41,
-    "views_recent": 19095,
+    "views_recent": 19098,
     "likes_recent": 85,
     "comments_recent": 2
    },
@@ -5380,6 +5382,7 @@
     "followers": 32,
     "views": 4227,
     "posts_count": 24,
+    "rss_error": "rss feed unavailable",
     "views_recent": 3699,
     "likes_recent": 323,
     "comments_recent": 2
@@ -5402,8 +5405,9 @@
     "followers": 85,
     "views": 20886,
     "posts_count": 34,
-    "views_recent": 10797,
-    "likes_recent": 572,
+    "rss_error": "rss feed unavailable",
+    "views_recent": 10810,
+    "likes_recent": 573,
     "comments_recent": 6
    }
   }
