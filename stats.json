@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:27:39+03:00",
+ "generated_at": "2026-12-28T21:28:14+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 30558,
       "posts_count": 42,
-      "views_recent": 19015,
+      "views_recent": 19060,
       "likes_recent": 81,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "كارلوفتس ١٦٩٩: المعاهدة التي أنهت حربًا طويلة وغيّرت خريطة المجر",
        "url": "https://youtube.com/shorts/l45pjgqED9s",
        "published": "2026-12-28T16:00:27Z",
-       "views": 35,
+       "views": 80,
        "likes": 0,
        "comments": 0
       },
@@ -1418,11 +1418,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 88,
+      "followers": 87,
       "views": 21756,
       "posts_count": 37,
-      "views_recent": 8690,
-      "likes_recent": 469,
+      "views_recent": 8707,
+      "likes_recent": 468,
       "comments_recent": 3
      },
      "posts": [
@@ -1431,7 +1431,7 @@
        "title": "حِبُّ رسول الله ﷺ | زيد بن حارثة",
        "url": "https://youtube.com/shorts/BMlC3ABch3g",
        "published": "2026-12-28T17:01:55Z",
-       "views": 24,
+       "views": 32,
        "likes": 3,
        "comments": 0
       },
@@ -1449,8 +1449,8 @@
        "title": "إماطة الأذى عن الطريق شعبة من الإيمان",
        "url": "https://youtube.com/shorts/y6hF4p_JZ_Q",
        "published": "2026-12-28T09:01:29Z",
-       "views": 34,
-       "likes": 5,
+       "views": 39,
+       "likes": 4,
        "comments": 0
       },
       {
@@ -1512,7 +1512,7 @@
        "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/7bBNTn69pdQ",
        "published": "2026-12-25T13:01:39Z",
-       "views": 1228,
+       "views": 1232,
        "likes": 56,
        "comments": 1
       },
@@ -5359,7 +5359,7 @@
     "followers": 14,
     "views": 30558,
     "posts_count": 42,
-    "views_recent": 19015,
+    "views_recent": 19060,
     "likes_recent": 81,
     "comments_recent": 2
    },
@@ -5408,11 +5408,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 88,
+    "followers": 87,
     "views": 21756,
     "posts_count": 37,
-    "views_recent": 8690,
-    "likes_recent": 469,
+    "views_recent": 8707,
+    "likes_recent": 468,
     "comments_recent": 3
    }
   }
