@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:27:50+03:00",
+ "generated_at": "2026-12-28T16:27:31+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 30528,
       "posts_count": 41,
-      "views_recent": 19126,
+      "views_recent": 19127,
       "likes_recent": 84,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "كاندية ١٦٦٩: أطول حصار عرفته الحروب العثمانية",
        "url": "https://youtube.com/shorts/27nNODFeoPc",
        "published": "2026-12-27T16:58:21Z",
-       "views": 879,
+       "views": 880,
        "likes": 4,
        "comments": 0
       },
@@ -1073,6 +1073,15 @@
      },
      "posts": [
       {
+       "id": "9hTEuQ8jSK8",
+       "title": "أبو حمزة صار عمره أربع سنين! 😂 | بيت أبو حمزة — شورت 08",
+       "url": "https://youtube.com/shorts/9hTEuQ8jSK8",
+       "published": "2026-12-28T13:22:02+00:00",
+       "views": 0,
+       "likes": 0,
+       "comments": null
+      },
+      {
        "id": "9zSmN190wSU",
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
@@ -1096,7 +1105,7 @@
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
        "views": 1475,
-       "likes": 22,
+       "likes": 21,
        "comments": null
       },
       {
@@ -1411,12 +1420,21 @@
      "totals": {
       "followers": 88,
       "views": 21691,
-      "posts_count": 35,
-      "views_recent": 9201,
-      "likes_recent": 513,
-      "comments_recent": 4
+      "posts_count": 36,
+      "views_recent": 8866,
+      "likes_recent": 479,
+      "comments_recent": 3
      },
      "posts": [
+      {
+       "id": "oUuxwOpkFvU",
+       "title": "ماذا يُقال عند العطاس؟",
+       "url": "https://youtube.com/shorts/oUuxwOpkFvU",
+       "published": "2026-12-28T13:01:32Z",
+       "views": 1,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "y6hF4p_JZ_Q",
        "title": "إماطة الأذى عن الطريق شعبة من الإيمان",
@@ -1476,7 +1494,7 @@
        "title": "أشبهت خَلقي وخُلقي | جعفر بن أبي طالب",
        "url": "https://youtube.com/shorts/5y3QmlErakg",
        "published": "2026-12-25T17:02:06Z",
-       "views": 763,
+       "views": 760,
        "likes": 18,
        "comments": 0
       },
@@ -1587,15 +1605,6 @@
        "views": 227,
        "likes": 17,
        "comments": 0
-      },
-      {
-       "id": "CpLOXMWDLco",
-       "title": "صلاتان فقط… مَن صلّى البَرْدَين دخل الجنة | صحيح البخاري ومسلم #shorts",
-       "url": "https://youtube.com/shorts/CpLOXMWDLco",
-       "published": "2026-12-18T09:45:07Z",
-       "views": 333,
-       "likes": 34,
-       "comments": 1
       }
      ]
     }
@@ -5350,7 +5359,7 @@
     "followers": 14,
     "views": 30528,
     "posts_count": 41,
-    "views_recent": 19126,
+    "views_recent": 19127,
     "likes_recent": 84,
     "comments_recent": 2
    },
@@ -5401,10 +5410,10 @@
    "Shifa/youtube": {
     "followers": 88,
     "views": 21691,
-    "posts_count": 35,
-    "views_recent": 9201,
-    "likes_recent": 513,
-    "comments_recent": 4
+    "posts_count": 36,
+    "views_recent": 8866,
+    "likes_recent": 479,
+    "comments_recent": 3
    }
   }
  }
