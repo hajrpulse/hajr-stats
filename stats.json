@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T14:27:24+03:00",
+ "generated_at": "2026-12-28T15:27:50+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 14,
       "views": 30528,
       "posts_count": 41,
-      "views_recent": 19127,
-      "likes_recent": 85,
+      "views_recent": 19126,
+      "likes_recent": 84,
       "comments_recent": 2
      },
      "posts": [
@@ -28,7 +28,7 @@
        "url": "https://youtube.com/shorts/27nNODFeoPc",
        "published": "2026-12-27T16:58:21Z",
        "views": 879,
-       "likes": 5,
+       "likes": 4,
        "comments": 0
       },
       {
@@ -99,7 +99,7 @@
        "title": "ديو ١٥٠٩: معركة رجحت كفة البرتغال في المحيط الهندي #Shorts",
        "url": "https://youtube.com/shorts/FeR1gb50Gs8",
        "published": "2026-12-16T16:00:56Z",
-       "views": 1283,
+       "views": 1282,
        "likes": 2,
        "comments": 0
       },
@@ -1412,8 +1412,8 @@
       "followers": 88,
       "views": 21691,
       "posts_count": 35,
-      "views_recent": 9172,
-      "likes_recent": 512,
+      "views_recent": 9201,
+      "likes_recent": 513,
       "comments_recent": 4
      },
      "posts": [
@@ -1422,7 +1422,7 @@
        "title": "إماطة الأذى عن الطريق شعبة من الإيمان",
        "url": "https://youtube.com/shorts/y6hF4p_JZ_Q",
        "published": "2026-12-28T09:01:29Z",
-       "views": 27,
+       "views": 28,
        "likes": 5,
        "comments": 0
       },
@@ -1440,7 +1440,7 @@
        "title": "لماذا أمرنا النبي ﷺ بتغطية الإناء إذا جاء الليل؟",
        "url": "https://youtube.com/shorts/noFSoerWl1A",
        "published": "2026-12-27T18:08:04Z",
-       "views": 591,
+       "views": 610,
        "likes": 52,
        "comments": 0
       },
@@ -1449,7 +1449,7 @@
        "title": "تبسّمك في وجه أخيك لك صدقة",
        "url": "https://youtube.com/shorts/WaMQhyqBcTs",
        "published": "2026-12-27T17:49:14Z",
-       "views": 130,
+       "views": 133,
        "likes": 14,
        "comments": 0
       },
@@ -1458,7 +1458,7 @@
        "title": "دلّوني على السوق | عبد الرحمن بن عوف",
        "url": "https://youtube.com/shorts/EFsHTMfFaSY",
        "published": "2026-12-26T18:15:26Z",
-       "views": 117,
+       "views": 118,
        "likes": 6,
        "comments": 0
       },
@@ -1467,8 +1467,8 @@
        "title": "ماذا كان يقول النبي ﷺ إذا عاد مريضًا؟",
        "url": "https://youtube.com/shorts/HTYnAQjMjWA",
        "published": "2026-12-26T13:02:46Z",
-       "views": 267,
-       "likes": 21,
+       "views": 269,
+       "likes": 22,
        "comments": 0
       },
       {
@@ -1476,7 +1476,7 @@
        "title": "أشبهت خَلقي وخُلقي | جعفر بن أبي طالب",
        "url": "https://youtube.com/shorts/5y3QmlErakg",
        "published": "2026-12-25T17:02:06Z",
-       "views": 760,
+       "views": 763,
        "likes": 18,
        "comments": 0
       },
@@ -5350,8 +5350,8 @@
     "followers": 14,
     "views": 30528,
     "posts_count": 41,
-    "views_recent": 19127,
-    "likes_recent": 85,
+    "views_recent": 19126,
+    "likes_recent": 84,
     "comments_recent": 2
    },
    "Quran/youtube": {
@@ -5402,8 +5402,8 @@
     "followers": 88,
     "views": 21691,
     "posts_count": 35,
-    "views_recent": 9172,
-    "likes_recent": 512,
+    "views_recent": 9201,
+    "likes_recent": 513,
     "comments_recent": 4
    }
   }
