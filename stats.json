@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T11:27:24+03:00",
+ "generated_at": "2026-12-28T13:27:48+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 30528,
       "posts_count": 41,
-      "views_recent": 19112,
+      "views_recent": 19122,
       "likes_recent": 85,
       "comments_recent": 2
      },
@@ -36,7 +36,7 @@
        "title": "واترلو ١٨١٥: المعركة التي أنهت حكم نابليون",
        "url": "https://youtube.com/shorts/NHEPYXbvdxQ",
        "published": "2026-12-26T16:00:40Z",
-       "views": 940,
+       "views": 950,
        "likes": 3,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1388,
       "posts_count": 65,
-      "views_recent": 294,
+      "views_recent": 295,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -240,7 +240,7 @@
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم قل» | سورة الإخلاص (1-4) - عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/G8PtFA9m9HA",
        "published": "2026-12-27T17:38:55Z",
-       "views": 4,
+       "views": 5,
        "likes": 0,
        "comments": 0
       },
@@ -1409,14 +1409,23 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 86,
+      "followers": 88,
       "views": 21691,
-      "posts_count": 34,
-      "views_recent": 10839,
-      "likes_recent": 577,
-      "comments_recent": 6
+      "posts_count": 35,
+      "views_recent": 9158,
+      "likes_recent": 512,
+      "comments_recent": 4
      },
      "posts": [
+      {
+       "id": "y6hF4p_JZ_Q",
+       "title": "إماطة الأذى عن الطريق شعبة من الإيمان",
+       "url": "https://youtube.com/shorts/y6hF4p_JZ_Q",
+       "published": "2026-12-28T09:01:29Z",
+       "views": 24,
+       "likes": 5,
+       "comments": 0
+      },
       {
        "id": "9NHZJqM5uxM",
        "title": "ألا تستنصر لنا؟ | خبّاب بن الأرتّ",
@@ -1449,7 +1458,7 @@
        "title": "دلّوني على السوق | عبد الرحمن بن عوف",
        "url": "https://youtube.com/shorts/EFsHTMfFaSY",
        "published": "2026-12-26T18:15:26Z",
-       "views": 115,
+       "views": 117,
        "likes": 6,
        "comments": 0
       },
@@ -1458,7 +1467,7 @@
        "title": "ماذا كان يقول النبي ﷺ إذا عاد مريضًا؟",
        "url": "https://youtube.com/shorts/HTYnAQjMjWA",
        "published": "2026-12-26T13:02:46Z",
-       "views": 266,
+       "views": 267,
        "likes": 21,
        "comments": 0
       },
@@ -1587,15 +1596,6 @@
        "views": 333,
        "likes": 34,
        "comments": 1
-      },
-      {
-       "id": "zINCRcw-Tfc",
-       "title": "3 سنن نبوية قبل النوم للحفظ والسكينة | صحيح البخاري",
-       "url": "https://youtube.com/shorts/zINCRcw-Tfc",
-       "published": "2026-12-12T14:30:27Z",
-       "views": 1708,
-       "likes": 70,
-       "comments": 2
       }
      ]
     }
@@ -5350,7 +5350,7 @@
     "followers": 14,
     "views": 30528,
     "posts_count": 41,
-    "views_recent": 19112,
+    "views_recent": 19122,
     "likes_recent": 85,
     "comments_recent": 2
    },
@@ -5358,7 +5358,7 @@
     "followers": 2,
     "views": 1388,
     "posts_count": 65,
-    "views_recent": 294,
+    "views_recent": 295,
     "likes_recent": 4,
     "comments_recent": 2
    },
@@ -5399,12 +5399,12 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 86,
+    "followers": 88,
     "views": 21691,
-    "posts_count": 34,
-    "views_recent": 10839,
-    "likes_recent": 577,
-    "comments_recent": 6
+    "posts_count": 35,
+    "views_recent": 9158,
+    "likes_recent": 512,
+    "comments_recent": 4
    }
   }
  }
