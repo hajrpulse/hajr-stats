@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:28:01+03:00",
+ "generated_at": "2026-12-29T00:27:42+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1394,
       "posts_count": 66,
-      "views_recent": 280,
+      "views_recent": 281,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -240,7 +240,7 @@
        "title": "راحة نفسية مع سورة الفلق (1-5) «بسم الله الرحمن الرحيم قل أعوذ» | سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/8VRKZLFSZkY",
        "published": "2026-12-27T21:00:33Z",
-       "views": 3,
+       "views": 4,
        "likes": 0,
        "comments": 0
       },
@@ -1421,8 +1421,8 @@
       "followers": 88,
       "views": 21756,
       "posts_count": 37,
-      "views_recent": 8814,
-      "likes_recent": 470,
+      "views_recent": 8846,
+      "likes_recent": 471,
       "comments_recent": 3
      },
      "posts": [
@@ -1431,8 +1431,8 @@
        "title": "حِبُّ رسول الله ﷺ | زيد بن حارثة",
        "url": "https://youtube.com/shorts/BMlC3ABch3g",
        "published": "2026-12-28T17:01:55Z",
-       "views": 133,
-       "likes": 4,
+       "views": 149,
+       "likes": 5,
        "comments": 0
       },
       {
@@ -1467,7 +1467,7 @@
        "title": "لماذا أمرنا النبي ﷺ بتغطية الإناء إذا جاء الليل؟",
        "url": "https://youtube.com/shorts/noFSoerWl1A",
        "published": "2026-12-27T18:08:04Z",
-       "views": 616,
+       "views": 620,
        "likes": 54,
        "comments": 0
       },
@@ -1476,7 +1476,7 @@
        "title": "تبسّمك في وجه أخيك لك صدقة",
        "url": "https://youtube.com/shorts/WaMQhyqBcTs",
        "published": "2026-12-27T17:49:14Z",
-       "views": 138,
+       "views": 144,
        "likes": 14,
        "comments": 0
       },
@@ -1512,7 +1512,7 @@
        "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/7bBNTn69pdQ",
        "published": "2026-12-25T13:01:39Z",
-       "views": 1232,
+       "views": 1238,
        "likes": 56,
        "comments": 1
       },
@@ -5413,6 +5413,68 @@
     "posts_count": 37,
     "views_recent": 8814,
     "likes_recent": 470,
+    "comments_recent": 3
+   }
+  },
+  "2026-12-29": {
+   "Pulse/youtube": {
+    "followers": 14,
+    "views": 30558,
+    "posts_count": 42,
+    "views_recent": 19082,
+    "likes_recent": 81,
+    "comments_recent": 2
+   },
+   "Quran/youtube": {
+    "followers": 2,
+    "views": 1394,
+    "posts_count": 66,
+    "views_recent": 281,
+    "likes_recent": 4,
+    "comments_recent": 2
+   },
+   "Quran/instagram": {
+    "followers": 79,
+    "following": 0,
+    "posts_count": 84,
+    "likes_recent": 1225,
+    "comments_recent": 3,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 32,
+    "views": 4227,
+    "posts_count": 24,
+    "views_recent": 3699,
+    "likes_recent": 323,
+    "comments_recent": 2
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 70,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 13189
+   },
+   "AI/youtube": {
+    "followers": 7,
+    "views": 1935,
+    "posts_count": 22,
+    "views_recent": 1847,
+    "likes_recent": 23,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 88,
+    "views": 21756,
+    "posts_count": 37,
+    "views_recent": 8846,
+    "likes_recent": 471,
     "comments_recent": 3
    }
   }
