@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:27:33+03:00",
+ "generated_at": "2026-12-29T17:27:33+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 30661,
       "posts_count": 42,
-      "views_recent": 19108,
+      "views_recent": 19111,
       "likes_recent": 81,
       "comments_recent": 2
      },
@@ -36,7 +36,7 @@
        "title": "كاندية ١٦٦٩: أطول حصار عرفته الحروب العثمانية",
        "url": "https://youtube.com/shorts/27nNODFeoPc",
        "published": "2026-12-27T16:58:21Z",
-       "views": 899,
+       "views": 902,
        "likes": 4,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13214
+      "views_recent": 13216
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "أبو حمزة صار عمره أربع سنين! 😂 | بيت أبو حمزة — شورت 08",
        "url": "https://youtube.com/shorts/9hTEuQ8jSK8",
        "published": "2026-12-28T13:22:02+00:00",
-       "views": 15,
+       "views": 14,
        "likes": 2,
        "comments": null
       },
@@ -1113,7 +1113,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 58,
+       "views": 61,
        "likes": 2,
        "comments": null
       },
@@ -1421,8 +1421,8 @@
       "followers": 90,
       "views": 22072,
       "posts_count": 40,
-      "views_recent": 8268,
-      "likes_recent": 431,
+      "views_recent": 8303,
+      "likes_recent": 438,
       "comments_recent": 3
      },
      "posts": [
@@ -1431,8 +1431,8 @@
        "title": "لماذا نهى النبي ﷺ عن الشرب قائمًا؟",
        "url": "https://youtube.com/shorts/YnpnHkoHfOo",
        "published": "2026-12-29T13:02:29Z",
-       "views": 19,
-       "likes": 1,
+       "views": 27,
+       "likes": 3,
        "comments": 0
       },
       {
@@ -1440,8 +1440,8 @@
        "title": "ألا تستنصر لنا؟ | خبّاب بن الأرتّ",
        "url": "https://youtube.com/shorts/xmfw4TT0uNc",
        "published": "2026-12-29T10:28:25Z",
-       "views": 28,
-       "likes": 3,
+       "views": 56,
+       "likes": 8,
        "comments": 0
       },
       {
@@ -1530,7 +1530,7 @@
        "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/7bBNTn69pdQ",
        "published": "2026-12-25T13:01:39Z",
-       "views": 1253,
+       "views": 1252,
        "likes": 58,
        "comments": 1
       },
@@ -5421,7 +5421,7 @@
     "followers": 14,
     "views": 30661,
     "posts_count": 42,
-    "views_recent": 19108,
+    "views_recent": 19111,
     "likes_recent": 81,
     "comments_recent": 2
    },
@@ -5459,7 +5459,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13214
+    "views_recent": 13216
    },
    "AI/youtube": {
     "followers": 7,
@@ -5473,8 +5473,8 @@
     "followers": 90,
     "views": 22072,
     "posts_count": 40,
-    "views_recent": 8268,
-    "likes_recent": 431,
+    "views_recent": 8303,
+    "likes_recent": 438,
     "comments_recent": 3
    }
   }
