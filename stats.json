@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T05:27:26+03:00",
+ "generated_at": "2026-12-29T06:27:44+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,8 @@
       "followers": 14,
       "views": 30558,
       "posts_count": 42,
-      "views_recent": 19083,
+      "rss_error": "rss feed unavailable",
+      "views_recent": 19084,
       "likes_recent": 81,
       "comments_recent": 2
      },
@@ -144,7 +145,7 @@
        "title": "جالديران ١٥١٤: يوم رجحت كفة المدافع على الخيّالة #Shorts",
        "url": "https://youtube.com/shorts/WGiuR0I8Sck",
        "published": "2026-12-12T16:00:50Z",
-       "views": 1255,
+       "views": 1256,
        "likes": 6,
        "comments": 0
       },
@@ -221,6 +222,7 @@
       "followers": 2,
       "views": 1394,
       "posts_count": 66,
+      "rss_error": "rss feed unavailable",
       "views_recent": 286,
       "likes_recent": 4,
       "comments_recent": 2
@@ -863,6 +865,7 @@
       "followers": 32,
       "views": 4227,
       "posts_count": 24,
+      "rss_error": "rss feed unavailable",
       "views_recent": 3699,
       "likes_recent": 323,
       "comments_recent": 2
@@ -1069,7 +1072,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13196
+      "views_recent": 13197
      },
      "posts": [
       {
@@ -1086,7 +1089,7 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 1425,
+       "views": 1426,
        "likes": 20,
        "comments": null
       },
@@ -1217,6 +1220,7 @@
       "followers": 7,
       "views": 1935,
       "posts_count": 22,
+      "rss_error": "rss feed unavailable",
       "views_recent": 1847,
       "likes_recent": 23,
       "comments_recent": 0
@@ -1419,9 +1423,10 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 89,
-      "views": 21756,
+      "views": 22072,
       "posts_count": 37,
-      "views_recent": 8932,
+      "rss_error": "rss feed unavailable",
+      "views_recent": 8940,
       "likes_recent": 474,
       "comments_recent": 3
      },
@@ -1449,7 +1454,7 @@
        "title": "إماطة الأذى عن الطريق شعبة من الإيمان",
        "url": "https://youtube.com/shorts/y6hF4p_JZ_Q",
        "published": "2026-12-28T09:01:29Z",
-       "views": 45,
+       "views": 46,
        "likes": 5,
        "comments": 0
       },
@@ -1467,7 +1472,7 @@
        "title": "لماذا أمرنا النبي ﷺ بتغطية الإناء إذا جاء الليل؟",
        "url": "https://youtube.com/shorts/noFSoerWl1A",
        "published": "2026-12-27T18:08:04Z",
-       "views": 627,
+       "views": 629,
        "likes": 55,
        "comments": 0
       },
@@ -1512,7 +1517,7 @@
        "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/7bBNTn69pdQ",
        "published": "2026-12-25T13:01:39Z",
-       "views": 1241,
+       "views": 1246,
        "likes": 57,
        "comments": 1
       },
@@ -5421,7 +5426,8 @@
     "followers": 14,
     "views": 30558,
     "posts_count": 42,
-    "views_recent": 19083,
+    "rss_error": "rss feed unavailable",
+    "views_recent": 19084,
     "likes_recent": 81,
     "comments_recent": 2
    },
@@ -5429,6 +5435,7 @@
     "followers": 2,
     "views": 1394,
     "posts_count": 66,
+    "rss_error": "rss feed unavailable",
     "views_recent": 286,
     "likes_recent": 4,
     "comments_recent": 2
@@ -5451,6 +5458,7 @@
     "followers": 32,
     "views": 4227,
     "posts_count": 24,
+    "rss_error": "rss feed unavailable",
     "views_recent": 3699,
     "likes_recent": 323,
     "comments_recent": 2
@@ -5459,21 +5467,23 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13196
+    "views_recent": 13197
    },
    "AI/youtube": {
     "followers": 7,
     "views": 1935,
     "posts_count": 22,
+    "rss_error": "rss feed unavailable",
     "views_recent": 1847,
     "likes_recent": 23,
     "comments_recent": 0
    },
    "Shifa/youtube": {
     "followers": 89,
-    "views": 21756,
+    "views": 22072,
     "posts_count": 37,
-    "views_recent": 8932,
+    "rss_error": "rss feed unavailable",
+    "views_recent": 8940,
     "likes_recent": 474,
     "comments_recent": 3
    }
