@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:27:23+03:00",
+ "generated_at": "2026-12-30T00:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 30686,
       "posts_count": 43,
-      "views_recent": 18862,
+      "views_recent": 18863,
       "likes_recent": 79,
       "comments_recent": 2
      },
@@ -45,7 +45,7 @@
        "title": "كاندية ١٦٦٩: أطول حصار عرفته الحروب العثمانية",
        "url": "https://youtube.com/shorts/27nNODFeoPc",
        "published": "2026-12-27T16:58:21Z",
-       "views": 905,
+       "views": 906,
        "likes": 4,
        "comments": 0
       },
@@ -220,12 +220,21 @@
      "totals": {
       "followers": 2,
       "views": 1422,
-      "posts_count": 67,
-      "views_recent": 303,
-      "likes_recent": 4,
-      "comments_recent": 2
+      "posts_count": 68,
+      "views_recent": 280,
+      "likes_recent": 3,
+      "comments_recent": 0
      },
      "posts": [
+      {
+       "id": "jYo3xFUq8OM",
+       "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الفجر (1-10) - أحمد بن علي العجمي #Shorts",
+       "url": "https://youtube.com/shorts/jYo3xFUq8OM",
+       "published": "2026-12-29T21:00:33Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "-nL-G8A87xo",
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الأعلى (1-10) - مشاري راشد العفاسي #Shorts",
@@ -396,15 +405,6 @@
        "views": 8,
        "likes": 0,
        "comments": 0
-      },
-      {
-       "id": "kzDfUUVDdyI",
-       "title": "«بسم الله الرحمن الرحيم الحمد لله» | سورة الكهف (1-6) بصوت ماهر المعيقلي #Shorts",
-       "url": "https://youtube.com/shorts/kzDfUUVDdyI",
-       "published": "2026-12-18T21:00:39Z",
-       "views": 23,
-       "likes": 1,
-       "comments": 2
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 79,
       "following": 0,
-      "posts_count": 85,
-      "likes_recent": 1208,
+      "posts_count": 86,
+      "likes_recent": 1205,
       "comments_recent": 3,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "17976465549239456",
+       "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الفجر (1-10) - أحمد بن علي العجمي\n\nسورة الفجر — الآيات 1-10 | الق",
+       "url": "https://www.instagram.com/reel/DhjAW1DuXK4/",
+       "published": "2026-12-29T21:07:45+0000",
+       "type": "VIDEO",
+       "likes": 0,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "17920043739489559",
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الأعلى (1-10) - مشاري راشد العفاسي\n\nسورة الأعلى — الآيات 1-10 | ا",
@@ -613,16 +623,6 @@
        "likes": 30,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "17873729751661776",
-       "title": "«بسم الله الرحمن الرحيم الحمد لله» | سورة الكهف (1-6) بصوت ماهر المعيقلي\n\nسورة الكهف — الآيات 1-6 | القارئ: ماهر المعيقل",
-       "url": "https://www.instagram.com/reel/DhGq4qyhOlh/",
-       "published": "2026-12-18T21:01:37+0000",
-       "type": "VIDEO",
-       "likes": 3,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18138162889836179",
+       "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الفجر (1-10) - أحمد بن علي العجمي\n\nسورة الفجر — الآيات 1-10 | الق",
+       "url": "https://www.threads.com/@hajrquran.official/post/DhjAiITzhuL",
+       "published": "2026-12-29T21:09:11+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18421382233094064",
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الأعلى (1-10) - مشاري راشد العفاسي\n\nسورة الأعلى — الآيات 1-10 | ا",
@@ -824,16 +834,6 @@
        "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم يس» | سورة يس (1-8)\n\nسورة يس — الآيات 1-8 | القارئ: عبد الرحمن السديس\nتلاوة مرتّلة",
        "url": "https://www.threads.com/@hajrquran.official/post/DhKkud0BLoC",
        "published": "2026-12-20T09:24:30+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "17914600932378019",
-       "title": "«بسم الله الرحمن الرحيم الحمد لله» | سورة الكهف (1-6) بصوت ماهر المعيقلي\n\nسورة الكهف — الآيات 1-6 | القارئ: ماهر المعيقل",
-       "url": "https://www.threads.com/@hajrquran.official/post/DhKklGWh16i",
-       "published": "2026-12-20T09:23:30+0000",
        "type": "VIDEO",
        "views": null,
        "likes": null,
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13247
+      "views_recent": 13258
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "أبو حمزة صار عمره أربع سنين! 😂 | بيت أبو حمزة — شورت 08",
        "url": "https://youtube.com/shorts/9hTEuQ8jSK8",
        "published": "2026-12-28T13:22:02+00:00",
-       "views": 20,
+       "views": 22,
        "likes": 2,
        "comments": null
       },
@@ -1104,7 +1104,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1481,
+       "views": 1484,
        "likes": 21,
        "comments": null
       },
@@ -1113,7 +1113,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 62,
+       "views": 63,
        "likes": 2,
        "comments": null
       },
@@ -1131,7 +1131,7 @@
        "title": "أبو واصف وخصم الـ100% | بيت أبو حمزة — شورت 03",
        "url": "https://youtube.com/shorts/DwqPvrWsM4Y",
        "published": "2026-11-09T19:12:06+00:00",
-       "views": 122,
+       "views": 125,
        "likes": 7,
        "comments": null
       },
@@ -1158,7 +1158,7 @@
        "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
        "url": "https://youtube.com/shorts/uLKPXVYHdoE",
        "published": "2026-11-02T11:45:06+00:00",
-       "views": 2332,
+       "views": 2334,
        "likes": 30,
        "comments": null
       },
@@ -1421,8 +1421,8 @@
       "followers": 90,
       "views": 22120,
       "posts_count": 41,
-      "views_recent": 7235,
-      "likes_recent": 379,
+      "views_recent": 7249,
+      "likes_recent": 380,
       "comments_recent": 3
      },
      "posts": [
@@ -1431,7 +1431,7 @@
        "title": "ذات النطاقين | أسماء بنت أبي بكر",
        "url": "https://youtube.com/shorts/LaZCpvLUoNc",
        "published": "2026-12-29T17:01:27Z",
-       "views": 81,
+       "views": 84,
        "likes": 3,
        "comments": 0
       },
@@ -1449,7 +1449,7 @@
        "title": "ألا تستنصر لنا؟ | خبّاب بن الأرتّ",
        "url": "https://youtube.com/shorts/xmfw4TT0uNc",
        "published": "2026-12-29T10:28:25Z",
-       "views": 85,
+       "views": 88,
        "likes": 9,
        "comments": 0
       },
@@ -1458,7 +1458,7 @@
        "title": "من دلّ على خير فله مثل أجر فاعله",
        "url": "https://youtube.com/shorts/0GbCaVGr2Us",
        "published": "2026-12-29T09:31:16Z",
-       "views": 26,
+       "views": 31,
        "likes": 5,
        "comments": 0
       },
@@ -1467,7 +1467,7 @@
        "title": "حِبُّ رسول الله ﷺ | زيد بن حارثة",
        "url": "https://youtube.com/shorts/BMlC3ABch3g",
        "published": "2026-12-28T17:01:55Z",
-       "views": 220,
+       "views": 221,
        "likes": 6,
        "comments": 0
       },
@@ -1495,7 +1495,7 @@
        "url": "https://youtube.com/shorts/noFSoerWl1A",
        "published": "2026-12-27T18:08:04Z",
        "views": 633,
-       "likes": 56,
+       "likes": 57,
        "comments": 0
       },
       {
@@ -1530,7 +1530,7 @@
        "title": "أشبهت خَلقي وخُلقي | جعفر بن أبي طالب",
        "url": "https://youtube.com/shorts/5y3QmlErakg",
        "published": "2026-12-25T17:02:06Z",
-       "views": 777,
+       "views": 778,
        "likes": 20,
        "comments": 0
       },
@@ -1566,7 +1566,7 @@
        "title": "الصحابي الذي سمّاه الله من فوق سبع سماوات | أُبيّ بن كعب",
        "url": "https://youtube.com/shorts/m9thyJdepls",
        "published": "2026-12-25T06:38:00Z",
-       "views": 494,
+       "views": 495,
        "likes": 26,
        "comments": 0
       },
@@ -5475,6 +5475,68 @@
     "posts_count": 41,
     "views_recent": 7235,
     "likes_recent": 379,
+    "comments_recent": 3
+   }
+  },
+  "2026-12-30": {
+   "Pulse/youtube": {
+    "followers": 14,
+    "views": 30686,
+    "posts_count": 43,
+    "views_recent": 18863,
+    "likes_recent": 79,
+    "comments_recent": 2
+   },
+   "Quran/youtube": {
+    "followers": 2,
+    "views": 1422,
+    "posts_count": 68,
+    "views_recent": 280,
+    "likes_recent": 3,
+    "comments_recent": 0
+   },
+   "Quran/instagram": {
+    "followers": 79,
+    "following": 0,
+    "posts_count": 86,
+    "likes_recent": 1205,
+    "comments_recent": 3,
+    "views_recent": null
+   },
+   "Quran/threads": {
+    "followers": null,
+    "views": null,
+    "posts_count_recent": 20
+   },
+   "Quran/tiktok": {},
+   "Sunnah/youtube": {
+    "followers": 32,
+    "views": 4227,
+    "posts_count": 24,
+    "views_recent": 3699,
+    "likes_recent": 323,
+    "comments_recent": 2
+   },
+   "BaytAbuHamza/youtube": {
+    "followers": 70,
+    "views": null,
+    "posts_count": null,
+    "views_recent": 13258
+   },
+   "AI/youtube": {
+    "followers": 7,
+    "views": 1935,
+    "posts_count": 22,
+    "views_recent": 1847,
+    "likes_recent": 23,
+    "comments_recent": 0
+   },
+   "Shifa/youtube": {
+    "followers": 90,
+    "views": 22120,
+    "posts_count": 41,
+    "views_recent": 7249,
+    "likes_recent": 380,
     "comments_recent": 3
    }
   }
