@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T22:27:24+03:00",
+ "generated_at": "2026-12-29T23:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13235
+      "views_recent": 13247
      },
      "posts": [
       {
@@ -1086,7 +1086,7 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 1433,
+       "views": 1436,
        "likes": 20,
        "comments": null
       },
@@ -1095,7 +1095,7 @@
        "title": "ريجيم أبو حمزة! 🍰😂 | بيت أبو حمزة — شورت 06",
        "url": "https://youtube.com/shorts/2mB4xrhTu3s",
        "published": "2026-12-17T15:46:15+00:00",
-       "views": 44,
+       "views": 46,
        "likes": 0,
        "comments": null
       },
@@ -1122,7 +1122,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 73,
+       "views": 78,
        "likes": 2,
        "comments": null
       },
@@ -1140,7 +1140,7 @@
        "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
        "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
        "published": "2026-11-08T13:00:11+00:00",
-       "views": 6924,
+       "views": 6926,
        "likes": 127,
        "comments": null
       },
@@ -1421,7 +1421,7 @@
       "followers": 90,
       "views": 22120,
       "posts_count": 41,
-      "views_recent": 7193,
+      "views_recent": 7235,
       "likes_recent": 379,
       "comments_recent": 3
      },
@@ -1431,7 +1431,7 @@
        "title": "ذات النطاقين | أسماء بنت أبي بكر",
        "url": "https://youtube.com/shorts/LaZCpvLUoNc",
        "published": "2026-12-29T17:01:27Z",
-       "views": 35,
+       "views": 81,
        "likes": 3,
        "comments": 0
       },
@@ -1458,7 +1458,7 @@
        "title": "من دلّ على خير فله مثل أجر فاعله",
        "url": "https://youtube.com/shorts/0GbCaVGr2Us",
        "published": "2026-12-29T09:31:16Z",
-       "views": 29,
+       "views": 26,
        "likes": 5,
        "comments": 0
       },
@@ -1530,7 +1530,7 @@
        "title": "أشبهت خَلقي وخُلقي | جعفر بن أبي طالب",
        "url": "https://youtube.com/shorts/5y3QmlErakg",
        "published": "2026-12-25T17:02:06Z",
-       "views": 778,
+       "views": 777,
        "likes": 20,
        "comments": 0
       },
@@ -5459,7 +5459,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13235
+    "views_recent": 13247
    },
    "AI/youtube": {
     "followers": 7,
@@ -5473,7 +5473,7 @@
     "followers": 90,
     "views": 22120,
     "posts_count": 41,
-    "views_recent": 7193,
+    "views_recent": 7235,
     "likes_recent": 379,
     "comments_recent": 3
    }
