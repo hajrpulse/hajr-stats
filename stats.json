@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:27:24+03:00",
+ "generated_at": "2026-12-29T16:27:33+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13201
+      "views_recent": 13214
      },
      "posts": [
       {
@@ -1095,7 +1095,7 @@
        "title": "ريجيم أبو حمزة! 🍰😂 | بيت أبو حمزة — شورت 06",
        "url": "https://youtube.com/shorts/2mB4xrhTu3s",
        "published": "2026-12-17T15:46:15+00:00",
-       "views": 40,
+       "views": 43,
        "likes": 0,
        "comments": null
       },
@@ -1104,7 +1104,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1478,
+       "views": 1480,
        "likes": 21,
        "comments": null
       },
@@ -1113,7 +1113,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 57,
+       "views": 58,
        "likes": 2,
        "comments": null
       },
@@ -1122,7 +1122,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 70,
+       "views": 73,
        "likes": 2,
        "comments": null
       },
@@ -1131,7 +1131,7 @@
        "title": "أبو واصف وخصم الـ100% | بيت أبو حمزة — شورت 03",
        "url": "https://youtube.com/shorts/DwqPvrWsM4Y",
        "published": "2026-11-09T19:12:06+00:00",
-       "views": 119,
+       "views": 121,
        "likes": 7,
        "comments": null
       },
@@ -1140,7 +1140,7 @@
        "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
        "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
        "published": "2026-11-08T13:00:11+00:00",
-       "views": 6922,
+       "views": 6923,
        "likes": 127,
        "comments": null
       },
@@ -1158,7 +1158,7 @@
        "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
        "url": "https://youtube.com/shorts/uLKPXVYHdoE",
        "published": "2026-11-02T11:45:06+00:00",
-       "views": 2330,
+       "views": 2331,
        "likes": 30,
        "comments": null
       },
@@ -1420,18 +1420,27 @@
      "totals": {
       "followers": 90,
       "views": 22072,
-      "posts_count": 39,
-      "views_recent": 8843,
-      "likes_recent": 471,
+      "posts_count": 40,
+      "views_recent": 8268,
+      "likes_recent": 431,
       "comments_recent": 3
      },
      "posts": [
+      {
+       "id": "YnpnHkoHfOo",
+       "title": "لماذا نهى النبي ﷺ عن الشرب قائمًا؟",
+       "url": "https://youtube.com/shorts/YnpnHkoHfOo",
+       "published": "2026-12-29T13:02:29Z",
+       "views": 19,
+       "likes": 1,
+       "comments": 0
+      },
       {
        "id": "xmfw4TT0uNc",
        "title": "ألا تستنصر لنا؟ | خبّاب بن الأرتّ",
        "url": "https://youtube.com/shorts/xmfw4TT0uNc",
        "published": "2026-12-29T10:28:25Z",
-       "views": 24,
+       "views": 28,
        "likes": 3,
        "comments": 0
       },
@@ -1441,7 +1450,7 @@
        "url": "https://youtube.com/shorts/0GbCaVGr2Us",
        "published": "2026-12-29T09:31:16Z",
        "views": 23,
-       "likes": 3,
+       "likes": 4,
        "comments": 0
       },
       {
@@ -1521,7 +1530,7 @@
        "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/7bBNTn69pdQ",
        "published": "2026-12-25T13:01:39Z",
-       "views": 1252,
+       "views": 1253,
        "likes": 58,
        "comments": 1
       },
@@ -1595,15 +1604,6 @@
        "published": "2026-12-19T17:02:11Z",
        "views": 1239,
        "likes": 67,
-       "comments": 0
-      },
-      {
-       "id": "un7z5aJAkgc",
-       "title": "ماذا نقول عند نزول المطر؟ دعاء نبوي قصير",
-       "url": "https://youtube.com/shorts/un7z5aJAkgc",
-       "published": "2026-12-19T13:01:57Z",
-       "views": 599,
-       "likes": 42,
        "comments": 0
       }
      ]
@@ -5459,7 +5459,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13201
+    "views_recent": 13214
    },
    "AI/youtube": {
     "followers": 7,
@@ -5472,9 +5472,9 @@
    "Shifa/youtube": {
     "followers": 90,
     "views": 22072,
-    "posts_count": 39,
-    "views_recent": 8843,
-    "likes_recent": 471,
+    "posts_count": 40,
+    "views_recent": 8268,
+    "likes_recent": 431,
     "comments_recent": 3
    }
   }
