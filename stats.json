@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:27:33+03:00",
+ "generated_at": "2026-12-29T19:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,13 +15,22 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 14,
-      "views": 30661,
-      "posts_count": 42,
-      "views_recent": 19111,
-      "likes_recent": 81,
+      "views": 30686,
+      "posts_count": 43,
+      "views_recent": 18672,
+      "likes_recent": 79,
       "comments_recent": 2
      },
      "posts": [
+      {
+       "id": "aEF9nyHvTh8",
+       "title": "سقوط الباستيل ١٧٨٩: اليوم الذي صار رمزًا للثورة الفرنسية",
+       "url": "https://youtube.com/shorts/aEF9nyHvTh8",
+       "published": "2026-12-29T16:00:41Z",
+       "views": 18,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "l45pjgqED9s",
        "title": "كارلوفتس ١٦٩٩: المعاهدة التي أنهت حربًا طويلة وغيّرت خريطة المجر",
@@ -54,7 +63,7 @@
        "title": "معركة هاستينغز ١٠٦٦: يوم صار فيه دوق نورماندي ملكًا على إنجلترا",
        "url": "https://youtube.com/shorts/6307GroaXaY",
        "published": "2026-12-25T16:00:42Z",
-       "views": 1232,
+       "views": 1233,
        "likes": 3,
        "comments": 0
       },
@@ -192,15 +201,6 @@
        "views": 1393,
        "likes": 6,
        "comments": 0
-      },
-      {
-       "id": "LJrpN97Z360",
-       "title": "موهاكس ١٥٢٦: معركة أشعلت صراعًا على العرش #Shorts",
-       "url": "https://youtube.com/shorts/LJrpN97Z360",
-       "published": "2026-11-28T16:00:35Z",
-       "views": 458,
-       "likes": 2,
-       "comments": 0
       }
      ]
     }
@@ -219,13 +219,22 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 2,
-      "views": 1410,
-      "posts_count": 66,
-      "views_recent": 298,
+      "views": 1422,
+      "posts_count": 67,
+      "views_recent": 300,
       "likes_recent": 4,
       "comments_recent": 2
      },
      "posts": [
+      {
+       "id": "-nL-G8A87xo",
+       "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الأعلى (1-10) - مشاري راشد العفاسي #Shorts",
+       "url": "https://youtube.com/shorts/-nL-G8A87xo",
+       "published": "2026-12-29T15:00:52Z",
+       "views": 2,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "iorAh-L_VNU",
        "title": "«بسم الله الرحمن الرحيم قل أعوذ» | سورة الناس (1-6) بصوت عبد الباسط عبد الصمد #Shorts",
@@ -396,15 +405,6 @@
        "views": 23,
        "likes": 1,
        "comments": 2
-      },
-      {
-       "id": "VunK31Rq3eI",
-       "title": "تلاوة خاشعة «إنا أرسلنك بالحق بشيرا ونذيرا ولا» | محمد صديق المنشاوي | سورة البقرة (119-120) #Shorts",
-       "url": "https://youtube.com/shorts/VunK31Rq3eI",
-       "published": "2026-12-18T15:00:38Z",
-       "views": 0,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 79,
       "following": 0,
-      "posts_count": 84,
-      "likes_recent": 1232,
+      "posts_count": 85,
+      "likes_recent": 1208,
       "comments_recent": 3,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "17920043739489559",
+       "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الأعلى (1-10) - مشاري راشد العفاسي\n\nسورة الأعلى — الآيات 1-10 | ا",
+       "url": "https://www.instagram.com/reel/DhiWjXMB7jB/",
+       "published": "2026-12-29T15:02:42+0000",
+       "type": "VIDEO",
+       "likes": 0,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "18421832743089346",
        "title": "«بسم الله الرحمن الرحيم قل أعوذ» | سورة الناس (1-6) بصوت عبد الباسط عبد الصمد\n\nسورة الناس — الآيات 1-6 | القارئ: عبد الب",
@@ -613,16 +623,6 @@
        "likes": 3,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "17876308335648680",
-       "title": "تلاوة خاشعة «إنا أرسلنك بالحق بشيرا ونذيرا ولا» | محمد صديق المنشاوي | سورة البقرة (119-120)\n\nسورة البقرة — الآيات 119-1",
-       "url": "https://www.instagram.com/reel/DhGBs-0RX15/",
-       "published": "2026-12-18T15:01:48+0000",
-       "type": "VIDEO",
-       "likes": 24,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18421382233094064",
+       "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الأعلى (1-10) - مشاري راشد العفاسي\n\nسورة الأعلى — الآيات 1-10 | ا",
+       "url": "https://www.threads.com/@hajrquran.official/post/DhiWupTBjgw",
+       "published": "2026-12-29T15:04:14+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18124878163955425",
        "title": "«بسم الله الرحمن الرحيم قل أعوذ» | سورة الناس (1-6) بصوت عبد الباسط عبد الصمد\n\nسورة الناس — الآيات 1-6 | القارئ: عبد الب",
@@ -824,16 +834,6 @@
        "title": "«بسم الله الرحمن الرحيم الحمد لله» | سورة الكهف (1-6) بصوت ماهر المعيقلي\n\nسورة الكهف — الآيات 1-6 | القارئ: ماهر المعيقل",
        "url": "https://www.threads.com/@hajrquran.official/post/DhKklGWh16i",
        "published": "2026-12-20T09:23:30+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "18083911874740549",
-       "title": "تلاوة خاشعة «إنا أرسلنك بالحق بشيرا ونذيرا» | سورة البقرة (119-120)\n\nسورة البقرة — الآيتان 119-120 | القارئ: محمد صديق ا",
-       "url": "https://www.threads.com/@hajrquran.official/post/DhJPz1pNon0",
-       "published": "2026-12-19T21:02:29+0000",
        "type": "VIDEO",
        "views": null,
        "likes": null,
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13216
+      "views_recent": 13227
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "أبو حمزة صار عمره أربع سنين! 😂 | بيت أبو حمزة — شورت 08",
        "url": "https://youtube.com/shorts/9hTEuQ8jSK8",
        "published": "2026-12-28T13:22:02+00:00",
-       "views": 14,
+       "views": 18,
        "likes": 2,
        "comments": null
       },
@@ -1086,7 +1086,7 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 1426,
+       "views": 1433,
        "likes": 20,
        "comments": null
       },
@@ -1421,8 +1421,8 @@
       "followers": 90,
       "views": 22072,
       "posts_count": 40,
-      "views_recent": 8303,
-      "likes_recent": 438,
+      "views_recent": 8366,
+      "likes_recent": 442,
       "comments_recent": 3
      },
      "posts": [
@@ -1431,8 +1431,8 @@
        "title": "لماذا نهى النبي ﷺ عن الشرب قائمًا؟",
        "url": "https://youtube.com/shorts/YnpnHkoHfOo",
        "published": "2026-12-29T13:02:29Z",
-       "views": 27,
-       "likes": 3,
+       "views": 67,
+       "likes": 4,
        "comments": 0
       },
       {
@@ -1440,8 +1440,8 @@
        "title": "ألا تستنصر لنا؟ | خبّاب بن الأرتّ",
        "url": "https://youtube.com/shorts/xmfw4TT0uNc",
        "published": "2026-12-29T10:28:25Z",
-       "views": 56,
-       "likes": 8,
+       "views": 70,
+       "likes": 9,
        "comments": 0
       },
       {
@@ -1449,8 +1449,8 @@
        "title": "من دلّ على خير فله مثل أجر فاعله",
        "url": "https://youtube.com/shorts/0GbCaVGr2Us",
        "published": "2026-12-29T09:31:16Z",
-       "views": 23,
-       "likes": 4,
+       "views": 24,
+       "likes": 5,
        "comments": 0
       },
       {
@@ -1458,7 +1458,7 @@
        "title": "حِبُّ رسول الله ﷺ | زيد بن حارثة",
        "url": "https://youtube.com/shorts/BMlC3ABch3g",
        "published": "2026-12-28T17:01:55Z",
-       "views": 219,
+       "views": 220,
        "likes": 6,
        "comments": 0
       },
@@ -1476,7 +1476,7 @@
        "title": "إماطة الأذى عن الطريق شعبة من الإيمان",
        "url": "https://youtube.com/shorts/y6hF4p_JZ_Q",
        "published": "2026-12-28T09:01:29Z",
-       "views": 48,
+       "views": 51,
        "likes": 6,
        "comments": 0
       },
@@ -1485,8 +1485,8 @@
        "title": "لماذا أمرنا النبي ﷺ بتغطية الإناء إذا جاء الليل؟",
        "url": "https://youtube.com/shorts/noFSoerWl1A",
        "published": "2026-12-27T18:08:04Z",
-       "views": 631,
-       "likes": 55,
+       "views": 632,
+       "likes": 56,
        "comments": 0
       },
       {
@@ -1530,7 +1530,7 @@
        "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/7bBNTn69pdQ",
        "published": "2026-12-25T13:01:39Z",
-       "views": 1252,
+       "views": 1255,
        "likes": 58,
        "comments": 1
       },
@@ -5419,25 +5419,25 @@
   "2026-12-29": {
    "Pulse/youtube": {
     "followers": 14,
-    "views": 30661,
-    "posts_count": 42,
-    "views_recent": 19111,
-    "likes_recent": 81,
+    "views": 30686,
+    "posts_count": 43,
+    "views_recent": 18672,
+    "likes_recent": 79,
     "comments_recent": 2
    },
    "Quran/youtube": {
     "followers": 2,
-    "views": 1410,
-    "posts_count": 66,
-    "views_recent": 298,
+    "views": 1422,
+    "posts_count": 67,
+    "views_recent": 300,
     "likes_recent": 4,
     "comments_recent": 2
    },
    "Quran/instagram": {
     "followers": 79,
     "following": 0,
-    "posts_count": 84,
-    "likes_recent": 1232,
+    "posts_count": 85,
+    "likes_recent": 1208,
     "comments_recent": 3,
     "views_recent": null
    },
@@ -5459,7 +5459,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13216
+    "views_recent": 13227
    },
    "AI/youtube": {
     "followers": 7,
@@ -5473,8 +5473,8 @@
     "followers": 90,
     "views": 22072,
     "posts_count": 40,
-    "views_recent": 8303,
-    "likes_recent": 438,
+    "views_recent": 8366,
+    "likes_recent": 442,
     "comments_recent": 3
    }
   }
