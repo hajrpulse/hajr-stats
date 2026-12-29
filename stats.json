@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:27:34+03:00",
+ "generated_at": "2026-12-29T14:27:27+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1410,
       "posts_count": 66,
-      "views_recent": 292,
+      "views_recent": 298,
       "likes_recent": 4,
       "comments_recent": 2
      },
@@ -231,7 +231,7 @@
        "title": "«بسم الله الرحمن الرحيم قل أعوذ» | سورة الناس (1-6) بصوت عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/iorAh-L_VNU",
        "published": "2026-12-28T15:04:38Z",
-       "views": 12,
+       "views": 18,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13198
+      "views_recent": 13201
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "أبو حمزة صار عمره أربع سنين! 😂 | بيت أبو حمزة — شورت 08",
        "url": "https://youtube.com/shorts/9hTEuQ8jSK8",
        "published": "2026-12-28T13:22:02+00:00",
-       "views": 12,
+       "views": 14,
        "likes": 2,
        "comments": null
       },
@@ -1122,7 +1122,7 @@
        "title": "أبو حمزة السبّاك العالمي! 🔧💦 | بيت أبو حمزة — شورت 04",
        "url": "https://youtube.com/shorts/UCh492BTsVw",
        "published": "2026-12-10T00:07:13+00:00",
-       "views": 70,
+       "views": 71,
        "likes": 2,
        "comments": null
       },
@@ -1418,11 +1418,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 89,
+      "followers": 90,
       "views": 22072,
-      "posts_count": 38,
-      "views_recent": 8186,
-      "likes_recent": 421,
+      "posts_count": 39,
+      "views_recent": 8829,
+      "likes_recent": 468,
       "comments_recent": 3
      },
      "posts": [
@@ -1430,9 +1430,9 @@
        "id": "xmfw4TT0uNc",
        "title": "ألا تستنصر لنا؟ | خبّاب بن الأرتّ",
        "url": "https://youtube.com/shorts/xmfw4TT0uNc",
-       "published": "2026-12-29T10:27:01Z",
-       "views": 0,
-       "likes": 0,
+       "published": "2026-12-29T10:28:25Z",
+       "views": 21,
+       "likes": 2,
        "comments": 0
       },
       {
@@ -1440,8 +1440,8 @@
        "title": "من دلّ على خير فله مثل أجر فاعله",
        "url": "https://youtube.com/shorts/0GbCaVGr2Us",
        "published": "2026-12-29T09:31:16Z",
-       "views": 2,
-       "likes": 0,
+       "views": 21,
+       "likes": 3,
        "comments": 0
       },
       {
@@ -1469,15 +1469,6 @@
        "published": "2026-12-28T09:01:29Z",
        "views": 47,
        "likes": 5,
-       "comments": 0
-      },
-      {
-       "id": "9NHZJqM5uxM",
-       "title": "ألا تستنصر لنا؟ | خبّاب بن الأرتّ",
-       "url": "https://youtube.com/shorts/9NHZJqM5uxM",
-       "published": "2026-12-27T18:18:34Z",
-       "views": 0,
-       "likes": 0,
        "comments": 0
       },
       {
@@ -1530,7 +1521,7 @@
        "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/7bBNTn69pdQ",
        "published": "2026-12-25T13:01:39Z",
-       "views": 1248,
+       "views": 1252,
        "likes": 57,
        "comments": 1
       },
@@ -1604,6 +1595,15 @@
        "published": "2026-12-19T17:02:11Z",
        "views": 1239,
        "likes": 67,
+       "comments": 0
+      },
+      {
+       "id": "un7z5aJAkgc",
+       "title": "ماذا نقول عند نزول المطر؟ دعاء نبوي قصير",
+       "url": "https://youtube.com/shorts/un7z5aJAkgc",
+       "published": "2026-12-19T13:01:57Z",
+       "views": 599,
+       "likes": 42,
        "comments": 0
       }
      ]
@@ -5429,7 +5429,7 @@
     "followers": 2,
     "views": 1410,
     "posts_count": 66,
-    "views_recent": 292,
+    "views_recent": 298,
     "likes_recent": 4,
     "comments_recent": 2
    },
@@ -5459,7 +5459,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13198
+    "views_recent": 13201
    },
    "AI/youtube": {
     "followers": 7,
@@ -5470,11 +5470,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 89,
+    "followers": 90,
     "views": 22072,
-    "posts_count": 38,
-    "views_recent": 8186,
-    "likes_recent": 421,
+    "posts_count": 39,
+    "views_recent": 8829,
+    "likes_recent": 468,
     "comments_recent": 3
    }
   }
