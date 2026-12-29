@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:27:22+03:00",
+ "generated_at": "2026-12-30T01:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -54,7 +54,7 @@
        "title": "واترلو ١٨١٥: المعركة التي أنهت حكم نابليون",
        "url": "https://youtube.com/shorts/NHEPYXbvdxQ",
        "published": "2026-12-26T16:00:40Z",
-       "views": 963,
+       "views": 961,
        "likes": 3,
        "comments": 0
       },
@@ -90,7 +90,7 @@
        "title": "السفن فوق اليابسة: حيلة فتحت القسطنطينية!",
        "url": "https://youtube.com/shorts/uITLgJ09kuw",
        "published": "2026-12-19T16:00:38Z",
-       "views": 1138,
+       "views": 1139,
        "likes": 3,
        "comments": 0
       },
@@ -153,7 +153,7 @@
        "title": "جالديران ١٥١٤: يوم رجحت كفة المدافع على الخيّالة #Shorts",
        "url": "https://youtube.com/shorts/WGiuR0I8Sck",
        "published": "2026-12-12T16:00:50Z",
-       "views": 1256,
+       "views": 1257,
        "likes": 6,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1422,
       "posts_count": 68,
-      "views_recent": 280,
+      "views_recent": 281,
       "likes_recent": 3,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الفجر (1-10) - أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/jYo3xFUq8OM",
        "published": "2026-12-29T21:00:33Z",
-       "views": 0,
+       "views": 1,
        "likes": 0,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 79,
       "following": 0,
       "posts_count": 86,
-      "likes_recent": 1205,
+      "likes_recent": 1242,
       "comments_recent": 3,
       "views_recent": null
      },
@@ -430,7 +430,7 @@
        "url": "https://www.instagram.com/reel/DhjAW1DuXK4/",
        "published": "2026-12-29T21:07:45+0000",
        "type": "VIDEO",
-       "likes": 0,
+       "likes": 37,
        "comments": 0,
        "views": null
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13258
+      "views_recent": 13259
      },
      "posts": [
       {
@@ -1185,7 +1185,7 @@
        "title": "انقطع النت في بيت أبو حمزة! | بيت أبو حمزة — الحلقة 1",
        "url": "https://youtube.com/shorts/HBW_BB901X0",
        "published": "2026-10-24T23:06:13+00:00",
-       "views": 189,
+       "views": 190,
        "likes": 18,
        "comments": null
       },
@@ -1421,8 +1421,8 @@
       "followers": 90,
       "views": 22120,
       "posts_count": 41,
-      "views_recent": 7249,
-      "likes_recent": 380,
+      "views_recent": 7255,
+      "likes_recent": 381,
       "comments_recent": 3
      },
      "posts": [
@@ -1440,7 +1440,7 @@
        "title": "لماذا نهى النبي ﷺ عن الشرب قائمًا؟",
        "url": "https://youtube.com/shorts/YnpnHkoHfOo",
        "published": "2026-12-29T13:02:29Z",
-       "views": 76,
+       "views": 83,
        "likes": 5,
        "comments": 0
       },
@@ -1450,7 +1450,7 @@
        "url": "https://youtube.com/shorts/xmfw4TT0uNc",
        "published": "2026-12-29T10:28:25Z",
        "views": 88,
-       "likes": 9,
+       "likes": 10,
        "comments": 0
       },
       {
@@ -1566,7 +1566,7 @@
        "title": "الصحابي الذي سمّاه الله من فوق سبع سماوات | أُبيّ بن كعب",
        "url": "https://youtube.com/shorts/m9thyJdepls",
        "published": "2026-12-25T06:38:00Z",
-       "views": 495,
+       "views": 494,
        "likes": 26,
        "comments": 0
       },
@@ -5491,7 +5491,7 @@
     "followers": 2,
     "views": 1422,
     "posts_count": 68,
-    "views_recent": 280,
+    "views_recent": 281,
     "likes_recent": 3,
     "comments_recent": 0
    },
@@ -5499,7 +5499,7 @@
     "followers": 79,
     "following": 0,
     "posts_count": 86,
-    "likes_recent": 1205,
+    "likes_recent": 1242,
     "comments_recent": 3,
     "views_recent": null
    },
@@ -5521,7 +5521,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13258
+    "views_recent": 13259
    },
    "AI/youtube": {
     "followers": 7,
@@ -5535,8 +5535,8 @@
     "followers": 90,
     "views": 22120,
     "posts_count": 41,
-    "views_recent": 7249,
-    "likes_recent": 380,
+    "views_recent": 7255,
+    "likes_recent": 381,
     "comments_recent": 3
    }
   }
