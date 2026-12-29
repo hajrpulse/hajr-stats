@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:27:25+03:00",
+ "generated_at": "2026-12-29T20:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 30686,
       "posts_count": 43,
-      "views_recent": 18672,
+      "views_recent": 18781,
       "likes_recent": 79,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "سقوط الباستيل ١٧٨٩: اليوم الذي صار رمزًا للثورة الفرنسية",
        "url": "https://youtube.com/shorts/aEF9nyHvTh8",
        "published": "2026-12-29T16:00:41Z",
-       "views": 18,
+       "views": 127,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13227
+      "views_recent": 13232
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "أبو حمزة صار عمره أربع سنين! 😂 | بيت أبو حمزة — شورت 08",
        "url": "https://youtube.com/shorts/9hTEuQ8jSK8",
        "published": "2026-12-28T13:22:02+00:00",
-       "views": 18,
+       "views": 17,
        "likes": 2,
        "comments": null
       },
@@ -1095,7 +1095,7 @@
        "title": "ريجيم أبو حمزة! 🍰😂 | بيت أبو حمزة — شورت 06",
        "url": "https://youtube.com/shorts/2mB4xrhTu3s",
        "published": "2026-12-17T15:46:15+00:00",
-       "views": 43,
+       "views": 44,
        "likes": 0,
        "comments": null
       },
@@ -1104,7 +1104,7 @@
        "title": "ليلة امتحانات! 📚😴 | بيت أبو حمزة — شورت 05",
        "url": "https://youtube.com/shorts/M9-rI68Zg3o",
        "published": "2026-12-11T14:00:22+00:00",
-       "views": 1480,
+       "views": 1481,
        "likes": 21,
        "comments": null
       },
@@ -1113,7 +1113,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 61,
+       "views": 62,
        "likes": 2,
        "comments": null
       },
@@ -1131,7 +1131,7 @@
        "title": "أبو واصف وخصم الـ100% | بيت أبو حمزة — شورت 03",
        "url": "https://youtube.com/shorts/DwqPvrWsM4Y",
        "published": "2026-11-09T19:12:06+00:00",
-       "views": 121,
+       "views": 122,
        "likes": 7,
        "comments": null
       },
@@ -1140,7 +1140,7 @@
        "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
        "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
        "published": "2026-11-08T13:00:11+00:00",
-       "views": 6923,
+       "views": 6924,
        "likes": 127,
        "comments": null
       },
@@ -1158,7 +1158,7 @@
        "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
        "url": "https://youtube.com/shorts/uLKPXVYHdoE",
        "published": "2026-11-02T11:45:06+00:00",
-       "views": 2331,
+       "views": 2332,
        "likes": 30,
        "comments": null
       },
@@ -1419,20 +1419,29 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 90,
-      "views": 22072,
-      "posts_count": 40,
-      "views_recent": 8366,
-      "likes_recent": 442,
+      "views": 22120,
+      "posts_count": 41,
+      "views_recent": 7144,
+      "likes_recent": 376,
       "comments_recent": 3
      },
      "posts": [
+      {
+       "id": "LaZCpvLUoNc",
+       "title": "ذات النطاقين | أسماء بنت أبي بكر",
+       "url": "https://youtube.com/shorts/LaZCpvLUoNc",
+       "published": "2026-12-29T17:01:27Z",
+       "views": 8,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "YnpnHkoHfOo",
        "title": "لماذا نهى النبي ﷺ عن الشرب قائمًا؟",
        "url": "https://youtube.com/shorts/YnpnHkoHfOo",
        "published": "2026-12-29T13:02:29Z",
-       "views": 67,
-       "likes": 4,
+       "views": 76,
+       "likes": 5,
        "comments": 0
       },
       {
@@ -1595,15 +1604,6 @@
        "published": "2026-12-20T09:01:28Z",
        "views": 1196,
        "likes": 55,
-       "comments": 0
-      },
-      {
-       "id": "BbvnQFTGQr8",
-       "title": "سعد بن معاذ: الصحابي الذي اهتز لموته عرش الرحمن",
-       "url": "https://youtube.com/shorts/BbvnQFTGQr8",
-       "published": "2026-12-19T17:02:11Z",
-       "views": 1239,
-       "likes": 67,
        "comments": 0
       }
      ]
@@ -5421,7 +5421,7 @@
     "followers": 14,
     "views": 30686,
     "posts_count": 43,
-    "views_recent": 18672,
+    "views_recent": 18781,
     "likes_recent": 79,
     "comments_recent": 2
    },
@@ -5459,7 +5459,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13227
+    "views_recent": 13232
    },
    "AI/youtube": {
     "followers": 7,
@@ -5471,10 +5471,10 @@
    },
    "Shifa/youtube": {
     "followers": 90,
-    "views": 22072,
-    "posts_count": 40,
-    "views_recent": 8366,
-    "likes_recent": 442,
+    "views": 22120,
+    "posts_count": 41,
+    "views_recent": 7144,
+    "likes_recent": 376,
     "comments_recent": 3
    }
   }
