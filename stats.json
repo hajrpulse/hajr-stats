@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:27:32+03:00",
+ "generated_at": "2026-12-30T13:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1421,7 +1421,7 @@
       "followers": 91,
       "views": 22453,
       "posts_count": 42,
-      "views_recent": 6124,
+      "views_recent": 6129,
       "likes_recent": 329,
       "comments_recent": 3
      },
@@ -1431,7 +1431,7 @@
        "title": "دعاء المسلم لأخيه بظهر الغيب: آمين ولك بمثل",
        "url": "https://youtube.com/shorts/TSQnvTKXvZ0",
        "published": "2026-12-30T09:02:07Z",
-       "views": 21,
+       "views": 26,
        "likes": 1,
        "comments": 0
       },
@@ -5535,7 +5535,7 @@
     "followers": 91,
     "views": 22453,
     "posts_count": 42,
-    "views_recent": 6124,
+    "views_recent": 6129,
     "likes_recent": 329,
     "comments_recent": 3
    }
