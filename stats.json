@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T18:27:51+03:00",
+ "generated_at": "2026-12-30T19:28:32+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,13 +15,22 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 14,
-      "views": 30900,
-      "posts_count": 43,
-      "views_recent": 18867,
-      "likes_recent": 79,
+      "views": 30903,
+      "posts_count": 44,
+      "views_recent": 17532,
+      "likes_recent": 74,
       "comments_recent": 2
      },
      "posts": [
+      {
+       "id": "MJCDwhw_A0I",
+       "title": "يوركتاون ١٧٨١: المعركة التي حسمت استقلال أمريكا",
+       "url": "https://youtube.com/shorts/MJCDwhw_A0I",
+       "published": "2026-12-30T16:00:43Z",
+       "views": 58,
+       "likes": 1,
+       "comments": 0
+      },
       {
        "id": "aEF9nyHvTh8",
        "title": "سقوط الباستيل ١٧٨٩: اليوم الذي صار رمزًا للثورة الفرنسية",
@@ -192,15 +201,6 @@
        "views": 2,
        "likes": 1,
        "comments": 0
-      },
-      {
-       "id": "IsrgyLMWL4w",
-       "title": "رودس ١٥٢٢: جزيرة سلّمت مفاتيحها #Shorts",
-       "url": "https://youtube.com/shorts/IsrgyLMWL4w",
-       "published": "2026-11-29T16:00:29Z",
-       "views": 1393,
-       "likes": 6,
-       "comments": 0
       }
      ]
     }
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1428,
       "posts_count": 69,
-      "views_recent": 283,
+      "views_recent": 284,
       "likes_recent": 3,
       "comments_recent": 0
      },
@@ -249,7 +249,7 @@
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الأعلى (1-10) - مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/-nL-G8A87xo",
        "published": "2026-12-29T15:00:52Z",
-       "views": 5,
+       "views": 6,
        "likes": 0,
        "comments": 0
       },
@@ -1215,7 +1215,7 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 7,
-      "views": 1935,
+      "views": 1936,
       "posts_count": 22,
       "views_recent": 1848,
       "likes_recent": 23,
@@ -1418,10 +1418,10 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 93,
+      "followers": 94,
       "views": 22469,
       "posts_count": 43,
-      "views_recent": 6274,
+      "views_recent": 6318,
       "likes_recent": 339,
       "comments_recent": 3
      },
@@ -1431,7 +1431,7 @@
        "title": "لماذا يُستحبّ النوم على الشق الأيمن؟",
        "url": "https://youtube.com/shorts/v1OlWDwH8Cc",
        "published": "2026-12-30T13:01:16Z",
-       "views": 77,
+       "views": 90,
        "likes": 3,
        "comments": 0
       },
@@ -1440,7 +1440,7 @@
        "title": "دعاء المسلم لأخيه بظهر الغيب: آمين ولك بمثل",
        "url": "https://youtube.com/shorts/TSQnvTKXvZ0",
        "published": "2026-12-30T09:02:07Z",
-       "views": 77,
+       "views": 102,
        "likes": 4,
        "comments": 0
       },
@@ -1467,7 +1467,7 @@
        "title": "ألا تستنصر لنا؟ | خبّاب بن الأرتّ",
        "url": "https://youtube.com/shorts/xmfw4TT0uNc",
        "published": "2026-12-29T10:28:25Z",
-       "views": 92,
+       "views": 98,
        "likes": 11,
        "comments": 0
       },
@@ -5481,17 +5481,17 @@
   "2026-12-30": {
    "Pulse/youtube": {
     "followers": 14,
-    "views": 30900,
-    "posts_count": 43,
-    "views_recent": 18867,
-    "likes_recent": 79,
+    "views": 30903,
+    "posts_count": 44,
+    "views_recent": 17532,
+    "likes_recent": 74,
     "comments_recent": 2
    },
    "Quran/youtube": {
     "followers": 2,
     "views": 1428,
     "posts_count": 69,
-    "views_recent": 283,
+    "views_recent": 284,
     "likes_recent": 3,
     "comments_recent": 0
    },
@@ -5525,17 +5525,17 @@
    },
    "AI/youtube": {
     "followers": 7,
-    "views": 1935,
+    "views": 1936,
     "posts_count": 22,
     "views_recent": 1848,
     "likes_recent": 23,
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 93,
+    "followers": 94,
     "views": 22469,
     "posts_count": 43,
-    "views_recent": 6274,
+    "views_recent": 6318,
     "likes_recent": 339,
     "comments_recent": 3
    }
