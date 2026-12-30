@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:27:26+03:00",
+ "generated_at": "2026-12-30T23:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 14,
       "views": 30903,
       "posts_count": 44,
-      "views_recent": 18025,
-      "likes_recent": 75,
+      "views_recent": 18123,
+      "likes_recent": 79,
       "comments_recent": 2
      },
      "posts": [
@@ -27,8 +27,8 @@
        "title": "يوركتاون ١٧٨١: المعركة التي حسمت استقلال أمريكا",
        "url": "https://youtube.com/shorts/MJCDwhw_A0I",
        "published": "2026-12-30T16:00:43Z",
-       "views": 551,
-       "likes": 2,
+       "views": 693,
+       "likes": 6,
        "comments": 0
       },
       {
@@ -36,7 +36,7 @@
        "title": "سقوط الباستيل ١٧٨٩: اليوم الذي صار رمزًا للثورة الفرنسية",
        "url": "https://youtube.com/shorts/aEF9nyHvTh8",
        "published": "2026-12-29T16:00:41Z",
-       "views": 212,
+       "views": 168,
        "likes": 0,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1438,
       "posts_count": 69,
-      "views_recent": 296,
+      "views_recent": 302,
       "likes_recent": 3,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم والشمس وضحىها» | سورة الشمس (1-8) - محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/UGvD3FgSIsw",
        "published": "2026-12-30T15:00:38Z",
-       "views": 1,
+       "views": 8,
        "likes": 0,
        "comments": 0
       },
@@ -330,7 +330,7 @@
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم والضحى» | سورة الضحى (1-10) - سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/3oZw9AkuRR0",
        "published": "2026-12-24T15:00:34Z",
-       "views": 21,
+       "views": 20,
        "likes": 0,
        "comments": 0
       },
@@ -1418,11 +1418,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 93,
+      "followers": 95,
       "views": 22469,
       "posts_count": 44,
-      "views_recent": 5291,
-      "likes_recent": 298,
+      "views_recent": 5461,
+      "likes_recent": 301,
       "comments_recent": 1
      },
      "posts": [
@@ -1431,8 +1431,8 @@
        "title": "مضيف رسول الله ﷺ | أبو أيوب الأنصاري",
        "url": "https://youtube.com/shorts/yTB2-_IPr54",
        "published": "2026-12-30T17:02:40Z",
-       "views": 160,
-       "likes": 8,
+       "views": 328,
+       "likes": 10,
        "comments": 0
       },
       {
@@ -1449,8 +1449,8 @@
        "title": "دعاء المسلم لأخيه بظهر الغيب: آمين ولك بمثل",
        "url": "https://youtube.com/shorts/TSQnvTKXvZ0",
        "published": "2026-12-30T09:02:07Z",
-       "views": 102,
-       "likes": 4,
+       "views": 104,
+       "likes": 5,
        "comments": 0
       },
       {
@@ -5483,15 +5483,15 @@
     "followers": 14,
     "views": 30903,
     "posts_count": 44,
-    "views_recent": 18025,
-    "likes_recent": 75,
+    "views_recent": 18123,
+    "likes_recent": 79,
     "comments_recent": 2
    },
    "Quran/youtube": {
     "followers": 2,
     "views": 1438,
     "posts_count": 69,
-    "views_recent": 296,
+    "views_recent": 302,
     "likes_recent": 3,
     "comments_recent": 0
    },
@@ -5532,11 +5532,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 93,
+    "followers": 95,
     "views": 22469,
     "posts_count": 44,
-    "views_recent": 5291,
-    "likes_recent": 298,
+    "views_recent": 5461,
+    "likes_recent": 301,
     "comments_recent": 1
    }
   }
