@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T03:27:23+03:00",
+ "generated_at": "2026-12-30T04:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 30686,
       "posts_count": 43,
-      "views_recent": 18863,
+      "views_recent": 18864,
       "likes_recent": 79,
       "comments_recent": 2
      },
@@ -117,7 +117,7 @@
        "title": "ديو ١٥٠٩: معركة رجحت كفة البرتغال في المحيط الهندي #Shorts",
        "url": "https://youtube.com/shorts/FeR1gb50Gs8",
        "published": "2026-12-16T16:00:56Z",
-       "views": 1283,
+       "views": 1284,
        "likes": 2,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13261
+      "views_recent": 13263
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "أبو حمزة صار عمره أربع سنين! 😂 | بيت أبو حمزة — شورت 08",
        "url": "https://youtube.com/shorts/9hTEuQ8jSK8",
        "published": "2026-12-28T13:22:02+00:00",
-       "views": 22,
+       "views": 24,
        "likes": 2,
        "comments": null
       },
@@ -1418,11 +1418,11 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 90,
+      "followers": 91,
       "views": 22120,
       "posts_count": 41,
-      "views_recent": 7260,
-      "likes_recent": 381,
+      "views_recent": 7290,
+      "likes_recent": 382,
       "comments_recent": 3
      },
      "posts": [
@@ -1431,7 +1431,7 @@
        "title": "ذات النطاقين | أسماء بنت أبي بكر",
        "url": "https://youtube.com/shorts/LaZCpvLUoNc",
        "published": "2026-12-29T17:01:27Z",
-       "views": 84,
+       "views": 109,
        "likes": 3,
        "comments": 0
       },
@@ -1440,7 +1440,7 @@
        "title": "لماذا نهى النبي ﷺ عن الشرب قائمًا؟",
        "url": "https://youtube.com/shorts/YnpnHkoHfOo",
        "published": "2026-12-29T13:02:29Z",
-       "views": 83,
+       "views": 84,
        "likes": 5,
        "comments": 0
       },
@@ -1458,7 +1458,7 @@
        "title": "من دلّ على خير فله مثل أجر فاعله",
        "url": "https://youtube.com/shorts/0GbCaVGr2Us",
        "published": "2026-12-29T09:31:16Z",
-       "views": 31,
+       "views": 33,
        "likes": 5,
        "comments": 0
       },
@@ -1494,8 +1494,8 @@
        "title": "لماذا أمرنا النبي ﷺ بتغطية الإناء إذا جاء الليل؟",
        "url": "https://youtube.com/shorts/noFSoerWl1A",
        "published": "2026-12-27T18:08:04Z",
-       "views": 634,
-       "likes": 57,
+       "views": 635,
+       "likes": 58,
        "comments": 0
       },
       {
@@ -1512,7 +1512,7 @@
        "title": "دلّوني على السوق | عبد الرحمن بن عوف",
        "url": "https://youtube.com/shorts/EFsHTMfFaSY",
        "published": "2026-12-26T18:15:26Z",
-       "views": 119,
+       "views": 120,
        "likes": 6,
        "comments": 0
       },
@@ -5483,7 +5483,7 @@
     "followers": 14,
     "views": 30686,
     "posts_count": 43,
-    "views_recent": 18863,
+    "views_recent": 18864,
     "likes_recent": 79,
     "comments_recent": 2
    },
@@ -5521,7 +5521,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13261
+    "views_recent": 13263
    },
    "AI/youtube": {
     "followers": 7,
@@ -5532,11 +5532,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 90,
+    "followers": 91,
     "views": 22120,
     "posts_count": 41,
-    "views_recent": 7260,
-    "likes_recent": 381,
+    "views_recent": 7290,
+    "likes_recent": 382,
     "comments_recent": 3
    }
   }
