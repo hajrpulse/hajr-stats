@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:27:25+03:00",
+ "generated_at": "2026-12-30T18:27:51+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -220,18 +220,27 @@
      "totals": {
       "followers": 2,
       "views": 1428,
-      "posts_count": 68,
-      "views_recent": 287,
+      "posts_count": 69,
+      "views_recent": 283,
       "likes_recent": 3,
       "comments_recent": 0
      },
      "posts": [
       {
+       "id": "UGvD3FgSIsw",
+       "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم والشمس وضحىها» | سورة الشمس (1-8) - محمود خليل الحصري #Shorts",
+       "url": "https://youtube.com/shorts/UGvD3FgSIsw",
+       "published": "2026-12-30T15:00:38Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
+      {
        "id": "jYo3xFUq8OM",
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الفجر (1-10) - أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/jYo3xFUq8OM",
        "published": "2026-12-29T21:00:33Z",
-       "views": 5,
+       "views": 7,
        "likes": 0,
        "comments": 0
       },
@@ -240,7 +249,7 @@
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الأعلى (1-10) - مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/-nL-G8A87xo",
        "published": "2026-12-29T15:00:52Z",
-       "views": 4,
+       "views": 5,
        "likes": 0,
        "comments": 0
       },
@@ -249,7 +258,7 @@
        "title": "«بسم الله الرحمن الرحيم قل أعوذ» | سورة الناس (1-6) بصوت عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/iorAh-L_VNU",
        "published": "2026-12-28T15:04:38Z",
-       "views": 18,
+       "views": 19,
        "likes": 0,
        "comments": 0
       },
@@ -396,15 +405,6 @@
        "views": 23,
        "likes": 0,
        "comments": 0
-      },
-      {
-       "id": "NDveHG21f3s",
-       "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم يس» | سورة يس (1-8) - عبد الرحمن السديس #Shorts",
-       "url": "https://youtube.com/shorts/NDveHG21f3s",
-       "published": "2026-12-19T21:00:44Z",
-       "views": 8,
-       "likes": 0,
-       "comments": 0
       }
      ]
     },
@@ -418,12 +418,22 @@
      "totals": {
       "followers": 79,
       "following": 0,
-      "posts_count": 86,
-      "likes_recent": 1243,
+      "posts_count": 87,
+      "likes_recent": 1213,
       "comments_recent": 3,
       "views_recent": null
      },
      "posts": [
+      {
+       "id": "18106546616533058",
+       "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم والشمس وضحىها» | سورة الشمس (1-8) - محمود خليل الحصري\n\nسورة الشمس — الآيات 1-8 | ا",
+       "url": "https://www.instagram.com/reel/Dhk7Vt6v9Ba/",
+       "published": "2026-12-30T15:02:46+0000",
+       "type": "VIDEO",
+       "likes": 0,
+       "comments": 0,
+       "views": null
+      },
       {
        "id": "17976465549239456",
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الفجر (1-10) - أحمد بن علي العجمي\n\nسورة الفجر — الآيات 1-10 | الق",
@@ -613,16 +623,6 @@
        "likes": 39,
        "comments": 0,
        "views": null
-      },
-      {
-       "id": "18007920120010879",
-       "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم يس» | سورة يس (1-8) - عبد الرحمن السديس\n\nسورة يس — الآيات 1-8 | القارئ: عبد الرحمن",
-       "url": "https://www.instagram.com/reel/DhJPrMgKHZH/",
-       "published": "2026-12-19T21:01:25+0000",
-       "type": "VIDEO",
-       "likes": 30,
-       "comments": 0,
-       "views": null
       }
      ]
     },
@@ -639,6 +639,16 @@
       "posts_count_recent": 20
      },
      "posts": [
+      {
+       "id": "18133884475860788",
+       "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم والشمس وضحىها» | سورة الشمس (1-8) - محمود خليل الحصري\n\nسورة الشمس — الآيات 1-8 | ا",
+       "url": "https://www.threads.com/@hajrquran.official/post/Dhk7kVUz9Oh",
+       "published": "2026-12-30T15:04:37+0000",
+       "type": "VIDEO",
+       "views": null,
+       "likes": null,
+       "comments": null
+      },
       {
        "id": "18138162889836179",
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الفجر (1-10) - أحمد بن علي العجمي\n\nسورة الفجر — الآيات 1-10 | الق",
@@ -824,16 +834,6 @@
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم الرحمن» | سورة الرحمن (1-10) - سعود الشريم\n\nسورة الرحمن — الآيات 1-10 | ا",
        "url": "https://www.threads.com/@hajrquran.official/post/DhLPac3hsEi",
        "published": "2026-12-20T15:37:29+0000",
-       "type": "VIDEO",
-       "views": null,
-       "likes": null,
-       "comments": null
-      },
-      {
-       "id": "17926075476531168",
-       "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم يس» | سورة يس (1-8)\n\nسورة يس — الآيات 1-8 | القارئ: عبد الرحمن السديس\nتلاوة مرتّلة",
-       "url": "https://www.threads.com/@hajrquran.official/post/DhKkud0BLoC",
-       "published": "2026-12-20T09:24:30+0000",
        "type": "VIDEO",
        "views": null,
        "likes": null,
@@ -1418,20 +1418,29 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 91,
-      "views": 22453,
-      "posts_count": 42,
-      "views_recent": 6182,
-      "likes_recent": 334,
+      "followers": 93,
+      "views": 22469,
+      "posts_count": 43,
+      "views_recent": 6274,
+      "likes_recent": 339,
       "comments_recent": 3
      },
      "posts": [
+      {
+       "id": "v1OlWDwH8Cc",
+       "title": "لماذا يُستحبّ النوم على الشق الأيمن؟",
+       "url": "https://youtube.com/shorts/v1OlWDwH8Cc",
+       "published": "2026-12-30T13:01:16Z",
+       "views": 77,
+       "likes": 3,
+       "comments": 0
+      },
       {
        "id": "TSQnvTKXvZ0",
        "title": "دعاء المسلم لأخيه بظهر الغيب: آمين ولك بمثل",
        "url": "https://youtube.com/shorts/TSQnvTKXvZ0",
        "published": "2026-12-30T09:02:07Z",
-       "views": 75,
+       "views": 77,
        "likes": 4,
        "comments": 0
       },
@@ -1440,7 +1449,7 @@
        "title": "ذات النطاقين | أسماء بنت أبي بكر",
        "url": "https://youtube.com/shorts/LaZCpvLUoNc",
        "published": "2026-12-29T17:01:27Z",
-       "views": 112,
+       "views": 113,
        "likes": 4,
        "comments": 0
       },
@@ -1458,8 +1467,8 @@
        "title": "ألا تستنصر لنا؟ | خبّاب بن الأرتّ",
        "url": "https://youtube.com/shorts/xmfw4TT0uNc",
        "published": "2026-12-29T10:28:25Z",
-       "views": 89,
-       "likes": 10,
+       "views": 92,
+       "likes": 11,
        "comments": 0
       },
       {
@@ -1467,7 +1476,7 @@
        "title": "من دلّ على خير فله مثل أجر فاعله",
        "url": "https://youtube.com/shorts/0GbCaVGr2Us",
        "published": "2026-12-29T09:31:16Z",
-       "views": 34,
+       "views": 36,
        "likes": 5,
        "comments": 0
       },
@@ -1476,7 +1485,7 @@
        "title": "حِبُّ رسول الله ﷺ | زيد بن حارثة",
        "url": "https://youtube.com/shorts/BMlC3ABch3g",
        "published": "2026-12-28T17:01:55Z",
-       "views": 227,
+       "views": 231,
        "likes": 6,
        "comments": 0
       },
@@ -1503,8 +1512,8 @@
        "title": "لماذا أمرنا النبي ﷺ بتغطية الإناء إذا جاء الليل؟",
        "url": "https://youtube.com/shorts/noFSoerWl1A",
        "published": "2026-12-27T18:08:04Z",
-       "views": 636,
-       "likes": 60,
+       "views": 638,
+       "likes": 61,
        "comments": 0
       },
       {
@@ -1575,7 +1584,7 @@
        "title": "الصحابي الذي سمّاه الله من فوق سبع سماوات | أُبيّ بن كعب",
        "url": "https://youtube.com/shorts/m9thyJdepls",
        "published": "2026-12-25T06:38:00Z",
-       "views": 495,
+       "views": 496,
        "likes": 26,
        "comments": 0
       },
@@ -1596,15 +1605,6 @@
        "views": 1219,
        "likes": 52,
        "comments": 2
-      },
-      {
-       "id": "AHybf-MdmvU",
-       "title": "ماذا تقول إذا اشتكيت وجعًا في جسدك؟ رقية نبوية من سبع مرات",
-       "url": "https://youtube.com/shorts/AHybf-MdmvU",
-       "published": "2026-12-20T13:05:37Z",
-       "views": 0,
-       "likes": 0,
-       "comments": 0
       }
      ]
     }
@@ -5490,16 +5490,16 @@
    "Quran/youtube": {
     "followers": 2,
     "views": 1428,
-    "posts_count": 68,
-    "views_recent": 287,
+    "posts_count": 69,
+    "views_recent": 283,
     "likes_recent": 3,
     "comments_recent": 0
    },
    "Quran/instagram": {
     "followers": 79,
     "following": 0,
-    "posts_count": 86,
-    "likes_recent": 1243,
+    "posts_count": 87,
+    "likes_recent": 1213,
     "comments_recent": 3,
     "views_recent": null
    },
@@ -5532,11 +5532,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 91,
-    "views": 22453,
-    "posts_count": 42,
-    "views_recent": 6182,
-    "likes_recent": 334,
+    "followers": 93,
+    "views": 22469,
+    "posts_count": 43,
+    "views_recent": 6274,
+    "likes_recent": 339,
     "comments_recent": 3
    }
   }
