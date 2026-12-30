@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T04:27:22+03:00",
+ "generated_at": "2026-12-30T05:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,9 +15,9 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 14,
-      "views": 30686,
+      "views": 30900,
       "posts_count": 43,
-      "views_recent": 18864,
+      "views_recent": 18866,
       "likes_recent": 79,
       "comments_recent": 2
      },
@@ -45,7 +45,7 @@
        "title": "كاندية ١٦٦٩: أطول حصار عرفته الحروب العثمانية",
        "url": "https://youtube.com/shorts/27nNODFeoPc",
        "published": "2026-12-27T16:58:21Z",
-       "views": 906,
+       "views": 908,
        "likes": 4,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1422,
       "posts_count": 68,
-      "views_recent": 283,
+      "views_recent": 284,
       "likes_recent": 3,
       "comments_recent": 0
      },
@@ -366,7 +366,7 @@
        "title": "راحة نفسية مع سورة مريم (1-5) «بسم الله الرحمن الرحيم كهيعص» | أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/1wUmmWrMHVg",
        "published": "2026-12-21T21:00:44Z",
-       "views": 39,
+       "views": 40,
        "likes": 0,
        "comments": 0
       },
@@ -1421,8 +1421,8 @@
       "followers": 91,
       "views": 22120,
       "posts_count": 41,
-      "views_recent": 7290,
-      "likes_recent": 382,
+      "views_recent": 7291,
+      "likes_recent": 383,
       "comments_recent": 3
      },
      "posts": [
@@ -1431,8 +1431,8 @@
        "title": "ذات النطاقين | أسماء بنت أبي بكر",
        "url": "https://youtube.com/shorts/LaZCpvLUoNc",
        "published": "2026-12-29T17:01:27Z",
-       "views": 109,
-       "likes": 3,
+       "views": 110,
+       "likes": 4,
        "comments": 0
       },
       {
@@ -5481,9 +5481,9 @@
   "2026-12-30": {
    "Pulse/youtube": {
     "followers": 14,
-    "views": 30686,
+    "views": 30900,
     "posts_count": 43,
-    "views_recent": 18864,
+    "views_recent": 18866,
     "likes_recent": 79,
     "comments_recent": 2
    },
@@ -5491,7 +5491,7 @@
     "followers": 2,
     "views": 1422,
     "posts_count": 68,
-    "views_recent": 283,
+    "views_recent": 284,
     "likes_recent": 3,
     "comments_recent": 0
    },
@@ -5535,8 +5535,8 @@
     "followers": 91,
     "views": 22120,
     "posts_count": 41,
-    "views_recent": 7290,
-    "likes_recent": 382,
+    "views_recent": 7291,
+    "likes_recent": 383,
     "comments_recent": 3
    }
   }
