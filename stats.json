@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T21:27:31+03:00",
+ "generated_at": "2026-12-30T22:27:26+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 30903,
       "posts_count": 44,
-      "views_recent": 17859,
+      "views_recent": 18025,
       "likes_recent": 75,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "يوركتاون ١٧٨١: المعركة التي حسمت استقلال أمريكا",
        "url": "https://youtube.com/shorts/MJCDwhw_A0I",
        "published": "2026-12-30T16:00:43Z",
-       "views": 385,
+       "views": 551,
        "likes": 2,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 2,
       "views": 1438,
       "posts_count": 69,
-      "views_recent": 286,
+      "views_recent": 296,
       "likes_recent": 3,
       "comments_recent": 0
      },
@@ -240,7 +240,7 @@
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الفجر (1-10) - أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/jYo3xFUq8OM",
        "published": "2026-12-29T21:00:33Z",
-       "views": 7,
+       "views": 15,
        "likes": 0,
        "comments": 0
       },
@@ -249,7 +249,7 @@
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الأعلى (1-10) - مشاري راشد العفاسي #Shorts",
        "url": "https://youtube.com/shorts/-nL-G8A87xo",
        "published": "2026-12-29T15:00:52Z",
-       "views": 6,
+       "views": 7,
        "likes": 0,
        "comments": 0
       },
@@ -330,7 +330,7 @@
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم والضحى» | سورة الضحى (1-10) - سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/3oZw9AkuRR0",
        "published": "2026-12-24T15:00:34Z",
-       "views": 20,
+       "views": 21,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13264
+      "views_recent": 13265
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "أبو حمزة صار عمره أربع سنين! 😂 | بيت أبو حمزة — شورت 08",
        "url": "https://youtube.com/shorts/9hTEuQ8jSK8",
        "published": "2026-12-28T13:22:02+00:00",
-       "views": 24,
+       "views": 25,
        "likes": 2,
        "comments": null
       },
@@ -1421,8 +1421,8 @@
       "followers": 93,
       "views": 22469,
       "posts_count": 44,
-      "views_recent": 5210,
-      "likes_recent": 293,
+      "views_recent": 5291,
+      "likes_recent": 298,
       "comments_recent": 1
      },
      "posts": [
@@ -1431,8 +1431,8 @@
        "title": "مضيف رسول الله ﷺ | أبو أيوب الأنصاري",
        "url": "https://youtube.com/shorts/yTB2-_IPr54",
        "published": "2026-12-30T17:02:40Z",
-       "views": 94,
-       "likes": 3,
+       "views": 160,
+       "likes": 8,
        "comments": 0
       },
       {
@@ -1458,7 +1458,7 @@
        "title": "ذات النطاقين | أسماء بنت أبي بكر",
        "url": "https://youtube.com/shorts/LaZCpvLUoNc",
        "published": "2026-12-29T17:01:27Z",
-       "views": 113,
+       "views": 124,
        "likes": 4,
        "comments": 0
       },
@@ -1476,7 +1476,7 @@
        "title": "ألا تستنصر لنا؟ | خبّاب بن الأرتّ",
        "url": "https://youtube.com/shorts/xmfw4TT0uNc",
        "published": "2026-12-29T10:28:25Z",
-       "views": 98,
+       "views": 102,
        "likes": 11,
        "comments": 0
       },
@@ -5483,7 +5483,7 @@
     "followers": 14,
     "views": 30903,
     "posts_count": 44,
-    "views_recent": 17859,
+    "views_recent": 18025,
     "likes_recent": 75,
     "comments_recent": 2
    },
@@ -5491,7 +5491,7 @@
     "followers": 2,
     "views": 1438,
     "posts_count": 69,
-    "views_recent": 286,
+    "views_recent": 296,
     "likes_recent": 3,
     "comments_recent": 0
    },
@@ -5521,7 +5521,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13264
+    "views_recent": 13265
    },
    "AI/youtube": {
     "followers": 7,
@@ -5535,8 +5535,8 @@
     "followers": 93,
     "views": 22469,
     "posts_count": 44,
-    "views_recent": 5210,
-    "likes_recent": 293,
+    "views_recent": 5291,
+    "likes_recent": 298,
     "comments_recent": 1
    }
   }
