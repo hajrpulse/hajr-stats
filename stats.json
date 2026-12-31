@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:27:21+03:00",
+ "generated_at": "2026-12-31T23:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 14,
       "views": 31774,
       "posts_count": 45,
-      "views_recent": 18712,
-      "likes_recent": 80,
+      "views_recent": 18719,
+      "likes_recent": 81,
       "comments_recent": 2
      },
      "posts": [
@@ -27,8 +27,8 @@
        "title": "استعادة القسطنطينية ١٢٦١: نهاية الحكم اللاتيني وعودة البيزنطيين #Shorts",
        "url": "https://youtube.com/shorts/ZGYjBm9Copo",
        "published": "2026-12-31T16:00:44Z",
-       "views": 371,
-       "likes": 2,
+       "views": 376,
+       "likes": 3,
        "comments": 0
       },
       {
@@ -180,7 +180,7 @@
        "title": "العقاب ١٢١٢: المعركة التي قلبت ميزان الأندلس #Shorts",
        "url": "https://youtube.com/shorts/DxXzsZVgOi4",
        "published": "2026-12-11T16:00:31Z",
-       "views": 1211,
+       "views": 1213,
        "likes": 7,
        "comments": 0
       },
@@ -419,7 +419,7 @@
       "followers": 81,
       "following": 0,
       "posts_count": 89,
-      "likes_recent": 1453,
+      "likes_recent": 1455,
       "comments_recent": 6,
       "views_recent": null
      },
@@ -440,7 +440,7 @@
        "url": "https://www.instagram.com/reel/Dhlka_XNTo2/",
        "published": "2026-12-30T21:01:38+0000",
        "type": "VIDEO",
-       "likes": 313,
+       "likes": 315,
        "comments": 3,
        "views": null
       },
@@ -1418,20 +1418,38 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 100,
+      "followers": 102,
       "views": 23568,
-      "posts_count": 45,
-      "views_recent": 6025,
-      "likes_recent": 321,
+      "posts_count": 47,
+      "views_recent": 5365,
+      "likes_recent": 279,
       "comments_recent": 1
      },
      "posts": [
+      {
+       "id": "I6Q_sQt3PIg",
+       "title": "بسط رداءه فحفظ الحديث | أبو هريرة رضي الله عنه",
+       "url": "https://youtube.com/shorts/I6Q_sQt3PIg",
+       "published": "2026-12-31T19:47:34Z",
+       "views": 26,
+       "likes": 3,
+       "comments": 0
+      },
+      {
+       "id": "I60oA9s6apo",
+       "title": "لماذا كرّر النبي ﷺ وصية لا تغضب؟",
+       "url": "https://youtube.com/shorts/I60oA9s6apo",
+       "published": "2026-12-31T19:39:14Z",
+       "views": 37,
+       "likes": 1,
+       "comments": 0
+      },
       {
        "id": "RUDE2LoevTc",
        "title": "كلمتان خفيفتان على اللسان ثقيلتان في الميزان",
        "url": "https://youtube.com/shorts/RUDE2LoevTc",
        "published": "2026-12-31T09:56:56Z",
-       "views": 117,
+       "views": 144,
        "likes": 6,
        "comments": 0
       },
@@ -1440,8 +1458,8 @@
        "title": "مضيف رسول الله ﷺ | أبو أيوب الأنصاري",
        "url": "https://youtube.com/shorts/yTB2-_IPr54",
        "published": "2026-12-30T17:02:40Z",
-       "views": 741,
-       "likes": 23,
+       "views": 754,
+       "likes": 24,
        "comments": 0
       },
       {
@@ -1530,7 +1548,7 @@
        "title": "لماذا أمرنا النبي ﷺ بتغطية الإناء إذا جاء الليل؟",
        "url": "https://youtube.com/shorts/noFSoerWl1A",
        "published": "2026-12-27T18:08:04Z",
-       "views": 645,
+       "views": 647,
        "likes": 65,
        "comments": 0
       },
@@ -1586,24 +1604,6 @@
        "published": "2026-12-25T09:02:07Z",
        "views": 179,
        "likes": 9,
-       "comments": 0
-      },
-      {
-       "id": "r9HXNyMgfOc",
-       "title": "ماذا كان يقول النبي ﷺ عند الكرب والضيق الشديد؟",
-       "url": "https://youtube.com/shorts/r9HXNyMgfOc",
-       "published": "2026-12-25T06:45:50Z",
-       "views": 269,
-       "likes": 21,
-       "comments": 0
-      },
-      {
-       "id": "m9thyJdepls",
-       "title": "الصحابي الذي سمّاه الله من فوق سبع سماوات | أُبيّ بن كعب",
-       "url": "https://youtube.com/shorts/m9thyJdepls",
-       "published": "2026-12-25T06:38:00Z",
-       "views": 496,
-       "likes": 26,
        "comments": 0
       }
      ]
@@ -5545,8 +5545,8 @@
     "followers": 14,
     "views": 31774,
     "posts_count": 45,
-    "views_recent": 18712,
-    "likes_recent": 80,
+    "views_recent": 18719,
+    "likes_recent": 81,
     "comments_recent": 2
    },
    "Quran/youtube": {
@@ -5561,7 +5561,7 @@
     "followers": 81,
     "following": 0,
     "posts_count": 89,
-    "likes_recent": 1453,
+    "likes_recent": 1455,
     "comments_recent": 6,
     "views_recent": null
    },
@@ -5594,11 +5594,11 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 100,
+    "followers": 102,
     "views": 23568,
-    "posts_count": 45,
-    "views_recent": 6025,
-    "likes_recent": 321,
+    "posts_count": 47,
+    "views_recent": 5365,
+    "likes_recent": 279,
     "comments_recent": 1
    }
   }
