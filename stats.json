@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T21:27:21+03:00",
+ "generated_at": "2026-12-31T22:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 31774,
       "posts_count": 45,
-      "views_recent": 18548,
+      "views_recent": 18712,
       "likes_recent": 80,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "استعادة القسطنطينية ١٢٦١: نهاية الحكم اللاتيني وعودة البيزنطيين #Shorts",
        "url": "https://youtube.com/shorts/ZGYjBm9Copo",
        "published": "2026-12-31T16:00:44Z",
-       "views": 207,
+       "views": 371,
        "likes": 2,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 3,
       "views": 1486,
       "posts_count": 71,
-      "views_recent": 285,
+      "views_recent": 287,
       "likes_recent": 4,
       "comments_recent": 0
      },
@@ -249,7 +249,7 @@
        "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم والشمس وضحىها» | سورة الشمس (1-8) - محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/UGvD3FgSIsw",
        "published": "2026-12-30T15:00:38Z",
-       "views": 18,
+       "views": 20,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13275
+      "views_recent": 13276
      },
      "posts": [
       {
@@ -1086,7 +1086,7 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 1442,
+       "views": 1443,
        "likes": 20,
        "comments": null
       },
@@ -1418,10 +1418,10 @@
      "source": "public_page+rss+oauth",
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
-      "followers": 99,
+      "followers": 100,
       "views": 23568,
       "posts_count": 45,
-      "views_recent": 6019,
+      "views_recent": 6025,
       "likes_recent": 321,
       "comments_recent": 1
      },
@@ -1458,7 +1458,7 @@
        "title": "دعاء المسلم لأخيه بظهر الغيب: آمين ولك بمثل",
        "url": "https://youtube.com/shorts/TSQnvTKXvZ0",
        "published": "2026-12-30T09:02:07Z",
-       "views": 124,
+       "views": 130,
        "likes": 5,
        "comments": 0
       },
@@ -5545,7 +5545,7 @@
     "followers": 14,
     "views": 31774,
     "posts_count": 45,
-    "views_recent": 18548,
+    "views_recent": 18712,
     "likes_recent": 80,
     "comments_recent": 2
    },
@@ -5553,7 +5553,7 @@
     "followers": 3,
     "views": 1486,
     "posts_count": 71,
-    "views_recent": 285,
+    "views_recent": 287,
     "likes_recent": 4,
     "comments_recent": 0
    },
@@ -5583,7 +5583,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13275
+    "views_recent": 13276
    },
    "AI/youtube": {
     "followers": 7,
@@ -5594,10 +5594,10 @@
     "comments_recent": 0
    },
    "Shifa/youtube": {
-    "followers": 99,
+    "followers": 100,
     "views": 23568,
     "posts_count": 45,
-    "views_recent": 6019,
+    "views_recent": 6025,
     "likes_recent": 321,
     "comments_recent": 1
    }
