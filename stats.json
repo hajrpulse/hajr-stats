@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:27:23+03:00",
+ "generated_at": "2026-12-31T14:27:28+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 3,
       "views": 1474,
       "posts_count": 70,
-      "views_recent": 298,
+      "views_recent": 299,
       "likes_recent": 5,
       "comments_recent": 0
      },
@@ -249,7 +249,7 @@
        "title": "تلاوة خاشعة تريح القلب «بسم الله الرحمن الرحيم» | سورة الفجر (1-10) - أحمد بن علي العجمي #Shorts",
        "url": "https://youtube.com/shorts/jYo3xFUq8OM",
        "published": "2026-12-29T21:00:33Z",
-       "views": 18,
+       "views": 19,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13273
+      "views_recent": 13272
      },
      "posts": [
       {
@@ -1086,7 +1086,7 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 1441,
+       "views": 1440,
        "likes": 20,
        "comments": null
       },
@@ -1421,7 +1421,7 @@
       "followers": 98,
       "views": 23371,
       "posts_count": 45,
-      "views_recent": 5850,
+      "views_recent": 5854,
       "likes_recent": 311,
       "comments_recent": 1
      },
@@ -1431,7 +1431,7 @@
        "title": "كلمتان خفيفتان على اللسان ثقيلتان في الميزان",
        "url": "https://youtube.com/shorts/RUDE2LoevTc",
        "published": "2026-12-31T09:56:56Z",
-       "views": 16,
+       "views": 20,
        "likes": 1,
        "comments": 0
       },
@@ -5553,7 +5553,7 @@
     "followers": 3,
     "views": 1474,
     "posts_count": 70,
-    "views_recent": 298,
+    "views_recent": 299,
     "likes_recent": 5,
     "comments_recent": 0
    },
@@ -5583,7 +5583,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13273
+    "views_recent": 13272
    },
    "AI/youtube": {
     "followers": 7,
@@ -5597,7 +5597,7 @@
     "followers": 98,
     "views": 23371,
     "posts_count": 45,
-    "views_recent": 5850,
+    "views_recent": 5854,
     "likes_recent": 311,
     "comments_recent": 1
    }
