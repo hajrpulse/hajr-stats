@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T09:27:20+03:00",
+ "generated_at": "2027-01-01T10:27:32+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -18,7 +18,7 @@
       "views": 32152,
       "posts_count": 45,
       "rss_error": "rss feed unavailable",
-      "views_recent": 18815,
+      "views_recent": 18816,
       "likes_recent": 83,
       "comments_recent": 2
      },
@@ -37,7 +37,7 @@
        "title": "يوركتاون ١٧٨١: المعركة التي حسمت استقلال أمريكا",
        "url": "https://youtube.com/shorts/MJCDwhw_A0I",
        "published": "2026-12-30T16:00:43Z",
-       "views": 927,
+       "views": 928,
        "likes": 8,
        "comments": 0
       },
@@ -220,7 +220,7 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 3,
-      "views": 1486,
+      "views": 1501,
       "posts_count": 72,
       "rss_error": "rss feed unavailable",
       "views_recent": 270,
@@ -5487,13 +5487,13 @@
     "views": 32152,
     "posts_count": 45,
     "rss_error": "rss feed unavailable",
-    "views_recent": 18815,
+    "views_recent": 18816,
     "likes_recent": 83,
     "comments_recent": 2
    },
    "Quran/youtube": {
     "followers": 3,
-    "views": 1486,
+    "views": 1501,
     "posts_count": 72,
     "rss_error": "rss feed unavailable",
     "views_recent": 270,
