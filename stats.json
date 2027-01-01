@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:27:25+03:00",
+ "generated_at": "2027-01-01T23:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 14,
       "views": 32281,
       "posts_count": 46,
-      "views_recent": 19548,
-      "likes_recent": 87,
+      "views_recent": 19667,
+      "likes_recent": 86,
       "comments_recent": 2
      },
      "posts": [
@@ -27,8 +27,8 @@
        "title": "معركة سالاميس ٤٨٠ ق.م: كيف هزم الأسطول اليوناني جيش فارس؟ | نبض هجر #Shorts",
        "url": "https://youtube.com/shorts/GEqtP89fvW8",
        "published": "2027-01-01T16:00:39Z",
-       "views": 753,
-       "likes": 6,
+       "views": 872,
+       "likes": 5,
        "comments": 0
       },
       {
@@ -1421,7 +1421,7 @@
       "followers": 103,
       "views": 24437,
       "posts_count": 50,
-      "views_recent": 3795,
+      "views_recent": 3798,
       "likes_recent": 228,
       "comments_recent": 1
      },
@@ -1467,7 +1467,7 @@
        "title": "لماذا كرّر النبي ﷺ وصية لا تغضب؟",
        "url": "https://youtube.com/shorts/I60oA9s6apo",
        "published": "2026-12-31T19:39:14Z",
-       "views": 197,
+       "views": 198,
        "likes": 14,
        "comments": 1
       },
@@ -1485,7 +1485,7 @@
        "title": "مضيف رسول الله ﷺ | أبو أيوب الأنصاري",
        "url": "https://youtube.com/shorts/yTB2-_IPr54",
        "published": "2026-12-30T17:02:40Z",
-       "views": 792,
+       "views": 794,
        "likes": 24,
        "comments": 0
       },
@@ -5607,8 +5607,8 @@
     "followers": 14,
     "views": 32281,
     "posts_count": 46,
-    "views_recent": 19548,
-    "likes_recent": 87,
+    "views_recent": 19667,
+    "likes_recent": 86,
     "comments_recent": 2
    },
    "Quran/youtube": {
@@ -5659,7 +5659,7 @@
     "followers": 103,
     "views": 24437,
     "posts_count": 50,
-    "views_recent": 3795,
+    "views_recent": 3798,
     "likes_recent": 228,
     "comments_recent": 1
    }
