@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:27:27+03:00",
+ "generated_at": "2027-01-01T21:27:27+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 14,
       "views": 32281,
       "posts_count": 46,
-      "views_recent": 19061,
-      "likes_recent": 82,
+      "views_recent": 19346,
+      "likes_recent": 84,
       "comments_recent": 2
      },
      "posts": [
@@ -27,8 +27,8 @@
        "title": "معركة سالاميس ٤٨٠ ق.م: كيف هزم الأسطول اليوناني جيش فارس؟ | نبض هجر #Shorts",
        "url": "https://youtube.com/shorts/GEqtP89fvW8",
        "published": "2027-01-01T16:00:39Z",
-       "views": 267,
-       "likes": 2,
+       "views": 549,
+       "likes": 3,
        "comments": 0
       },
       {
@@ -36,8 +36,8 @@
        "title": "استعادة القسطنطينية ١٢٦١: نهاية الحكم اللاتيني وعودة البيزنطيين #Shorts",
        "url": "https://youtube.com/shorts/ZGYjBm9Copo",
        "published": "2026-12-31T16:00:44Z",
-       "views": 476,
-       "likes": 3,
+       "views": 479,
+       "likes": 4,
        "comments": 0
       },
       {
@@ -419,7 +419,7 @@
       "followers": 81,
       "following": 0,
       "posts_count": 91,
-      "likes_recent": 1218,
+      "likes_recent": 1217,
       "comments_recent": 6,
       "views_recent": null
      },
@@ -510,7 +510,7 @@
        "url": "https://www.instagram.com/reel/Dhd2FCvtypn/",
        "published": "2026-12-27T21:01:44+0000",
        "type": "VIDEO",
-       "likes": 49,
+       "likes": 48,
        "comments": 0,
        "views": null
       },
@@ -1485,7 +1485,7 @@
        "title": "مضيف رسول الله ﷺ | أبو أيوب الأنصاري",
        "url": "https://youtube.com/shorts/yTB2-_IPr54",
        "published": "2026-12-30T17:02:40Z",
-       "views": 791,
+       "views": 792,
        "likes": 24,
        "comments": 0
       },
@@ -1494,7 +1494,7 @@
        "title": "لماذا يُستحبّ النوم على الشق الأيمن؟",
        "url": "https://youtube.com/shorts/v1OlWDwH8Cc",
        "published": "2026-12-30T13:01:16Z",
-       "views": 279,
+       "views": 278,
        "likes": 6,
        "comments": 0
       },
@@ -5607,8 +5607,8 @@
     "followers": 14,
     "views": 32281,
     "posts_count": 46,
-    "views_recent": 19061,
-    "likes_recent": 82,
+    "views_recent": 19346,
+    "likes_recent": 84,
     "comments_recent": 2
    },
    "Quran/youtube": {
@@ -5623,7 +5623,7 @@
     "followers": 81,
     "following": 0,
     "posts_count": 91,
-    "likes_recent": 1218,
+    "likes_recent": 1217,
     "comments_recent": 6,
     "views_recent": null
    },
