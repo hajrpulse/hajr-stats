@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:27:26+03:00",
+ "generated_at": "2027-01-01T12:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1420,18 +1420,27 @@
      "totals": {
       "followers": 103,
       "views": 24169,
-      "posts_count": 47,
-      "views_recent": 5945,
-      "likes_recent": 313,
+      "posts_count": 48,
+      "views_recent": 5770,
+      "likes_recent": 304,
       "comments_recent": 2
      },
      "posts": [
+      {
+       "id": "jlZQW_HH1ko",
+       "title": "أحق الناس بحسن صحابتي: أمك ثم أمك ثم أمك",
+       "url": "https://youtube.com/shorts/jlZQW_HH1ko",
+       "published": "2027-01-01T09:03:23Z",
+       "views": 1,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "I6Q_sQt3PIg",
        "title": "بسط رداءه فحفظ الحديث | أبو هريرة رضي الله عنه",
        "url": "https://youtube.com/shorts/I6Q_sQt3PIg",
        "published": "2026-12-31T19:47:34Z",
-       "views": 326,
+       "views": 327,
        "likes": 23,
        "comments": 0
       },
@@ -1458,7 +1467,7 @@
        "title": "مضيف رسول الله ﷺ | أبو أيوب الأنصاري",
        "url": "https://youtube.com/shorts/yTB2-_IPr54",
        "published": "2026-12-30T17:02:40Z",
-       "views": 790,
+       "views": 791,
        "likes": 24,
        "comments": 0
       },
@@ -1476,7 +1485,7 @@
        "title": "دعاء المسلم لأخيه بظهر الغيب: آمين ولك بمثل",
        "url": "https://youtube.com/shorts/TSQnvTKXvZ0",
        "published": "2026-12-30T09:02:07Z",
-       "views": 135,
+       "views": 136,
        "likes": 5,
        "comments": 0
       },
@@ -1596,15 +1605,6 @@
        "views": 1255,
        "likes": 58,
        "comments": 1
-      },
-      {
-       "id": "qWNuBkjMzUM",
-       "title": "أفشوا السلام بينكم: سنة تنشر المحبة",
-       "url": "https://youtube.com/shorts/qWNuBkjMzUM",
-       "published": "2026-12-25T09:02:07Z",
-       "views": 179,
-       "likes": 9,
-       "comments": 0
       }
      ]
     }
@@ -5658,9 +5658,9 @@
    "Shifa/youtube": {
     "followers": 103,
     "views": 24169,
-    "posts_count": 47,
-    "views_recent": 5945,
-    "likes_recent": 313,
+    "posts_count": 48,
+    "views_recent": 5770,
+    "likes_recent": 304,
     "comments_recent": 2
    }
   }
