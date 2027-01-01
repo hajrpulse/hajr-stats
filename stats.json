@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T14:27:22+03:00",
+ "generated_at": "2027-01-01T15:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13282
+      "views_recent": 13283
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "أبو حمزة صار عمره أربع سنين! 😂 | بيت أبو حمزة — شورت 08",
        "url": "https://youtube.com/shorts/9hTEuQ8jSK8",
        "published": "2026-12-28T13:22:02+00:00",
-       "views": 29,
+       "views": 30,
        "likes": 2,
        "comments": null
       },
@@ -1421,7 +1421,7 @@
       "followers": 103,
       "views": 24169,
       "posts_count": 48,
-      "views_recent": 5772,
+      "views_recent": 5783,
       "likes_recent": 304,
       "comments_recent": 2
      },
@@ -1431,7 +1431,7 @@
        "title": "أحق الناس بحسن صحابتي: أمك ثم أمك ثم أمك",
        "url": "https://youtube.com/shorts/jlZQW_HH1ko",
        "published": "2027-01-01T09:03:23Z",
-       "views": 1,
+       "views": 12,
        "likes": 0,
        "comments": 0
       },
@@ -5645,7 +5645,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13282
+    "views_recent": 13283
    },
    "AI/youtube": {
     "followers": 7,
@@ -5659,7 +5659,7 @@
     "followers": 103,
     "views": 24169,
     "posts_count": 48,
-    "views_recent": 5772,
+    "views_recent": 5783,
     "likes_recent": 304,
     "comments_recent": 2
    }
