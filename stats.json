@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:27:20+03:00",
+ "generated_at": "2027-01-01T09:27:20+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,11 +15,11 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 14,
-      "views": 31774,
+      "views": 32152,
       "posts_count": 45,
       "rss_error": "rss feed unavailable",
-      "views_recent": 18806,
-      "likes_recent": 82,
+      "views_recent": 18815,
+      "likes_recent": 83,
       "comments_recent": 2
      },
      "posts": [
@@ -37,8 +37,8 @@
        "title": "يوركتاون ١٧٨١: المعركة التي حسمت استقلال أمريكا",
        "url": "https://youtube.com/shorts/MJCDwhw_A0I",
        "published": "2026-12-30T16:00:43Z",
-       "views": 918,
-       "likes": 7,
+       "views": 927,
+       "likes": 8,
        "comments": 0
       },
       {
@@ -1092,7 +1092,7 @@
      "channel_id": "UCspxFz7vb7jZXILjYVxfBtA",
      "totals": {
       "followers": 7,
-      "views": 1936,
+      "views": 1939,
       "posts_count": 22,
       "rss_error": "rss feed unavailable",
       "views_recent": 1851,
@@ -1300,7 +1300,7 @@
       "views": 24169,
       "posts_count": 47,
       "rss_error": "rss feed unavailable",
-      "views_recent": 5940,
+      "views_recent": 5945,
       "likes_recent": 312,
       "comments_recent": 2
      },
@@ -1310,7 +1310,7 @@
        "title": "بسط رداءه فحفظ الحديث | أبو هريرة رضي الله عنه",
        "url": "https://youtube.com/shorts/I6Q_sQt3PIg",
        "published": "2026-12-31T19:47:34Z",
-       "views": 322,
+       "views": 326,
        "likes": 23,
        "comments": 0
       },
@@ -1337,7 +1337,7 @@
        "title": "مضيف رسول الله ﷺ | أبو أيوب الأنصاري",
        "url": "https://youtube.com/shorts/yTB2-_IPr54",
        "published": "2026-12-30T17:02:40Z",
-       "views": 789,
+       "views": 790,
        "likes": 24,
        "comments": 0
       },
@@ -5484,11 +5484,11 @@
   "2027-01-01": {
    "Pulse/youtube": {
     "followers": 14,
-    "views": 31774,
+    "views": 32152,
     "posts_count": 45,
     "rss_error": "rss feed unavailable",
-    "views_recent": 18806,
-    "likes_recent": 82,
+    "views_recent": 18815,
+    "likes_recent": 83,
     "comments_recent": 2
    },
    "Quran/youtube": {
@@ -5532,7 +5532,7 @@
    },
    "AI/youtube": {
     "followers": 7,
-    "views": 1936,
+    "views": 1939,
     "posts_count": 22,
     "rss_error": "rss feed unavailable",
     "views_recent": 1851,
@@ -5544,7 +5544,7 @@
     "views": 24169,
     "posts_count": 47,
     "rss_error": "rss feed unavailable",
-    "views_recent": 5940,
+    "views_recent": 5945,
     "likes_recent": 312,
     "comments_recent": 2
    }
