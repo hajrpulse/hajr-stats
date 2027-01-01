@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:27:21+03:00",
+ "generated_at": "2027-01-01T14:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 32152,
       "posts_count": 45,
-      "views_recent": 18834,
+      "views_recent": 18846,
       "likes_recent": 82,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "استعادة القسطنطينية ١٢٦١: نهاية الحكم اللاتيني وعودة البيزنطيين #Shorts",
        "url": "https://youtube.com/shorts/ZGYjBm9Copo",
        "published": "2026-12-31T16:00:44Z",
-       "views": 454,
+       "views": 459,
        "likes": 3,
        "comments": 0
       },
@@ -36,7 +36,7 @@
        "title": "يوركتاون ١٧٨١: المعركة التي حسمت استقلال أمريكا",
        "url": "https://youtube.com/shorts/MJCDwhw_A0I",
        "published": "2026-12-30T16:00:43Z",
-       "views": 946,
+       "views": 952,
        "likes": 7,
        "comments": 0
       },
@@ -45,7 +45,7 @@
        "title": "سقوط الباستيل ١٧٨٩: اليوم الذي صار رمزًا للثورة الفرنسية",
        "url": "https://youtube.com/shorts/aEF9nyHvTh8",
        "published": "2026-12-29T16:00:41Z",
-       "views": 170,
+       "views": 171,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13280
+      "views_recent": 13282
      },
      "posts": [
       {
@@ -1086,7 +1086,7 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 1445,
+       "views": 1447,
        "likes": 20,
        "comments": null
       },
@@ -1421,7 +1421,7 @@
       "followers": 103,
       "views": 24169,
       "posts_count": 48,
-      "views_recent": 5771,
+      "views_recent": 5772,
       "likes_recent": 304,
       "comments_recent": 2
      },
@@ -1476,7 +1476,7 @@
        "title": "لماذا يُستحبّ النوم على الشق الأيمن؟",
        "url": "https://youtube.com/shorts/v1OlWDwH8Cc",
        "published": "2026-12-30T13:01:16Z",
-       "views": 277,
+       "views": 278,
        "likes": 6,
        "comments": 0
       },
@@ -5607,7 +5607,7 @@
     "followers": 14,
     "views": 32152,
     "posts_count": 45,
-    "views_recent": 18834,
+    "views_recent": 18846,
     "likes_recent": 82,
     "comments_recent": 2
    },
@@ -5645,7 +5645,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13280
+    "views_recent": 13282
    },
    "AI/youtube": {
     "followers": 7,
@@ -5659,7 +5659,7 @@
     "followers": 103,
     "views": 24169,
     "posts_count": 48,
-    "views_recent": 5771,
+    "views_recent": 5772,
     "likes_recent": 304,
     "comments_recent": 2
    }
