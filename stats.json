@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:27:27+03:00",
+ "generated_at": "2027-01-01T22:27:25+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 14,
       "views": 32281,
       "posts_count": 46,
-      "views_recent": 19346,
-      "likes_recent": 84,
+      "views_recent": 19548,
+      "likes_recent": 87,
       "comments_recent": 2
      },
      "posts": [
@@ -27,8 +27,8 @@
        "title": "معركة سالاميس ٤٨٠ ق.م: كيف هزم الأسطول اليوناني جيش فارس؟ | نبض هجر #Shorts",
        "url": "https://youtube.com/shorts/GEqtP89fvW8",
        "published": "2027-01-01T16:00:39Z",
-       "views": 549,
-       "likes": 3,
+       "views": 753,
+       "likes": 6,
        "comments": 0
       },
       {
@@ -45,7 +45,7 @@
        "title": "يوركتاون ١٧٨١: المعركة التي حسمت استقلال أمريكا",
        "url": "https://youtube.com/shorts/MJCDwhw_A0I",
        "published": "2026-12-30T16:00:43Z",
-       "views": 958,
+       "views": 956,
        "likes": 7,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13286
+      "views_recent": 13287
      },
      "posts": [
       {
@@ -1086,7 +1086,7 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 1448,
+       "views": 1449,
        "likes": 20,
        "comments": null
       },
@@ -1141,7 +1141,7 @@
        "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
        "published": "2026-11-08T13:00:11+00:00",
        "views": 6927,
-       "likes": 127,
+       "likes": 128,
        "comments": null
       },
       {
@@ -1421,7 +1421,7 @@
       "followers": 103,
       "views": 24437,
       "posts_count": 50,
-      "views_recent": 3793,
+      "views_recent": 3795,
       "likes_recent": 228,
       "comments_recent": 1
      },
@@ -1431,7 +1431,7 @@
        "title": "نعم الرجل عبد الله لو كان يصلي من الليل | عبد الله بن عمر",
        "url": "https://youtube.com/shorts/TZcOdUkoKIc",
        "published": "2027-01-01T17:02:22Z",
-       "views": 0,
+       "views": 1,
        "likes": 0,
        "comments": 0
       },
@@ -1458,7 +1458,7 @@
        "title": "بسط رداءه فحفظ الحديث | أبو هريرة رضي الله عنه",
        "url": "https://youtube.com/shorts/I6Q_sQt3PIg",
        "published": "2026-12-31T19:47:34Z",
-       "views": 335,
+       "views": 337,
        "likes": 23,
        "comments": 0
       },
@@ -1476,7 +1476,7 @@
        "title": "كلمتان خفيفتان على اللسان ثقيلتان في الميزان",
        "url": "https://youtube.com/shorts/RUDE2LoevTc",
        "published": "2026-12-31T09:56:56Z",
-       "views": 144,
+       "views": 142,
        "likes": 7,
        "comments": 0
       },
@@ -1503,7 +1503,7 @@
        "title": "دعاء المسلم لأخيه بظهر الغيب: آمين ولك بمثل",
        "url": "https://youtube.com/shorts/TSQnvTKXvZ0",
        "published": "2026-12-30T09:02:07Z",
-       "views": 141,
+       "views": 142,
        "likes": 5,
        "comments": 0
       },
@@ -5607,8 +5607,8 @@
     "followers": 14,
     "views": 32281,
     "posts_count": 46,
-    "views_recent": 19346,
-    "likes_recent": 84,
+    "views_recent": 19548,
+    "likes_recent": 87,
     "comments_recent": 2
    },
    "Quran/youtube": {
@@ -5645,7 +5645,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13286
+    "views_recent": 13287
    },
    "AI/youtube": {
     "followers": 7,
@@ -5659,7 +5659,7 @@
     "followers": 103,
     "views": 24437,
     "posts_count": 50,
-    "views_recent": 3793,
+    "views_recent": 3795,
     "likes_recent": 228,
     "comments_recent": 1
    }
