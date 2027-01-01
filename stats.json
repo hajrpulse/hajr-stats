@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T07:27:21+03:00",
+ "generated_at": "2027-01-01T08:27:20+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -18,8 +18,8 @@
       "views": 31774,
       "posts_count": 45,
       "rss_error": "rss feed unavailable",
-      "views_recent": 18795,
-      "likes_recent": 81,
+      "views_recent": 18806,
+      "likes_recent": 82,
       "comments_recent": 2
      },
      "posts": [
@@ -28,7 +28,7 @@
        "title": "استعادة القسطنطينية ١٢٦١: نهاية الحكم اللاتيني وعودة البيزنطيين #Shorts",
        "url": "https://youtube.com/shorts/ZGYjBm9Copo",
        "published": "2026-12-31T16:00:44Z",
-       "views": 452,
+       "views": 454,
        "likes": 3,
        "comments": 0
       },
@@ -37,8 +37,8 @@
        "title": "يوركتاون ١٧٨١: المعركة التي حسمت استقلال أمريكا",
        "url": "https://youtube.com/shorts/MJCDwhw_A0I",
        "published": "2026-12-30T16:00:43Z",
-       "views": 909,
-       "likes": 6,
+       "views": 918,
+       "likes": 7,
        "comments": 0
       },
       {
@@ -1300,7 +1300,7 @@
       "views": 24169,
       "posts_count": 47,
       "rss_error": "rss feed unavailable",
-      "views_recent": 5897,
+      "views_recent": 5940,
       "likes_recent": 312,
       "comments_recent": 2
      },
@@ -1319,7 +1319,7 @@
        "title": "لماذا كرّر النبي ﷺ وصية لا تغضب؟",
        "url": "https://youtube.com/shorts/I60oA9s6apo",
        "published": "2026-12-31T19:39:14Z",
-       "views": 155,
+       "views": 196,
        "likes": 13,
        "comments": 1
       },
@@ -1346,7 +1346,7 @@
        "title": "لماذا يُستحبّ النوم على الشق الأيمن؟",
        "url": "https://youtube.com/shorts/v1OlWDwH8Cc",
        "published": "2026-12-30T13:01:16Z",
-       "views": 275,
+       "views": 277,
        "likes": 6,
        "comments": 0
       },
@@ -5487,8 +5487,8 @@
     "views": 31774,
     "posts_count": 45,
     "rss_error": "rss feed unavailable",
-    "views_recent": 18795,
-    "likes_recent": 81,
+    "views_recent": 18806,
+    "likes_recent": 82,
     "comments_recent": 2
    },
    "Quran/youtube": {
@@ -5544,7 +5544,7 @@
     "views": 24169,
     "posts_count": 47,
     "rss_error": "rss feed unavailable",
-    "views_recent": 5897,
+    "views_recent": 5940,
     "likes_recent": 312,
     "comments_recent": 2
    }
