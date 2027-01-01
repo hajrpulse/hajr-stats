@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T04:27:22+03:00",
+ "generated_at": "2027-01-01T05:27:20+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13277
+      "views_recent": 13280
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "أبو حمزة صار عمره أربع سنين! 😂 | بيت أبو حمزة — شورت 08",
        "url": "https://youtube.com/shorts/9hTEuQ8jSK8",
        "published": "2026-12-28T13:22:02+00:00",
-       "views": 28,
+       "views": 29,
        "likes": 2,
        "comments": null
       },
@@ -1086,7 +1086,7 @@
        "title": "تحدي الخمس ليرات! 🤫💰 | بيت أبو حمزة — شورت 07",
        "url": "https://youtube.com/shorts/9zSmN190wSU",
        "published": "2026-12-25T09:59:55+00:00",
-       "views": 1443,
+       "views": 1445,
        "likes": 20,
        "comments": null
       },
@@ -1421,7 +1421,7 @@
       "followers": 103,
       "views": 23568,
       "posts_count": 47,
-      "views_recent": 5820,
+      "views_recent": 5897,
       "likes_recent": 312,
       "comments_recent": 2
      },
@@ -1431,7 +1431,7 @@
        "title": "بسط رداءه فحفظ الحديث | أبو هريرة رضي الله عنه",
        "url": "https://youtube.com/shorts/I6Q_sQt3PIg",
        "published": "2026-12-31T19:47:34Z",
-       "views": 261,
+       "views": 322,
        "likes": 23,
        "comments": 0
       },
@@ -1458,7 +1458,7 @@
        "title": "مضيف رسول الله ﷺ | أبو أيوب الأنصاري",
        "url": "https://youtube.com/shorts/yTB2-_IPr54",
        "published": "2026-12-30T17:02:40Z",
-       "views": 777,
+       "views": 789,
        "likes": 24,
        "comments": 0
       },
@@ -1476,7 +1476,7 @@
        "title": "دعاء المسلم لأخيه بظهر الغيب: آمين ولك بمثل",
        "url": "https://youtube.com/shorts/TSQnvTKXvZ0",
        "published": "2026-12-30T09:02:07Z",
-       "views": 132,
+       "views": 135,
        "likes": 5,
        "comments": 0
       },
@@ -1566,7 +1566,7 @@
        "title": "دلّوني على السوق | عبد الرحمن بن عوف",
        "url": "https://youtube.com/shorts/EFsHTMfFaSY",
        "published": "2026-12-26T18:15:26Z",
-       "views": 120,
+       "views": 121,
        "likes": 6,
        "comments": 0
       },
@@ -5645,7 +5645,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13277
+    "views_recent": 13280
    },
    "AI/youtube": {
     "followers": 7,
@@ -5659,7 +5659,7 @@
     "followers": 103,
     "views": 23568,
     "posts_count": 47,
-    "views_recent": 5820,
+    "views_recent": 5897,
     "likes_recent": 312,
     "comments_recent": 2
    }
