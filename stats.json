@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T06:27:23+03:00",
+ "generated_at": "2027-01-01T07:27:21+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -222,6 +222,7 @@
       "followers": 3,
       "views": 1486,
       "posts_count": 72,
+      "rss_error": "rss feed unavailable",
       "views_recent": 270,
       "likes_recent": 4,
       "comments_recent": 0
@@ -864,6 +865,7 @@
       "followers": 31,
       "views": 4227,
       "posts_count": 24,
+      "rss_error": "rss feed unavailable",
       "views_recent": 3699,
       "likes_recent": 323,
       "comments_recent": 2
@@ -1295,7 +1297,7 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 103,
-      "views": 23568,
+      "views": 24169,
       "posts_count": 47,
       "rss_error": "rss feed unavailable",
       "views_recent": 5897,
@@ -5493,6 +5495,7 @@
     "followers": 3,
     "views": 1486,
     "posts_count": 72,
+    "rss_error": "rss feed unavailable",
     "views_recent": 270,
     "likes_recent": 4,
     "comments_recent": 0
@@ -5515,6 +5518,7 @@
     "followers": 31,
     "views": 4227,
     "posts_count": 24,
+    "rss_error": "rss feed unavailable",
     "views_recent": 3699,
     "likes_recent": 323,
     "comments_recent": 2
@@ -5537,7 +5541,7 @@
    },
    "Shifa/youtube": {
     "followers": 103,
-    "views": 23568,
+    "views": 24169,
     "posts_count": 47,
     "rss_error": "rss feed unavailable",
     "views_recent": 5897,
