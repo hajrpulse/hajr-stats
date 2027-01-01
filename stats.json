@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T19:27:21+03:00",
+ "generated_at": "2027-01-01T20:27:27+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,8 @@
       "followers": 14,
       "views": 32281,
       "posts_count": 46,
-      "views_recent": 18842,
-      "likes_recent": 80,
+      "views_recent": 19061,
+      "likes_recent": 82,
       "comments_recent": 2
      },
      "posts": [
@@ -27,8 +27,8 @@
        "title": "معركة سالاميس ٤٨٠ ق.م: كيف هزم الأسطول اليوناني جيش فارس؟ | نبض هجر #Shorts",
        "url": "https://youtube.com/shorts/GEqtP89fvW8",
        "published": "2027-01-01T16:00:39Z",
-       "views": 58,
-       "likes": 0,
+       "views": 267,
+       "likes": 2,
        "comments": 0
       },
       {
@@ -36,7 +36,7 @@
        "title": "استعادة القسطنطينية ١٢٦١: نهاية الحكم اللاتيني وعودة البيزنطيين #Shorts",
        "url": "https://youtube.com/shorts/ZGYjBm9Copo",
        "published": "2026-12-31T16:00:44Z",
-       "views": 466,
+       "views": 476,
        "likes": 3,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 3,
       "views": 1505,
       "posts_count": 73,
-      "views_recent": 235,
+      "views_recent": 236,
       "likes_recent": 4,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "ثم ارجع البصر كرتين ينقلب إليك البصر خاسئا وهو حسير | سورة الملك (4-8) - سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/zVNa7WFTCn8",
        "published": "2027-01-01T15:00:37Z",
-       "views": 0,
+       "views": 1,
        "likes": 0,
        "comments": 0
       },
@@ -240,7 +240,7 @@
        "title": "فيها فاكهة والنخل ذات الأكمام | سورة الرحمن (11-20) - عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/gUonEi0dmJo",
        "published": "2026-12-31T21:00:41Z",
-       "views": 4,
+       "views": 5,
        "likes": 0,
        "comments": 0
       },
@@ -267,7 +267,7 @@
        "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم والشمس وضحىها» | سورة الشمس (1-8) - محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/UGvD3FgSIsw",
        "published": "2026-12-30T15:00:38Z",
-       "views": 23,
+       "views": 22,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13285
+      "views_recent": 13286
      },
      "posts": [
       {
@@ -1113,7 +1113,7 @@
        "title": "يوم بدون أجهزة! 📵🎲 | بيت أبو حمزة — الحلقة 5",
        "url": "https://youtube.com/shorts/WwIEUPZXdn4",
        "published": "2026-12-10T07:32:45+00:00",
-       "views": 65,
+       "views": 66,
        "likes": 2,
        "comments": null
       },
@@ -1420,12 +1420,21 @@
      "totals": {
       "followers": 103,
       "views": 24437,
-      "posts_count": 49,
-      "views_recent": 4568,
-      "likes_recent": 248,
+      "posts_count": 50,
+      "views_recent": 3793,
+      "likes_recent": 228,
       "comments_recent": 1
      },
      "posts": [
+      {
+       "id": "TZcOdUkoKIc",
+       "title": "نعم الرجل عبد الله لو كان يصلي من الليل | عبد الله بن عمر",
+       "url": "https://youtube.com/shorts/TZcOdUkoKIc",
+       "published": "2027-01-01T17:02:22Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "opMcBLaYLag",
        "title": "لماذا أمرنا النبي ﷺ بغسل اليدين ثلاثًا عند الاستيقاظ؟",
@@ -1449,7 +1458,7 @@
        "title": "بسط رداءه فحفظ الحديث | أبو هريرة رضي الله عنه",
        "url": "https://youtube.com/shorts/I6Q_sQt3PIg",
        "published": "2026-12-31T19:47:34Z",
-       "views": 330,
+       "views": 335,
        "likes": 23,
        "comments": 0
       },
@@ -1548,7 +1557,7 @@
        "title": "ماذا يُقال عند العطاس؟",
        "url": "https://youtube.com/shorts/oUuxwOpkFvU",
        "published": "2026-12-28T13:01:32Z",
-       "views": 2,
+       "views": 3,
        "likes": 0,
        "comments": 0
       },
@@ -1595,15 +1604,6 @@
        "published": "2026-12-26T13:02:46Z",
        "views": 278,
        "likes": 22,
-       "comments": 0
-      },
-      {
-       "id": "5y3QmlErakg",
-       "title": "أشبهت خَلقي وخُلقي | جعفر بن أبي طالب",
-       "url": "https://youtube.com/shorts/5y3QmlErakg",
-       "published": "2026-12-25T17:02:06Z",
-       "views": 781,
-       "likes": 20,
        "comments": 0
       }
      ]
@@ -5607,15 +5607,15 @@
     "followers": 14,
     "views": 32281,
     "posts_count": 46,
-    "views_recent": 18842,
-    "likes_recent": 80,
+    "views_recent": 19061,
+    "likes_recent": 82,
     "comments_recent": 2
    },
    "Quran/youtube": {
     "followers": 3,
     "views": 1505,
     "posts_count": 73,
-    "views_recent": 235,
+    "views_recent": 236,
     "likes_recent": 4,
     "comments_recent": 0
    },
@@ -5645,7 +5645,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13285
+    "views_recent": 13286
    },
    "AI/youtube": {
     "followers": 7,
@@ -5658,9 +5658,9 @@
    "Shifa/youtube": {
     "followers": 103,
     "views": 24437,
-    "posts_count": 49,
-    "views_recent": 4568,
-    "likes_recent": 248,
+    "posts_count": 50,
+    "views_recent": 3793,
+    "likes_recent": 228,
     "comments_recent": 1
    }
   }
