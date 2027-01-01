@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T15:27:22+03:00",
+ "generated_at": "2027-01-01T16:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 32152,
       "posts_count": 45,
-      "views_recent": 18846,
+      "views_recent": 18856,
       "likes_recent": 82,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "استعادة القسطنطينية ١٢٦١: نهاية الحكم اللاتيني وعودة البيزنطيين #Shorts",
        "url": "https://youtube.com/shorts/ZGYjBm9Copo",
        "published": "2026-12-31T16:00:44Z",
-       "views": 459,
+       "views": 466,
        "likes": 3,
        "comments": 0
       },
@@ -36,7 +36,7 @@
        "title": "يوركتاون ١٧٨١: المعركة التي حسمت استقلال أمريكا",
        "url": "https://youtube.com/shorts/MJCDwhw_A0I",
        "published": "2026-12-30T16:00:43Z",
-       "views": 952,
+       "views": 955,
        "likes": 7,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 3,
       "views": 1501,
       "posts_count": 72,
-      "views_recent": 272,
+      "views_recent": 273,
       "likes_recent": 4,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "فيها فاكهة والنخل ذات الأكمام | سورة الرحمن (11-20) - عبد الرحمن السديس #Shorts",
        "url": "https://youtube.com/shorts/gUonEi0dmJo",
        "published": "2026-12-31T21:00:41Z",
-       "views": 3,
+       "views": 4,
        "likes": 0,
        "comments": 0
       },
@@ -1420,12 +1420,21 @@
      "totals": {
       "followers": 103,
       "views": 24169,
-      "posts_count": 48,
-      "views_recent": 5783,
-      "likes_recent": 304,
-      "comments_recent": 2
+      "posts_count": 49,
+      "views_recent": 4534,
+      "likes_recent": 246,
+      "comments_recent": 1
      },
      "posts": [
+      {
+       "id": "opMcBLaYLag",
+       "title": "لماذا أمرنا النبي ﷺ بغسل اليدين ثلاثًا عند الاستيقاظ؟",
+       "url": "https://youtube.com/shorts/opMcBLaYLag",
+       "published": "2027-01-01T13:01:57Z",
+       "views": 1,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "jlZQW_HH1ko",
        "title": "أحق الناس بحسن صحابتي: أمك ثم أمك ثم أمك",
@@ -1485,7 +1494,7 @@
        "title": "دعاء المسلم لأخيه بظهر الغيب: آمين ولك بمثل",
        "url": "https://youtube.com/shorts/TSQnvTKXvZ0",
        "published": "2026-12-30T09:02:07Z",
-       "views": 136,
+       "views": 141,
        "likes": 5,
        "comments": 0
       },
@@ -1596,15 +1605,6 @@
        "views": 781,
        "likes": 20,
        "comments": 0
-      },
-      {
-       "id": "7bBNTn69pdQ",
-       "title": "ماذا كان يقول النبي ﷺ عند النوم وعند الاستيقاظ؟",
-       "url": "https://youtube.com/shorts/7bBNTn69pdQ",
-       "published": "2026-12-25T13:01:39Z",
-       "views": 1255,
-       "likes": 58,
-       "comments": 1
       }
      ]
     }
@@ -5607,7 +5607,7 @@
     "followers": 14,
     "views": 32152,
     "posts_count": 45,
-    "views_recent": 18846,
+    "views_recent": 18856,
     "likes_recent": 82,
     "comments_recent": 2
    },
@@ -5615,7 +5615,7 @@
     "followers": 3,
     "views": 1501,
     "posts_count": 72,
-    "views_recent": 272,
+    "views_recent": 273,
     "likes_recent": 4,
     "comments_recent": 0
    },
@@ -5658,10 +5658,10 @@
    "Shifa/youtube": {
     "followers": 103,
     "views": 24169,
-    "posts_count": 48,
-    "views_recent": 5783,
-    "likes_recent": 304,
-    "comments_recent": 2
+    "posts_count": 49,
+    "views_recent": 4534,
+    "likes_recent": 246,
+    "comments_recent": 1
    }
   }
  }
