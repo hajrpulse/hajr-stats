@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T16:27:23+03:00",
+ "generated_at": "2027-01-02T17:27:50+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 33378,
       "posts_count": 46,
-      "views_recent": 19895,
+      "views_recent": 19897,
       "likes_recent": 86,
       "comments_recent": 2
      },
@@ -36,7 +36,7 @@
        "title": "استعادة القسطنطينية ١٢٦١: نهاية الحكم اللاتيني وعودة البيزنطيين #Shorts",
        "url": "https://youtube.com/shorts/ZGYjBm9Copo",
        "published": "2026-12-31T16:00:44Z",
-       "views": 531,
+       "views": 533,
        "likes": 4,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 3,
       "views": 1509,
       "posts_count": 74,
-      "views_recent": 230,
+      "views_recent": 232,
       "likes_recent": 4,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "إذ قال يوسف لأبيه يا أبت إني رأيت أحد عشر كوكبا | سورة يوسف (4-5) - عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/QthY5ObDnuY",
        "published": "2027-01-01T21:00:50Z",
-       "views": 8,
+       "views": 10,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13296
+      "views_recent": 13297
      },
      "posts": [
       {
@@ -1077,7 +1077,7 @@
        "title": "أبو حمزة صار عمره أربع سنين! 😂 | بيت أبو حمزة — شورت 08",
        "url": "https://youtube.com/shorts/9hTEuQ8jSK8",
        "published": "2026-12-28T13:22:02+00:00",
-       "views": 32,
+       "views": 33,
        "likes": 2,
        "comments": null
       },
@@ -1421,8 +1421,8 @@
       "followers": 103,
       "views": 24531,
       "posts_count": 52,
-      "views_recent": 3448,
-      "likes_recent": 200,
+      "views_recent": 3452,
+      "likes_recent": 201,
       "comments_recent": 1
      },
      "posts": [
@@ -1431,7 +1431,7 @@
        "title": "القاعدة النبوية في الطعام: ثلث لطعامه وثلث لشرابه وثلث لنفسه",
        "url": "https://youtube.com/shorts/AitVZpMgdmI",
        "published": "2027-01-02T13:02:01Z",
-       "views": 0,
+       "views": 2,
        "likes": 0,
        "comments": 0
       },
@@ -1450,7 +1450,7 @@
        "url": "https://youtube.com/shorts/TZcOdUkoKIc",
        "published": "2027-01-01T17:02:22Z",
        "views": 15,
-       "likes": 0,
+       "likes": 1,
        "comments": 0
       },
       {
@@ -1476,7 +1476,7 @@
        "title": "بسط رداءه فحفظ الحديث | أبو هريرة رضي الله عنه",
        "url": "https://youtube.com/shorts/I6Q_sQt3PIg",
        "published": "2026-12-31T19:47:34Z",
-       "views": 340,
+       "views": 342,
        "likes": 23,
        "comments": 0
       },
@@ -5669,7 +5669,7 @@
     "followers": 14,
     "views": 33378,
     "posts_count": 46,
-    "views_recent": 19895,
+    "views_recent": 19897,
     "likes_recent": 86,
     "comments_recent": 2
    },
@@ -5677,7 +5677,7 @@
     "followers": 3,
     "views": 1509,
     "posts_count": 74,
-    "views_recent": 230,
+    "views_recent": 232,
     "likes_recent": 4,
     "comments_recent": 0
    },
@@ -5707,7 +5707,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13296
+    "views_recent": 13297
    },
    "AI/youtube": {
     "followers": 7,
@@ -5721,8 +5721,8 @@
     "followers": 103,
     "views": 24531,
     "posts_count": 52,
-    "views_recent": 3448,
-    "likes_recent": 200,
+    "views_recent": 3452,
+    "likes_recent": 201,
     "comments_recent": 1
    }
   }
