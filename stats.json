@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T02:27:22+03:00",
+ "generated_at": "2027-01-02T03:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 32281,
       "posts_count": 46,
-      "views_recent": 19847,
+      "views_recent": 19857,
       "likes_recent": 86,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "معركة سالاميس ٤٨٠ ق.م: كيف هزم الأسطول اليوناني جيش فارس؟ | نبض هجر #Shorts",
        "url": "https://youtube.com/shorts/GEqtP89fvW8",
        "published": "2027-01-01T16:00:39Z",
-       "views": 1029,
+       "views": 1039,
        "likes": 5,
        "comments": 0
       },
@@ -221,7 +221,7 @@
       "followers": 3,
       "views": 1505,
       "posts_count": 74,
-      "views_recent": 218,
+      "views_recent": 220,
       "likes_recent": 4,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "إذ قال يوسف لأبيه يا أبت إني رأيت أحد عشر كوكبا | سورة يوسف (4-5) - عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/QthY5ObDnuY",
        "published": "2027-01-01T21:00:50Z",
-       "views": 1,
+       "views": 2,
        "likes": 0,
        "comments": 0
       },
@@ -276,7 +276,7 @@
        "title": "استمع وتدبّر: «بسم الله الرحمن الرحيم والشمس وضحىها» | سورة الشمس (1-8) - محمود خليل الحصري #Shorts",
        "url": "https://youtube.com/shorts/UGvD3FgSIsw",
        "published": "2026-12-30T15:00:38Z",
-       "views": 22,
+       "views": 23,
        "likes": 0,
        "comments": 0
       },
@@ -1069,7 +1069,7 @@
       "followers": 70,
       "views": null,
       "posts_count": null,
-      "views_recent": 13288
+      "views_recent": 13291
      },
      "posts": [
       {
@@ -1140,7 +1140,7 @@
        "title": "محمود ورهف والكنبة السحرية! | بيت أبو حمزة — شورت 02",
        "url": "https://youtube.com/shorts/WhlqA0Uxb9M",
        "published": "2026-11-08T13:00:11+00:00",
-       "views": 6927,
+       "views": 6928,
        "likes": 128,
        "comments": null
       },
@@ -1158,7 +1158,7 @@
        "title": "رهف بالصف! | بيت أبو حمزة — شورت 01",
        "url": "https://youtube.com/shorts/uLKPXVYHdoE",
        "published": "2026-11-02T11:45:06+00:00",
-       "views": 2334,
+       "views": 2336,
        "likes": 30,
        "comments": null
       },
@@ -1421,7 +1421,7 @@
       "followers": 103,
       "views": 24437,
       "posts_count": 50,
-      "views_recent": 3825,
+      "views_recent": 3828,
       "likes_recent": 228,
       "comments_recent": 1
      },
@@ -1431,7 +1431,7 @@
        "title": "نعم الرجل عبد الله لو كان يصلي من الليل | عبد الله بن عمر",
        "url": "https://youtube.com/shorts/TZcOdUkoKIc",
        "published": "2027-01-01T17:02:22Z",
-       "views": 11,
+       "views": 12,
        "likes": 0,
        "comments": 0
       },
@@ -1458,7 +1458,7 @@
        "title": "بسط رداءه فحفظ الحديث | أبو هريرة رضي الله عنه",
        "url": "https://youtube.com/shorts/I6Q_sQt3PIg",
        "published": "2026-12-31T19:47:34Z",
-       "views": 337,
+       "views": 339,
        "likes": 23,
        "comments": 0
       },
@@ -5669,7 +5669,7 @@
     "followers": 14,
     "views": 32281,
     "posts_count": 46,
-    "views_recent": 19847,
+    "views_recent": 19857,
     "likes_recent": 86,
     "comments_recent": 2
    },
@@ -5677,7 +5677,7 @@
     "followers": 3,
     "views": 1505,
     "posts_count": 74,
-    "views_recent": 218,
+    "views_recent": 220,
     "likes_recent": 4,
     "comments_recent": 0
    },
@@ -5707,7 +5707,7 @@
     "followers": 70,
     "views": null,
     "posts_count": null,
-    "views_recent": 13288
+    "views_recent": 13291
    },
    "AI/youtube": {
     "followers": 7,
@@ -5721,7 +5721,7 @@
     "followers": 103,
     "views": 24437,
     "posts_count": 50,
-    "views_recent": 3825,
+    "views_recent": 3828,
     "likes_recent": 228,
     "comments_recent": 1
    }
