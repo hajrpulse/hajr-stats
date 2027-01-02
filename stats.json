@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T09:27:19+03:00",
+ "generated_at": "2027-01-02T10:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -223,7 +223,7 @@
       "views": 1509,
       "posts_count": 74,
       "rss_error": "rss feed unavailable",
-      "views_recent": 221,
+      "views_recent": 222,
       "likes_recent": 4,
       "comments_recent": 0
      },
@@ -233,7 +233,7 @@
        "title": "إذ قال يوسف لأبيه يا أبت إني رأيت أحد عشر كوكبا | سورة يوسف (4-5) - عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/QthY5ObDnuY",
        "published": "2027-01-01T21:00:50Z",
-       "views": 2,
+       "views": 3,
        "likes": 0,
        "comments": 0
       },
@@ -1300,7 +1300,7 @@
       "views": 24531,
       "posts_count": 50,
       "rss_error": "rss feed unavailable",
-      "views_recent": 3835,
+      "views_recent": 3836,
       "likes_recent": 228,
       "comments_recent": 1
      },
@@ -1310,7 +1310,7 @@
        "title": "نعم الرجل عبد الله لو كان يصلي من الليل | عبد الله بن عمر",
        "url": "https://youtube.com/shorts/TZcOdUkoKIc",
        "published": "2027-01-01T17:02:22Z",
-       "views": 13,
+       "views": 14,
        "likes": 0,
        "comments": 0
       },
@@ -5558,7 +5558,7 @@
     "views": 1509,
     "posts_count": 74,
     "rss_error": "rss feed unavailable",
-    "views_recent": 221,
+    "views_recent": 222,
     "likes_recent": 4,
     "comments_recent": 0
    },
@@ -5606,7 +5606,7 @@
     "views": 24531,
     "posts_count": 50,
     "rss_error": "rss feed unavailable",
-    "views_recent": 3835,
+    "views_recent": 3836,
     "likes_recent": 228,
     "comments_recent": 1
    }
