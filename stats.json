@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:27:19+03:00",
+ "generated_at": "2027-01-02T07:27:20+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,8 +17,7 @@
       "followers": 14,
       "views": 32281,
       "posts_count": 46,
-      "rss_error": "rss feed unavailable",
-      "views_recent": 19876,
+      "views_recent": 19884,
       "likes_recent": 86,
       "comments_recent": 2
      },
@@ -37,7 +36,7 @@
        "title": "استعادة القسطنطينية ١٢٦١: نهاية الحكم اللاتيني وعودة البيزنطيين #Shorts",
        "url": "https://youtube.com/shorts/ZGYjBm9Copo",
        "published": "2026-12-31T16:00:44Z",
-       "views": 518,
+       "views": 526,
        "likes": 4,
        "comments": 0
       },
@@ -222,7 +221,6 @@
       "followers": 3,
       "views": 1505,
       "posts_count": 74,
-      "rss_error": "rss feed unavailable",
       "views_recent": 221,
       "likes_recent": 4,
       "comments_recent": 0
@@ -1298,7 +1296,7 @@
       "followers": 103,
       "views": 24437,
       "posts_count": 50,
-      "views_recent": 3834,
+      "views_recent": 3835,
       "likes_recent": 228,
       "comments_recent": 1
      },
@@ -1317,7 +1315,7 @@
        "title": "لماذا أمرنا النبي ﷺ بغسل اليدين ثلاثًا عند الاستيقاظ؟",
        "url": "https://youtube.com/shorts/opMcBLaYLag",
        "published": "2027-01-01T13:01:57Z",
-       "views": 33,
+       "views": 34,
        "likes": 2,
        "comments": 0
       },
@@ -5546,8 +5544,7 @@
     "followers": 14,
     "views": 32281,
     "posts_count": 46,
-    "rss_error": "rss feed unavailable",
-    "views_recent": 19876,
+    "views_recent": 19884,
     "likes_recent": 86,
     "comments_recent": 2
    },
@@ -5555,7 +5552,6 @@
     "followers": 3,
     "views": 1505,
     "posts_count": 74,
-    "rss_error": "rss feed unavailable",
     "views_recent": 221,
     "likes_recent": 4,
     "comments_recent": 0
@@ -5602,7 +5598,7 @@
     "followers": 103,
     "views": 24437,
     "posts_count": 50,
-    "views_recent": 3834,
+    "views_recent": 3835,
     "likes_recent": 228,
     "comments_recent": 1
    }
