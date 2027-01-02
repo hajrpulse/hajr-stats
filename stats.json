@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T15:27:27+03:00",
+ "generated_at": "2027-01-02T16:27:23+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 33378,
       "posts_count": 46,
-      "views_recent": 19892,
+      "views_recent": 19895,
       "likes_recent": 86,
       "comments_recent": 2
      },
@@ -36,7 +36,7 @@
        "title": "استعادة القسطنطينية ١٢٦١: نهاية الحكم اللاتيني وعودة البيزنطيين #Shorts",
        "url": "https://youtube.com/shorts/ZGYjBm9Copo",
        "published": "2026-12-31T16:00:44Z",
-       "views": 528,
+       "views": 531,
        "likes": 4,
        "comments": 0
       },
@@ -1420,12 +1420,21 @@
      "totals": {
       "followers": 103,
       "views": 24531,
-      "posts_count": 51,
-      "views_recent": 3568,
-      "likes_recent": 206,
+      "posts_count": 52,
+      "views_recent": 3448,
+      "likes_recent": 200,
       "comments_recent": 1
      },
      "posts": [
+      {
+       "id": "AitVZpMgdmI",
+       "title": "القاعدة النبوية في الطعام: ثلث لطعامه وثلث لشرابه وثلث لنفسه",
+       "url": "https://youtube.com/shorts/AitVZpMgdmI",
+       "published": "2027-01-02T13:02:01Z",
+       "views": 0,
+       "likes": 0,
+       "comments": 0
+      },
       {
        "id": "KFZeHUzcZKw",
        "title": "لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه",
@@ -1458,7 +1467,7 @@
        "title": "أحق الناس بحسن صحابتي: أمك ثم أمك ثم أمك",
        "url": "https://youtube.com/shorts/jlZQW_HH1ko",
        "published": "2027-01-01T09:03:23Z",
-       "views": 19,
+       "views": 20,
        "likes": 0,
        "comments": 0
       },
@@ -1595,15 +1604,6 @@
        "published": "2026-12-27T17:49:14Z",
        "views": 149,
        "likes": 14,
-       "comments": 0
-      },
-      {
-       "id": "EFsHTMfFaSY",
-       "title": "دلّوني على السوق | عبد الرحمن بن عوف",
-       "url": "https://youtube.com/shorts/EFsHTMfFaSY",
-       "published": "2026-12-26T18:15:26Z",
-       "views": 121,
-       "likes": 6,
        "comments": 0
       }
      ]
@@ -5669,7 +5669,7 @@
     "followers": 14,
     "views": 33378,
     "posts_count": 46,
-    "views_recent": 19892,
+    "views_recent": 19895,
     "likes_recent": 86,
     "comments_recent": 2
    },
@@ -5720,9 +5720,9 @@
    "Shifa/youtube": {
     "followers": 103,
     "views": 24531,
-    "posts_count": 51,
-    "views_recent": 3568,
-    "likes_recent": 206,
+    "posts_count": 52,
+    "views_recent": 3448,
+    "likes_recent": 200,
     "comments_recent": 1
    }
   }
