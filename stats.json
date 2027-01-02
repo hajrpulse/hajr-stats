@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T08:27:20+03:00",
+ "generated_at": "2027-01-02T09:27:19+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -15,10 +15,10 @@
      "channel_id": "UCX_wN2ElzJe_Y_xCi7hxo-Q",
      "totals": {
       "followers": 14,
-      "views": 32281,
+      "views": 33378,
       "posts_count": 46,
       "rss_error": "rss feed unavailable",
-      "views_recent": 19884,
+      "views_recent": 19885,
       "likes_recent": 86,
       "comments_recent": 2
      },
@@ -91,7 +91,7 @@
        "title": "معركة هاستينغز ١٠٦٦: يوم صار فيه دوق نورماندي ملكًا على إنجلترا",
        "url": "https://youtube.com/shorts/6307GroaXaY",
        "published": "2026-12-25T16:00:42Z",
-       "views": 1233,
+       "views": 1234,
        "likes": 3,
        "comments": 0
       },
@@ -220,7 +220,7 @@
      "channel_id": "UCLOY_CX5z9CLiyA0mR1HfFg",
      "totals": {
       "followers": 3,
-      "views": 1505,
+      "views": 1509,
       "posts_count": 74,
       "rss_error": "rss feed unavailable",
       "views_recent": 221,
@@ -1297,8 +1297,9 @@
      "channel_id": "UCBE_S5Rolk38ui9FsCv_-Yw",
      "totals": {
       "followers": 103,
-      "views": 24437,
+      "views": 24531,
       "posts_count": 50,
+      "rss_error": "rss feed unavailable",
       "views_recent": 3835,
       "likes_recent": 228,
       "comments_recent": 1
@@ -5545,16 +5546,16 @@
   "2027-01-02": {
    "Pulse/youtube": {
     "followers": 14,
-    "views": 32281,
+    "views": 33378,
     "posts_count": 46,
     "rss_error": "rss feed unavailable",
-    "views_recent": 19884,
+    "views_recent": 19885,
     "likes_recent": 86,
     "comments_recent": 2
    },
    "Quran/youtube": {
     "followers": 3,
-    "views": 1505,
+    "views": 1509,
     "posts_count": 74,
     "rss_error": "rss feed unavailable",
     "views_recent": 221,
@@ -5602,8 +5603,9 @@
    },
    "Shifa/youtube": {
     "followers": 103,
-    "views": 24437,
+    "views": 24531,
     "posts_count": 50,
+    "rss_error": "rss feed unavailable",
     "views_recent": 3835,
     "likes_recent": 228,
     "comments_recent": 1
