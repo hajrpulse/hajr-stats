@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T07:27:20+03:00",
+ "generated_at": "2027-01-02T08:27:20+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,6 +17,7 @@
       "followers": 14,
       "views": 32281,
       "posts_count": 46,
+      "rss_error": "rss feed unavailable",
       "views_recent": 19884,
       "likes_recent": 86,
       "comments_recent": 2
@@ -221,6 +222,7 @@
       "followers": 3,
       "views": 1505,
       "posts_count": 74,
+      "rss_error": "rss feed unavailable",
       "views_recent": 221,
       "likes_recent": 4,
       "comments_recent": 0
@@ -1092,6 +1094,7 @@
       "followers": 7,
       "views": 1940,
       "posts_count": 22,
+      "rss_error": "rss feed unavailable",
       "views_recent": 1852,
       "likes_recent": 23,
       "comments_recent": 0
@@ -5544,6 +5547,7 @@
     "followers": 14,
     "views": 32281,
     "posts_count": 46,
+    "rss_error": "rss feed unavailable",
     "views_recent": 19884,
     "likes_recent": 86,
     "comments_recent": 2
@@ -5552,6 +5556,7 @@
     "followers": 3,
     "views": 1505,
     "posts_count": 74,
+    "rss_error": "rss feed unavailable",
     "views_recent": 221,
     "likes_recent": 4,
     "comments_recent": 0
@@ -5590,6 +5595,7 @@
     "followers": 7,
     "views": 1940,
     "posts_count": 22,
+    "rss_error": "rss feed unavailable",
     "views_recent": 1852,
     "likes_recent": 23,
     "comments_recent": 0
