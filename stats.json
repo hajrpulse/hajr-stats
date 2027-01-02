@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T04:27:23+03:00",
+ "generated_at": "2027-01-02T05:27:22+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -17,7 +17,7 @@
       "followers": 14,
       "views": 32281,
       "posts_count": 46,
-      "views_recent": 19875,
+      "views_recent": 19876,
       "likes_recent": 86,
       "comments_recent": 2
      },
@@ -27,7 +27,7 @@
        "title": "معركة سالاميس ٤٨٠ ق.م: كيف هزم الأسطول اليوناني جيش فارس؟ | نبض هجر #Shorts",
        "url": "https://youtube.com/shorts/GEqtP89fvW8",
        "published": "2027-01-01T16:00:39Z",
-       "views": 1039,
+       "views": 1040,
        "likes": 5,
        "comments": 0
       },
@@ -221,7 +221,8 @@
       "followers": 3,
       "views": 1505,
       "posts_count": 74,
-      "views_recent": 220,
+      "rss_error": "rss feed unavailable",
+      "views_recent": 221,
       "likes_recent": 4,
       "comments_recent": 0
      },
@@ -240,7 +241,7 @@
        "title": "ثم ارجع البصر كرتين ينقلب إليك البصر خاسئا وهو حسير | سورة الملك (4-8) - سعود الشريم #Shorts",
        "url": "https://youtube.com/shorts/zVNa7WFTCn8",
        "published": "2027-01-01T15:00:37Z",
-       "views": 1,
+       "views": 2,
        "likes": 0,
        "comments": 0
       },
@@ -1421,7 +1422,8 @@
       "followers": 103,
       "views": 24437,
       "posts_count": 50,
-      "views_recent": 3828,
+      "rss_error": "rss feed unavailable",
+      "views_recent": 3829,
       "likes_recent": 228,
       "comments_recent": 1
      },
@@ -1458,7 +1460,7 @@
        "title": "بسط رداءه فحفظ الحديث | أبو هريرة رضي الله عنه",
        "url": "https://youtube.com/shorts/I6Q_sQt3PIg",
        "published": "2026-12-31T19:47:34Z",
-       "views": 339,
+       "views": 340,
        "likes": 23,
        "comments": 0
       },
@@ -5669,7 +5671,7 @@
     "followers": 14,
     "views": 32281,
     "posts_count": 46,
-    "views_recent": 19875,
+    "views_recent": 19876,
     "likes_recent": 86,
     "comments_recent": 2
    },
@@ -5677,7 +5679,8 @@
     "followers": 3,
     "views": 1505,
     "posts_count": 74,
-    "views_recent": 220,
+    "rss_error": "rss feed unavailable",
+    "views_recent": 221,
     "likes_recent": 4,
     "comments_recent": 0
    },
@@ -5721,7 +5724,8 @@
     "followers": 103,
     "views": 24437,
     "posts_count": 50,
-    "views_recent": 3828,
+    "rss_error": "rss feed unavailable",
+    "views_recent": 3829,
     "likes_recent": 228,
     "comments_recent": 1
    }
