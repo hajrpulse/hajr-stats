@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T12:27:24+03:00",
+ "generated_at": "2027-01-02T13:27:29+03:00",
  "timezone": "Asia/Riyadh",
  "accounts": [
   {
@@ -221,7 +221,7 @@
       "followers": 3,
       "views": 1509,
       "posts_count": 74,
-      "views_recent": 225,
+      "views_recent": 230,
       "likes_recent": 4,
       "comments_recent": 0
      },
@@ -231,7 +231,7 @@
        "title": "إذ قال يوسف لأبيه يا أبت إني رأيت أحد عشر كوكبا | سورة يوسف (4-5) - عبد الباسط عبد الصمد #Shorts",
        "url": "https://youtube.com/shorts/QthY5ObDnuY",
        "published": "2027-01-01T21:00:50Z",
-       "views": 3,
+       "views": 8,
        "likes": 0,
        "comments": 0
       },
@@ -1421,7 +1421,7 @@
       "followers": 103,
       "views": 24531,
       "posts_count": 51,
-      "views_recent": 3560,
+      "views_recent": 3562,
       "likes_recent": 206,
       "comments_recent": 1
      },
@@ -1476,7 +1476,7 @@
        "title": "لماذا كرّر النبي ﷺ وصية لا تغضب؟",
        "url": "https://youtube.com/shorts/I60oA9s6apo",
        "published": "2026-12-31T19:39:14Z",
-       "views": 208,
+       "views": 209,
        "likes": 14,
        "comments": 1
       },
@@ -1593,7 +1593,7 @@
        "title": "تبسّمك في وجه أخيك لك صدقة",
        "url": "https://youtube.com/shorts/WaMQhyqBcTs",
        "published": "2026-12-27T17:49:14Z",
-       "views": 148,
+       "views": 149,
        "likes": 14,
        "comments": 0
       },
@@ -5677,7 +5677,7 @@
     "followers": 3,
     "views": 1509,
     "posts_count": 74,
-    "views_recent": 225,
+    "views_recent": 230,
     "likes_recent": 4,
     "comments_recent": 0
    },
@@ -5721,7 +5721,7 @@
     "followers": 103,
     "views": 24531,
     "posts_count": 51,
-    "views_recent": 3560,
+    "views_recent": 3562,
     "likes_recent": 206,
     "comments_recent": 1
    }
